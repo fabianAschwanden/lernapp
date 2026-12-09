@@ -1,0 +1,139 @@
+{
+  "id": "geschichte-pruefung-3",
+  "format": 1,
+  "version": 1,
+  "fach": "Geschichte",
+  "titel": "Prüfung 3: Reformation, Luther und Dreissigjähriger Krieg",
+  "beschreibung": "Kirche im Mittelalter und frühe Kirchenkritik, Ablasshandel und Luther, Bauernkriege, Zwingli und Calvin, Gegenreformation sowie Dreissigjähriger Krieg und Westfälischer Friede.",
+  "klasse": "1. FMS",
+  "hinweise": [
+    "Lernziele wörtlich vom Lernziele-Blatt «Die Reformation | Luther | Dreissigjähriger Krieg» (Nummern 1–21); eng verwandte Lernziele sind zusammengefasst.",
+    "Auf dem Arbeitsblatt zum Dreissigjährigen Krieg steht: «kommt am Test noch dran!» — die vier Phasen und den Westfälischen Frieden sicher können.",
+    "Prüfungsdatum und erlaubte Hilfsmittel sind im Material nicht angegeben."
+  ],
+  "quellen": [
+    {
+      "id": "lernziele",
+      "titel": "Lernziele: Die Reformation | Luther | Dreissigjähriger Krieg"
+    },
+    {
+      "id": "lehrmittel",
+      "titel": "Lehrmittel «Europa um 1500 – Krise und Neubeginn», Kapitel Reformation",
+      "umfang": "Fotos IMG_0027–IMG_0045"
+    },
+    {
+      "id": "arbeitsblaetter",
+      "titel": "Arbeitsblätter mit Lösungen: Kirche im Mittelalter, Bauernkriege, Ikonoklasmus, Dreissigjähriger Krieg, vier Phasen"
+    }
+  ],
+  "lernziele": [
+    {
+      "id": "lz-kirche-mittelalter",
+      "thema": "Die Kirche im Mittelalter und frühe Kirchenkritik",
+      "text": "Die Schülerinnen und Schüler können die Bedeutung der Kirche im Mittelalter beschreiben und kennen wichtige kirchliche Begriffe: Kleriker, Laie, Ketzer, Exkommunikation.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziele 1 und 2"
+    },
+    {
+      "id": "lz-jenseits",
+      "thema": "Die Kirche im Mittelalter und frühe Kirchenkritik",
+      "text": "Die Schülerinnen und Schüler kennen die mittelalterliche Jenseitsvorstellung.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 3"
+    },
+    {
+      "id": "lz-fruehe-kritik",
+      "thema": "Die Kirche im Mittelalter und frühe Kirchenkritik",
+      "text": "Die Schülerinnen und Schüler wissen, wann und wo frühe Kirchenkritiker wie Jan Hus und John Wiclif wirkten, können ihre zentralen Kritikpunkte an der Kirche nennen und wissen, wie die Kirche auf solche Kritiker reagierte.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziele 4 und 5"
+    },
+    {
+      "id": "lz-ablass",
+      "thema": "Martin Luther",
+      "text": "Die Schülerinnen und Schüler können die Idee des Ablasshandels erklären und wissen, was Luther an der katholischen Kirche kritisierte.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziele 6 und 7"
+    },
+    {
+      "id": "lz-soli",
+      "thema": "Martin Luther",
+      "text": "Die Schülerinnen und Schüler können Luthers Grundsatz von den drei «soli» erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 8"
+    },
+    {
+      "id": "lz-anhaenger",
+      "thema": "Martin Luther",
+      "text": "Die Schülerinnen und Schüler verstehen, warum die Reformation Anhänger sowohl unter den Fürsten wie auch im Volk fand.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 9"
+    },
+    {
+      "id": "lz-luther-leben",
+      "thema": "Martin Luther",
+      "text": "Die Schülerinnen und Schüler können zentrale Ereignisse aus Luthers Leben beschreiben: 95 Thesen, Reichstag zu Augsburg 1518; Exkommunikation; Reichstag zu Worms 1521; Reichsacht; Wartburg.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 10"
+    },
+    {
+      "id": "lz-cuius-regio",
+      "thema": "Martin Luther",
+      "text": "Die Schülerinnen und Schüler können Herkunft und Bedeutung des Grundsatzes «cuius regio, eius religio» erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 11"
+    },
+    {
+      "id": "lz-reaktion-kaiser-kirche",
+      "thema": "Ausbreitung der Reformation",
+      "text": "Die Schülerinnen und Schüler wissen, wie der Kaiser und die Kirche auf die Reformation reagierten, und können die Massnahmen der katholischen Kirche (die Gegenreformation) erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziele 12 und 17"
+    },
+    {
+      "id": "lz-bauernkriege",
+      "thema": "Ausbreitung der Reformation",
+      "text": "Die Schülerinnen und Schüler verstehen, warum die Reformation zu einem Bauernaufstand führte, kennen die Forderungen der Bauern in den «12 Artikeln» und können Luthers Reaktion auf den Aufstand und den Ablauf der Bauernkriege skizzieren.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziele 13, 14 und 15"
+    },
+    {
+      "id": "lz-ausbreitung",
+      "thema": "Ausbreitung der Reformation",
+      "text": "Die Schülerinnen und Schüler wissen, in welchen Gebieten Europas die Reformation erfolgreich war.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 16"
+    },
+    {
+      "id": "lz-zwingli-calvin",
+      "thema": "Ausbreitung der Reformation",
+      "text": "Die Schülerinnen und Schüler kennen die beiden bedeutendsten Schweizer Reformatoren Huldrych Zwingli und Jean Calvin und können inhaltliche Besonderheiten der Schweizer Reformation (Prädestination; «Gottesstaat») erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 18"
+    },
+    {
+      "id": "lz-kriegsausbruch",
+      "thema": "Europa in Flammen: der Dreissigjährige Krieg",
+      "text": "Die Schülerinnen und Schüler kennen die religiösen Gründe für den Ausbruch des Dreissigjährigen Krieges.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 19"
+    },
+    {
+      "id": "lz-kriegsverlauf",
+      "thema": "Europa in Flammen: der Dreissigjährige Krieg",
+      "text": "Die Schülerinnen und Schüler können die Ausdehnung des Konflikts und seine Folgen für die betroffenen Gebiete beschreiben.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 20"
+    },
+    {
+      "id": "lz-westfaelischer-friede",
+      "thema": "Europa in Flammen: der Dreissigjährige Krieg",
+      "text": "Die Schülerinnen und Schüler können zentrale Vereinbarungen des Westfälischen Friedens nennen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lernziel 21"
+    }
+  ],
+  "fragen": [],
+  "herkunft": "mitgeliefert",
+  "erstelltAm": "2026-12-09T21:00:00.000Z"
+}

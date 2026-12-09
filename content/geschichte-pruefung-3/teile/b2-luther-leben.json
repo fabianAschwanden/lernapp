@@ -1,0 +1,540 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-luther-leben",
+      "zusammenfassung": "### 1517: Die 95 Thesen\nMartin Luther war **Augustinermönch** in Wittenberg *(Ort ergänzt)*. Am **31. Oktober 1517** veröffentlichte er **95 Thesen** gegen den Ablasshandel. Eine These ist eine Behauptung, über die man diskutieren soll: Luther wollte nur eine **Diskussion unter Gelehrten** anstossen, keine neue Kirche. Er schickte die Thesen zuerst an Bischöfe. Als keine Antwort kam, gaben Bekannte sie weiter, und dank dem Buchdruck verbreiteten sie sich rasch.\n\n### 1518: Verhör in Augsburg\nLuther wurde **1518** nach **Augsburg** geladen. **Thomas Cajetan**, ein Gesandter Roms, erklärte ihm, warum seine Thesen falsch seien. Luther **widerrief nicht**, **floh** aus der Stadt und schrieb weiter gegen die Kirche. Für die Kirche war er jetzt ein **Ketzer**.\n\n### 1521: Bann und Reichsacht\n- **Januar 1521:** Der **Papst** schliesst Luther aus der Kirche aus (**Exkommunikation**, Kirchenbann). *(Datum ergänzt)*\n- **Reichstag zu Worms 1521:** Luther steht vor **Kaiser Karl V.** und weigert sich, seine Schriften zu widerrufen. *(ergänzt)*\n- **Wormser Edikt 1521:** Der Kaiser verhängt die **Reichsacht** und verbietet Luthers Schriften. *(ergänzt)*\n\n| | Exkommunikation | Reichsacht |\n| --- | --- | --- |\n| Wer straft? | Kirche (Papst) | Reich (Kaiser) |\n| Folge | aus der Kirche ausgeschlossen | **vogelfrei**: ohne Schutz des Rechts, jeder darf ihn festnehmen oder töten |\n\n### 1521/22: Versteckt auf der Wartburg\nKurfürst **Friedrich der Weise** von Sachsen schützte Luther. Er liess ihn zum Schein «entführen» und auf einer seiner Burgen verstecken, der **Wartburg** bei Eisenach *(Scheinentführung, Name und Ort ergänzt)*. Dort lebte Luther als **«Junker Jörg»** und nutzte die «Gefangenschaft», um die Bibel ins **Deutsche** zu übersetzen, zuerst das **Neue Testament** *(ergänzt)*. So konnten die Menschen die Bibel selbst lesen.\n\n> **Exkommunikation** = Strafe der **Kirche** (Papst, Januar 1521).\n> **Reichsacht** = Strafe des **Reiches** (Kaiser, Wormser Edikt 1521).\n> Reihenfolge: 1517 Thesen → 1518 Augsburg → 1521 Bann → 1521 Worms und Acht → 1521/22 Wartburg.",
+      "merksaetze": [
+        "1517 veröffentlichte der Augustinermönch Luther in Wittenberg 95 Thesen gegen den Ablass.",
+        "1518 widerrief Luther in Augsburg vor Cajetan nicht und floh.",
+        "1521 traf ihn zuerst der Bann des Papstes (Kirche), nach Worms die Reichsacht des Kaisers (Reich).",
+        "Friedrich der Weise versteckte ihn auf der Wartburg, wo er als «Junker Jörg» die Bibel übersetzte."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geschichte/p3-zeitstrahl-luther.svg",
+          "alt": "Zeitleiste: 1517 95 Thesen, 1518 Verhör in Augsburg, Januar 1521 Bann durch den Papst, 1521 Reichstag zu Worms mit Reichsacht, 1521/22 Wartburg, 1555 Augsburger Religionsfriede. Farben unterscheiden Luther, Kirche und Reich.",
+          "legende": "Luthers Weg von den Thesen bis zur Wartburg – und der Augsburger Religionsfriede 1555"
+        }
+      ]
+    },
+    {
+      "id": "lz-cuius-regio",
+      "zusammenfassung": "### Woher kommt der Grundsatz?\nKaiser **Karl V.** wollte die **Glaubenseinheit** im Reich wiederherstellen und damit seine Macht gegenüber den **Landesfürsten** stärken. Auf dem Reichstag zu **Augsburg 1530** legten die lutherischen Fürsten ihr Bekenntnis vor, die **Confessio Augustana**. Der Kaiser lehnte sie ab. **Ab 1546** kämpfte er gegen die protestantischen Fürsten (im selben Jahr starb Luther, *ergänzt*).\n\nBeendet wurde der Streit im **Augsburger Religionsfrieden von 1555**, geschlossen von Ferdinand, dem Nachfolger Karls V. Die **Lutheraner** wurden den **Katholiken** (den «Altgläubigen») rechtlich **gleichgestellt**.\n\n### Was bedeutet «cuius regio, eius religio»?\nLateinisch für **«wessen Herrschaft, dessen Glaube»**:\n- Der **Landesfürst** wählt die Konfession seines Gebiets: **katholisch oder lutherisch**.\n- Die **Untertanen** müssen diesen Glauben annehmen oder **auswandern**.\n- Andere Bekenntnisse, etwa die **Calvinisten**, sind nicht eingeschlossen.\n\nDie Glaubensfreiheit gilt also für die **Fürsten**, nicht für den einzelnen Menschen. Das Misstrauen zwischen den Konfessionen blieb, und es wurde ein Grund für den **Dreissigjährigen Krieg** (1618–1648).\n\n### 1648: entschärft\nIm **Westfälischen Frieden 1648** wurden Katholiken, Lutheraner und **Calvinisten** gleichberechtigt. Der Grundsatz wurde **entschärft**: Wer einen anderen Glauben hatte als der Fürst, musste **nicht mehr auswandern**. Und wechselte der Fürst die Konfession, musste ihm das Volk **nicht mehr folgen**.\n\n| Jahr | Ereignis |\n| --- | --- |\n| 1530 | Confessio Augustana, Reichstag zu Augsburg |\n| ab 1546 | Krieg des Kaisers gegen protestantische Fürsten |\n| 1555 | Augsburger Religionsfriede: cuius regio, eius religio |\n| 1648 | Westfälischer Friede: Grundsatz entschärft |\n\n> **Cuius regio, eius religio** = Der Landesfürst bestimmt die Religion seiner Untertanen.\n> Herkunft: **Augsburger Religionsfriede 1555** (nicht von Luther selbst).",
+      "merksaetze": [
+        "«Cuius regio, eius religio» heisst «wessen Herrschaft, dessen Glaube».",
+        "Der Grundsatz stammt aus dem Augsburger Religionsfrieden von 1555.",
+        "Der Fürst wählte zwischen katholisch und lutherisch; die Untertanen passten sich an oder wanderten aus.",
+        "1648 wurde der Grundsatz im Westfälischen Frieden entschärft."
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-leben-01",
+      "lernzielId": "lz-luther-leben",
+      "typ": "zahl",
+      "frage": "In welchem Jahr veröffentlichte Martin Luther seine 95 Thesen?",
+      "erklaerung": "Am 31. Oktober 1517 veröffentlichte Luther in Wittenberg die 95 Thesen gegen den Ablasshandel. Dieses Jahr gilt als Beginn der Reformation.",
+      "schwierigkeit": 1,
+      "richtig": 1517,
+      "toleranz": 0
+    },
+    {
+      "id": "f-leben-02",
+      "lernzielId": "lz-luther-leben",
+      "typ": "einfachwahl",
+      "frage": "Was wollte Luther mit seinen 95 Thesen ursprünglich erreichen?",
+      "erklaerung": "Eine These ist eine Behauptung zur Diskussion. Luther schickte sie zuerst an Bischöfe und wollte eine Debatte unter Gelehrten über Missstände, nicht eine neue Kirche.",
+      "schwierigkeit": 1,
+      "optionen": [
+        "Den Papst aus Rom vertreiben lassen",
+        "Eine eigene, neue Kirche gründen",
+        "Eine Debatte unter Gelehrten anstossen",
+        "Die Bauern zum Aufstand aufrufen"
+      ],
+      "richtig": 2
+    },
+    {
+      "id": "f-leben-03",
+      "lernzielId": "lz-luther-leben",
+      "typ": "einfachwahl",
+      "frage": "Welchem Orden gehörte Martin Luther als Mönch an?",
+      "erklaerung": "Das Buch nennt Luther einen Augustinermönch. Die Jesuiten wurden erst 1534 gegründet, die Kapuziner spalteten sich von den Franziskanern ab.",
+      "schwierigkeit": 1,
+      "optionen": [
+        "Den Augustinern",
+        "Den Franziskanern",
+        "Den Jesuiten",
+        "Den Kapuzinern"
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "f-leben-04",
+      "lernzielId": "lz-luther-leben",
+      "typ": "einfachwahl",
+      "frage": "Was geschah 1518 in Augsburg?",
+      "erklaerung": "Der päpstliche Gesandte Cajetan erklärte Luther, seine Thesen seien falsch. Luther blieb bei seiner Meinung, floh aus der Stadt und schrieb weiter gegen die Kirche.",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Luther nahm seine Thesen vor dem Papst zurück",
+        "Kaiser Karl V. verhängte die Reichsacht",
+        "Luther übersetzte dort das Neue Testament",
+        "Luther verteidigte seine Thesen und floh"
+      ],
+      "richtig": 3
+    },
+    {
+      "id": "f-leben-05",
+      "lernzielId": "lz-luther-leben",
+      "typ": "kurzantwort",
+      "frage": "Wie hiess der Gesandte Roms, der Luther 1518 in Augsburg zum Widerruf bewegen wollte?",
+      "erklaerung": "Thomas Cajetan war Kardinal und Gesandter des Papstes. Er verhörte Luther 1518 in Augsburg, doch Luther widerrief nicht.",
+      "schwierigkeit": 2,
+      "akzeptiert": [
+        "Cajetan",
+        "Thomas Cajetan",
+        "Kardinal Cajetan",
+        "Kajetan",
+        "Thomas Kajetan"
+      ]
+    },
+    {
+      "id": "f-leben-06",
+      "lernzielId": "lz-luther-leben",
+      "typ": "wahrfalsch",
+      "frage": "Am Reichstag zu Worms 1521 widerrief Luther vor dem Kaiser seine Schriften.",
+      "erklaerung": "Luther weigerte sich vor Kaiser Karl V., seine Schriften zu widerrufen (Inhalt von Worms ergänzt). Darauf folgte das Wormser Edikt mit der Reichsacht.",
+      "schwierigkeit": 1,
+      "richtig": false
+    },
+    {
+      "id": "f-leben-07",
+      "lernzielId": "lz-luther-leben",
+      "typ": "zuordnen",
+      "frage": "Gehört die Aussage zur **Exkommunikation** oder zur **Reichsacht**?",
+      "erklaerung": "Die Exkommunikation ist die Strafe der Kirche: Der Papst schloss Luther im Januar 1521 aus der Kirche aus. Die Reichsacht ist die Strafe des Reiches: Das Wormser Edikt des Kaisers machte ihn vogelfrei (Details ergänzt).",
+      "schwierigkeit": 2,
+      "paare": [
+        { "links": "wird vom Papst verhängt", "rechts": "Exkommunikation" },
+        { "links": "wird vom Kaiser verhängt", "rechts": "Reichsacht" },
+        { "links": "Ausschluss aus der Kirchengemeinschaft", "rechts": "Exkommunikation" },
+        { "links": "Luther wird vogelfrei", "rechts": "Reichsacht" },
+        { "links": "Januar 1521, vor dem Reichstag", "rechts": "Exkommunikation" },
+        { "links": "Wormser Edikt 1521", "rechts": "Reichsacht" }
+      ]
+    },
+    {
+      "id": "f-leben-08",
+      "lernzielId": "lz-luther-leben",
+      "typ": "einfachwahl",
+      "frage": "Mit der Reichsacht wurde Luther «vogelfrei». Was heisst das?",
+      "erklaerung": "Wer in der Reichsacht stand, verlor den Schutz des Rechts im ganzen Reich: Jeder durfte ihn festnehmen oder sogar töten, und seine Schriften waren verboten (Erklärung ergänzt).",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Er durfte ungehindert durch das Reich reisen",
+        "Er war ohne Rechtsschutz, jeder durfte ihn töten",
+        "Er musste das Kloster verlassen und heiraten",
+        "Er durfte nur noch auf Deutsch predigen"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "f-leben-09",
+      "lernzielId": "lz-luther-leben",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Ereignisse aus Luthers Leben in die richtige Reihenfolge.",
+      "erklaerung": "1517 Thesen, 1518 Verhör in Augsburg, Januar 1521 Bann durch den Papst, danach 1521 der Reichstag zu Worms mit der Reichsacht, schliesslich 1521/22 das Versteck auf der Wartburg.",
+      "schwierigkeit": 2,
+      "elemente": [
+        "95 Thesen gegen den Ablass",
+        "Verhör durch Cajetan in Augsburg",
+        "Bann durch den Papst",
+        "Reichstag zu Worms und Reichsacht",
+        "Bibelübersetzung auf der Wartburg"
+      ]
+    },
+    {
+      "id": "f-leben-10",
+      "lernzielId": "lz-luther-leben",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen über Luthers Zeit auf der Burg nach dem Reichstag stimmen?",
+      "erklaerung": "Friedrich der Weise liess Luther auf einer seiner Burgen verstecken (Wartburg, Name ergänzt). Als «Junker Jörg» übersetzte Luther dort die Bibel ins Deutsche. Der Kaiser hielt ihn nicht gefangen, und die Thesen waren schon 1517 entstanden.",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Friedrich der Weise liess ihn dort verstecken.",
+        "Kaiser Karl V. hielt ihn dort gefangen.",
+        "Er lebte dort unter dem Namen «Junker Jörg».",
+        "Er schrieb dort seine 95 Thesen.",
+        "Er übersetzte dort die Bibel ins Deutsche."
+      ],
+      "richtig": [0, 2, 4]
+    },
+    {
+      "id": "f-leben-11",
+      "lernzielId": "lz-luther-leben",
+      "typ": "kurzantwort",
+      "frage": "Unter welchem Decknamen lebte Luther versteckt auf der Burg?",
+      "erklaerung": "Luther tarnte sich als Ritter «Junker Jörg», damit ihn niemand erkannte. Er stand ja unter der Reichsacht.",
+      "schwierigkeit": 1,
+      "akzeptiert": [
+        "Junker Jörg",
+        "Jörg",
+        "Junker Georg"
+      ]
+    },
+    {
+      "id": "f-leben-12",
+      "lernzielId": "lz-luther-leben",
+      "typ": "einfachwahl",
+      "frage": "Welcher Fürst schützte Luther und liess ihn auf einer Burg verstecken?",
+      "erklaerung": "Kurfürst Friedrich von Sachsen, «der Weise», versteckte Luther auf einer seiner Burgen. Johann Eck war Luthers Hauptgegner, Cajetan ein Gesandter Roms.",
+      "schwierigkeit": 1,
+      "optionen": [
+        "Kaiser Karl V.",
+        "Johann Eck",
+        "Friedrich der Weise",
+        "Kardinal Cajetan"
+      ],
+      "richtig": 2
+    },
+    {
+      "id": "f-leben-13",
+      "lernzielId": "lz-luther-leben",
+      "typ": "zahl",
+      "frage": "In welchem Jahr stand Luther auf dem Reichstag zu Worms vor dem Kaiser?",
+      "erklaerung": "Der Reichstag zu Worms fand 1521 statt. Im selben Jahr wurde Luther vom Papst gebannt und durch das Wormser Edikt geächtet.",
+      "schwierigkeit": 2,
+      "richtig": 1521,
+      "toleranz": 0
+    },
+    {
+      "id": "f-leben-14",
+      "lernzielId": "lz-luther-leben",
+      "typ": "wahrfalsch",
+      "frage": "Am Reichstag zu Worms wurde Luther vom Kaiser exkommuniziert.",
+      "erklaerung": "Exkommunizieren kann nur die Kirche: Der Papst bannte Luther schon im Januar 1521, also vor Worms. Der Kaiser verhängte nach Worms die Reichsacht, die Strafe des Reiches (Daten ergänzt).",
+      "schwierigkeit": 3,
+      "richtig": false
+    },
+    {
+      "id": "f-leben-15",
+      "lernzielId": "lz-luther-leben",
+      "typ": "offen",
+      "frage": "Erkläre den Unterschied zwischen **Exkommunikation** und **Reichsacht**. Warum konnte Luther trotz beider Strafen überleben?",
+      "erklaerung": "Kirche und Reich bestraften Luther getrennt. Überlebt hat er dank dem Schutz eines mächtigen Landesfürsten (Details ergänzt).",
+      "schwierigkeit": 3,
+      "musterloesung": "Die Exkommunikation ist eine Strafe der Kirche: Der Papst schloss Luther im Januar 1521 aus der Kirche aus. Die Reichsacht ist eine Strafe des Reiches: Nach dem Reichstag zu Worms verhängte der Kaiser im Wormser Edikt die Acht. Luther war damit vogelfrei, jeder durfte ihn töten. Er überlebte, weil Friedrich der Weise ihn schützte und auf einer Burg (Wartburg) versteckte.",
+      "stichworte": [
+        "Kirche / Papst",
+        "Reich / Kaiser",
+        "Ausschluss aus der Kirche",
+        "vogelfrei",
+        "Friedrich der Weise",
+        "Wartburg"
+      ]
+    },
+    {
+      "id": "f-leben-16",
+      "lernzielId": "lz-luther-leben",
+      "typ": "offen",
+      "frage": "Luther nutzte seine Zeit im Versteck, um die Bibel ins Deutsche zu übersetzen. Warum war das für die Reformation so wichtig?",
+      "erklaerung": "Die Übersetzung passt zu Luthers Grundsatz «allein die Schrift»: Jeder Christ soll die Bibel selbst lesen können.",
+      "schwierigkeit": 2,
+      "musterloesung": "Vorher gab es die Bibel nur auf Latein, und die Menschen waren auf die Worte des Priesters angewiesen. Mit der deutschen Bibel konnte jeder Christ die Schrift selbst lesen und darüber diskutieren. Deshalb wurde es für die Reformierten wichtig, lesen zu lernen. Ausserdem wurde die deutsche Sprache gegenüber dem Latein gestärkt.",
+      "stichworte": [
+        "selbst lesen",
+        "nicht vom Priester abhängig",
+        "allein die Schrift",
+        "lesen lernen",
+        "Volkssprache / Deutsch"
+      ]
+    },
+    {
+      "id": "f-leben-17",
+      "lernzielId": "lz-luther-leben",
+      "typ": "offen",
+      "frage": "Woran sieht man, dass Luther Papst und Bischöfe 1517 noch nicht als Feinde betrachtete? Warum änderte sich das bis 1521?",
+      "erklaerung": "Die Frage verbindet den Anfang (Thesen als Diskussionsangebot) mit der Reaktion der Kirche (Augsburg, Ketzer, Bann).",
+      "schwierigkeit": 3,
+      "musterloesung": "Luther schickte seine Thesen zuerst an die Bischöfe, weil er mit ihnen diskutieren wollte. In einer These schreibt er sogar, der Papst würde das Ablassgeld nicht für den Petersdom verwenden, wenn er wüsste, wie die Prediger Ablässe verkaufen. Die Kirche antwortete aber nicht mit einer Diskussion: 1518 verlangte Cajetan in Augsburg den Widerruf, Luther galt als Ketzer, und 1521 bannte ihn der Papst. Darum sprach Luther dem Papst schliesslich jede Autorität ab.",
+      "stichworte": [
+        "Thesen an Bischöfe geschickt",
+        "Diskussion",
+        "Papst würde Geld nicht verwenden",
+        "Widerruf verlangt",
+        "Ketzer",
+        "Bann"
+      ]
+    },
+    {
+      "id": "f-leben-18",
+      "lernzielId": "lz-luther-leben",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Ereignisse fanden im Jahr **1521** statt?",
+      "erklaerung": "1521 folgten Bann (Januar), Reichstag zu Worms und Wormser Edikt mit der Reichsacht aufeinander (Daten ergänzt). Die Thesen stammen von 1517, das Verhör durch Cajetan von 1518.",
+      "schwierigkeit": 3,
+      "optionen": [
+        "Die 95 Thesen werden veröffentlicht",
+        "Der Papst verhängt den Bann über Luther",
+        "Cajetan verhört Luther in Augsburg",
+        "Luther steht auf dem Reichstag zu Worms",
+        "Das Wormser Edikt verhängt die Reichsacht"
+      ],
+      "richtig": [1, 3, 4]
+    },
+    {
+      "id": "f-cuius-01",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "einfachwahl",
+      "frage": "Was bedeutet der Grundsatz «cuius regio, eius religio»?",
+      "erklaerung": "Wörtlich: «wessen Herrschaft, dessen Glaube». Wer über ein Gebiet herrscht, bestimmt dort die Konfession.",
+      "schwierigkeit": 1,
+      "optionen": [
+        "Jeder Mensch wählt seinen Glauben frei",
+        "Wessen Herrschaft, dessen Glaube",
+        "Der Papst bestimmt den Glauben aller Länder",
+        "Wer den rechten Glauben hat, darf herrschen"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "f-cuius-02",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "zahl",
+      "frage": "In welchem Jahr wurde der Grundsatz «cuius regio, eius religio» im Augsburger Religionsfrieden festgelegt?",
+      "erklaerung": "Der Augsburger Religionsfriede von 1555 beendete die Kämpfe zwischen dem Kaiser und den protestantischen Fürsten und legte «cuius regio, eius religio» fest.",
+      "schwierigkeit": 1,
+      "richtig": 1555,
+      "toleranz": 0
+    },
+    {
+      "id": "f-cuius-03",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "kurzantwort",
+      "frage": "Aus welchem Friedensschluss stammt der Grundsatz «cuius regio, eius religio»?",
+      "erklaerung": "Der Grundsatz wurde 1555 im Augsburger Religionsfrieden festgelegt.",
+      "schwierigkeit": 1,
+      "akzeptiert": [
+        "Augsburger Religionsfriede",
+        "Augsburger Religionsfrieden",
+        "Religionsfriede von Augsburg",
+        "Religionsfrieden von Augsburg",
+        "Augsburger Friede",
+        "Augsburger Frieden"
+      ]
+    },
+    {
+      "id": "f-cuius-04",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "einfachwahl",
+      "frage": "Wer bestimmte nach 1555 die Konfession in einem Gebiet des Reiches?",
+      "erklaerung": "Die Obrigkeit, also der Landesfürst, hatte die freie Wahl zwischen Luthertum und katholischem Glauben. Die Untertanen mussten folgen.",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Der Papst in Rom",
+        "Jede Gemeinde durch Abstimmung",
+        "Der Kaiser für das ganze Reich",
+        "Der jeweilige Landesfürst"
+      ],
+      "richtig": 3
+    },
+    {
+      "id": "f-cuius-05",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "mehrfachwahl",
+      "frage": "Zwischen welchen Konfessionen durfte ein Landesfürst nach dem Augsburger Religionsfrieden wählen?",
+      "erklaerung": "1555 standen nur der katholische und der lutherische Glaube zur Wahl. Calvinisten und andere Reformierte wurden erst 1648 im Westfälischen Frieden gleichberechtigt.",
+      "schwierigkeit": 2,
+      "optionen": [
+        "katholisch",
+        "calvinistisch",
+        "lutherisch",
+        "reformiert nach Zwingli"
+      ],
+      "richtig": [0, 2]
+    },
+    {
+      "id": "f-cuius-06",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "wahrfalsch",
+      "frage": "Untertanen, die den Glauben ihres Fürsten nicht annehmen wollten, blieb nach 1555 nur die Auswanderung.",
+      "erklaerung": "Nach dem Augsburger Religionsfrieden mussten die Untertanen die Konfession des Fürsten annehmen oder auswandern.",
+      "schwierigkeit": 1,
+      "richtig": true
+    },
+    {
+      "id": "f-cuius-07",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen über den Augsburger Religionsfrieden von 1555 stimmen?",
+      "erklaerung": "Die Lutheraner wurden den Katholiken rechtlich gleichgestellt, und die Untertanen mussten dem Glauben des Fürsten folgen oder gehen. Freie Wahl für alle gab es nicht, die Calvinisten waren nicht eingeschlossen, und die Glaubenseinheit, die Karl V. wollte, war verloren.",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Die Lutheraner wurden den Katholiken rechtlich gleichgestellt.",
+        "Jeder Untertan durfte seinen Glauben frei wählen.",
+        "Die Calvinisten wurden als dritte Konfession anerkannt.",
+        "Kaiser Karl V. erreichte die Glaubenseinheit im Reich.",
+        "Untertanen folgten dem Fürsten oder wanderten aus."
+      ],
+      "richtig": [0, 4]
+    },
+    {
+      "id": "f-cuius-08",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "einfachwahl",
+      "frage": "Warum war der Grundsatz vor allem für die Landesfürsten ein Gewinn?",
+      "erklaerung": "Die Fürsten bestimmten nun selbst über die Kirche in ihrem Gebiet. Das stärkte ihre Macht gegenüber dem Kaiser, der eigentlich die Glaubenseinheit und seine Zentralmacht durchsetzen wollte.",
+      "schwierigkeit": 3,
+      "optionen": [
+        "Sie durften künftig den Papst mitwählen",
+        "Sie bestimmten selbst die Kirche ihres Landes",
+        "Sie wurden alle automatisch zu Kurfürsten",
+        "Sie durften auch den Calvinismus einführen"
+      ],
+      "richtig": 1
+    },
+    {
+      "id": "f-cuius-09",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Ereignis das passende Jahr zu.",
+      "erklaerung": "1530 Confessio Augustana in Augsburg, ab 1546 Krieg gegen die protestantischen Fürsten, 1555 Augsburger Religionsfriede, 1648 Westfälischer Friede.",
+      "schwierigkeit": 2,
+      "paare": [
+        { "links": "Confessio Augustana wird dem Kaiser vorgelegt", "rechts": "1530" },
+        { "links": "Krieg des Kaisers gegen protestantische Fürsten beginnt", "rechts": "1546" },
+        { "links": "Augsburger Religionsfriede", "rechts": "1555" },
+        { "links": "Westfälischer Friede entschärft den Grundsatz", "rechts": "1648" }
+      ]
+    },
+    {
+      "id": "f-cuius-10",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "erklaerung": "1517 Thesen, 1530 Confessio Augustana, ab 1546 Krieg, 1555 Augsburger Religionsfriede, 1648 Westfälischer Friede.",
+      "schwierigkeit": 2,
+      "elemente": [
+        "Luthers 95 Thesen",
+        "Confessio Augustana auf dem Reichstag zu Augsburg",
+        "Krieg zwischen Kaiser und protestantischen Fürsten",
+        "Augsburger Religionsfriede: cuius regio, eius religio",
+        "Westfälischer Friede"
+      ]
+    },
+    {
+      "id": "f-cuius-11",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "einfachwahl",
+      "frage": "Ein lutherischer Handwerker lebt 1650 in einem katholischen Fürstentum. Was gilt nun für ihn?",
+      "erklaerung": "Seit dem Westfälischen Frieden von 1648 ist der Grundsatz entschärft: Untertanen mit einer anderen Konfession als der Fürst müssen nicht mehr auswandern. Nach dem Augsburger Religionsfrieden von 1555 hätte er noch katholisch werden oder auswandern müssen.",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Er muss katholisch werden oder auswandern",
+        "Er muss in ein lutherisches Gebiet umziehen",
+        "Er muss nicht mehr auswandern",
+        "Der Fürst muss selbst lutherisch werden"
+      ],
+      "richtig": 2
+    },
+    {
+      "id": "f-cuius-12",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "wahrfalsch",
+      "frage": "Den Grundsatz «cuius regio, eius religio» formulierte Luther selbst in seinen 95 Thesen.",
+      "erklaerung": "Der Grundsatz stammt aus dem Augsburger Religionsfrieden von 1555. Luther war da schon gestorben (1546, ergänzt). Seine Thesen von 1517 richteten sich gegen den Ablass.",
+      "schwierigkeit": 1,
+      "richtig": false
+    },
+    {
+      "id": "f-cuius-13",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "einfachwahl",
+      "frage": "Ein katholischer Bauer lebt 1560 in einem Fürstentum. Sein Fürst wird lutherisch. Was gilt für den Bauern?",
+      "erklaerung": "Nach «cuius regio, eius religio» musste der Untertan die Konfession des Fürsten annehmen oder auswandern. Erst 1648 musste das Volk einem Glaubenswechsel des Fürsten nicht mehr folgen.",
+      "schwierigkeit": 3,
+      "optionen": [
+        "Er wird lutherisch oder wandert aus",
+        "Er bleibt katholisch, der Fürst muss es dulden",
+        "Er darf sich für den Calvinismus entscheiden",
+        "Er bittet den Papst um Schutz und darf bleiben"
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "f-cuius-14",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "wahrfalsch",
+      "frage": "Ein calvinistischer Fürst konnte sich 1555 auf den Augsburger Religionsfrieden berufen, um sein Land calvinistisch zu machen.",
+      "erklaerung": "Der Augsburger Religionsfriede liess nur die Wahl zwischen katholisch und lutherisch. Die Calvinisten wurden erst 1648 im Westfälischen Frieden gleichberechtigt.",
+      "schwierigkeit": 3,
+      "richtig": false
+    },
+    {
+      "id": "f-cuius-15",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "offen",
+      "frage": "Erkläre Herkunft und Bedeutung des Grundsatzes «cuius regio, eius religio».",
+      "erklaerung": "Eine gute Antwort nennt den Ursprung (Augsburg 1555), die Übersetzung und die Folgen für Fürsten und Untertanen.",
+      "schwierigkeit": 2,
+      "musterloesung": "Der Grundsatz stammt aus dem Augsburger Religionsfrieden von 1555. Er beendete den Streit zwischen dem Kaiser und den protestantischen Fürsten. Übersetzt heisst er «wessen Herrschaft, dessen Glaube». Der Landesfürst durfte zwischen dem katholischen und dem lutherischen Glauben wählen. Die Untertanen mussten seine Konfession annehmen oder auswandern.",
+      "stichworte": [
+        "Augsburger Religionsfriede",
+        "1555",
+        "wessen Herrschaft, dessen Glaube",
+        "Landesfürst bestimmt",
+        "katholisch oder lutherisch",
+        "annehmen oder auswandern"
+      ]
+    },
+    {
+      "id": "f-cuius-16",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "offen",
+      "frage": "Beurteile den Grundsatz «cuius regio, eius religio» aus der Sicht eines Landesfürsten und aus der Sicht eines Untertanen.",
+      "erklaerung": "Ein Urteil betrachtet beide Seiten: Für die Fürsten brachte der Grundsatz Macht, für die Untertanen Zwang. Glaubensfreiheit gab es nur für die Herrschenden.",
+      "schwierigkeit": 3,
+      "musterloesung": "Für den Landesfürsten war der Grundsatz ein Gewinn: Er bestimmte selbst über die Kirche in seinem Gebiet und wurde unabhängiger vom Kaiser. Für die Untertanen bedeutete er keine Glaubensfreiheit: Sie mussten die Konfession des Fürsten annehmen oder auswandern und dabei ihre Heimat verlassen. Wechselte der Fürst den Glauben, mussten sie ihm folgen. Calvinisten waren gar nicht vorgesehen. Der Friede von 1555 schützte also die Fürsten, nicht die Gewissensfreiheit des Einzelnen.",
+      "stichworte": [
+        "Fürst bestimmt die Kirche",
+        "mehr Macht gegenüber dem Kaiser",
+        "keine Glaubensfreiheit für Untertanen",
+        "annehmen oder auswandern",
+        "Calvinisten ausgeschlossen",
+        "Freiheit der Fürsten, nicht des Einzelnen"
+      ]
+    },
+    {
+      "id": "f-cuius-17",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "offen",
+      "frage": "Vergleiche die Lage eines Untertanen, der einen anderen Glauben hat als sein Fürst, nach 1555 und nach 1648.",
+      "erklaerung": "1648 wurde der Grundsatz entschärft, aber der Fürst blieb Herr über die Kirche seines Landes.",
+      "schwierigkeit": 3,
+      "musterloesung": "Nach 1555 musste der Untertan die Konfession des Fürsten annehmen oder das Land verlassen. Nach dem Westfälischen Frieden 1648 musste er nicht mehr auswandern. Wechselte der Fürst die Konfession, musste ihm die Bevölkerung nicht mehr folgen. Ausserdem wurden nun auch die Calvinisten gleichberechtigt.",
+      "stichworte": [
+        "1555 annehmen oder auswandern",
+        "1648 entschärft",
+        "nicht mehr auswandern",
+        "Glaubenswechsel des Fürsten nicht folgen",
+        "Calvinisten gleichberechtigt"
+      ]
+    },
+    {
+      "id": "f-cuius-18",
+      "lernzielId": "lz-cuius-regio",
+      "typ": "kurzantwort",
+      "frage": "Im Augsburger Religionsfrieden wurden die Lutheraner den Katholiken rechtlich gleichgestellt. Wie nannte man die Katholiken, die beim alten Glauben blieben, auch?",
+      "erklaerung": "Die Katholiken hielten am alten Glauben fest und hiessen deshalb «Altgläubige». Den Lutheranern wurden sie 1555 rechtlich gleichgestellt.",
+      "schwierigkeit": 2,
+      "akzeptiert": [
+        "Altgläubige",
+        "Altgläubigen",
+        "die Altgläubigen",
+        "Altgläubiger",
+        "Altgläubig"
+      ]
+    }
+  ]
+}
