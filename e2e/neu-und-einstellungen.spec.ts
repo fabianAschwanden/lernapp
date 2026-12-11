@@ -283,7 +283,11 @@ test.describe('Einstellungen', () => {
     await expect(page.getByText('Backup importiert.')).toBeVisible();
     await expect(page.getByText(`Lernstand: ${backup.fortschritt.length} Einträge`)).toBeVisible();
 
-    await page.goto(`/lektion/${LEKTION.id}`);
+    // Ohne Neuladen navigieren: Ein neuer App-Start würde sofort synchronisieren, und der
+    // Grabstein vom Löschen gewinnt gegen den alten Stand des Backups.
+    await page.getByRole('link', { name: 'Lernapp – zur Startseite' }).click();
+    // Mit Lernstand steht oben zusätzlich «Weiterlernen» mit demselben Titel; die Lektionskarte kommt danach.
+    await page.getByRole('link', { name: new RegExp(LEKTION.titel) }).last().click();
     await expect(
       page.getByRole('link', {
         name: new RegExp(`^Lernen ${alleNeu - backup.fortschritt.length} neu`),
