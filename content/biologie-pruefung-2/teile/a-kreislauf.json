@@ -1,0 +1,1121 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-geschlossen",
+      "zusammenfassung": "Das Blut fliesst **immer in Gefässen**: vom Herzen über die **Arterien** in die **Kapillaren** und über die **Venen** zurück zum Herzen. Es verlässt das Gefässsystem nie – deshalb ist der Blutkreislauf **geschlossen**.\n\n### Wie kommen die Stoffe trotzdem zu den Zellen?\n\nDas Blut umspült die Zellen nicht direkt. Der Austausch läuft durch die **hauchdünne Wand der Kapillaren** (Haargefässe, Wand ca. 1 µm): O2, Nährstoffe und Hormone gelangen ins Gewebe, CO2 und Abfallstoffe ins Blut. Die roten Blutzellen und die grossen Plasmaproteine bleiben in den Gefässen.\n\nDurch die Kapillarwand treten nur **Flüssigkeit mit kleinen gelösten Stoffen** und – zur Abwehr – **weisse Blutkörperchen** aus, die sich aktiv hindurchzwängen. Die Flüssigkeit kehrt grösstenteils direkt, der Rest über das **Lymphsystem** ins Blut zurück. Das widerspricht «geschlossen» nicht: Das **Blut als Ganzes** bleibt in den Gefässen.\n\n### Geschlossen heisst nicht «dicht bei jeder Verletzung»\n\nWird ein Gefäss verletzt, tritt Blut aus. Die **Blutgerinnung** verschliesst die Wunde wieder.\n\n> Geschlossen = das Blut fliesst immer in Gefässen. Der Stoffaustausch geschieht durch die dünne Kapillarwand.",
+      "merksaetze": [
+        "Geschlossener Kreislauf: Das Blut fliesst immer in Gefässen.",
+        "Arterien → Kapillaren → Venen: Nur in den Kapillaren werden Stoffe mit dem Gewebe ausgetauscht.",
+        "Flüssigkeit und weisse Blutkörperchen dürfen durch die Kapillarwand – das Blut als Ganzes bleibt in den Gefässen."
+      ]
+    },
+    {
+      "id": "lz-doppelt",
+      "zusammenfassung": "Der Kreislauf besteht aus **zwei Teilkreisläufen**, die beide durch das Herz führen – darum **doppelter** Blutkreislauf. Das Herz ist eine **Doppelpumpe**: Die rechte Hälfte pumpt in den Lungenkreislauf, die linke in den Körperkreislauf. Bei einem vollständigen Umlauf fliesst das Blut **zweimal durch das Herz**.\n\n| | Lungenkreislauf (kleiner Kreislauf) | Körperkreislauf (grosser Kreislauf) |\n|---|---|---|\n| beginnt in | rechter Herzkammer | linker Herzkammer |\n| weg vom Herzen | Lungenarterien (**O2-arm**) | Aorta → Arterien (O2-reich) |\n| Kapillaren | Lungenkapillaren: CO2 ab, O2 auf | Kapillaren der Organe: O2 ab, CO2 auf |\n| zum Herzen | Lungenvenen (**O2-reich**) | Venen → obere und untere Hohlvene (O2-arm) |\n| endet in | linkem Vorhof | rechtem Vorhof |\n\n### Links und rechts\n\n- Die **Herzscheidewand** trennt die Hälften: rechts nur O2-armes, links nur O2-reiches Blut.\n- Beide Hälften pumpen **gleichzeitig** und **gleich viel** Blut (in Ruhe je ca. 5 l/min).\n- Im Körperkreislauf ist der **Widerstand höher**: Die linke Kammer pumpt mit höherem Druck (dickerer Muskel, siehe Bau des Herzens).\n- **Kleiner Kreislauf** heisst der Lungenkreislauf, weil er nur Herz und Lunge verbindet – ein viel kürzerer Weg, aber **gleich viel** Blut.\n\n### Sonderfall Pfortader\n\nDie **Pfortader** bringt nährstoffreiches Blut vom **Darm** zur **Leber**. Erst von dort fliesst es zum Herzen zurück.\n\n> Ein Umlauf: rechte Kammer → Lunge → linker Vorhof → linke Kammer → Körper → rechter Vorhof → rechte Kammer.",
+      "merksaetze": [
+        "Doppelt = Lungenkreislauf + Körperkreislauf; das Herz ist eine Doppelpumpe.",
+        "Lungenkreislauf: rechte Kammer → Lunge → linker Vorhof. Körperkreislauf: linke Kammer → Körper → rechter Vorhof.",
+        "Beide Herzhälften pumpen gleich viel Blut; die linke Kammer ist dicker, weil der Körperkreislauf mehr Widerstand hat."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/kreislauf-schema-beschriftet.svg",
+          "alt": "Schema des doppelten Blutkreislaufs von vorne, beschriftet: oben Kopf und Arme, darunter die Lunge mit Lungenkapillaren (Lungenkreislauf), in der Mitte das Herz mit rechtem und linkem Vorhof und rechter und linker Kammer, unten Leber, Darm, Nieren sowie Rumpf und Beine (Körperkreislauf). Gefässe: Aorta, Lungenarterie, Lungenvene, obere und untere Hohlvene, Pfortader vom Darm zur Leber, Kapillaren im Körper. Rot = sauerstoffreich, blau = sauerstoffarm, Pfeile zeigen die Fliessrichtung",
+          "legende": "Der doppelte Blutkreislauf (Ansicht von vorne: die rechte Herzhälfte liegt links im Bild). Auch Kopf und Arme gehören zum Körperkreislauf."
+        }
+      ]
+    },
+    {
+      "id": "lz-kreislauf-skizze",
+      "zusammenfassung": "### Die Skizze in fünf Schritten\n\n1. **Herz in die Mitte**, durch eine Scheidewand in zwei Hälften geteilt. Ansicht von vorne: Die **rechte** Herzhälfte liegt **links im Bild**.\n2. **Lunge oben**, **Organe im Körper unten** als Kästchen.\n3. Zwei Schleifen wie eine **8**: obere Schleife Herz–Lunge–Herz = **Lungenkreislauf**, untere Schleife Herz–Körper–Herz = **Körperkreislauf**.\n4. **Farben:** rot = **sauerstoffreiches** Blut (Lunge → linke Herzhälfte → Körper), blau = **sauerstoffarmes** Blut (Körper → rechte Herzhälfte → Lunge). Den Farbwechsel gibt es nur in den Kapillaren.\n5. **Pfeile** für die Fliessrichtung, beide Kreisläufe beschriften und eine **Legende** (rot/blau) dazuschreiben.\n\n### Abbildung beschriften\n\n| Gefäss | von → nach | Blut |\n|---|---|---|\n| Aorta | linke Kammer → Körper | O2-reich |\n| Lungenarterie | rechte Kammer → Lunge | **O2-arm** |\n| Lungenvene | Lunge → linker Vorhof | **O2-reich** |\n| obere Hohlvene | Kopf und Arme → rechter Vorhof | O2-arm |\n| untere Hohlvene | Rumpf, Beine, Organe → rechter Vorhof | O2-arm |\n| Pfortader | Darm → Leber | O2-arm, nährstoffreich |\n\nWeitere Teile auf dem Arbeitsblatt: Kapillaren der Kopfgefässe, Lungenkapillaren, Nieren- und Darmkapillaren, Leber, Beinarterie.\n\n> Die Farbe richtet sich nach dem Sauerstoff, der Name des Gefässes nach der Fliessrichtung.",
+      "merksaetze": [
+        "Skizze = 8: Lunge oben, Herz in der Mitte, Körper unten; rechte Herzhälfte links im Bild.",
+        "Rot = sauerstoffreich, blau = sauerstoffarm; die Farbe wechselt nur in den Kapillaren.",
+        "Lungenarterie blau, Lungenvene rot!"
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/achterschleife.svg",
+          "alt": "Einfache Kreislaufskizze in Form einer 8: oben die Lunge, in der Mitte das Herz (links im Bild blau, rechts rot), unten die Organe im Körper. Die obere Schleife ist der Lungenkreislauf, die untere der Körperkreislauf; links fliesst blaues, sauerstoffarmes Blut nach oben, rechts rotes, sauerstoffreiches Blut nach unten",
+          "legende": "So zeichnest du die Skizze: eine 8 mit Lunge oben, Herz in der Mitte und Körper unten."
+        },
+        {
+          "src": "bilder/biologie/kreislauf-schema-beschriftet.svg",
+          "alt": "Schema des doppelten Blutkreislaufs von vorne, beschriftet: oben Kopf und Arme, darunter die Lunge mit Lungenkapillaren (Lungenkreislauf), in der Mitte das Herz mit rechtem und linkem Vorhof und rechter und linker Kammer, unten Leber, Darm, Nieren sowie Rumpf und Beine (Körperkreislauf). Gefässe: Aorta, Lungenarterie, Lungenvene, obere und untere Hohlvene, Pfortader vom Darm zur Leber, Kapillaren im Körper. Rot = sauerstoffreich, blau = sauerstoffarm, Pfeile zeigen die Fliessrichtung",
+          "legende": "Der doppelte Blutkreislauf (Ansicht von vorne: die rechte Herzhälfte liegt links im Bild). Auch Kopf und Arme gehören zum Körperkreislauf."
+        }
+      ]
+    },
+    {
+      "id": "lz-gefaesse-begriffe",
+      "zusammenfassung": "Blutgefässe werden nach der **Fliessrichtung** benannt, **nicht nach dem Sauerstoffgehalt**.\n\n| Begriff | Definition |\n|---|---|\n| **Arterien** (Schlagadern) | führen Blut **vom Herzen weg** |\n| **Arteriolen** | kleinste Arterien, gehen in die Kapillaren über |\n| **Kapillaren** (Haargefässe) | feinste Gefässe, hier findet der Stoffaustausch statt |\n| **Venolen** | kleinste Venen, sammeln das Blut aus den Kapillaren |\n| **Venen** | führen Blut **zum Herzen hin** |\n\nEselsbrücke: **A**rterie – Pfeil **a**b vom Herzen. Bei Arteriolen und Venolen besteht die mittlere Wandschicht nur aus einer einzigen Lage Muskelzellen.\n\nReihenfolge im Körper: Arterie → Arteriole → Kapillare → Venole → Vene.\n\n### Arterielles und venöses Blut\n\n**Arterielles Blut** = sauerstoffreiches Blut, **venöses Blut** = sauerstoffarmes Blut. Die Aussage «arterielles Blut fliesst in den Arterien» stimmt nur im **Körperkreislauf**:\n\n| | Arterien führen | Venen führen |\n|---|---|---|\n| Körperkreislauf | O2-reiches Blut | O2-armes Blut |\n| Lungenkreislauf | **O2-armes** Blut | **O2-reiches** Blut |\n\n> Häufiger Prüfungsfehler: Die **Lungenarterien** führen **sauerstoffarmes** Blut, die **Lungenvenen** **sauerstoffreiches** Blut.",
+      "merksaetze": [
+        "Arterien führen vom Herzen weg, Venen zum Herzen hin – unabhängig vom Sauerstoffgehalt.",
+        "Arteriolen und Venolen sind die kleinsten Arterien bzw. Venen, direkt vor bzw. nach den Kapillaren.",
+        "Lungenarterien: sauerstoffarm. Lungenvenen: sauerstoffreich."
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-kreis-01",
+      "lernzielId": "lz-geschlossen",
+      "typ": "einfachwahl",
+      "frage": "Weshalb spricht man beim Menschen von einem **geschlossenen** Blutkreislauf?",
+      "optionen": [
+        "Weil das Herz das Blut ohne Unterbrechung im Kreis durch den Körper pumpt",
+        "Weil die Herzklappen das Blut nur in eine Richtung lassen",
+        "Weil das Blut immer in Gefässen fliesst und diese nie verlässt",
+        "Weil Lungen- und Körperkreislauf im Herzen verbunden sind"
+      ],
+      "richtig": 2,
+      "erklaerung": "«Geschlossen» bezieht sich auf die **Gefässe**: Das Blut fliesst immer in Gefässen und verlässt sie nicht. Dass das Herz das Blut im Kreis pumpt, gilt für jeden Kreislauf. Die Klappen bestimmen die Fliessrichtung, und zwei verbundene Teilkreisläufe beschreiben den **doppelten** Kreislauf.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-02",
+      "lernzielId": "lz-geschlossen",
+      "typ": "wahrfalsch",
+      "frage": "Beim geschlossenen Blutkreislauf des Menschen umspült das Blut die Körperzellen direkt.",
+      "richtig": false,
+      "erklaerung": "Das Blut bleibt in den Gefässen. Die Stoffe gelangen durch die hauchdünne **Kapillarwand** ins Gewebe und zu den Zellen. Ein direktes Umspülen der Organe gibt es beim offenen Kreislauf (z. B. bei Insekten).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-03",
+      "lernzielId": "lz-geschlossen",
+      "typ": "kurzantwort",
+      "frage": "Ergänze den Satz vom Arbeitsblatt: «Der Mensch hat einen … Blutkreislauf: Das Blut fliesst immer in Gefässen.»",
+      "akzeptiert": [
+        "geschlossenen",
+        "geschlossen",
+        "geschlossener",
+        "einen geschlossenen"
+      ],
+      "erklaerung": "Das Blut fliesst immer in Gefässen – das ist die Definition des **geschlossenen** Blutkreislaufs.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-04",
+      "lernzielId": "lz-geschlossen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen passen zum **geschlossenen** Blutkreislauf des Menschen?",
+      "optionen": [
+        "Das Blut fliesst vom Herzen über Arterien, Kapillaren und Venen wieder zum Herzen.",
+        "Der Stoffaustausch mit den Zellen läuft durch die dünne Wand der Kapillaren.",
+        "In den Organen tritt das Blut aus den Gefässen aus und sammelt sich in Hohlräumen.",
+        "Die roten Blutzellen bleiben in den Gefässen.",
+        "Weil die Gefässe geschlossen sind, kann das Blut in der Lunge keinen Sauerstoff aufnehmen."
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "erklaerung": "Das Blut fliesst vom Herzen über Arterien, Kapillaren und Venen zurück, die Blutzellen bleiben in den Gefässen, und der Austausch läuft durch die dünne Kapillarwand. Ein Austreten in Hohlräume gäbe es nur bei einem offenen Kreislauf. Der Sauerstoff wird trotz geschlossener Gefässe aufgenommen – durch die Wand der Lungenkapillaren.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-05",
+      "lernzielId": "lz-geschlossen",
+      "typ": "einfachwahl",
+      "frage": "Das Blut verlässt die Gefässe nie. Wie gelangt der Sauerstoff trotzdem zu einer Muskelzelle?",
+      "optionen": [
+        "Die roten Blutzellen wandern durch die Gefässwand bis zur Muskelzelle",
+        "Er gelangt in den Kapillaren durch die hauchdünne Gefässwand ins Gewebe",
+        "Er wird durch die dicke Wand der Arterien gepresst, solange der Blutdruck hoch ist",
+        "Die Muskelzelle nimmt ihn aus den Venen auf, die an ihr vorbeiführen"
+      ],
+      "richtig": 1,
+      "erklaerung": "In den **Kapillaren** ist die Wand nur etwa 1 µm dünn: Der Sauerstoff gelangt durch sie hindurch ins Gewebe. Die roten Blutzellen bleiben im Gefäss. Durch die dicke Arterienwand ist kein Austausch möglich, und die Venen führen das sauerstoffarme Blut erst nach dem Austausch zurück.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-06",
+      "lernzielId": "lz-geschlossen",
+      "typ": "zuordnen",
+      "frage": "Passt die Beschreibung zum **geschlossenen** Kreislauf des Menschen oder zu einem **offenen** Kreislauf (z. B. bei Insekten)? Ordne zu.",
+      "paare": [
+        {
+          "links": "Das Blut fliesst immer in Gefässen.",
+          "rechts": "geschlossener Kreislauf"
+        },
+        {
+          "links": "Die Blutflüssigkeit umspült die Organe direkt.",
+          "rechts": "offener Kreislauf"
+        },
+        {
+          "links": "Stoffe gelangen durch die dünne Kapillarwand ins Gewebe.",
+          "rechts": "geschlossener Kreislauf"
+        },
+        {
+          "links": "Das Herz pumpt die Flüssigkeit in die Körperhöhle.",
+          "rechts": "offener Kreislauf"
+        },
+        {
+          "links": "Arterien, Kapillaren und Venen bilden ein durchgehendes Netz.",
+          "rechts": "geschlossener Kreislauf"
+        }
+      ],
+      "erklaerung": "Beim **geschlossenen** Kreislauf bleibt das Blut in einem durchgehenden Gefässnetz (Arterien → Kapillaren → Venen); die Zellen werden durch die Kapillarwand versorgt. Beim **offenen** Kreislauf pumpt das Herz die Flüssigkeit in die Körperhöhle, wo sie die Organe direkt umspült. (Der offene Kreislauf ist eine Ergänzung zum Material und dient nur als Gegenbeispiel.)",
+      "ergaenzt": true,
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-07",
+      "lernzielId": "lz-geschlossen",
+      "typ": "offen",
+      "frage": "Erkläre, weshalb der menschliche Blutkreislauf als **geschlossen** bezeichnet wird und wie die Zellen trotzdem mit Stoffen versorgt werden.",
+      "musterloesung": "Der Blutkreislauf ist **geschlossen**, weil das Blut **immer in Gefässen** fliesst: vom Herzen über die Arterien in die Kapillaren und über die Venen zurück zum Herzen. Es verlässt das Gefässsystem nicht. Die Zellen werden über die **Kapillaren** versorgt: Ihre Wand ist hauchdünn, sodass Sauerstoff, Nährstoffe und Hormone ins Gewebe und CO2 und Abfallstoffe ins Blut gelangen können.",
+      "stichworte": [
+        "immer in Gefässen",
+        "Arterien – Kapillaren – Venen",
+        "Austausch in den Kapillaren",
+        "dünne Kapillarwand"
+      ],
+      "erklaerung": "Die Musterlösung nennt die Definition (immer in Gefässen) und den Ort des Austauschs (Kapillarwand). Beides gehört in eine vollständige Antwort.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-08",
+      "lernzielId": "lz-geschlossen",
+      "typ": "offen",
+      "frage": "Insekten haben einen **offenen** Blutkreislauf: Das Herz pumpt die Blutflüssigkeit in die Körperhöhle, wo sie die Organe direkt umspült. Welche Vorteile hat ein **geschlossener** Kreislauf für ein grosses, aktives Lebewesen wie den Menschen?",
+      "musterloesung": "Weil das Blut in Gefässen bleibt, kann das Herz einen **hohen Druck** aufbauen. Das Blut fliesst dadurch **schnell** auch über weite Strecken bis in den Fuss und zurück. Mit der glatten Muskulatur der Arterien lässt sich die **Durchblutung gezielt steuern**: Beim Sport erhalten die Skelettmuskeln bis 75 % des Blutes, bei Hitze die Haut. Über das riesige Kapillarnetz erreicht das Blut zudem fast jede Zelle. In einer Körperhöhle würde die Flüssigkeit nur langsam und ungerichtet fliessen.",
+      "stichworte": [
+        "hoher Druck",
+        "schneller Transport",
+        "Durchblutung steuerbar",
+        "Kapillarnetz erreicht alle Zellen"
+      ],
+      "ergaenzt": true,
+      "erklaerung": "Der offene Kreislauf ist ergänzt (nicht im Material). Verknüpfe «geschlossen» mit dem, was du über Blutdruck, Gefässweite und Kapillaren weisst.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-09",
+      "lernzielId": "lz-geschlossen",
+      "typ": "wahrfalsch",
+      "frage": "Weil der Blutkreislauf geschlossen ist, kann bei einem Schnitt in die Haut kein Blut austreten.",
+      "richtig": false,
+      "erklaerung": "«Geschlossen» beschreibt den **unverletzten** Kreislauf: Das Blut fliesst immer in Gefässen. Wird ein Gefäss verletzt, tritt Blut aus. Die **Blutgerinnung** verschliesst die Wunde danach wieder.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-10",
+      "lernzielId": "lz-geschlossen",
+      "typ": "einfachwahl",
+      "frage": "Bei einer Verletzung reisst ein Gefäss auf und Blut tritt aus. Welche Aufgabe des Blutes macht das Gefässsystem wieder dicht?",
+      "optionen": [
+        "Der Wärmetransport vom Körperinneren zur Haut",
+        "Die Abwehr von eingedrungenen Krankheitserregern",
+        "Der Transport von Hormonen",
+        "Die Blutgerinnung (Wundverschluss)"
+      ],
+      "richtig": 3,
+      "erklaerung": "Die **Blutgerinnung** (Wundverschluss) schliesst das Leck im Gefäss. Wärmetransport, Abwehr und Hormontransport sind auch Aufgaben des Blutes, verschliessen aber keine Wunde.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-11",
+      "lernzielId": "lz-geschlossen",
+      "typ": "zahl",
+      "frage": "Das Herz pumpt in Ruhe etwa **5 Liter Blut pro Minute** in den Körperkreislauf. Der Körper enthält etwa **5 Liter Blut**. Wie viele Minuten dauert es ungefähr, bis die ganze Blutmenge einmal durch den Körperkreislauf gepumpt ist?",
+      "richtig": 1,
+      "toleranz": 0.5,
+      "einheit": "min",
+      "erklaerung": "5 l ÷ 5 l/min = **etwa 1 Minute**. Weil der Kreislauf geschlossen ist, kommt dasselbe Blut immer wieder am Herzen vorbei. Bei grosser Anstrengung (ca. 20 l/min) geht ein Umlauf viel schneller.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-12",
+      "lernzielId": "lz-geschlossen",
+      "typ": "einfachwahl",
+      "frage": "Ein Farbstoff wird in eine Vene gespritzt. In welchem Gefässabschnitt kann er die Blutbahn verlassen und ins Gewebe gelangen?",
+      "optionen": [
+        "In den Kapillaren mit ihrer hauchdünnen Wand",
+        "In der Vene, in die er gespritzt wurde",
+        "In der Aorta, weil dort der Druck am höchsten ist",
+        "In den Arteriolen, weil sie schon sehr klein sind"
+      ],
+      "richtig": 0,
+      "erklaerung": "Nur in den **Kapillaren** ist die Wand dünn genug (1 µm, eine einzige Zellschicht) für den Austausch. Venen, Aorta und Arteriolen haben eine Wand mit mehreren Schichten. Der Farbstoff bleibt im geschlossenen System, bis er in die Kapillaren kommt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-13",
+      "lernzielId": "lz-geschlossen",
+      "typ": "einfachwahl",
+      "frage": "Jemand sagt: «Geschlossen heisst, dass das Blut immer im Körper bleibt.» Was ist an dieser Aussage zu ungenau?",
+      "optionen": [
+        "Nichts – die Aussage beschreibt den geschlossenen Kreislauf vollständig und genau",
+        "Genauer: Geschlossen heisst, dass das Blut immer in Gefässen fliesst und diese nie verlässt",
+        "Geschlossen bedeutet, dass die Herzklappen geschlossen bleiben und das Blut im Herzen zurückhalten",
+        "Geschlossen bedeutet, dass das Blut nur in der Lunge Sauerstoff aufnehmen kann"
+      ],
+      "richtig": 1,
+      "erklaerung": "Entscheidend sind die **Gefässe**: Das Blut fliesst immer in Gefässen und erreicht die Zellen nur über die Kapillarwand. Auch in einem offenen Kreislauf bleibt das Blut im Körper. Mit Klappen oder dem Ort der O2-Aufnahme hat der Begriff nichts zu tun.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-14",
+      "lernzielId": "lz-geschlossen",
+      "typ": "offen",
+      "frage": "Täglich treten rund 20 Liter Flüssigkeit aus den Kapillaren ins Gewebe aus, und weisse Blutkörperchen können sich durch die Kapillarwand zwängen. Ein Mitschüler meint: «Dann ist der Kreislauf gar nicht geschlossen.» Nimm Stellung.",
+      "musterloesung": "Die Aussage stimmt nicht. **Geschlossen** heisst, dass das **Blut als Ganzes** immer in Gefässen fliesst und nicht – wie bei einem offenen Kreislauf – frei in Körperhöhlen strömt. Durch die dünne Kapillarwand gelangt nur **Flüssigkeit mit kleinen gelösten Stoffen** (Wasser, O2, Nährstoffe) ins Gewebe. Rund 90 % davon holt das Blut im venösen Teil der Kapillare zurück, der Rest kommt über das **Lymphsystem** wieder ins Blut. Die **roten Blutkörperchen** und die grossen **Plasmaproteine** bleiben in den Gefässen. Die **weissen Blutkörperchen** verlassen die Gefässe gezielt und aktiv, um im Gewebe Erreger abzuwehren – das ist ihre Aufgabe und kein Leck.",
+      "stichworte": [
+        "Blut als Ganzes bleibt in Gefässen",
+        "nur Flüssigkeit mit kleinen Stoffen tritt aus",
+        "90 % zurück, Rest über Lymphe",
+        "rote Blutkörperchen und Plasmaproteine bleiben drin",
+        "Leukocyten wandern aktiv zur Abwehr"
+      ],
+      "erklaerung": "«Geschlossen» bezieht sich auf das Blut als Ganzes, nicht auf jedes Wasserteilchen. Der Austausch durch die Kapillarwand ist gerade die Voraussetzung dafür, dass ein geschlossener Kreislauf die Zellen versorgen kann.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-15",
+      "lernzielId": "lz-doppelt",
+      "typ": "einfachwahl",
+      "frage": "Weshalb spricht man beim Menschen von einem **doppelten** Blutkreislauf?",
+      "optionen": [
+        "Weil das Herz in Ruhe etwa zweimal pro Sekunde schlägt",
+        "Weil jedes Organ gleichzeitig von zwei verschiedenen Arterien versorgt wird",
+        "Weil Arterien und Venen im Körper meistens paarweise nebeneinander verlaufen",
+        "Weil Lungen- und Körperkreislauf beide durch das Herz führen"
+      ],
+      "richtig": 3,
+      "erklaerung": "Es gibt **zwei Teilkreisläufe**: den Lungenkreislauf und den Körperkreislauf. Beide führen durch das Herz, das als Doppelpumpe arbeitet. Die Herzfrequenz, die Versorgung der Organe und das Nebeneinander von Arterien und Venen haben mit «doppelt» nichts zu tun.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-16",
+      "lernzielId": "lz-doppelt",
+      "typ": "zuordnen",
+      "frage": "Ordne jede Aussage dem richtigen Teilkreislauf zu.",
+      "paare": [
+        {
+          "links": "beginnt in der rechten Herzkammer",
+          "rechts": "Lungenkreislauf"
+        },
+        {
+          "links": "beginnt in der linken Herzkammer",
+          "rechts": "Körperkreislauf"
+        },
+        {
+          "links": "endet im linken Vorhof",
+          "rechts": "Lungenkreislauf"
+        },
+        {
+          "links": "endet im rechten Vorhof",
+          "rechts": "Körperkreislauf"
+        },
+        {
+          "links": "das Blut gibt CO2 ab und nimmt O2 auf",
+          "rechts": "Lungenkreislauf"
+        },
+        {
+          "links": "führt über die Aorta zu den Organen",
+          "rechts": "Körperkreislauf"
+        },
+        {
+          "links": "wird auch kleiner Kreislauf genannt",
+          "rechts": "Lungenkreislauf"
+        }
+      ],
+      "erklaerung": "Der **Lungenkreislauf** (kleiner Kreislauf) beginnt in der rechten Kammer und endet im linken Vorhof; in der Lunge gibt das Blut CO2 ab und nimmt O2 auf. Der **Körperkreislauf** (grosser Kreislauf) beginnt in der linken Kammer, führt über die Aorta zu den Organen und endet im rechten Vorhof.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-17",
+      "lernzielId": "lz-doppelt",
+      "typ": "kurzantwort",
+      "frage": "Die beiden Herzhälften arbeiten wie zwei Pumpen nebeneinander. Wie nennt man das Herz deshalb? (ein Wort)",
+      "akzeptiert": [
+        "Doppelpumpe",
+        "eine Doppelpumpe",
+        "Doppel-Pumpe"
+      ],
+      "erklaerung": "Das Herz ist eine **Doppelpumpe**: Die rechte Hälfte pumpt in den Lungenkreislauf, die linke in den Körperkreislauf.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-18",
+      "lernzielId": "lz-doppelt",
+      "typ": "zahl",
+      "frage": "Ein Blutstropfen startet in einer Kapillare im Fuss und kommt nach einem vollständigen Umlauf wieder dort an. Wie oft ist er dabei durch das Herz geflossen?",
+      "richtig": 2,
+      "einheit": "mal",
+      "erklaerung": "**Zweimal**: zuerst durch die rechte Herzhälfte (Fuss → rechter Vorhof → rechte Kammer → Lunge), danach durch die linke Herzhälfte (Lunge → linker Vorhof → linke Kammer → Aorta → Fuss). Genau das meint «doppelter Kreislauf».",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-19",
+      "lernzielId": "lz-doppelt",
+      "typ": "wahrfalsch",
+      "frage": "Die linke und die rechte Herzhälfte pumpen gleichzeitig und gleich viel Blut.",
+      "richtig": true,
+      "erklaerung": "Beide Hälften arbeiten **synchron** und befördern die **gleiche Menge** Blut. Würde eine Hälfte mehr pumpen, staute sich das Blut vor der anderen. Unterschiedlich ist nur der **Druck**: links deutlich höher.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-20",
+      "lernzielId": "lz-doppelt",
+      "typ": "einfachwahl",
+      "frage": "Weshalb nennt man den Lungenkreislauf auch den **kleinen** Kreislauf?",
+      "optionen": [
+        "Weil durch ihn weniger Blut fliesst als durch den Körperkreislauf",
+        "Weil er nur Herz und Lunge verbindet – ein viel kürzerer Weg",
+        "Weil das Blut darin nur halb so schnell fliesst wie im Körper",
+        "Weil er erst nach dem Körperkreislauf durchflossen wird"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Lungenkreislauf führt nur vom Herzen zur nahen **Lunge** und zurück; der Körperkreislauf erreicht alle Organe bis in die Zehen. «Klein» meint also die **Ausdehnung**, nicht die Blutmenge: Beide Herzhälften pumpen **gleich viel** Blut. Der Kreislauf hat keinen Anfang, also kommt kein Teilkreislauf «erst nach» dem anderen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-21",
+      "lernzielId": "lz-doppelt",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Stationen des **Lungenkreislaufs** in die richtige Reihenfolge.",
+      "elemente": [
+        "rechte Herzkammer",
+        "Lungenarterien",
+        "Lungenkapillaren",
+        "Lungenvenen",
+        "linker Vorhof"
+      ],
+      "erklaerung": "Die rechte Kammer pumpt das O2-arme Blut in die **Lungenarterien**. In den **Lungenkapillaren** gibt es CO2 ab und nimmt O2 auf. Die **Lungenvenen** bringen das O2-reiche Blut in den **linken Vorhof**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-22",
+      "lernzielId": "lz-doppelt",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Stationen des **Körperkreislaufs** in die richtige Reihenfolge.",
+      "elemente": [
+        "linke Herzkammer",
+        "Aorta",
+        "Arterien",
+        "Kapillaren in den Organen",
+        "Venen",
+        "Hohlvenen",
+        "rechter Vorhof"
+      ],
+      "erklaerung": "Die linke Kammer pumpt das O2-reiche Blut in die **Aorta**. Über die Arterien erreicht es die **Kapillaren der Organe** und gibt O2 ab. Die Venen sammeln das O2-arme Blut und führen es über die **Hohlvenen** zum **rechten Vorhof**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-23",
+      "lernzielId": "lz-doppelt",
+      "typ": "reihenfolge",
+      "frage": "In einer Muskelzelle der Wade entsteht bei der Zellatmung ein CO2-Teilchen. Bringe seinen Weg bis zur Ausatmung in die richtige Reihenfolge.",
+      "elemente": [
+        "Kapillare im Wadenmuskel",
+        "Beinvene",
+        "untere Hohlvene",
+        "rechter Vorhof",
+        "rechte Herzkammer",
+        "Lungenarterie",
+        "Lungenkapillare",
+        "Lungenbläschen"
+      ],
+      "erklaerung": "Das CO2 gelangt in den **Körperkapillaren** ins Blut und fliesst mit dem O2-armen Blut über die Venen und die **untere Hohlvene** in die **rechte Herzhälfte**. Ab der rechten Kammer folgt der **Lungenkreislauf**: Lungenarterie → **Lungenkapillare**, wo das CO2 ins Lungenbläschen übertritt und ausgeatmet wird. Das Teilchen braucht also nur den hinteren Teil des Körperkreislaufs und den ersten Teil des Lungenkreislaufs – die linke Herzhälfte erreicht es nie.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-24",
+      "lernzielId": "lz-doppelt",
+      "typ": "offen",
+      "frage": "Erkläre, weshalb man beim Menschen von einem **doppelten** Blutkreislauf spricht. Nenne für beide Teilkreisläufe, wo sie beginnen und enden und was mit dem Blut geschieht.",
+      "musterloesung": "Der Kreislauf besteht aus **zwei Teilkreisläufen**, die beide durch das Herz führen; das Herz ist eine **Doppelpumpe**.\n\n- **Lungenkreislauf:** Er beginnt in der **rechten Kammer**. Das O2-arme Blut fliesst über die Lungenarterien in die Lungenkapillaren, gibt CO2 ab und nimmt O2 auf. Über die Lungenvenen gelangt es in den **linken Vorhof**.\n- **Körperkreislauf:** Er beginnt in der **linken Kammer**. Das O2-reiche Blut fliesst über die Aorta und die Arterien in die Kapillaren der Organe, gibt O2 ab und nimmt CO2 auf. Über die Venen und Hohlvenen gelangt es in den **rechten Vorhof**.\n\nBei einem Umlauf fliesst das Blut also zweimal durch das Herz.",
+      "stichworte": [
+        "zwei Teilkreisläufe",
+        "Doppelpumpe",
+        "rechte Kammer → linker Vorhof",
+        "linke Kammer → rechter Vorhof",
+        "zweimal durch das Herz"
+      ],
+      "erklaerung": "Eine vollständige Antwort nennt beide Teilkreisläufe mit Anfang, Ende und Gasaustausch sowie das Herz als Doppelpumpe.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-25",
+      "lernzielId": "lz-doppelt",
+      "typ": "offen",
+      "frage": "Ein Medikament wird in eine **Vene am Arm** gespritzt und soll im **Fuss** wirken. Beschreibe seinen Weg und begründe, weshalb es zuerst durch die Lunge muss.",
+      "musterloesung": "Armvene → **obere Hohlvene** → rechter Vorhof → rechte Kammer → **Lungenarterie** → Lungenkapillaren → **Lungenvenen** → linker Vorhof → linke Kammer → **Aorta** → Arterien (Beinarterie) → Kapillaren im Fuss.\n\nDas Medikament muss durch die Lunge, weil die beiden Herzhälften durch die **Herzscheidewand** getrennt sind: Blut aus der rechten Hälfte gelangt nur über den **Lungenkreislauf** in die linke Hälfte. Erst die linke Kammer pumpt es in den Körperkreislauf und damit zum Fuss.",
+      "stichworte": [
+        "obere Hohlvene",
+        "rechte Herzhälfte",
+        "Lungenkreislauf",
+        "linke Herzhälfte",
+        "Aorta",
+        "Herzscheidewand trennt"
+      ],
+      "erklaerung": "Hier verknüpfst du den doppelten Kreislauf mit den Gefässnamen. Wichtig ist, dass Lungen- und Körperkreislauf **hintereinander** geschaltet sind.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-26",
+      "lernzielId": "lz-doppelt",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen über die beiden Herzhälften stimmen?",
+      "optionen": [
+        "Die rechte Herzhälfte enthält nur sauerstoffarmes Blut.",
+        "Die linke Herzhälfte pumpt das Blut in den Körperkreislauf.",
+        "Die Herzscheidewand trennt sauerstoffreiches und sauerstoffarmes Blut.",
+        "Die rechte Herzhälfte pumpt das Blut in die Aorta.",
+        "Die beiden Hälften arbeiten abwechselnd: zuerst die rechte, dann die linke."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Die **rechte** Hälfte enthält O2-armes Blut und pumpt es in die Lungenarterie, die **linke** enthält O2-reiches Blut und pumpt es in die Aorta (Körperkreislauf). Die **Herzscheidewand** trennt die beiden. Die Hälften arbeiten gleichzeitig, nicht abwechselnd.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-27",
+      "lernzielId": "lz-doppelt",
+      "typ": "einfachwahl",
+      "frage": "Weshalb ist es sinnvoll, dass das Blut nach der Lunge **noch einmal** durch das Herz gepumpt wird, statt direkt in den Körper zu fliessen?",
+      "optionen": [
+        "Im Herzen wird das Blut ein zweites Mal mit Sauerstoff angereichert, bevor es in den Körper fliesst",
+        "Nach der Lunge hat das Blut zu wenig Druck, um den ganzen Körperkreislauf zu durchströmen",
+        "Das Herz filtert in der zweiten Runde die Abfallstoffe aus dem Blut heraus, bevor es zu den Organen kommt",
+        "Nur im Herzen kann sich das Blut nach dem Gasaustausch in der Lunge wieder abkühlen"
+      ],
+      "richtig": 1,
+      "ergaenzt": true,
+      "erklaerung": "In den engen **Lungenkapillaren** verliert das Blut viel Druck. Die linke Kammer baut ihn für den langen Körperkreislauf mit seinem hohen Widerstand wieder auf. Sauerstoff nimmt das Blut nur in der Lunge auf, Abfallstoffe filtern die Nieren, und das Herz kühlt das Blut nicht. (Die Begründung mit dem Druckverlust ist ergänzt.)",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-28",
+      "lernzielId": "lz-doppelt",
+      "typ": "wahrfalsch",
+      "frage": "Im Lungenkreislauf ist der Blutdruck niedriger als im Körperkreislauf, obwohl beide Herzhälften gleich viel Blut pumpen.",
+      "richtig": true,
+      "erklaerung": "Der **Widerstand** im Lungenkreislauf ist kleiner, darum genügt ein niedrigerer Druck. Die geförderte **Menge** ist in beiden Kreisläufen gleich – sonst würde sich das Blut stauen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-29",
+      "lernzielId": "lz-doppelt",
+      "typ": "einfachwahl",
+      "frage": "Bei einem Neugeborenen hat die **Herzscheidewand** zwischen den beiden Kammern ein Loch. Was ist die direkte Folge?",
+      "optionen": [
+        "Es fliesst gar kein Blut mehr in die Lunge, weil es durch das Loch ausweicht",
+        "Der Blutkreislauf wird offen, weil das Blut durch das Loch in die Brusthöhle austritt",
+        "Sauerstoffreiches und sauerstoffarmes Blut vermischen sich teilweise im Herzen",
+        "Die Herzklappen können sich nicht mehr schliessen, weil der Druck in beiden Kammern fehlt"
+      ],
+      "richtig": 2,
+      "ergaenzt": true,
+      "erklaerung": "Die Herzscheidewand trennt O2-armes (rechts) und O2-reiches Blut (links). Ein Loch lässt die beiden Blutsorten sich **teilweise vermischen**. Der Kreislauf bleibt geschlossen, Blut fliesst weiterhin in die Lunge, und die Klappen funktionieren unabhängig davon. (Der Herzfehler selbst ist ergänzt.)",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-30",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "zuordnen",
+      "frage": "Ordne den Nummern 1 bis 7 der Abbildung den richtigen Begriff zu.",
+      "bild": {
+        "src": "bilder/biologie/kreislauf-schema-nummeriert.svg",
+        "alt": "Schema des Blutkreislaufs von vorne mit Herz, Lunge, Kopf und Armen, Leber, Darm, Nieren sowie Rumpf und Beinen; Gefässe rot und blau mit Pfeilen, die Teile sind mit den Nummern 1 bis 14 bezeichnet, ohne Beschriftung"
+      },
+      "paare": [
+        {
+          "links": "Nummer 1",
+          "rechts": "Lungenkreislauf"
+        },
+        {
+          "links": "Nummer 2",
+          "rechts": "Körperkreislauf"
+        },
+        {
+          "links": "Nummer 3",
+          "rechts": "Aorta"
+        },
+        {
+          "links": "Nummer 4",
+          "rechts": "Lungenarterie"
+        },
+        {
+          "links": "Nummer 5",
+          "rechts": "Lungenvene"
+        },
+        {
+          "links": "Nummer 6",
+          "rechts": "obere Hohlvene"
+        },
+        {
+          "links": "Nummer 7",
+          "rechts": "untere Hohlvene"
+        }
+      ],
+      "erklaerung": "**1** Lungenkreislauf (obere Schleife), **2** Körperkreislauf (untere Schleife), **3** Aorta (aus der linken Kammer, rot), **4** Lungenarterie (aus der rechten Kammer, blau!), **5** Lungenvene (zum linken Vorhof, rot!), **6** obere Hohlvene (von Kopf und Armen), **7** untere Hohlvene (von Rumpf, Beinen und Organen).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-31",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "zuordnen",
+      "frage": "Ordne den Nummern 8 bis 14 der Abbildung den richtigen Begriff zu.",
+      "bild": {
+        "src": "bilder/biologie/kreislauf-schema-nummeriert.svg",
+        "alt": "Schema des Blutkreislaufs von vorne mit Herz, Lunge, Kopf und Armen, Leber, Darm, Nieren sowie Rumpf und Beinen; Gefässe rot und blau mit Pfeilen, die Teile sind mit den Nummern 1 bis 14 bezeichnet, ohne Beschriftung"
+      },
+      "paare": [
+        {
+          "links": "Nummer 8",
+          "rechts": "rechter Vorhof"
+        },
+        {
+          "links": "Nummer 9",
+          "rechts": "linker Vorhof"
+        },
+        {
+          "links": "Nummer 10",
+          "rechts": "rechte Herzkammer"
+        },
+        {
+          "links": "Nummer 11",
+          "rechts": "linke Herzkammer"
+        },
+        {
+          "links": "Nummer 12",
+          "rechts": "Pfortader"
+        },
+        {
+          "links": "Nummer 13",
+          "rechts": "Lungenkapillaren"
+        },
+        {
+          "links": "Nummer 14",
+          "rechts": "Kapillaren im Körper"
+        }
+      ],
+      "erklaerung": "Ansicht von vorne: Die **rechte** Herzhälfte (blau) liegt **links im Bild**. **8** rechter Vorhof, **9** linker Vorhof, **10** rechte Herzkammer, **11** linke Herzkammer, **12** Pfortader (Darm → Leber), **13** Lungenkapillaren, **14** Kapillaren im Körper.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-32",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst das Gefäss mit der Nummer 3?",
+      "bild": {
+        "src": "bilder/biologie/kreislauf-schema-nummeriert.svg",
+        "alt": "Schema des Blutkreislaufs von vorne mit Herz, Lunge, Kopf und Armen, Leber, Darm, Nieren sowie Rumpf und Beinen; Gefässe rot und blau mit Pfeilen, die Teile sind mit den Nummern 1 bis 14 bezeichnet, ohne Beschriftung"
+      },
+      "akzeptiert": [
+        "Aorta",
+        "die Aorta",
+        "Hauptschlagader",
+        "die Hauptschlagader"
+      ],
+      "erklaerung": "Nummer 3 ist die **Aorta** (Hauptschlagader). Sie führt das O2-reiche Blut aus der linken Kammer in den Körperkreislauf – hier nach oben zu Kopf und Armen und nach unten zu den Organen und Beinen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-33",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "kurzantwort",
+      "frage": "Das Gefäss mit der Nummer 12 bringt Blut vom Darm zur Leber. Wie heisst es?",
+      "bild": {
+        "src": "bilder/biologie/kreislauf-schema-nummeriert.svg",
+        "alt": "Schema des Blutkreislaufs von vorne mit Herz, Lunge, Kopf und Armen, Leber, Darm, Nieren sowie Rumpf und Beinen; Gefässe rot und blau mit Pfeilen, die Teile sind mit den Nummern 1 bis 14 bezeichnet, ohne Beschriftung"
+      },
+      "akzeptiert": [
+        "Pfortader",
+        "die Pfortader",
+        "Leberpfortader",
+        "Vena portae"
+      ],
+      "erklaerung": "Die **Pfortader** bringt das nährstoffreiche, aber O2-arme Blut aus den Darmkapillaren zur Leber. Erst danach fliesst es zur unteren Hohlvene und zum Herzen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-34",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Nummern bezeichnen Gefässe mit **sauerstoffreichem** Blut?",
+      "bild": {
+        "src": "bilder/biologie/kreislauf-schema-nummeriert.svg",
+        "alt": "Schema des Blutkreislaufs von vorne mit Herz, Lunge, Kopf und Armen, Leber, Darm, Nieren sowie Rumpf und Beinen; Gefässe rot und blau mit Pfeilen, die Teile sind mit den Nummern 1 bis 14 bezeichnet, ohne Beschriftung"
+      },
+      "optionen": [
+        "Nummer 3",
+        "Nummer 4",
+        "Nummer 5",
+        "Nummer 6",
+        "Nummer 7",
+        "Nummer 12"
+      ],
+      "richtig": [
+        0,
+        2
+      ],
+      "erklaerung": "O2-reich sind die **Aorta (3)** und die **Lungenvene (5)**: Die Lungenvene bringt das in der Lunge mit O2 beladene Blut zum linken Vorhof. Die **Lungenarterie (4)** führt O2-armes Blut, ebenso die Hohlvenen (6, 7) und die Pfortader (12).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-35",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "einfachwahl",
+      "frage": "Welche Nummer zeigt eine **Arterie**, die **sauerstoffarmes** Blut führt?",
+      "bild": {
+        "src": "bilder/biologie/kreislauf-schema-nummeriert.svg",
+        "alt": "Schema des Blutkreislaufs von vorne mit Herz, Lunge, Kopf und Armen, Leber, Darm, Nieren sowie Rumpf und Beinen; Gefässe rot und blau mit Pfeilen, die Teile sind mit den Nummern 1 bis 14 bezeichnet, ohne Beschriftung"
+      },
+      "optionen": [
+        "Nummer 3",
+        "Nummer 5",
+        "Nummer 4",
+        "Nummer 7"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die **Lungenarterie (4)** führt Blut vom Herzen weg – darum Arterie – und zwar O2-armes Blut aus der rechten Kammer zur Lunge. Die Aorta (3) ist eine Arterie mit O2-reichem Blut, die Lungenvene (5) eine Vene mit O2-reichem und die untere Hohlvene (7) eine Vene mit O2-armem Blut.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-36",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "wahrfalsch",
+      "frage": "In einer Abbildung des Herzens oder des Kreislaufs (Ansicht von vorne) liegt die rechte Herzhälfte rechts im Bild.",
+      "richtig": false,
+      "erklaerung": "Wie beim Gegenüber: Die **rechte** Herzhälfte der Person liegt **links im Bild**. In der Skizze ist deshalb die blaue Hälfte links, die rote rechts.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-37",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "offen",
+      "frage": "Beschreibe, wie du die Skizze des Blutkreislaufs zeichnest und beschriftest. Sie soll die Begriffe Lungenkreislauf, Körperkreislauf, sauerstoffreiches und sauerstoffarmes Blut enthalten.",
+      "musterloesung": "1. **Herz in die Mitte**, mit einer Scheidewand in zwei Hälften geteilt (rechte Herzhälfte **links** im Bild).\n2. **Lunge oben** und **Organe im Körper unten** als Kästchen.\n3. Zwei Schleifen wie eine **8**: oben Herz → Lunge → Herz (**Lungenkreislauf**), unten Herz → Körper → Herz (**Körperkreislauf**).\n4. **Farben:** Von der Lunge zur linken Herzhälfte und von dort zum Körper **rot** (sauerstoffreiches Blut); vom Körper zur rechten Herzhälfte und von dort zur Lunge **blau** (sauerstoffarmes Blut).\n5. **Pfeile** für die Fliessrichtung einzeichnen: rechte Hälfte → Lunge → linke Hälfte → Körper → rechte Hälfte.\n6. Beide Kreisläufe beschriften und eine **Legende** dazuschreiben: rot = sauerstoffreiches Blut, blau = sauerstoffarmes Blut.",
+      "stichworte": [
+        "Form einer 8",
+        "Lunge oben, Körper unten",
+        "rechte Herzhälfte links im Bild",
+        "rot = O2-reich",
+        "blau = O2-arm",
+        "Pfeile",
+        "beide Kreisläufe beschriftet"
+      ],
+      "tipp": "Denk an die Form einer 8.",
+      "erklaerung": "Diese Skizze sollst du in der Prüfung selbst zeichnen können. Prüfe deine Beschreibung an der Musterlösung: Lage der Teile, Farben, Pfeile, Beschriftung.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-38",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "offen",
+      "frage": "Zeichne die Kreislaufskizze ohne Vorlage auf ein Blatt. Kontrolliere sie danach: Woran erkennst du, ob Farben und Pfeile stimmen?",
+      "musterloesung": "Prüfe deine Skizze so:\n\n- Das Blut, das **von der Lunge kommt**, ist **rot** – auch in der Lungenvene.\n- Das Blut, das **zur Lunge fliesst**, ist **blau** – auch in der Lungenarterie.\n- Die **linke** Herzhälfte (rechts im Bild) ist rot, die **rechte** (links im Bild) blau.\n- Die Pfeile laufen im Kreis: rechte Hälfte → Lunge → linke Hälfte → Körper → rechte Hälfte. Kein Pfeil führt direkt von der rechten in die linke Hälfte.\n- Die Farbe wechselt **nur** in der Lunge (blau → rot) und in den Organen (rot → blau).\n- Lungenkreislauf, Körperkreislauf und die Legende sind beschriftet.",
+      "stichworte": [
+        "von der Lunge rot",
+        "zur Lunge blau",
+        "linke Hälfte rot",
+        "Pfeile im Kreis",
+        "Farbwechsel nur in Lunge und Organen"
+      ],
+      "erklaerung": "Vergleiche deine Zeichnung auch mit der Abbildung im Lernzettel (Achterschleife).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-39",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "einfachwahl",
+      "frage": "Du färbst deine Skizze ein. Welche Farbe bekommt das Gefäss, das vom rechten Herzen zur Lunge führt?",
+      "optionen": [
+        "Rot, weil Arterien immer rot eingefärbt werden",
+        "Rot, weil das Blut vom Herzen wegfliesst und deshalb frisch ist",
+        "Halb rot und halb blau, weil dort der Gasaustausch stattfindet",
+        "Blau, weil es sauerstoffarmes Blut zur Lunge führt"
+      ],
+      "richtig": 3,
+      "erklaerung": "Die **Lungenarterie** führt das O2-arme Blut aus dem Körper zur Lunge – also **blau**. Dass sie eine Arterie ist, sagt nur, dass das Blut vom Herzen wegfliesst. Der Farbwechsel geschieht erst in den Lungenkapillaren.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-40",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "zuordnen",
+      "frage": "Welche Farbe bekommen diese Teile in der Kreislaufskizze? Ordne zu.",
+      "paare": [
+        {
+          "links": "Aorta",
+          "rechts": "rot (sauerstoffreich)"
+        },
+        {
+          "links": "Lungenarterie",
+          "rechts": "blau (sauerstoffarm)"
+        },
+        {
+          "links": "Lungenvene",
+          "rechts": "rot (sauerstoffreich)"
+        },
+        {
+          "links": "untere Hohlvene",
+          "rechts": "blau (sauerstoffarm)"
+        },
+        {
+          "links": "Pfortader",
+          "rechts": "blau (sauerstoffarm)"
+        },
+        {
+          "links": "linke Herzkammer",
+          "rechts": "rot (sauerstoffreich)"
+        },
+        {
+          "links": "rechter Vorhof",
+          "rechts": "blau (sauerstoffarm)"
+        }
+      ],
+      "erklaerung": "Rot ist alles zwischen den **Lungenkapillaren** und den **Kapillaren im Körper**: Lungenvene, linke Herzhälfte, Aorta. Blau ist alles zwischen den Körperkapillaren und der Lunge: Hohlvenen, rechte Herzhälfte, Lungenarterie. Die Pfortader kommt aus den Darmkapillaren und ist darum blau.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-41",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "einfachwahl",
+      "frage": "In der Abbildung wechselt die Farbe in den Kapillaren: in der Lunge von Blau nach Rot, in den Organen von Rot nach Blau. Was zeigt dieser Farbwechsel?",
+      "bild": {
+        "src": "bilder/biologie/kreislauf-schema-beschriftet.svg",
+        "alt": "Schema des doppelten Blutkreislaufs von vorne, beschriftet: oben Kopf und Arme, darunter die Lunge mit Lungenkapillaren (Lungenkreislauf), in der Mitte das Herz mit rechtem und linkem Vorhof und rechter und linker Kammer, unten Leber, Darm, Nieren sowie Rumpf und Beine (Körperkreislauf). Gefässe: Aorta, Lungenarterie, Lungenvene, obere und untere Hohlvene, Pfortader vom Darm zur Leber, Kapillaren im Körper. Rot = sauerstoffreich, blau = sauerstoffarm, Pfeile zeigen die Fliessrichtung",
+        "legende": "Der doppelte Blutkreislauf (Ansicht von vorne: die rechte Herzhälfte liegt links im Bild). Auch Kopf und Arme gehören zum Körperkreislauf."
+      },
+      "optionen": [
+        "Dort wird das Blut gereinigt und von Abfallstoffen befreit, bevor es zum Herzen zurückfliesst",
+        "Dort mischt sich das Blut aus der rechten und der linken Herzhälfte",
+        "Dort gibt das Blut Sauerstoff ab (Organe) oder nimmt ihn auf (Lunge)",
+        "Dort ändert sich der Name des Gefässes, weil das Blut nun einen anderen Sauerstoffgehalt hat"
+      ],
+      "richtig": 2,
+      "erklaerung": "In den **Kapillaren** findet der Austausch statt: In der Lunge nimmt das Blut O2 auf (blau → rot), in den Organen gibt es O2 ab (rot → blau). Gefässnamen richten sich nach der Fliessrichtung, nicht nach dem Sauerstoff; die Herzhälften bleiben getrennt, und gereinigt wird das Blut in Leber und Nieren.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-42",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "mehrfachwahl",
+      "frage": "Eine Mitschülerin hat ihre Kreislaufskizze so gezeichnet. Welche Angaben auf ihrer Skizze sind **falsch**?",
+      "optionen": [
+        "Die Lungenarterie ist rot gefärbt, weil Arterien rot sind.",
+        "Ein Pfeil führt von den Organen über die Venen zum rechten Vorhof.",
+        "Die linke Herzkammer ist rechts im Bild gezeichnet.",
+        "Ein Pfeil führt von der linken Herzkammer direkt in die Lunge.",
+        "Die Lunge liegt oben, die Organe des Körpers unten."
+      ],
+      "richtig": [
+        0,
+        3
+      ],
+      "erklaerung": "Falsch sind die **rote Lungenarterie** (sie führt O2-armes Blut, also blau) und der Weg von der **linken Kammer in die Lunge** (die linke Kammer pumpt in die Aorta; zur Lunge pumpt die rechte Kammer). Richtig sind der Rückfluss über die Venen zum rechten Vorhof, die linke Kammer rechts im Bild und die Lage von Lunge und Organen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-43",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "kurzantwort",
+      "frage": "Welches Gefäss bringt das sauerstoffarme Blut aus **Kopf und Armen** zum rechten Vorhof?",
+      "akzeptiert": [
+        "obere Hohlvene",
+        "die obere Hohlvene",
+        "Hohlvene obere",
+        "Vena cava superior"
+      ],
+      "erklaerung": "Die **obere Hohlvene** sammelt das O2-arme Blut aus Kopf und Armen und führt es in den rechten Vorhof. Die untere Hohlvene bringt das Blut aus Rumpf, Beinen und Organen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-44",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "reihenfolge",
+      "frage": "Folge dem Blut in der Abbildung: Bringe die Nummern in die Reihenfolge des Blutflusses, beginnend bei der Lungenarterie.",
+      "bild": {
+        "src": "bilder/biologie/kreislauf-schema-nummeriert.svg",
+        "alt": "Schema des Blutkreislaufs von vorne mit Herz, Lunge, Kopf und Armen, Leber, Darm, Nieren sowie Rumpf und Beinen; Gefässe rot und blau mit Pfeilen, die Teile sind mit den Nummern 1 bis 14 bezeichnet, ohne Beschriftung"
+      },
+      "elemente": [
+        "Nummer 4",
+        "Nummer 13",
+        "Nummer 5",
+        "Nummer 9",
+        "Nummer 11",
+        "Nummer 3"
+      ],
+      "erklaerung": "**4** Lungenarterie → **13** Lungenkapillaren → **5** Lungenvene → **9** linker Vorhof → **11** linke Herzkammer → **3** Aorta. Die Pfeile in der Abbildung zeigen dir die Richtung.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-45",
+      "lernzielId": "lz-kreislauf-skizze",
+      "typ": "einfachwahl",
+      "frage": "Das Blut in der Pfortader ist sauerstoffarm. Weshalb ist es für den Körper trotzdem wertvoll?",
+      "optionen": [
+        "Es ist reich an Nährstoffen aus dem Darm, welche die Leber verarbeitet",
+        "Es nimmt im Darm frischen Sauerstoff auf und bringt ihn zur Leber",
+        "Es transportiert die Abwehrstoffe des Darms direkt zum Herzen",
+        "Es kühlt die Leber, die bei der Verdauung sehr warm wird"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Pfortader bringt das Blut aus den **Darmkapillaren** zur Leber. Es enthält die im Darm aufgenommenen **Nährstoffe**, welche die Leber verarbeitet. Sauerstoff erhält es erst wieder in der Lunge, und Abwehrstoffe oder Wärme sind nicht der Grund für diesen besonderen Weg.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-46",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "einfachwahl",
+      "frage": "Wie ist eine **Arterie** definiert?",
+      "optionen": [
+        "Ein Blutgefäss, das immer sauerstoffreiches Blut zu den Organen bringt",
+        "Ein Blutgefäss, das Blut zum Herzen hinführt",
+        "Ein Blutgefäss mit Klappen, das das Blut aus den Kapillaren sammelt",
+        "Ein Blutgefäss, das Blut vom Herzen wegführt"
+      ],
+      "richtig": 3,
+      "erklaerung": "Arterien führen Blut **vom Herzen weg** – egal, ob das Blut O2-reich oder O2-arm ist. Blut zum Herzen hin führen die Venen, und das Blut aus den Kapillaren sammeln die Venolen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-47",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "einfachwahl",
+      "frage": "Was sind **Venolen**?",
+      "optionen": [
+        "Die kleinsten Venen: Sie sammeln das Blut aus den Kapillaren und führen es weiter",
+        "Die feinsten Haargefässe, in denen der Stoffaustausch mit dem Gewebe stattfindet",
+        "Kleine Arterien, die das Blut kurz vor den Kapillaren in die Organe verteilen",
+        "Kleine Klappen in den Venen, die das Blut nur zum Herzen fliessen lassen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Venolen sind die **kleinsten Venen**: Sie sammeln das Blut aus den Kapillaren und führen es weiter zu den Venen. Die feinsten Haargefässe sind die Kapillaren, kleine Arterien vor den Kapillaren heissen Arteriolen, und Venenklappen sind Taschen in der Venenwand.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-48",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Begriff die passende Definition zu.",
+      "paare": [
+        {
+          "links": "Arterie",
+          "rechts": "führt Blut vom Herzen weg"
+        },
+        {
+          "links": "Arteriole",
+          "rechts": "kleinste Arterie, geht in die Kapillaren über"
+        },
+        {
+          "links": "Kapillare",
+          "rechts": "Haargefäss, hier findet der Stoffaustausch statt"
+        },
+        {
+          "links": "Venole",
+          "rechts": "kleinste Vene, sammelt das Blut aus den Kapillaren"
+        },
+        {
+          "links": "Vene",
+          "rechts": "führt Blut zum Herzen hin"
+        }
+      ],
+      "erklaerung": "**Arterien** führen vom Herzen weg, **Arteriolen** sind die kleinsten Arterien vor den Kapillaren, in den **Kapillaren** (Haargefässen) findet der Stoffaustausch statt, **Venolen** sammeln das Blut aus den Kapillaren, und **Venen** führen es zum Herzen hin.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-49",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Gefässe in die Reihenfolge, in der das Blut sie im Körperkreislauf durchfliesst.",
+      "elemente": [
+        "Arterie",
+        "Arteriole",
+        "Kapillare",
+        "Venole",
+        "Vene"
+      ],
+      "erklaerung": "Vom Herzen weg werden die Arterien immer feiner: **Arterie → Arteriole → Kapillare**. Danach sammeln sich die Gefässe wieder: **Venole → Vene** und zurück zum Herzen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-50",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "wahrfalsch",
+      "frage": "Arterien führen immer sauerstoffreiches Blut.",
+      "richtig": false,
+      "erklaerung": "Arterien sind nach der **Fliessrichtung** benannt (vom Herzen weg). Die **Lungenarterien** führen O2-armes Blut aus der rechten Kammer zur Lunge.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-51",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "wahrfalsch",
+      "frage": "Die Lungenvenen führen sauerstoffreiches Blut zum linken Vorhof.",
+      "richtig": true,
+      "erklaerung": "In der Lunge hat das Blut O2 aufgenommen. Die Lungenvenen führen es **zum Herzen hin** (darum Venen) in den linken Vorhof – sie sind die Venen mit O2-reichem Blut.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-52",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "kurzantwort",
+      "frage": "Ein Gefäss führt **sauerstoffarmes** Blut **vom Herzen weg**. Wie heisst es?",
+      "akzeptiert": [
+        "Lungenarterie",
+        "Lungenarterien",
+        "die Lungenarterie",
+        "die Lungenarterien",
+        "Lungenschlagader",
+        "Pulmonalarterie",
+        "Pulmonalarterien",
+        "Lungenschlagadern",
+        "rechte Lungenarterie",
+        "linke Lungenarterie"
+      ],
+      "erklaerung": "Vom Herzen weg = Arterie; sauerstoffarm = Lungenkreislauf. Es ist die **Lungenarterie**: Sie bringt das O2-arme Blut aus der rechten Kammer zur Lunge.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-53",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "mehrfachwahl",
+      "frage": "Welche dieser Gefässe sind **Venen**?",
+      "optionen": [
+        "obere Hohlvene",
+        "Aorta",
+        "Lungenvene",
+        "Lungenarterie",
+        "untere Hohlvene",
+        "Beinarterie"
+      ],
+      "richtig": [
+        0,
+        2,
+        4
+      ],
+      "erklaerung": "Venen führen **zum Herzen hin**: obere Hohlvene, Lungenvene und untere Hohlvene. Aorta, Lungenarterie und Beinarterie führen vom Herzen weg. Dass die Lungenvene O2-reiches Blut führt, ändert nichts an ihrem Namen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-54",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "offen",
+      "frage": "Sauerstoffreiches Blut nennt man auch *arterielles* Blut, sauerstoffarmes *venöses* Blut. Begründe, ob bzw. inwiefern die Aussage stimmt: «Arterielles Blut fliesst in den Arterien, venöses Blut in den Venen.»",
+      "musterloesung": "Die Aussage stimmt **nur für den Körperkreislauf**: Dort führen die Arterien O2-reiches (arterielles) und die Venen O2-armes (venöses) Blut.\n\nIm **Lungenkreislauf** ist es umgekehrt: Die **Lungenarterien** führen venöses, also **sauerstoffarmes** Blut vom Herzen zur Lunge, die **Lungenvenen** arterielles, also **sauerstoffreiches** Blut zum Herzen. Grund: Arterien und Venen sind nach der **Fliessrichtung** benannt (vom Herzen weg bzw. zum Herzen hin), nicht nach dem Sauerstoffgehalt.",
+      "stichworte": [
+        "stimmt nur im Körperkreislauf",
+        "Lungenarterien sauerstoffarm",
+        "Lungenvenen sauerstoffreich",
+        "Benennung nach Fliessrichtung"
+      ],
+      "erklaerung": "Diese Aufgabe steht so auf dem Arbeitsblatt. Entscheidend ist, dass Arterien und Venen nach der Fliessrichtung benannt sind.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-55",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "offen",
+      "frage": "Erkläre, wie die Begriffe **Arterie**, **Arteriole**, **Vene** und **Venole** definiert sind und worauf sich die Namen beziehen.",
+      "musterloesung": "- **Arterien** führen Blut **vom Herzen weg**.\n- **Arteriolen** sind die **kleinsten Arterien**; sie gehen in die Kapillaren über.\n- **Venen** führen Blut **zum Herzen hin**.\n- **Venolen** sind die **kleinsten Venen**; sie sammeln das Blut aus den Kapillaren.\n\nDie Namen beziehen sich auf die **Fliessrichtung** des Blutes, nicht auf den Sauerstoffgehalt. Bei Arteriolen und Venolen besteht die mittlere Wandschicht nur aus einer Lage Muskelzellen.",
+      "stichworte": [
+        "vom Herzen weg",
+        "zum Herzen hin",
+        "kleinste Arterien vor den Kapillaren",
+        "kleinste Venen nach den Kapillaren",
+        "Fliessrichtung, nicht Sauerstoff"
+      ],
+      "erklaerung": "Wichtig sind die Fliessrichtung und die Lage der kleinen Gefässe vor bzw. nach den Kapillaren.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kreis-56",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "einfachwahl",
+      "frage": "Die **Herzkranzgefässe** versorgen den Herzmuskel: Die Herzkranzarterien zweigen direkt aus der Aorta ab, die Herzkranzvenen münden in den rechten Vorhof. Welche Aussage stimmt?",
+      "optionen": [
+        "Die Herzkranzarterien führen sauerstoffarmes Blut, weil sie direkt am Herzen liegen und nicht zu einem Organ führen",
+        "Die Herzkranzarterien führen sauerstoffreiches Blut aus der Aorta in den Herzmuskel",
+        "Die Herzkranzvenen heissen Venen, weil sie das sauerstoffreichste Blut des ganzen Körpers führen",
+        "Herzkranzarterien und Herzkranzvenen führen beide Blut vom Herzen weg in den Muskel hinein"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Herzkranzarterien bekommen ihr Blut aus der **Aorta** – es ist O2-reich – und führen es vom Herzen weg in den Herzmuskel. Die Herzkranzvenen führen das O2-arme Blut **zum Herzen hin** (rechter Vorhof). Die Lage am Herzen ändert nichts an der Benennung nach der Fliessrichtung.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-57",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "einfachwahl",
+      "frage": "Bei einer Blutentnahme sticht man in eine **Vene** in der Armbeuge. Welches Blut erhält man?",
+      "optionen": [
+        "Sauerstoffreiches, arterielles Blut, weil es direkt aus dem Herzen kommt",
+        "Sauerstoffarmes Blut, das vom Herzen weg in die Hand fliesst",
+        "Sauerstoffreiches Blut, weil die Vene direkt neben einer Arterie liegt und mit ihr verbunden ist",
+        "Sauerstoffarmes, venöses Blut aus dem Arm auf dem Weg zum Herzen"
+      ],
+      "richtig": 3,
+      "ergaenzt": true,
+      "erklaerung": "In der Armvene fliesst Blut aus den Kapillaren des Arms **zum Herzen hin**. Es hat dort O2 abgegeben, ist also **sauerstoffarm (venös)**. Es kommt nicht direkt aus dem Herzen und fliesst nicht zur Hand. (Die Blutentnahme aus der Vene ist ergänzt.)",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-58",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "zuordnen",
+      "frage": "Ordne jedes Gefäss der passenden Beschreibung zu (Fliessrichtung und Sauerstoffgehalt).",
+      "paare": [
+        {
+          "links": "Aorta",
+          "rechts": "vom Herzen weg, sauerstoffreich"
+        },
+        {
+          "links": "Lungenarterie",
+          "rechts": "vom Herzen weg, sauerstoffarm"
+        },
+        {
+          "links": "Lungenvene",
+          "rechts": "zum Herzen hin, sauerstoffreich"
+        },
+        {
+          "links": "untere Hohlvene",
+          "rechts": "zum Herzen hin, sauerstoffarm"
+        },
+        {
+          "links": "Beinarterie",
+          "rechts": "vom Herzen weg, sauerstoffreich"
+        },
+        {
+          "links": "obere Hohlvene",
+          "rechts": "zum Herzen hin, sauerstoffarm"
+        }
+      ],
+      "erklaerung": "Arterien führen vom Herzen weg, Venen zum Herzen hin. Im Körperkreislauf sind die Arterien O2-reich (Aorta, Beinarterie) und die Venen O2-arm (Hohlvenen). Im Lungenkreislauf ist es umgekehrt: Lungenarterie O2-arm, Lungenvene O2-reich.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kreis-59",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "kurzantwort",
+      "frage": "Wie nennt man die kleinsten Arterien, die in die Kapillaren übergehen?",
+      "akzeptiert": [
+        "Arteriolen",
+        "Arteriole",
+        "die Arteriolen"
+      ],
+      "erklaerung": "Die **Arteriolen** sind die kleinsten Arterien. Ihre mittlere Wandschicht besteht nur aus einer Lage Muskelzellen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kreis-60",
+      "lernzielId": "lz-gefaesse-begriffe",
+      "typ": "wahrfalsch",
+      "frage": "Auch Arteriolen und Venolen haben in der mittleren Wandschicht Muskelzellen – allerdings nur eine einzige Lage.",
+      "richtig": true,
+      "erklaerung": "Arteriolen und Venolen sind die **kleinsten** Arterien bzw. Venen. Ihre Wand ist wie bei den grösseren Gefässen aufgebaut, die Mittelschicht besteht aber nur aus **einer Lage Muskelzellen**. Erst die Kapillaren haben gar keine Muskulatur mehr – ihre Wand besteht nur aus dem Endothel.",
+      "schwierigkeit": 2
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-systole-diastole",
+      "zusammenfassung": "### Systole und Diastole\n\n- **Systole** = Kontraktion: Der Herzmuskel zieht sich zusammen, die blutgefüllten Hohlräume werden kleiner, der **Druck steigt** und Blut wird **ausgestossen**.\n- **Diastole** = Entspannung: Der Herzmuskel entspannt sich, kehrt dank seiner Elastizität in die Ausgangsform zurück und **füllt sich mit Blut**.\n- Eine **Herzaktion** (ein Herzschlag) dauert in Ruhe etwa **0,8–1 Sekunde**. Vorhöfe und Kammern haben je ihre eigene Systole und Diastole.\n\n### Ablauf einer Herzaktion\n\nBeide Herzhälften arbeiten **gleich und synchron** (Doppelpumpe) – deshalb genügt es, eine Hälfte anzuschauen.\n\n| Phase | Was passiert | Segelklappe | Taschenklappe |\n|---|---|---|---|\n| ① **Vorhof-Systole** | Vorhof presst Blut in die Kammer → **maximale Füllung** | offen | zu |\n| ② **Kammer-Systole: Anspannung** | Kammermuskel kontrahiert, **Druck steigt stark** | zu | zu |\n| ③ **Kammer-Systole: Austreibung** | Kammerdruck höher als in der Arterie → Taschenklappe wird aufgestossen, Blut in **Aorta bzw. Lungenarterie**; Volumen sinkt von ca. **140 ml auf die Hälfte**; Vorhof wird grösser und saugt Blut aus den Venen an | zu | offen |\n| ④ **Kammer-Diastole** | Druck sinkt unter den Arteriendruck → Taschenklappe schliesst; Muskel entspannt; Druck tiefer als im Vorhof → Segelklappe öffnet, Blut fliesst aus den Venen via Vorhof in die Kammer | zuerst zu, dann offen (Füllung) | zu |\n\nDie Klappen gehen **passiv nach dem Druck** auf und zu: Sie öffnen sich, wenn der Druck vor der Klappe höher ist als dahinter.\n\n### Blutfluss A – B – C\n\n- **A:** Während der **Vorhof-Diastole** fliesst das Blut durch die Venen in die **Vorhöfe**.\n- **B:** Das Blut fliesst vom Vorhof durch die **geöffnete Segelklappe** in die **Kammer** – während der **Kammer-Diastole**; am Schluss presst die **Vorhof-Systole** den Rest nach.\n- **C:** Die Kammer drückt das Blut in die **Aorta** bzw. in die **Lungenarterien**.\n\n### Aufgabe der Vorhöfe\n\nWährend der Kammer-Systole sind die Segelklappen zu – das Blut aus den Venen kann nicht in die Kammer. Die Vorhöfe **sammeln** es in dieser Zeit und **pressen** es in der Vorhof-Systole in die Kammern.\n\n### Herztöne (Stethoskop über dem Brustbein)\n\n| Ton | Klang | Ursache |\n|---|---|---|\n| **1. Herzton** | dumpf | **Anspannung** der Kammermuskulatur zu Beginn der Kammer-Systole |\n| **2. Herzton** | hell | **Schliessen der Taschenklappen** (Beginn der Kammer-Diastole) |\n\n### Schlagvolumen\n\n- **Schlagvolumen** = Blut pro Schlag und Kammer: 140 ml → Hälfte = **70 ml** (Untrainierte in Ruhe). Die andere Hälfte bleibt in der Kammer.\n- Links und rechts wird **gleich viel** Blut gefördert; links steigt der **Druck** aber viel höher (Körperkreislauf hat den höheren Widerstand).\n- Herzminutenvolumen und Tagesleistung: siehe Lernziel Herzfrequenz.\n\n> Systole = zusammenziehen und auswerfen, Diastole = entspannen und füllen. Klappen öffnen sich immer in Flussrichtung, sobald der Druck davor höher ist.",
+      "merksaetze": [
+        "Systole = Kontraktion (Druck steigt, Blut wird ausgestossen), Diastole = Entspannung (Füllung).",
+        "Reihenfolge: Vorhof-Systole → Kammer-Systole (Anspannung, Austreibung) → Kammer-Diastole.",
+        "In der Anspannungsphase sind alle Klappen geschlossen.",
+        "1. Herzton dumpf (Anspannung), 2. Herzton hell (Schliessen der Taschenklappen).",
+        "Vorhöfe sammeln während der Kammer-Systole das Blut aus den Venen.",
+        "Schlagvolumen in Ruhe ca. 70 ml (die Hälfte von 140 ml); beide Hälften fördern gleich viel."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/herzaktion-phasen.svg",
+          "alt": "Vier Schemata der rechten Herzhälfte mit Vorhof, Kammer, Hohlvene und Lungenarterie: 1 Vorhof-Systole, Segelklappe offen, Taschenklappe zu, Blut fliesst vom Vorhof in die Kammer; 2 Anspannung, beide Klappen zu, Druck steigt; 3 Austreibung, Segelklappe zu, Taschenklappe offen, Blut fliesst in die Lungenarterie, Vorhof füllt sich aus der Vene; 4 Kammer-Diastole, Segelklappe offen, Taschenklappe zu, Blut fliesst aus der Vene über den Vorhof in die Kammer",
+          "legende": "Ablauf einer Herzaktion, dargestellt an der rechten Herzhälfte (oben links Hohlvene, oben rechts Lungenarterie; orange = Klappen, Pfeile = Blutfluss)"
+        }
+      ]
+    },
+    {
+      "id": "lz-koronargefaesse",
+      "zusammenfassung": "### Coronargefässe = Herzkranzgefässe\n\n- **Zwei Herzkranzarterien** (rechte und linke) zweigen **direkt oberhalb der Taschenklappe** (Aortenklappe) von der **Aorta** ab.\n- Sie umschliessen das Herz **wie ein Kranz** (lateinisch *coronarius*: kranzförmig) und versorgen den **Herzmuskel** selbst.\n- Das venöse Blut sammeln die **Herzkranzvenen**; sie führen es in den **rechten Vorhof** zurück.\n\n### Warum braucht das Herz eigene Gefässe?\n\n- Das Herz leistet enorme Arbeit: Es macht nur **0,5 % des Körpergewichts** aus, verbraucht aber **10 % des aufgenommenen Sauerstoffs**.\n- Die **dicke Herzmuskelwand** kann nicht vom Blut in den Kammern versorgt werden – sie muss **von aussen** mit Sauerstoff und Nährstoffen beliefert werden.\n- In der **rechten Herzhälfte** fliesst ohnehin nur **sauerstoffarmes Blut**.\n\n### Herzinfarkt\n\n- **Herzinfarkt = Verschluss (Verstopfung) eines Coronargefässes**.\n- Der Herzmuskel **hinter der Verschlussstelle** erhält kein Blut, also keinen Sauerstoff und keine Nährstoffe mehr, und **stirbt ab** (Absterben ergänzt).\n- *Ergänzt (nicht im Material):* Ursache ist meist ein **Gerinnsel (Thrombus)** in einem Gefäss, das durch **Ablagerungen** verengt ist (**Arteriosklerose**); Risiko steigt mit Alter, Rauchen, Übergewicht.\n\n### Symptome (Merkblatt Herzstiftung)\n\n- heftiger Druck, klemmende, beengende oder brennende **Schmerzen in der Brust**, **länger als 15 Minuten**, oft mit **Atemnot** und **Todesangst**\n- Ausstrahlung in den ganzen Brustkasten, Schultern, **Arme**, **Hals**, **Unterkiefer** oder Oberbauch\n- blasse, fahle Gesichtsfarbe, Übelkeit, Schwäche, Schweissausbruch, unregelmässiger Puls\n- Schmerz ist **unabhängig von Bewegung und Atmung**\n- Bei Frauen, Diabetikern und älteren Menschen evtl. nur: Atemnot, Übelkeit, Erbrechen, Druck in Brust, Rücken oder Bauch\n\n### Richtig handeln – jede Minute zählt\n\n- Sofort **Notruf 144** alarmieren; Adresse, Name und Alter angeben.\n- Oberkörper **leicht anheben**, enge Kleider öffnen, bei der Person bleiben und sie beruhigen.\n- Keine Reaktion und keine Atmung (Herz-Kreislauf-Stillstand): 144, Defibrillator holen lassen, **Herzmassage 100–120-mal pro Minute, 5–6 cm tief** (Brustkorbmitte, untere Brustbeinhälfte).\n\n> Herzinfarkt: Ein Coronargefäss ist verstopft → der Herzmuskel dahinter bekommt keinen Sauerstoff und stirbt ab. Sofort 144!",
+      "merksaetze": [
+        "Die zwei Herzkranzarterien (Coronararterien) entspringen direkt oberhalb der Aortenklappe aus der Aorta.",
+        "Das Herz braucht 10 % des Sauerstoffs bei nur 0,5 % des Körpergewichts.",
+        "Die dicke Herzwand kann nicht vom Blut in den Kammern versorgt werden; rechts fliesst zudem nur O2-armes Blut.",
+        "Herzinfarkt = Verschluss eines Coronargefässes; der Muskel dahinter stirbt ab.",
+        "Brustschmerz länger als 15 Minuten mit Ausstrahlung → sofort Notruf 144."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/koronargefaesse.svg",
+          "alt": "Herz von vorne mit Aorta, Aortenklappe, Lungenarterie und den zwei Herzkranzarterien, die direkt oberhalb der Aortenklappe aus der Aorta abzweigen und sich über den Herzmuskel verzweigen",
+          "legende": "Die rechte und die linke Herzkranzarterie entspringen direkt oberhalb der Aortenklappe (vereinfacht)"
+        },
+        {
+          "src": "bilder/biologie/herzinfarkt.svg",
+          "alt": "Herz von vorne: Ein Ast der linken Herzkranzarterie ist durch ein Gerinnsel verschlossen; der Bereich unterhalb davon ist grau als abgestorbener Herzmuskel dargestellt",
+          "legende": "Herzinfarkt: Hinter dem Verschluss bekommt der Herzmuskel keinen Sauerstoff mehr (vereinfacht)"
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-herzakt-01",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "einfachwahl",
+      "frage": "Was geschieht während der **Systole** einer Herzkammer?",
+      "optionen": [
+        "Der Kammermuskel entspannt sich und die Kammer füllt sich mit Blut.",
+        "Die Kammer ruht, während nur die Klappen arbeiten.",
+        "Der Muskel zieht sich zusammen, Blut wird ausgestossen.",
+        "Der Kammermuskel zieht sich zusammen und saugt dabei Blut aus den Venen in die Kammer."
+      ],
+      "richtig": 2,
+      "erklaerung": "**Systole** = Kontraktion: Die Hohlräume werden kleiner, der Druck steigt, Blut wird ausgestossen. Entspannen und Füllen ist die **Diastole**. Eine sich zusammenziehende Kammer kann kein Blut ansaugen – die Segelklappen sind in der Kammer-Systole sogar geschlossen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-02",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst die Phase, in der sich der Herzmuskel **entspannt** und die Kammern sich mit Blut füllen?",
+      "akzeptiert": [
+        "Diastole",
+        "Kammer-Diastole",
+        "Kammerdiastole",
+        "die Diastole",
+        "Diastole der Kammer"
+      ],
+      "erklaerung": "In der **Diastole** entspannt sich der Herzmuskel, kehrt dank seiner Elastizität in die Ausgangsform zurück und füllt sich mit Blut. Das Gegenstück ist die **Systole** (Kontraktion).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-03",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Phasen einer Herzaktion in die richtige Reihenfolge.",
+      "elemente": [
+        "Vorhof-Systole: Vorhof presst Blut in die Kammer",
+        "Kammer-Systole, Anspannung: Druck in der Kammer steigt",
+        "Kammer-Systole, Austreibung: Blut strömt in Aorta bzw. Lungenarterie",
+        "Kammer-Diastole: Kammer entspannt sich und füllt sich"
+      ],
+      "erklaerung": "Die Herzaktion beginnt mit der Kontraktion der **Vorhöfe** (maximale Füllung der Kammern). Dann schliessen die Segelklappen, die **Anspannung** lässt den Druck steigen, bis die Taschenklappen aufgehen und die **Austreibung** beginnt. Mit dem Schliessen der Taschenklappen startet die **Kammer-Diastole**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-04",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "zuordnen",
+      "frage": "Wie stehen die Klappen in den einzelnen Phasen? Ordne zu.",
+      "paare": [
+        {
+          "links": "Vorhof-Systole",
+          "rechts": "Segelklappe offen, Taschenklappe zu"
+        },
+        {
+          "links": "Kammer-Systole: Anspannung",
+          "rechts": "alle Klappen zu"
+        },
+        {
+          "links": "Kammer-Systole: Austreibung",
+          "rechts": "Segelklappe zu, Taschenklappe offen"
+        },
+        {
+          "links": "Kammer-Diastole (Füllung)",
+          "rechts": "Segelklappe offen, Taschenklappe zu"
+        }
+      ],
+      "erklaerung": "Beim Füllen der Kammer (Vorhof-Systole und Kammer-Diastole) ist der Weg vom Vorhof frei (**Segelklappe offen**), der Weg in die Arterie zu. In der **Anspannung** sind alle Klappen zu – der Druck steigt, ohne dass Blut fliesst. Erst in der **Austreibung** öffnen die Taschenklappen, die Segelklappen bleiben zu, damit kein Blut in den Vorhof zurückfliesst.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-05",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "zuordnen",
+      "frage": "Die Legende zur Zusammenfassung der Herzaktion beschreibt drei Blutflüsse A, B und C. Ordne jedem Blutfluss zu, wann er stattfindet.",
+      "paare": [
+        {
+          "links": "A: Blut fliesst durch die Venen in die Vorhöfe",
+          "rechts": "während der Vorhof-Diastole (die Vorhöfe füllen sich)"
+        },
+        {
+          "links": "B: Blut fliesst vom Vorhof durch die geöffnete Segelklappe in die Kammer",
+          "rechts": "während der Kammer-Diastole bis zum Ende der Vorhof-Systole (die Kammern füllen sich)"
+        },
+        {
+          "links": "C: Blut wird in die Aorta bzw. die Lungenarterien gedrückt",
+          "rechts": "während der Kammer-Systole (Austreibung)"
+        }
+      ],
+      "erklaerung": "**A:** Der entspannte Vorhof (Vorhof-Diastole) nimmt Blut aus den Venen auf – vor allem, während die Kammer sich zusammenzieht und die Segelklappe zu ist. **B:** Die Kammer füllt sich in ihrer Diastole über die offene Segelklappe; am Schluss presst die Vorhof-Systole noch Blut nach (im Schema reicht B deshalb bis in die Vorhof-Systole). **C:** In der Kammer-Systole wird das Blut über die Taschenklappen in Aorta und Lungenarterien gepresst.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-06",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "einfachwahl",
+      "frage": "Mit dem Stethoskop hört man zwei Herztöne. Wodurch entsteht der **zweite, hellere** Herzton?",
+      "optionen": [
+        "durch das Öffnen der Segelklappen",
+        "durch das Schliessen der Taschenklappen",
+        "durch die Kontraktion der Vorhöfe",
+        "durch das Aufstossen der Taschenklappen bei der Austreibung"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der **2. Herzton** (hell) entsteht beim **Schliessen der Taschenklappen** am Ende der Kammer-Systole. Der **1. Herzton** (dumpf) kommt von der Anspannung der Kammermuskulatur. Öffnen von Klappen und die Vorhof-Kontraktion erzeugen keinen der beiden Herztöne.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-07",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aufgaben haben die **Vorhöfe**? Wähle alle richtigen.",
+      "optionen": [
+        "Sie sammeln während der Kammer-Systole das Blut aus den Venen.",
+        "Sie pressen in der Vorhof-Systole Blut in die Kammern.",
+        "Sie pumpen das Blut direkt in die Aorta.",
+        "Sie schliessen durch ihre Kontraktion die Taschenklappen."
+      ],
+      "richtig": [
+        0,
+        1
+      ],
+      "erklaerung": "Weil die Segelklappen während der Kammer-Systole geschlossen sind, kann Venenblut nicht in die Kammer – die Vorhöfe **sammeln** es. In der Vorhof-Systole **pressen** sie es in die Kammern, die so ihre maximale Füllung erreichen. In die Aorta pumpt nur die linke **Kammer**; die Taschenklappen schliessen wegen des Druckunterschieds zwischen Arterie und Kammer.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-08",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "offen",
+      "frage": "Beschreibe in Stichworten, was in der **Kammer-Diastole** nacheinander passiert.",
+      "musterloesung": "Die Kammer-Diastole beginnt mit dem **Schliessen der Taschenklappen** (der Druck in der Kammer ist unter den Druck in der Arterie gesunken; 2. Herzton). Der **Kammermuskel entspannt sich**, das Herz kehrt dank seiner Elastizität in die Ausgangsform zurück, der Druck in der Kammer sinkt weiter. Sobald er **tiefer ist als im Vorhof**, **öffnen sich die Segelklappen**. Das Blut fliesst aus den Venen über den Vorhof in die Kammer – die **Kammer füllt sich**.",
+      "stichworte": [
+        "Taschenklappen schliessen",
+        "Muskel entspannt",
+        "Druck sinkt",
+        "Segelklappen öffnen",
+        "Kammer füllt sich"
+      ],
+      "erklaerung": "Wichtig ist die Reihenfolge der Klappen: zuerst gehen die Taschenklappen zu, erst danach öffnen sich die Segelklappen. Beide reagieren auf den Druck: Eine Klappe öffnet sich, wenn der Druck vor ihr höher ist als dahinter.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-09",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "zahl",
+      "frage": "Eine gefüllte Herzkammer enthält in Ruhe etwa 140 ml Blut. Bei der Systole sinkt ihr Volumen auf die Hälfte. Wie viel Blut wirft sie pro Schlag aus (**Schlagvolumen**)?",
+      "richtig": 70,
+      "toleranz": 0,
+      "einheit": "ml",
+      "erklaerung": "140 ml : 2 = **70 ml**. Das ist das Schlagvolumen eines Untrainierten in Ruhe; etwa gleich viel Blut bleibt nach der Systole in der Kammer zurück.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-10",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "zahl",
+      "frage": "Das Herz einer Person schlägt in Ruhe **75-mal pro Minute**. Wie viele Sekunden dauert eine Herzaktion (Systole und Diastole zusammen)?",
+      "richtig": 0.8,
+      "toleranz": 0.02,
+      "einheit": "s",
+      "erklaerung": "60 s : 75 = **0,8 s**. In dieser Zeit laufen Vorhof-Systole, Kammer-Systole (Anspannung und Austreibung) und Kammer-Diastole einmal ab. Schlägt das Herz schneller, wird jede Herzaktion kürzer.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-11",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "wahrfalsch",
+      "frage": "Vorhöfe und Kammern ziehen sich gleichzeitig zusammen.",
+      "richtig": false,
+      "erklaerung": "Zuerst ziehen sich die **Vorhöfe** zusammen (Vorhof-Systole) und füllen die Kammern maximal. **Danach** folgt die **Kammer-Systole**. Während die Kammern Blut auswerfen, sind die Vorhöfe entspannt und sammeln das Blut aus den Venen. Gleichzeitig arbeiten nur die **linke und die rechte** Herzhälfte.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-12",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "einfachwahl",
+      "frage": "Schon während der **Austreibung** strömt wieder Blut aus den Venen ins Herz, obwohl die Segelklappen geschlossen sind. Wie ist das möglich?",
+      "optionen": [
+        "Das Blut drückt sich durch die geschlossenen Segelklappen.",
+        "Die Vorhöfe werden grösser, dadurch saugt das Herz Blut aus den Venen an.",
+        "Die Kammern saugen das Blut über die Taschenklappen an.",
+        "Die Herzkranzgefässe leiten das Venenblut an den Klappen vorbei."
+      ],
+      "richtig": 1,
+      "erklaerung": "Während der Kammer-Systole sind die **Vorhöfe entspannt** (Vorhof-Diastole). Sie werden grösser, dadurch **saugt das Herz Blut aus den Venen an**; dort sammelt es sich, bis sich die Segelklappen in der Kammer-Diastole wieder öffnen. Geschlossene Segelklappen lassen kein Blut durch, die Taschenklappen öffnen nur Richtung Arterie, und die Herzkranzgefässe versorgen nur den Herzmuskel. Dieser **Sog des Herzens** unterstützt übrigens den Rücktransport des Blutes in den Venen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzakt-13",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "offen",
+      "frage": "Erkläre den **Druckverlauf in der linken Kammer** während der Systole und was dabei mit den Klappen geschieht.",
+      "musterloesung": "Zu Beginn der Kammer-Systole schliessen die Segelklappen. In der **Anspannungsphase** zieht sich der Kammermuskel zusammen, während **alle Klappen geschlossen** sind – der **Druck steigt stark** an. Sobald er höher ist als der Druck in der Aorta, wird die **Taschenklappe (Aortenklappe) aufgestossen**: In der **Austreibung** strömt Blut in die Aorta, das Kammervolumen sinkt von etwa 140 ml auf die Hälfte. Dabei **sinkt der Druck** wieder; ist er kleiner als in der Aorta, **schliesst die Taschenklappe** (2. Herzton) – die Systole ist beendet. In der linken Kammer steigt der Druck viel höher als in der rechten, weil der Körperkreislauf den grösseren Widerstand hat.",
+      "stichworte": [
+        "Anspannung",
+        "alle Klappen zu",
+        "Druck steigt",
+        "Taschenklappe öffnet",
+        "Austreibung",
+        "Druck sinkt",
+        "Taschenklappe schliesst"
+      ],
+      "erklaerung": "Der Druck steigt, weil sich die Kammer zusammenzieht, solange das Blut nirgends hin kann. Erst wenn der Kammerdruck den Druck in der Aorta übertrifft, öffnet sich die Taschenklappe. Fällt er wieder darunter, schliesst sie sich.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzakt-14",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "einfachwahl",
+      "frage": "Warum öffnet sich die Taschenklappe **nicht sofort** zu Beginn der Kammer-Systole?",
+      "optionen": [
+        "Die Taschenklappe öffnet sich erst, wenn sich anschliessend auch noch der Vorhof zusammenzieht.",
+        "Die Segelklappe muss zuerst Blut in die Arterie lassen.",
+        "Die Taschenklappe wird vom Sinusknoten zeitverzögert geöffnet.",
+        "Der Kammerdruck ist zuerst tiefer als der Druck in der Arterie."
+      ],
+      "richtig": 3,
+      "erklaerung": "Klappen arbeiten **passiv nach dem Druck**: In der Anspannungsphase ist der Kammerdruck noch kleiner als der Druck in der Aorta bzw. Lungenarterie – die Taschenklappe bleibt zu. Erst wenn der Kammerdruck höher ist, wird sie aufgestossen. Die Vorhof-Kontraktion findet vorher statt, die Segelklappe führt nicht in die Arterie, und der Sinusknoten steuert den Herzmuskel, nicht die Klappen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzakt-15",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "wahrfalsch",
+      "frage": "In der Anspannungsphase zieht sich der Kammermuskel bereits zusammen, die Blutmenge in der Kammer bleibt aber gleich.",
+      "richtig": true,
+      "erklaerung": "In der **Anspannung** sind **alle Klappen geschlossen**: Die Segelklappen sind schon zu, die Taschenklappe ist noch zu, weil der Kammerdruck unter dem Arteriendruck liegt. Das Blut kann nirgends hin – der Muskel spannt sich an, und nur der **Druck steigt**. Erst in der **Austreibung** sinkt das Volumen von ca. 140 ml auf die Hälfte.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzakt-16",
+      "lernzielId": "lz-systole-diastole",
+      "typ": "einfachwahl",
+      "frage": "Die Abbildung zeigt die vier Phasen einer Herzaktion. Welche Phasen liegen zwischen dem **1. und dem 2. Herzton**?",
+      "bild": {
+        "src": "bilder/biologie/herzaktion-phasen.svg",
+        "alt": "Vier nummerierte Schemata der rechten Herzhälfte mit Klappenstellung und Blutfluss"
+      },
+      "optionen": [
+        "① und ②",
+        "③ und ④",
+        "② und ③",
+        "④ und ①"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der 1. Herzton entsteht zu Beginn der **Anspannung** (②), der 2. Herzton beim **Schliessen der Taschenklappen** am Ende der **Austreibung** (③). Dazwischen liegt also die ganze **Kammer-Systole**. Vorhof-Systole (①) und Kammer-Diastole (④) gehören zur Füllungszeit der Kammer.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzakt-17",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "einfachwahl",
+      "frage": "Wo zweigen die beiden **Herzkranzarterien** ab?",
+      "optionen": [
+        "aus der Lungenarterie kurz nach der Pulmonalklappe",
+        "aus der Aorta, direkt oberhalb der Aortenklappe",
+        "direkt aus der linken Kammer durch die Herzwand",
+        "aus der unteren Hohlvene vor dem rechten Vorhof"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die zwei Herzkranzarterien entspringen **direkt oberhalb der Taschenklappe aus der Aorta** – so erhält der Herzmuskel als Erstes frisches, sauerstoffreiches Blut. Die Lungenarterie und die Hohlvene führen sauerstoffarmes Blut, und die Kammerwand hat keine eigenen Öffnungen für Gefässe.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-18",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "kurzantwort",
+      "frage": "Die Herzkranzgefässe haben einen zweiten Namen (vom lateinischen Wort für «kranzförmig»). Wie lautet er?",
+      "akzeptiert": [
+        "Coronargefässe",
+        "Koronargefässe",
+        "Coronargefaesse",
+        "Koronargefaesse",
+        "Coronararterien",
+        "Koronararterien",
+        "Koronarien",
+        "Coronarien",
+        "Coronargefäss",
+        "Koronargefäss"
+      ],
+      "erklaerung": "Herzkranzgefässe heissen auch **Coronargefässe** (lateinisch *coronarius*: kranzförmig, kronenartig), weil sie das Herz wie ein Kranz umschliessen. Die Schreibweise mit K (Koronargefässe) ist ebenfalls üblich.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-19",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "wahrfalsch",
+      "frage": "Das venöse Blut aus dem Herzmuskel wird von den Herzkranzvenen gesammelt und in den rechten Vorhof zurückgeführt.",
+      "richtig": true,
+      "erklaerung": "Die **Herzkranzvenen** sammeln das sauerstoffarme Blut des Herzmuskels und führen es in den **rechten Vorhof** – wie die Hohlvenen das Blut aus dem übrigen Körper.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-20",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "zahl",
+      "frage": "Wie viel Prozent des aufgenommenen Sauerstoffs verbraucht das Herz?",
+      "richtig": 10,
+      "toleranz": 0,
+      "einheit": "%",
+      "erklaerung": "Das Herz verbraucht etwa **10 %** des aufgenommenen Sauerstoffs, obwohl es nur **0,5 %** des Körpergewichts ausmacht – ein Zeichen für die enorme Arbeit, die es leistet.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-21",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "zahl",
+      "frage": "Das Herz macht 0,5 % des Körpergewichts aus, verbraucht aber 10 % des Sauerstoffs. Wie viel **Mal mehr** Sauerstoff braucht ein Gramm Herzmuskel im Vergleich zum Durchschnitt des Körpers?",
+      "richtig": 20,
+      "toleranz": 0,
+      "einheit": "-mal",
+      "erklaerung": "10 % : 0,5 % = **20**. Ein Gramm Herzmuskel braucht also etwa 20-mal so viel Sauerstoff wie der Körperdurchschnitt. Darum ist das Herz auf eine sehr gute eigene Blutversorgung durch die Coronargefässe angewiesen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzakt-22",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "mehrfachwahl",
+      "frage": "Weshalb braucht das Herz **eigene Blutgefässe**, obwohl ständig Blut durch seine Kammern fliesst? Wähle alle richtigen Gründe.",
+      "optionen": [
+        "Die dicke Herzmuskelwand kann nicht vom Blut in den Kammern versorgt werden.",
+        "In der rechten Herzhälfte fliesst nur sauerstoffarmes Blut.",
+        "Das Herz verbraucht wegen seiner grossen Arbeit sehr viel Sauerstoff.",
+        "Die Herzkranzgefässe liefern das Blut, das die Kammern in die Aorta pumpen.",
+        "Die Herzkranzgefässe leiten das Blut von den Kammern zurück in die Vorhöfe."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Die **dicke Wand** muss von aussen mit Sauerstoff und Nährstoffen versorgt werden, **rechts** ist innen ohnehin nur O2-armes Blut, und der **Sauerstoffbedarf** ist sehr hoch (10 % des Sauerstoffs). Die Coronargefässe versorgen nur den Herzmuskel selbst – sie liefern weder das Blut für die Aorta noch führen sie Blut von den Kammern in die Vorhöfe.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-23",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "offen",
+      "frage": "Erkläre, welche Bedeutung die **Coronargefässe** haben und wo sie abzweigen.",
+      "musterloesung": "Die Coronargefässe (Herzkranzgefässe) **versorgen den Herzmuskel selbst** mit Sauerstoff und Nährstoffen. Die **zwei Herzkranzarterien** zweigen **direkt oberhalb der Taschenklappe (Aortenklappe) aus der Aorta** ab und umschliessen das Herz wie ein Kranz; **Herzkranzvenen** führen das Blut in den rechten Vorhof zurück. Nötig sind sie, weil die **dicke Herzmuskelwand** nicht vom Blut in den Kammern versorgt werden kann und in der **rechten Hälfte nur O2-armes Blut** fliesst. Das Herz arbeitet ununterbrochen und braucht **10 % des Sauerstoffs** bei nur 0,5 % des Körpergewichts.",
+      "stichworte": [
+        "versorgen Herzmuskel",
+        "Aorta",
+        "oberhalb Aortenklappe",
+        "dicke Wand",
+        "O2-armes Blut rechts",
+        "10 % Sauerstoff"
+      ],
+      "erklaerung": "Eine vollständige Antwort nennt die Aufgabe (Versorgung des Herzmuskels), den Abgang aus der Aorta und begründet, warum das Blut in den Kammern nicht genügt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-24",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der Notfall, bei dem ein **Coronargefäss verstopft** ist?",
+      "akzeptiert": [
+        "Herzinfarkt",
+        "ein Herzinfarkt",
+        "der Herzinfarkt",
+        "Myokardinfarkt",
+        "Infarkt"
+      ],
+      "erklaerung": "Ein **Herzinfarkt** ist der Verschluss eines Coronargefässes. Nicht verwechseln mit einer **Lungenembolie** (Verschluss eines Gefässes in der Lunge) oder einem **Hirnschlag** (betrifft das Gehirn).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-25",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "einfachwahl",
+      "frage": "Was passiert bei einem **Herzinfarkt** im Herzen?",
+      "optionen": [
+        "Eine Herzklappe reisst, und das Blut fliesst zurück in den Vorhof.",
+        "Ein Gerinnsel verstopft ein Gefäss in der Lunge.",
+        "Der Sinusknoten fällt aus, und das Herz bleibt sofort stehen.",
+        "Ein Coronargefäss ist zu; der Muskel dahinter stirbt ab."
+      ],
+      "richtig": 3,
+      "erklaerung": "Beim Herzinfarkt ist ein **Coronargefäss verstopft**. Der Herzmuskel hinter dieser Stelle wird nicht mehr mit Sauerstoff und Nährstoffen versorgt und **stirbt ab** (Absterben ergänzt). Ein Gerinnsel in der Lunge ist eine **Lungenembolie**; ein defekter Sinusknoten oder eine kaputte Klappe sind andere Herzprobleme.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-herzakt-26",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "zahl",
+      "frage": "Welche Notrufnummer wählst du in der Schweiz bei Verdacht auf einen Herzinfarkt?",
+      "richtig": 144,
+      "toleranz": 0,
+      "erklaerung": "**144** ist der Sanitätsnotruf. Bei Herzinfarkt zählt jede Minute: sofort alarmieren, Adresse (Standort), Name und Alter der Person angeben.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzakt-27",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Anzeichen sprechen laut Herzstiftung für einen **Herzinfarkt**? Wähle alle richtigen.",
+      "optionen": [
+        "heftige, beengende Brustschmerzen, die länger als 15 Minuten dauern",
+        "Schmerzen, die in Arme, Hals oder Unterkiefer ausstrahlen",
+        "Atemnot, Todesangst, Schweissausbruch und blasse, fahle Gesichtsfarbe",
+        "Schmerzen, die sofort verschwinden, wenn man ruhig atmet und stillsitzt",
+        "plötzliche Lähmung einer Körperseite und Sprachstörungen"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Typisch sind **Brustschmerzen über 15 Minuten**, **Ausstrahlung** (Schultern, Arme, Hals, Unterkiefer, Oberbauch) sowie Atemnot, Todesangst, Schweiss, Blässe. Der Infarktschmerz ist **unabhängig von Bewegung und Atmung**. Lähmung einer Körperseite und Sprachstörungen sind Zeichen eines **Hirnschlags**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzakt-28",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte, die zu einem Herzinfarkt führen, in die richtige Reihenfolge.",
+      "elemente": [
+        "Ablagerungen verengen ein Coronargefäss (Arteriosklerose).",
+        "An der rauen, engen Stelle bildet sich ein Gerinnsel.",
+        "Das Gerinnsel verschliesst das Coronargefäss.",
+        "Der Herzmuskel hinter dem Verschluss bekommt keinen Sauerstoff mehr.",
+        "Dieser Teil des Herzmuskels stirbt ab."
+      ],
+      "erklaerung": "Ablagerungen machen die Gefässe eng und die Wände uneben (**Arteriosklerose**) – das begünstigt Gerinnsel. Verschliesst ein Gerinnsel ein **Coronargefäss**, wird der Muskel dahinter nicht mehr versorgt und stirbt ab. Den Zusammenhang Arteriosklerose → Herzinfarkt nennt das Material nur bei der Thrombose; er ist hier ergänzt.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-herzakt-29",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "einfachwahl",
+      "frage": "Die Abbildung zeigt ein Herz nach einem Infarkt. Warum ist nur der **graue Bereich** abgestorben und nicht der ganze Herzmuskel?",
+      "bild": {
+        "src": "bilder/biologie/herzinfarkt.svg",
+        "alt": "Herz von vorne mit Verschluss in einem Ast der Herzkranzarterie und grau gefärbtem Bereich unterhalb davon"
+      },
+      "optionen": [
+        "In diesen Bereich gelangt das Blut aus der Kammer nicht mehr, weil die Taschenklappe geschlossen ist.",
+        "Der graue Bereich gehört zur rechten Herzhälfte, die nur sauerstoffarmes Blut enthält.",
+        "Nur dieser Bereich hängt am Ast hinter dem Verschluss.",
+        "Das Gerinnsel hat sich im ganzen grauen Bereich im Muskel festgesetzt."
+      ],
+      "richtig": 2,
+      "erklaerung": "Jeder Ast einer Herzkranzarterie versorgt ein bestimmtes Gebiet. Ist ein Ast verschlossen, fehlt nur dem Muskel **hinter der Verschlussstelle** der Sauerstoff. Das Blut in den Kammern versorgt die Wand ohnehin nicht, die Taschenklappe hat mit dem Infarkt nichts zu tun, und das Gerinnsel sitzt an einer Stelle **im Gefäss**, nicht im ganzen Muskel.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzakt-30",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "offen",
+      "frage": "Ein 60-jähriger Raucher hat seit 20 Minuten heftige, brennende Schmerzen in der Brust, die in den linken Arm ausstrahlen; er ist blass und schwitzt. Was vermutest du, was passiert in seinem Herzen, und was tust du?",
+      "musterloesung": "Verdacht auf **Herzinfarkt**: Brustschmerz über 15 Minuten mit Ausstrahlung, Blässe und Schweiss sind typische Zeichen. Vermutlich ist ein **Coronargefäss verschlossen** (z. B. durch ein Gerinnsel an Ablagerungen – Alter und Rauchen erhöhen das Risiko; diese Ursache ist eine Ergänzung zum Material). Der Herzmuskel hinter dem Verschluss bekommt **keinen Sauerstoff** und stirbt ab – **jede Minute zählt**. Ich alarmiere **sofort den Notruf 144** (Adresse, Name, Alter), lagere ihn mit **leicht erhöhtem Oberkörper**, öffne enge Kleider, bleibe bei ihm und beruhige ihn. Wird er bewusstlos und atmet nicht mehr: Defibrillator holen lassen und **Herzmassage 100–120-mal pro Minute, 5–6 cm tief**.",
+      "stichworte": [
+        "Herzinfarkt",
+        "Coronargefäss verschlossen",
+        "kein Sauerstoff",
+        "Muskel stirbt ab",
+        "Notruf 144",
+        "Oberkörper hoch",
+        "Herzmassage"
+      ],
+      "erklaerung": "Die Antwort verbindet die Symptome mit der Ursache im Herzen (Verschluss eines Coronargefässes) und mit dem richtigen Verhalten nach dem Merkblatt der Herzstiftung.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzakt-31",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "wahrfalsch",
+      "frage": "Ein Herzinfarkt und eine Lungenembolie sind dasselbe, denn in beiden Fällen ist ein Blutgefäss verstopft.",
+      "richtig": false,
+      "erklaerung": "Beim **Herzinfarkt** ist ein **Coronargefäss** verschlossen, betroffen ist der Herzmuskel. Bei der **Lungenembolie** bleibt ein verschlepptes Gerinnsel (oft aus einer Beinvenen-Thrombose) in einem **Gefäss der Lunge** stecken. Gemeinsam ist nur, dass ein Gefäss verstopft ist.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzakt-32",
+      "lernzielId": "lz-koronargefaesse",
+      "typ": "einfachwahl",
+      "frage": "Warum richtet ein Verschluss einer Herzkranzarterie **kurz nach ihrem Abgang** aus der Aorta meist grösseren Schaden an als ein Verschluss in einem kleinen Ast nahe der Herzspitze?",
+      "optionen": [
+        "Dahinter liegt mehr Herzmuskel, der nicht mehr versorgt wird.",
+        "Nahe der Aorta ist das Blut sauerstoffärmer als an der Herzspitze.",
+        "Ein Verschluss nahe der Aorta verhindert, dass sich die Taschenklappe öffnet.",
+        "An der Herzspitze gibt es keinen Herzmuskel, der Sauerstoff braucht."
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine Arterie verzweigt sich wie ein Baum. Je **näher am Stamm** der Verschluss liegt, desto **mehr Äste und Muskelgewebe** dahinter fallen aus. Das Blut nahe der Aorta ist besonders sauerstoffreich, die Taschenklappe öffnet sich unabhängig davon, und auch die Herzspitze besteht aus Herzmuskel.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    }
+  ]
+}

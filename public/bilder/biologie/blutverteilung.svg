@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+  <rect width="600" height="440" fill="#fff"/>
+  <!-- Massstab: 1 l/min = 27 px, Start x = 20 -->
+
+  <!-- Ruhe: 5 l/min (Muskeln 0,75 l, Haut 0,35 l, Rest 3,9 l) -->
+  <text x="20" y="32" font-size="20" font-weight="700" fill="#2b2f36">Ruhe: 5 l/min</text>
+  <rect x="20" y="44" width="20.3" height="36" fill="#c0623b"/>
+  <rect x="40.3" y="44" width="9.4" height="36" fill="#e9b949"/>
+  <rect x="49.7" y="44" width="105.3" height="36" fill="#c9ced6"/>
+  <text x="20" y="106" font-size="18" fill="#2b2f36">Muskeln 15 % (0,75 l) · Haut 7 %</text>
+
+  <!-- Anstrengung: 20 l/min (Muskeln 15 l, Haut 1,4 l, Rest 3,6 l) -->
+  <text x="20" y="160" font-size="20" font-weight="700" fill="#2b2f36">sehr grosse Anstrengung: 20 l/min</text>
+  <rect x="20" y="172" width="405" height="36" fill="#c0623b"/>
+  <rect x="425" y="172" width="37.8" height="36" fill="#e9b949"/>
+  <rect x="462.8" y="172" width="97.2" height="36" fill="#c9ced6"/>
+  <text x="222" y="197" font-size="18" font-weight="700" text-anchor="middle" fill="#fff">15 l</text>
+  <text x="20" y="234" font-size="18" fill="#2b2f36">Muskeln 75 % (15 l) · Haut 7 %</text>
+
+  <!-- Hitze: 8 l/min (Muskeln 0,5 l, Haut 4 l, Rest 3,5 l) -->
+  <text x="20" y="288" font-size="20" font-weight="700" fill="#2b2f36">grosse Hitze: 8 l/min</text>
+  <rect x="20" y="300" width="13.5" height="36" fill="#c0623b"/>
+  <rect x="33.5" y="300" width="108" height="36" fill="#e9b949"/>
+  <rect x="141.5" y="300" width="94.5" height="36" fill="#c9ced6"/>
+  <text x="87.5" y="325" font-size="18" font-weight="700" text-anchor="middle" fill="#2b2f36">4 l</text>
+  <text x="20" y="362" font-size="18" fill="#2b2f36">Muskeln 6 % · Haut 50 % (4 l)</text>
+
+  <!-- Legende -->
+  <rect x="20" y="398" width="22" height="22" fill="#c0623b"/>
+  <text x="50" y="416" font-size="17" fill="#2b2f36">Skelettmuskeln</text>
+  <rect x="200" y="398" width="22" height="22" fill="#e9b949"/>
+  <text x="230" y="416" font-size="17" fill="#2b2f36">Haut</text>
+  <rect x="300" y="398" width="22" height="22" fill="#c9ced6"/>
+  <text x="330" y="416" font-size="17" fill="#2b2f36">übrige Organe</text>
+</svg>

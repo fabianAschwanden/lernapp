@@ -1,0 +1,1003 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-blutmenge",
+      "zusammenfassung": "### Wie viel Blut?\nEine erwachsene Person hat etwa **5–6 Liter Blut** (das Lehrbuch nennt **5–7 Liter**). Das gesamte Blutvolumen fliesst in nur **20–60 Sekunden** einmal durch den Körper.\n\n### Blutverlust\n| Blutverlust | Folge |\n|---|---|\n| ca. **0,5 l** | entspricht einer **Blutspende** |\n| bis **0,75 l** (≈ **15 %**) | nicht kritisch, keine Störungen |\n| ca. **1,5 l** (≈ **30 %**) | Durst- und Schwächegefühl, schnellere Atmung, Angst; ab 30 % droht ein **Volumenmangelschock** |\n| ab **2 l** | verwirrt, schwindlig, schliesslich **bewusstlos**; der Kreislauf bricht zusammen |\n| ab **50 %** | ohne Behandlung **tödlich** |\n\nDie Prozente beziehen sich immer auf das **eigene** Blutvolumen. Rechenbeispiel bei 5 l: 15 % = 0,75 l, 30 % = 1,5 l, 50 % = 2,5 l.\n\n> Weniger Blut im Kreislauf → das Herz pumpt weniger Blut pro Minute (Herzzeitvolumen sinkt) → die Organe, vor allem das Gehirn, bekommen zu wenig Sauerstoff.\n\nBei einem **Riss der Aorta** bricht der Kreislauf so schnell zusammen, dass der Tod innerhalb von Sekunden eintritt. Blutet es nahe der Hautoberfläche in den Körper hinein, entsteht ein **Bluterguss (Hämatom)**.",
+      "merksaetze": [
+        "Blutmenge einer erwachsenen Person: etwa 5–6 Liter (Lehrbuch: 5–7 Liter).",
+        "Blutspende ≈ 0,5 l; bis 0,75 l (15 %) ist ein Verlust nicht kritisch.",
+        "Ab 30 % Blutverlust Volumenmangelschock, ab 2 l Bewusstlosigkeit, ab 50 % ohne Therapie tödlich."
+      ]
+    },
+    {
+      "id": "lz-blut-aufgaben",
+      "zusammenfassung": "### Vier Aufgaben\n| Aufgabe | Was passiert | Wer |\n|---|---|---|\n| **Transport** | bringt Stoffe zu den Körperzellen hin und von ihnen weg | Blutplasma; Erythrocyten (O2, CO2) |\n| **Abwehr** | bekämpft und frisst Krankheitserreger und Fremdkörper | Leukocyten, Abwehrstoffe im Plasma |\n| **Wärmetransport** | verteilt die Wärme im Körper und leitet überschüssige Wärme aus dem Körperinnern an die Körperoberfläche | das ganze Blut |\n| **Blutgerinnung** | verschliesst Wunden | Thrombocyten mit Fibrinogen |\n\n### Blut als Transportmittel\n| Stoff | von | nach |\n|---|---|---|\n| **Sauerstoff (O2)** | Lunge | Körperzellen |\n| **Kohlenstoffdioxid (CO2)** | Körperzellen | Lunge |\n| **Nährstoffe** | Darm | Körperzellen |\n| **Giftstoffe** | Körperzellen | **Leber** |\n| **Wasser und Abfallstoffe** | Körperzellen | **Nieren** |\n| **Hormone, Abwehrstoffe, Salze** | Bildungsort | jeweiliger Bestimmungsort |\n\nDer eigentliche **Stoffaustausch** findet in den **Kapillaren** statt: Plasma tritt durch die Poren der Kapillarwand in die Zwischenzellflüssigkeit (Lymphe) und bringt Nährstoffe und Sauerstoff zu den Zellen; zurück nimmt es CO2 und Abfallstoffe mit.\n\n> Merke: **T**ransport · **A**bwehr · **W**ärme · **G**erinnung.",
+      "merksaetze": [
+        "Vier Aufgaben des Blutes: Transport, Abwehr, Wärmetransport, Blutgerinnung.",
+        "O2 von der Lunge zu den Zellen, CO2 zurück zur Lunge, Nährstoffe vom Darm zu den Zellen, Giftstoffe zur Leber, Wasser und Abfallstoffe zu den Nieren.",
+        "Das Blut verteilt Wärme und bringt überschüssige Wärme aus dem Körperinnern an die Haut."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/blut-transport.svg",
+          "alt": "Schema: Das Blut als Ring um die Körperzellen. Pfeile zeigen Sauerstoff von der Lunge hin, Kohlenstoffdioxid zur Lunge weg, Nährstoffe vom Darm hin, Giftstoffe zur Leber weg, Wasser und Abfallstoffe zu den Nieren weg; auf dem Ring stehen Wärme, Hormone und Abwehrstoffe.",
+          "legende": "Blut: das Transportmittel unseres Körpers"
+        }
+      ]
+    },
+    {
+      "id": "lz-blut-bestandteile",
+      "zusammenfassung": "### Blut trennt sich auf\nLässt man ungerinnbar gemachtes Blut stehen oder **zentrifugiert** man es, sinken die **festen Bestandteile** nach unten:\n- oben ca. **56 % Blutplasma** (flüssige Bestandteile): leicht trüb, **gelblich**\n- unten ca. **44 % Blutzellen** (feste Bestandteile): fast nur **Erythrocyten**\n\n### Blutplasma\n| Anteil | Bestandteil |\n|---|---|\n| **90 %** | **Wasser** (Hauptbestandteil) |\n| **7 %** | **Plasmaeiweisse**, darunter das Gerinnungseiweiss **Fibrinogen** |\n| 0,7 % | Fette |\n| 0,1 % | Traubenzucker |\n| Rest (ca. 2,2 %) | Salze, Vitamine, Hormone, Abwehrstoffe, Abfallstoffe |\n\n**Blutserum** = Blutplasma **ohne Fibrinogen** (entfernt z. B. durch Umrühren mit einem Glasstab). Serum kann deshalb nicht mehr gerinnen. **Achtung:** Im Kreuzworträtsel steht «Serum» als «anderer Fachbegriff für das Blutplasma». Das ist ungenau – Serum und Plasma sind nicht dasselbe, dem Serum fehlt das Fibrinogen.\n\n### Feste Bestandteile (Blutzellen)\n| Fachbegriff | deutsch | pro mm³ | Merkmal | Aufgabe |\n|---|---|---|---|---|\n| **Erythrocyten** | rote Blutzellen | 4,5–5 Mio. | ohne Zellkern, eingedellte Scheibchen | O2- und CO2-Transport |\n| **Leukocyten** | weisse Blutzellen | 5000–8000 | mit Zellkern, bewegen sich aktiv | Abwehr |\n| **Thrombocyten** | Blutplättchen | 200 000–300 000 | Zellbruchstücke | Blutgerinnung |\n\nSchreibweise: **-cyten** oder **-zyten** ist beides richtig (Einzahl Erythrocyt). Den roten Blutfarbstoff nennt man **Hämoglobin**.\n\n### Hämatokrit\nDer **Hämatokrit** ist der **Anteil der Blutzellen am Blutvolumen** in Prozent. Weil die Erythrocyten 99 % des Zellvolumens ausmachen, entspricht er etwa dem Anteil der Erythrocyten.\n- Bestimmung: Blut mit **Gerinnungshemmer** im Röhrchen **zentrifugieren**; Höhe der Erythrocytensäule im Verhältnis zur ganzen Blutsäule\n- Normwerte grob: Frauen ca. 36–46 %, Männer ca. 41–53 %\n- **erhöht** z. B. bei **Flüssigkeitsmangel** (weniger Plasma, gleich viele Zellen)\n- **erniedrigt** z. B. bei **Blutarmut (Anämie)**\n\n> Kreuzworträtsel: Knochenmark, Blutplättchen, Leber, Hämoglobin, Wasser, hundert, Thrombocyten, Leukocyten, Serum, Eiweisse, Blutzellen → Lösungswort **HÄMATOKRIT**.\n\n*Ergänzt: Die dünne weisse Schicht aus Leukocyten und Thrombocyten zwischen Plasma und Erythrocyten ist im Material nicht beschrieben.*",
+      "merksaetze": [
+        "Blut = ca. 56 % Blutplasma (flüssig) + ca. 44 % Blutzellen (fest).",
+        "Plasma: 90 % Wasser, 7 % Plasmaeiweisse; Serum = Plasma ohne Fibrinogen.",
+        "Erythrocyten = rote Blutzellen, Leukocyten = weisse Blutzellen, Thrombocyten = Blutplättchen.",
+        "Hämatokrit = Anteil der Blutzellen am Blutvolumen; steigt bei Flüssigkeitsmangel, sinkt bei Anämie."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/blut-bestandteile-beschriftet.svg",
+          "alt": "Reagenzglas mit abgesetztem Blut: oben gelbliches Blutplasma, ca. 56 %; darunter eine dünne weisse Schicht aus Leukocyten und Thrombocyten; unten rote Erythrocyten; Blutzellen zusammen ca. 44 %",
+          "legende": "Zusammensetzung des Blutes nach dem Absetzen bzw. Zentrifugieren"
+        }
+      ]
+    },
+    {
+      "id": "lz-blutbildung",
+      "zusammenfassung": "### Bildungsort\nDie Blutzellen entstehen im **roten Knochenmark** aus **Stammzellen** durch **Zellteilung**; Leukocyten zum Teil auch in lymphatischen Organen.\n\n| Blutzellen | Bildung | Besonderheit |\n|---|---|---|\n| **Erythrocyten** | rotes Knochenmark | verlieren bei der Reifung ihren **Zellkern**; leben 100–120 Tage |\n| **Leukocyten** | Knochenmark **oder lymphatische Organe** (Milz, Thymus, Mandeln, Wurmfortsatz) | vermehren sich auch in den **Lymphknoten** |\n| **Thrombocyten** | Knochenmark | nur **Zellbruchstücke** |\n\n### Ständige Neubildung\nBlutzellen leben nur begrenzt. Damit ihre Zahl gleich bleibt, bildet das Knochenmark pausenlos nach – rote Blutzellen sogar **Millionen pro Sekunde**. Lebensdauer, Abbau und Rechenbeispiel: siehe Lernziel Erythrocyten.\n\n> Knochenmark = Fabrik der Blutzellen, Leber und Milz = Abbauort der roten Blutzellen.\n\n*Ergänzt: Rotes Knochenmark findet man beim Erwachsenen vor allem in platten und kurzen Knochen wie Brustbein, Becken und Wirbeln.*",
+      "merksaetze": [
+        "Blutzellen entstehen im roten Knochenmark aus Stammzellen.",
+        "Leukocyten entstehen auch in lymphatischen Organen (Milz, Thymus, Mandeln, Wurmfortsatz) und vermehren sich in den Lymphknoten.",
+        "Erythrocyten verlieren ihren Zellkern und werden nach 100–120 Tagen in Leber und Milz abgebaut."
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-blut-menge-01",
+      "lernzielId": "lz-blutmenge",
+      "typ": "zahl",
+      "frage": "Wie viele Liter Blut hat eine erwachsene Person ungefähr?",
+      "richtig": 6,
+      "toleranz": 1,
+      "einheit": "Liter",
+      "erklaerung": "Eine erwachsene Person hat etwa **5–6 Liter** Blut, das Lehrbuch nennt **5–7 Liter**. Jede Antwort zwischen 5 und 7 Litern gilt deshalb als richtig.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-menge-02",
+      "lernzielId": "lz-blutmenge",
+      "typ": "einfachwahl",
+      "frage": "Wie lange braucht das gesamte Blutvolumen ungefähr, um einmal durch den Körper zu fliessen?",
+      "optionen": [
+        "etwa 5 Minuten",
+        "etwa eine Stunde",
+        "20–60 Sekunden",
+        "etwa 1 Tag"
+      ],
+      "richtig": 2,
+      "erklaerung": "Laut den «Zahlen zum Staunen» dauert ein Durchlauf des ganzen Blutvolumens nur **20–60 Sekunden**. Das Herz pumpt in Ruhe etwa 5 l pro Minute – also ungefähr die ganze Blutmenge. Minuten, Stunden oder ein Tag sind viel zu lang.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-menge-03",
+      "lernzielId": "lz-blutmenge",
+      "typ": "wahrfalsch",
+      "frage": "Bei einer Blutspende wird etwa ein halber Liter Blut entnommen.",
+      "richtig": true,
+      "erklaerung": "Richtig: Eine Blutspende entspricht etwa **0,5 Litern**. Das ist bei 5–6 Litern Blut gut verkraftbar, denn bis 0,75 l ist ein Verlust nicht kritisch.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-menge-04",
+      "lernzielId": "lz-blutmenge",
+      "typ": "zahl",
+      "frage": "Bis zu 15 % des Blutvolumens kann man akut verlieren, ohne dass Störungen auftreten. Wie viele Liter sind das bei einer Person mit 5 Litern Blut?",
+      "richtig": 0.75,
+      "toleranz": 0.05,
+      "einheit": "Liter",
+      "erklaerung": "10 % von 5 l sind 0,5 l, 5 % sind 0,25 l – zusammen **0,75 l**. Das passt zur Angabe im Material: Bei 5–6 l Blut ist das Fehlen von bis zu 0,75 l nicht kritisch.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-menge-05",
+      "lernzielId": "lz-blutmenge",
+      "typ": "zahl",
+      "frage": "Ab 30 % Blutverlust droht ein Volumenmangelschock. Ab wie vielen Litern Blutverlust ist das bei einer Person mit 6 Litern Blut der Fall?",
+      "richtig": 1.8,
+      "toleranz": 0.1,
+      "einheit": "Liter",
+      "erklaerung": "10 % von 6 l sind 0,6 l, also sind 30 % = 3 × 0,6 l = **1,8 l**. Die Grenze hängt immer vom eigenen Blutvolumen ab: Bei 5 l Blut läge sie schon bei 1,5 l.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-blut-menge-06",
+      "lernzielId": "lz-blutmenge",
+      "typ": "zuordnen",
+      "frage": "Ordne dem akuten Blutverlust (in Prozent des eigenen Blutvolumens) die Folge zu.",
+      "paare": [
+        {
+          "links": "bis 15 %",
+          "rechts": "keine Störungen"
+        },
+        {
+          "links": "ab 30 %",
+          "rechts": "Volumenmangelschock"
+        },
+        {
+          "links": "ab 50 %",
+          "rechts": "ohne Therapie tödlich"
+        }
+      ],
+      "erklaerung": "Aus den «Zahlen zum Staunen»: **bis 15 %** keine Störungen, **ab 30 %** Volumenmangelschock, **ab 50 %** ohne Therapie tödlich. Je mehr Blut fehlt, desto weniger kann das Herz in den Kreislauf pumpen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-menge-07",
+      "lernzielId": "lz-blutmenge",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Anzeichen nach zunehmendem Blutverlust – vom kleinsten zum grössten Verlust.",
+      "elemente": [
+        "keine Beschwerden (z. B. nach einer Blutspende)",
+        "Durst, Schwächegefühl, schnellere Atmung, Angst",
+        "Verwirrtheit und Schwindel",
+        "Bewusstlosigkeit und Zusammenbruch des Kreislaufs"
+      ],
+      "erklaerung": "Bis etwa 0,75 l: **keine Beschwerden** (eine Blutspende ist 0,5 l). Bei ca. **1,5 l**: Durst- und Schwächegefühl, schnellere Atmung, Angst. Ab **2 l**: Verwirrtheit, Schwindel und schliesslich **Bewusstlosigkeit**, weil der Kreislauf zusammenbricht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-menge-08",
+      "lernzielId": "lz-blutmenge",
+      "typ": "mehrfachwahl",
+      "frage": "Eine Person hat rund 1,5 Liter Blut verloren. Welche Anzeichen passen dazu? Wähle alle richtigen.",
+      "optionen": [
+        "Durstgefühl",
+        "Schwächegefühl",
+        "beschleunigte Atmung",
+        "Angst",
+        "verlangsamte, sehr ruhige Atmung",
+        "keinerlei Beschwerden"
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Bei einem Verlust von 1,5 l nennt das Material **Durst- und Schwächegefühl**, eine **beschleunigte Atmung** und **Angst**. Die Atmung wird schneller, nicht langsamer: Der Körper versucht, trotz weniger Blut genug Sauerstoff zu bekommen. «Keine Beschwerden» gilt nur bis etwa 0,75 l.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-menge-09",
+      "lernzielId": "lz-blutmenge",
+      "typ": "offen",
+      "frage": "Erkläre, warum ein grosser Blutverlust (z. B. 2 Liter) zu Schwindel und schliesslich zu Bewusstlosigkeit führt.",
+      "musterloesung": "Bei 2 Litern Verlust fehlt rund ein Drittel des Blutes. Es fliesst weniger Blut zum Herzen zurück, das Herz kann deshalb pro Minute deutlich weniger Blut in den Kreislauf pumpen (das **Herzzeitvolumen sinkt**). Mit dem Blut fehlen auch viele **Erythrocyten**, die Sauerstoff transportieren. Die Organe, vor allem das **Gehirn**, bekommen zu wenig **Sauerstoff**; ohne Sauerstoff liefert die **Zellatmung** zu wenig Energie. Die Folgen sind Verwirrtheit, Schwindel und schliesslich Bewusstlosigkeit – der Kreislauf bricht zusammen.",
+      "stichworte": [
+        "weniger Blutvolumen",
+        "Herz pumpt weniger (Herzzeitvolumen sinkt)",
+        "weniger Sauerstofftransport",
+        "Gehirn bekommt zu wenig O2",
+        "Zellatmung / Energie fehlt",
+        "Kreislaufzusammenbruch"
+      ],
+      "erklaerung": "Kern der Antwort: weniger Blut → weniger Blutfluss und Sauerstofftransport → das Gehirn ist unterversorgt. Gute Antworten verknüpfen das mit der Zellatmung und dem Herzzeitvolumen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-blut-menge-10",
+      "lernzielId": "lz-blutmenge",
+      "typ": "offen",
+      "frage": "Nimm an, ein Kind hat 2,5 Liter Blut, ein Erwachsener 5 Liter. Beide verlieren bei einem Unfall 0,75 Liter Blut. Vergleiche mit Hilfe der Prozentangaben aus den Unterlagen, wie gefährlich das jeweils ist.",
+      "musterloesung": "Beim Erwachsenen sind 0,75 l von 5 l = **15 %** des Blutvolumens – bis 15 % treten noch **keine Störungen** auf. Beim Kind sind 0,75 l von 2,5 l = **30 %** – ab 30 % droht ein **Volumenmangelschock**. Der gleiche Blutverlust ist für das Kind also viel gefährlicher, weil es auf den **Anteil am eigenen Blutvolumen** ankommt, nicht auf die absolute Menge.",
+      "stichworte": [
+        "Erwachsener 15 %",
+        "Kind 30 %",
+        "bis 15 % keine Störungen",
+        "ab 30 % Volumenmangelschock",
+        "Anteil am eigenen Blutvolumen entscheidet"
+      ],
+      "erklaerung": "Rechnung: 0,75 : 5 = 0,15 und 0,75 : 2,5 = 0,3. Entscheidend ist die Einsicht, dass die Grenzwerte in Prozent des eigenen Blutvolumens gelten.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-blut-menge-11",
+      "lernzielId": "lz-blutmenge",
+      "typ": "einfachwahl",
+      "frage": "Welcher Anteil des Blutes wird einer Person mit 5 Litern Blut bei einer Blutspende (0,5 Liter) entnommen?",
+      "optionen": [
+        "5 %",
+        "10 %",
+        "25 %",
+        "50 %"
+      ],
+      "richtig": 1,
+      "erklaerung": "0,5 l von 5 l ist ein Zehntel, also **10 %**. Das liegt unter der Grenze von 15 %, bis zu der keine Störungen auftreten – deshalb ist Blutspenden für gesunde Erwachsene ungefährlich.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-menge-12",
+      "lernzielId": "lz-blutmenge",
+      "typ": "wahrfalsch",
+      "frage": "Reisst die Aorta, kann der Tod innerhalb weniger Sekunden eintreten.",
+      "richtig": true,
+      "erklaerung": "Richtig: Bei einem **Aortariss** bricht der Blutkreislauf sehr schnell zusammen, der Tod tritt innerhalb von wenigen Sekunden ein. Die Aorta ist die grösste Arterie direkt nach der linken Herzkammer; dort steht das Blut unter hohem Druck, und das Herz pumpt die ganze Blutmenge in weniger als einer Minute durch.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-menge-13",
+      "lernzielId": "lz-blutmenge",
+      "typ": "einfachwahl",
+      "frage": "Eine Person mit 5 Litern Blut hat 2 Liter verloren. Wie ist die Lage nach den Unterlagen einzuordnen?",
+      "optionen": [
+        "40 %: noch unter der Grenze, ab der überhaupt Störungen auftreten",
+        "20 %: unkritisch, vergleichbar mit einer gewöhnlichen Blutspende",
+        "80 %: in jedem Fall sofort und ohne Rettung tödlich",
+        "40 %: über der Schockgrenze von 30 %, ein Notfall"
+      ],
+      "richtig": 3,
+      "erklaerung": "2 l von 5 l = **40 %**. Das liegt über 30 % (Volumenmangelschock) und unter 50 % (ohne Therapie tödlich). Zudem nennt das Material ab 2 l Verwirrtheit, Schwindel und Bewusstlosigkeit – ein Notfall, der sofort behandelt werden muss. 20 % oder 80 % sind falsch gerechnet.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-blut-menge-14",
+      "lernzielId": "lz-blutmenge",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der Fachbegriff für einen Bluterguss, der entsteht, wenn es nahe der Hautoberfläche in den Körper hinein blutet?",
+      "akzeptiert": [
+        "Hämatom",
+        "Haematom",
+        "Hematom",
+        "ein Hämatom",
+        "das Hämatom"
+      ],
+      "erklaerung": "Eine innere Blutung nahe der Haut bildet ein **Hämatom** (Bluterguss), zum Beispiel ein «blauer Fleck» nach einem Stoss.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-menge-15",
+      "lernzielId": "lz-blutmenge",
+      "typ": "einfachwahl",
+      "frage": "Warum spricht man bei einem Blutverlust ab 30 % von einem Volumen**mangel**schock?",
+      "optionen": [
+        "Es fehlt so viel Blut, dass das Herz zu wenig in den Kreislauf pumpen kann.",
+        "Es fehlen vor allem die Blutplättchen, deshalb kann das Blut an der Wunde nicht mehr gerinnen.",
+        "Das verbliebene Blut wird zu dickflüssig und verstopft die Gefässe.",
+        "Die Lunge kann kein zusätzliches Luftvolumen mehr aufnehmen."
+      ],
+      "richtig": 0,
+      "erklaerung": "«Volumenmangel» heisst: Im Gefässsystem fehlt **Blutvolumen**. Dann fliesst zu wenig Blut zum Herzen zurück, das Herz pumpt zu wenig in den Kreislauf, und die Organe werden schlecht mit Sauerstoff versorgt. Es fehlen alle Bestandteile gleichermassen, nicht nur die Blutplättchen; mit der Lunge hat der Begriff nichts zu tun.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-aufgaben-01",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aufgaben hat das Blut? Wähle alle richtigen.",
+      "optionen": [
+        "Stoffe im Körper transportieren",
+        "Krankheitserreger abwehren",
+        "Wärme im Körper verteilen",
+        "Wunden durch Gerinnung verschliessen",
+        "Nahrung verdauen",
+        "den Körper mit Muskelkraft bewegen"
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Die vier Aufgaben des Blutes: **Transport**, **Abwehr**, **Wärmetransport** und **Blutgerinnung** (Wundverschluss). Verdauen ist Aufgabe des Verdauungssystems; bewegt wird der Körper von den Skelettmuskeln – das Blut versorgt sie nur.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-aufgaben-02",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "zuordnen",
+      "frage": "Woher und wohin transportiert das Blut den Stoff? Ordne zu.",
+      "paare": [
+        {
+          "links": "Sauerstoff",
+          "rechts": "von der Lunge zu den Körperzellen"
+        },
+        {
+          "links": "Kohlenstoffdioxid",
+          "rechts": "von den Körperzellen zur Lunge"
+        },
+        {
+          "links": "Nährstoffe",
+          "rechts": "vom Darm zu den Körperzellen"
+        },
+        {
+          "links": "Giftstoffe",
+          "rechts": "von den Körperzellen zur Leber"
+        },
+        {
+          "links": "Wasser und Abfallstoffe",
+          "rechts": "von den Körperzellen zu den Nieren"
+        }
+      ],
+      "erklaerung": "So zeigt es das Schema «Blut: Das Transportmittel unseres Körpers»: **O2** aus der Lunge zu den Zellen, **CO2** von den Zellen zur Lunge, **Nährstoffe** aus dem Darm zu den Zellen, **Giftstoffe** zur Leber, **Wasser und Abfallstoffe** zu den Nieren.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-aufgaben-03",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "kurzantwort",
+      "frage": "In welchem Organ nimmt das Blut Sauerstoff auf?",
+      "akzeptiert": [
+        "Lunge",
+        "die Lunge",
+        "Lungen",
+        "in der Lunge",
+        "Lungenbläschen",
+        "Alveolen"
+      ],
+      "erklaerung": "In der **Lunge** (in den Lungenbläschen, den Alveolen) nimmt das Blut Sauerstoff auf und gibt Kohlenstoffdioxid ab.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-aufgaben-04",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "kurzantwort",
+      "frage": "Zu welchem Organ (Organpaar) bringt das Blut Wasser und Abfallstoffe aus den Körperzellen?",
+      "akzeptiert": [
+        "Nieren",
+        "Niere",
+        "die Nieren",
+        "zu den Nieren"
+      ],
+      "erklaerung": "Wasser und Abfallstoffe gelangen mit dem Blut zu den **Nieren**. Giftstoffe dagegen bringt das Blut zur Leber.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-aufgaben-05",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "wahrfalsch",
+      "frage": "Das Blut transportiert nur Stoffe, aber keine Wärme.",
+      "richtig": false,
+      "erklaerung": "Falsch: Der **Wärmetransport** ist eine eigene Aufgabe des Blutes. Es verteilt die Wärme im ganzen Körper und leitet überschüssige Wärme aus dem Körperinnern an die Körperoberfläche.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-aufgaben-06",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Aufgabe den Blutbestandteil zu, der sie hauptsächlich übernimmt.",
+      "paare": [
+        {
+          "links": "Sauerstofftransport",
+          "rechts": "Erythrocyten"
+        },
+        {
+          "links": "Abwehr von Krankheitserregern",
+          "rechts": "Leukocyten"
+        },
+        {
+          "links": "Blutgerinnung",
+          "rechts": "Thrombocyten"
+        },
+        {
+          "links": "Transport von Nährstoffen, Salzen und Abfallstoffen",
+          "rechts": "Blutplasma"
+        }
+      ],
+      "erklaerung": "**Erythrocyten** (rote Blutzellen) transportieren mit dem Hämoglobin Sauerstoff, **Leukocyten** (weisse Blutzellen) wehren Krankheitserreger ab, **Thrombocyten** (Blutplättchen) lösen die Gerinnung aus, und das **Blutplasma** transportiert gelöste Nähr- und Abfallstoffe, Salze und Hormone.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-aufgaben-07",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "einfachwahl",
+      "frage": "Bei grosser Hitze ist die Haut stark durchblutet und gerötet. Welche Aufgabe des Blutes zeigt sich hier?",
+      "optionen": [
+        "Abwehr: Die Haut muss mit vielen Abwehrstoffen gegen einen Sonnenbrand verteidigt werden.",
+        "Wärmetransport: Das Blut bringt Wärme aus dem Körperinnern an die Haut.",
+        "Sauerstofftransport: Die Haut braucht bei Hitze besonders viel Sauerstoff.",
+        "Blutgerinnung: Das Blut verschliesst kleine Risse in der Haut."
+      ],
+      "richtig": 1,
+      "erklaerung": "Das Blut leitet **überschüssige Wärme** aus dem Körperinnern an die Haut, wo sie an die Umgebung abgegeben wird. Bei Hitze fliesst deshalb rund die Hälfte des Herzminutenvolumens durch die Haut. Abwehr, Sauerstoffbedarf oder Gerinnung erklären die Rötung nicht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-aufgaben-08",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "offen",
+      "frage": "Bei Kälte werden Finger und Haut blass und kühl. Erkläre mit der Aufgabe des Blutes als Wärmetransporter, warum das sinnvoll ist.",
+      "musterloesung": "Das Blut transportiert Wärme aus dem Körperinnern an die Oberfläche. Bei Kälte werden die Blutgefässe der Haut **verengt** (die glatte Muskulatur der Arteriolen zieht sich zusammen). Dadurch fliesst **weniger warmes Blut** durch die Haut, und es geht **weniger Wärme an die Umgebung verloren**. Die Wärme bleibt im **Körperinnern**, wo die lebenswichtigen Organe sie brauchen. Die Haut ist blass, weil weniger rotes Blut darin fliesst, und kühl, weil weniger Wärme hingebracht wird.",
+      "stichworte": [
+        "Blut transportiert Wärme",
+        "Hautgefässe verengt",
+        "weniger Blut in der Haut",
+        "weniger Wärmeverlust",
+        "Wärme bleibt im Körperinnern",
+        "blass = weniger Blut"
+      ],
+      "erklaerung": "Das ist das Gegenstück zur Hitze, wo die Haut stark durchblutet wird. Die Verengung der Hautgefässe bei Kälte ist ergänzt; das Prinzip (Durchblutung über die Gefässmuskulatur regeln) steht im Material.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-blut-aufgaben-09",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "offen",
+      "frage": "Das Blut wird als «Transportmittel unseres Körpers» bezeichnet. Begründe das mit mindestens vier Beispielen (Stoff, woher, wohin).",
+      "musterloesung": "Das Blut fliesst durch den ganzen Körper und nimmt Stoffe an einem Ort auf und gibt sie an einem anderen ab:\n- **Sauerstoff** von der Lunge zu den Körperzellen\n- **Kohlenstoffdioxid** von den Körperzellen zur Lunge\n- **Nährstoffe** vom Darm zu den Körperzellen\n- **Giftstoffe** von den Körperzellen zur Leber\n- **Wasser und Abfallstoffe** von den Körperzellen zu den Nieren\n- **Hormone** und **Abwehrstoffe** an ihren Bestimmungsort; dazu transportiert es **Wärme**.",
+      "stichworte": [
+        "O2: Lunge → Zellen",
+        "CO2: Zellen → Lunge",
+        "Nährstoffe: Darm → Zellen",
+        "Giftstoffe → Leber",
+        "Wasser/Abfallstoffe → Nieren",
+        "Hormone, Abwehrstoffe, Wärme"
+      ],
+      "erklaerung": "Vier richtige Beispiele mit Herkunft und Ziel genügen. Das Schema auf dem Lernzettel zeigt alle auf einen Blick.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-aufgaben-10",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Stoffe bringt das Blut zu den Körperzellen **hin**? Wähle alle richtigen.",
+      "optionen": [
+        "Sauerstoff",
+        "Nährstoffe (z. B. Traubenzucker)",
+        "Kohlenstoffdioxid",
+        "Abfallstoffe des Stoffwechsels",
+        "Giftstoffe aus den Zellen"
+      ],
+      "richtig": [
+        0,
+        1
+      ],
+      "erklaerung": "**Sauerstoff** (aus der Lunge) und **Nährstoffe** (aus dem Darm) braucht die Zelle für die Zellatmung – sie werden hingebracht. Kohlenstoffdioxid, Abfallstoffe und Giftstoffe entstehen in den Zellen und werden **weg**transportiert: zur Lunge, zu den Nieren bzw. zur Leber.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-aufgaben-11",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "wahrfalsch",
+      "frage": "Das Blutplasma transportiert gelöste Nährstoffe, Salze und Abfallstoffe.",
+      "richtig": true,
+      "erklaerung": "Richtig: Die Aufgabe des **Blutplasmas** ist der Transport und die Verteilung der Nähr- und Abfallstoffe. Es enthält auch Mineralsalze, Vitamine, Hormone und Abwehrstoffe.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-aufgaben-12",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "einfachwahl",
+      "frage": "Die Nieren einer Person arbeiten nicht mehr. Was ist im Blut zu erwarten?",
+      "optionen": [
+        "Das Blut kann in der Lunge keinen Sauerstoff mehr aufnehmen.",
+        "Das Blut kann nicht mehr gerinnen.",
+        "Wasser und Abfallstoffe sammeln sich im Blut an.",
+        "Im Blut fehlen plötzlich alle Nährstoffe."
+      ],
+      "richtig": 2,
+      "erklaerung": "Das Blut bringt **Wasser und Abfallstoffe zu den Nieren**. Fallen sie aus, werden diese Stoffe nicht mehr abgegeben und **bleiben im Blut**. Sauerstoff nimmt das Blut in der Lunge auf, Nährstoffe im Darm, und die Gerinnung hängt von Thrombocyten und Fibrinogen ab – das betrifft die Nieren nicht direkt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-blut-aufgaben-13",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "reihenfolge",
+      "frage": "Bringe den Weg eines Nährstoffs vom Darm bis in eine Muskelzelle in die richtige Reihenfolge.",
+      "elemente": [
+        "Darm",
+        "Blutplasma im Blutstrom",
+        "Kapillare: durch die Poren der Kapillarwand",
+        "Zwischenzellflüssigkeit (Lymphe)",
+        "Muskelzelle"
+      ],
+      "erklaerung": "Nährstoffe gelangen vom **Darm** ins **Blutplasma**, werden im Blutstrom verteilt und treten in den **Kapillaren** durch die Poren der dünnen Wand aus. Die **Zwischenzellflüssigkeit (Lymphe)** bringt sie dann zur **Körperzelle**, hier einer Muskelzelle.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-blut-aufgaben-14",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "offen",
+      "frage": "Erkläre, warum die Blutgerinnung zu den lebenswichtigen Aufgaben des Blutes gehört. Verknüpfe deine Antwort mit den Zahlen zum Blutverlust.",
+      "musterloesung": "Wir haben nur etwa **5–6 Liter Blut**. Ohne Gerinnung würde jede Wunde weiterbluten. Schon ab **30 %** Verlust (bei 5 l sind das 1,5 l) droht ein **Volumenmangelschock**, ab **50 %** ist ein Blutverlust ohne Therapie tödlich. Die **Thrombocyten** verschliessen die Wunde zusammen mit dem **Fibrinogen** aus dem Plasma; so wird der Blutverlust gestoppt, bevor diese Grenzen erreicht sind. Damit sichert die Gerinnung auch alle anderen Aufgaben des Blutes (Transport, Abwehr, Wärme).",
+      "stichworte": [
+        "nur 5–6 l Blut",
+        "ab 30 % Volumenmangelschock",
+        "ab 50 % tödlich",
+        "Thrombocyten und Fibrinogen",
+        "Wundverschluss stoppt Blutverlust"
+      ],
+      "erklaerung": "Die Prüfung verlangt Verknüpfen: Die Gerinnung ist lebenswichtig, weil die Blutmenge begrenzt ist und schon ein Drittel Verlust gefährlich wird.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-blut-aufgaben-15",
+      "lernzielId": "lz-blut-aufgaben",
+      "typ": "einfachwahl",
+      "frage": "Warum ist es sinnvoll, dass das Blut Giftstoffe aus den Körperzellen zur Leber bringt?",
+      "optionen": [
+        "Die Leber braucht die Giftstoffe als Nährstoffe für ihre eigene Energie.",
+        "In der Leber werden die Giftstoffe in Sauerstoff umgewandelt.",
+        "Die Leber gibt die Giftstoffe an die Lunge weiter, die sie dann mit der Atemluft ausatmet.",
+        "Die Leber macht Giftstoffe unschädlich, die sonst Zellen schädigen."
+      ],
+      "richtig": 3,
+      "erklaerung": "Die **Leber** ist das Organ, das Giftstoffe abbaut bzw. unschädlich macht (ergänzt: im Material steht nur der Transport zur Leber). Giftstoffe sind keine Nährstoffe, werden nicht zu Sauerstoff, und ausgeatmet wird über die Lunge nur Kohlenstoffdioxid (und Wasserdampf).",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-blut-bestandteile-01",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "zuordnen",
+      "frage": "Blut wurde zentrifugiert. Ordne den Nummern im Reagenzglas den richtigen Bestandteil zu.",
+      "bild": {
+        "src": "bilder/biologie/blut-bestandteile-nummeriert.svg",
+        "alt": "Reagenzglas mit abgesetztem Blut in drei Schichten mit den Nummern 1 bis 3, ohne Beschriftung"
+      },
+      "paare": [
+        {
+          "links": "Nummer 1",
+          "rechts": "Blutplasma"
+        },
+        {
+          "links": "Nummer 2",
+          "rechts": "Leukocyten und Thrombocyten"
+        },
+        {
+          "links": "Nummer 3",
+          "rechts": "Erythrocyten"
+        }
+      ],
+      "erklaerung": "Oben steht das gelbliche **Blutplasma** (1, ca. 56 %). Die schweren **Erythrocyten** (3) setzen sich unten ab. Dazwischen liegt eine dünne weisse Schicht aus **Leukocyten und Thrombocyten** (2) – diese Schicht ist ergänzt, das Material nennt nur «weitere zelluläre Bestandteile». 2 und 3 zusammen sind die Blutzellen, ca. 44 %.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-blut-bestandteile-02",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "zahl",
+      "frage": "Wie viel Prozent des Blutvolumens macht das Blutplasma ungefähr aus?",
+      "richtig": 56,
+      "toleranz": 4,
+      "einheit": "%",
+      "erklaerung": "Das **Blutplasma** (flüssige Bestandteile) macht ca. **56 %** aus, die **Blutzellen** (feste Bestandteile) ca. **44 %**. Werte um 55 % gelten als richtig.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-bestandteile-03",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "kurzantwort",
+      "frage": "Wie lautet der Fachbegriff für die roten Blutzellen?",
+      "akzeptiert": [
+        "Erythrocyten",
+        "Erythrozyten",
+        "Erythrocyt",
+        "Erythrozyt",
+        "die Erythrocyten",
+        "die Erythrozyten"
+      ],
+      "erklaerung": "Rote Blutzellen heissen **Erythrocyten** (auch Erythrozyten geschrieben; Einzahl Erythrocyt). «Erythro-» bedeutet rot, «-cyt» Zelle.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-bestandteile-04",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "kurzantwort",
+      "frage": "Kreuzworträtsel: «Fachbegriff für die Blutplättchen» – wie heisst er?",
+      "akzeptiert": [
+        "Thrombocyten",
+        "Thrombozyten",
+        "Thrombocyt",
+        "Thrombozyt",
+        "die Thrombocyten",
+        "die Thrombozyten"
+      ],
+      "erklaerung": "Blutplättchen heissen **Thrombocyten** (auch Thrombozyten). Es sind kleine Zellbruchstücke, die die Blutgerinnung auslösen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-bestandteile-05",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Blutbestandteil das passende Merkmal zu.",
+      "paare": [
+        {
+          "links": "Erythrocyten",
+          "rechts": "Zellen ohne Zellkern, flache, beidseitig eingedellte Scheibchen"
+        },
+        {
+          "links": "Leukocyten",
+          "rechts": "Zellen mit Zellkern, bewegen sich aktiv"
+        },
+        {
+          "links": "Thrombocyten",
+          "rechts": "kleine Zellbruchstücke"
+        },
+        {
+          "links": "Blutplasma",
+          "rechts": "gelbliche Flüssigkeit, zu 90 % Wasser"
+        }
+      ],
+      "erklaerung": "**Erythrocyten** verlieren bei der Reifung ihren Zellkern und sind eingedellte Scheibchen (7 µm). **Leukocyten** haben einen Zellkern und bewegen sich wie Amöben aktiv fort. **Thrombocyten** sind keine ganzen Zellen, sondern Bruchstücke. Das **Plasma** ist der flüssige, gelbliche Teil.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bestandteile-06",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst Blutplasma, aus dem das Fibrinogen entfernt wurde?",
+      "akzeptiert": [
+        "Blutserum",
+        "Serum",
+        "das Serum",
+        "das Blutserum"
+      ],
+      "erklaerung": "**Blutserum** = Blutplasma **ohne Fibrinogen**. Weil der Gerinnungsstoff fehlt, kann Serum nicht mehr gerinnen. Das Kreuzworträtsel nennt Serum ungenau einen «anderen Fachbegriff für das Blutplasma» – Serum ist aber Plasma ohne Fibrinogen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-bestandteile-07",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "offen",
+      "frage": "Im Labor rührt man frisches Blutplasma längere Zeit mit einem Glasstab um. Am Stab bleiben feine Fäden hängen. Erkläre, was dabei passiert und was am Schluss übrig bleibt.",
+      "musterloesung": "Das Blutplasma enthält das gelöste Gerinnungseiweiss **Fibrinogen**. Beim Umrühren wird es zu **Fibrin**, also zu unlöslichen **Fäden**, die am Glasstab hängen bleiben. So wird das Fibrinogen aus dem Plasma entfernt. Übrig bleibt das **Blutserum** = Blutplasma ohne Fibrinogen. Das Serum kann nicht mehr gerinnen, weil ihm der Gerinnungsstoff fehlt.",
+      "stichworte": [
+        "Fibrinogen im Plasma",
+        "Fibrinogen → Fibrin (Fäden)",
+        "Fibrinogen wird entfernt",
+        "Rest = Blutserum",
+        "Serum gerinnt nicht mehr"
+      ],
+      "erklaerung": "Verknüpfung von Plasma/Serum mit der Blutgerinnung (Fibrinogen → Fibrin). Dass die Fäden am Glasstab hängen bleiben, ist ergänzt; das Material nennt nur das Entfernen durch Umrühren.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-blut-bestandteile-08",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "zuordnen",
+      "frage": "Ordne den Bestandteilen des Blutplasmas ihren ungefähren Anteil zu.",
+      "paare": [
+        {
+          "links": "Wasser",
+          "rechts": "90 %"
+        },
+        {
+          "links": "Plasmaeiweisse",
+          "rechts": "7 %"
+        },
+        {
+          "links": "Fette",
+          "rechts": "0,7 %"
+        },
+        {
+          "links": "Traubenzucker",
+          "rechts": "0,1 %"
+        }
+      ],
+      "erklaerung": "Das Plasma besteht zu **90 % aus Wasser** und zu **7 % aus Plasmaeiweissen**, dazu 0,7 % Fette und 0,1 % Traubenzucker. Die restlichen 2,2 % sind Vitamine, Salze, Hormone, Abwehrstoffe und Abfallstoffe.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bestandteile-09",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "mehrfachwahl",
+      "frage": "Was ist im Blutplasma gelöst? Wähle alle richtigen.",
+      "optionen": [
+        "Salze (z. B. Kochsalz)",
+        "Vitamine",
+        "Hormone",
+        "Abwehrstoffe",
+        "Fibrinogen",
+        "Erythrocyten",
+        "Thrombocyten"
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "erklaerung": "Im Plasma sind **Salze, Vitamine, Hormone, Abwehrstoffe** und das Gerinnungseiweiss **Fibrinogen** gelöst (dazu Nährstoffe und Abfallstoffe). **Erythrocyten** und **Thrombocyten** sind dagegen **feste Bestandteile** – sie schwimmen im Plasma, sind aber nicht darin gelöst und setzen sich beim Zentrifugieren ab.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bestandteile-10",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "einfachwahl",
+      "frage": "Was gibt der Hämatokrit an?",
+      "optionen": [
+        "den Anteil der Blutzellen am Blutvolumen",
+        "die Menge des roten Blutfarbstoffs Hämoglobin in einem Liter Blut",
+        "den Anteil des flüssigen Blutplasmas am gesamten Blutvolumen",
+        "die Anzahl der weissen Blutzellen (Leukocyten) in 1 mm³ Blut"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der **Hämatokrit** ist der Anteil der zellulären Bestandteile am Blutvolumen in Prozent. Da die Erythrocyten 99 % des Zellvolumens ausmachen, entspricht er etwa dem Anteil der Erythrocyten. Der Plasmaanteil ist das Gegenstück (100 % minus Hämatokrit); Hämoglobinmenge und Leukocytenzahl sind andere Blutwerte.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-bestandteile-11",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "einfachwahl",
+      "frage": "Nach einem Unfall mit grossem Blutverlust ersetzt man im Spital das fehlende Volumen zuerst mit einer Salzlösung ohne Blutzellen. Wie verändert sich dadurch der Hämatokrit?",
+      "optionen": [
+        "Er steigt, weil die Salzlösung das Blut eindickt.",
+        "Er bleibt gleich, weil Plasma und Blutzellen gleichmässig ersetzt werden.",
+        "Er sinkt: Das Volumen ist wieder da, die Blutzellen fehlen weiterhin.",
+        "Er steigt, weil das Knochenmark sofort Millionen neuer Zellen ausschüttet."
+      ],
+      "richtig": 2,
+      "erklaerung": "Beim Blutverlust gehen Plasma **und** Blutzellen verloren. Die Salzlösung ersetzt nur das **Volumen**, keine Zellen. Die verbliebenen Blutzellen verteilen sich auf ein grösseres Volumen – ihr **Anteil**, der Hämatokrit, **sinkt**. Bis das Knochenmark die fehlenden Erythrocyten ersetzt hat, dauert es Wochen. Gegenstück: Bei **Flüssigkeitsmangel** fehlt Plasma, der Hämatokrit steigt. *Ergänzt:* Infusionen stehen nicht im Material; die Überlegung folgt aus der Definition des Hämatokrits.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-blut-bestandteile-12",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "wahrfalsch",
+      "frage": "Ein zu tiefer Hämatokrit kann auf eine Blutarmut (Anämie) hinweisen.",
+      "richtig": true,
+      "erklaerung": "Richtig: Bei einer **Anämie** hat das Blut zu wenig Erythrocyten bzw. Hämoglobin, deshalb ist der Anteil der Blutzellen – der Hämatokrit – zu tief. Das Blut kann dann weniger Sauerstoff transportieren.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bestandteile-13",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte zur Bestimmung des Hämatokrits in die richtige Reihenfolge.",
+      "elemente": [
+        "Blut abnehmen",
+        "Gerinnungshemmer zugeben",
+        "Blutprobe im Röhrchen zentrifugieren",
+        "Die schweren Erythrocyten setzen sich unten ab.",
+        "Höhe der Erythrocytensäule im Verhältnis zur ganzen Blutsäule messen"
+      ],
+      "erklaerung": "Damit das Blut im Röhrchen nicht gerinnt, gibt man einen **Gerinnungshemmer** zu. Beim **Zentrifugieren** setzen sich die schwereren Erythrocyten unten ab, die Grenze zum Plasma ist von blossem Auge sichtbar. Dann vergleicht man die **Höhe der Erythrocytensäule** mit der ganzen Blutsäule.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bestandteile-14",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "zahl",
+      "frage": "Im zentrifugierten Röhrchen ist die ganze Blutsäule 50 mm hoch, die Säule der Erythrocyten 22 mm. Wie gross ist der Hämatokrit?",
+      "richtig": 44,
+      "toleranz": 1,
+      "einheit": "%",
+      "erklaerung": "22 von 50 mm: 22 : 50 = 44 : 100, also ein Hämatokrit von **44 %**. Das passt zum Anteil der Blutzellen von ca. 44 % und liegt im Normbereich.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-blut-bestandteile-15",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "offen",
+      "frage": "Ungerinnbar gemachtes Blut bleibt längere Zeit in einem Reagenzglas stehen. Beschreibe, was nach einiger Zeit zu sehen ist, und benenne die Teile mit Fachbegriffen.",
+      "musterloesung": "Das Blut trennt sich in zwei Teile: Die **festen Bestandteile** (Blutzellen) sind schwerer und **sinken langsam zu Boden**. Unten liegt eine rote Schicht aus **Erythrocyten** (rote Blutzellen), dazu kommen die **Leukocyten** (weisse Blutzellen) und **Thrombocyten** (Blutplättchen); zusammen ca. **44 %**. Oben bleibt eine leicht trübe, **gelbliche Flüssigkeit**, das **Blutplasma**, ca. **56 %**.",
+      "stichworte": [
+        "feste Bestandteile sinken ab",
+        "unten Erythrocyten (rot)",
+        "Leukocyten, Thrombocyten",
+        "Blutzellen ca. 44 %",
+        "oben gelbliches Blutplasma ca. 56 %"
+      ],
+      "erklaerung": "Wichtig sind die Fachbegriffe und die Begründung: Die Blutzellen sind schwerer als das Plasma.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bestandteile-16",
+      "lernzielId": "lz-blut-bestandteile",
+      "typ": "kurzantwort",
+      "frage": "Kreuzworträtsel: «Sie dienen der Krankheitsabwehr» – wie lautet der Fachbegriff?",
+      "akzeptiert": [
+        "Leukocyten",
+        "Leukozyten",
+        "Leukocyt",
+        "Leukozyt",
+        "die Leukocyten",
+        "die Leukozyten"
+      ],
+      "erklaerung": "Die **Leukocyten** (weisse Blutzellen, auch Leukozyten) wehren Krankheitserreger ab und fressen Fremdkörper.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-bildung-01",
+      "lernzielId": "lz-blutbildung",
+      "typ": "einfachwahl",
+      "frage": "Welche festen Blutbestandteile werden im Knochenmark gebildet?",
+      "optionen": [
+        "nur die Erythrocyten; die übrigen entstehen in der Leber",
+        "Erythrocyten und Leukocyten, aber keine Thrombocyten",
+        "Erythrocyten, Leukocyten und Thrombocyten",
+        "nur die Leukocyten; die Erythrocyten entstehen in der Milz"
+      ],
+      "richtig": 2,
+      "erklaerung": "Im **Knochenmark** entstehen **alle drei**: Erythrocyten (im roten Knochenmark aus Stammzellen), Leukocyten (aus Stammzellen des Knochenmarks, zusätzlich auch in lymphatischen Organen) und Thrombocyten (als Zellbruchstücke). Leber und Milz bauen alte Erythrocyten ab – Erythrocyten bilden sie nicht (in der Milz können höchstens Leukocyten entstehen).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-bildung-02",
+      "lernzielId": "lz-blutbildung",
+      "typ": "kurzantwort",
+      "frage": "Aus welchen Zellen entstehen die Blutzellen im Knochenmark durch Zellteilung?",
+      "akzeptiert": [
+        "Stammzellen",
+        "Stammzelle",
+        "aus Stammzellen",
+        "Blutstammzellen",
+        "blutbildende Stammzellen"
+      ],
+      "erklaerung": "Die Blutzellen entstehen im roten Knochenmark aus **Stammzellen** durch Zellteilung.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-bildung-03",
+      "lernzielId": "lz-blutbildung",
+      "typ": "mehrfachwahl",
+      "frage": "Wo können Leukocyten entstehen oder sich vermehren? Wähle alle richtigen.",
+      "optionen": [
+        "Knochenmark",
+        "Milz",
+        "Thymus",
+        "Mandeln",
+        "Lymphknoten",
+        "Nieren",
+        "Lunge"
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "erklaerung": "Leukocyten entstehen aus Stammzellen des **Knochenmarks** oder in den **lymphatischen Organen** wie **Milz, Thymus, Mandeln** (und Wurmfortsatz). In den **Lymphknoten** vermehren sie sich. Nieren und Lunge gehören nicht dazu.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bildung-04",
+      "lernzielId": "lz-blutbildung",
+      "typ": "wahrfalsch",
+      "frage": "Rote Blutzellen behalten ihren Zellkern ein Leben lang.",
+      "richtig": false,
+      "erklaerung": "Falsch: Die Erythrocyten **verlieren bald nach ihrer Bildung** im Knochenmark ihren **Zellkern**. Leukocyten dagegen haben einen Zellkern.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bildung-05",
+      "lernzielId": "lz-blutbildung",
+      "typ": "wahrfalsch",
+      "frage": "Auch die Blutplättchen entstehen im Knochenmark.",
+      "richtig": true,
+      "erklaerung": "Richtig: Die **Thrombocyten** (Blutplättchen) sind kleine Zellbruchstücke und entstehen ebenfalls im **Knochenmark**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-blut-bildung-06",
+      "lernzielId": "lz-blutbildung",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Ort zu, was dort mit den Blutzellen geschieht.",
+      "paare": [
+        {
+          "links": "rotes Knochenmark",
+          "rechts": "Bildung der Blutzellen aus Stammzellen"
+        },
+        {
+          "links": "Leber und Milz",
+          "rechts": "Abbau alter Erythrocyten"
+        },
+        {
+          "links": "Lymphknoten",
+          "rechts": "Vermehrung weisser Blutzellen"
+        }
+      ],
+      "erklaerung": "Im **roten Knochenmark** entstehen die Blutzellen aus Stammzellen. Alte rote Blutzellen werden nach 100–120 Tagen in **Leber und Milz** abgebaut. In den **Lymphknoten** vermehren sich die weissen Blutzellen und bilden Antikörper.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bildung-07",
+      "lernzielId": "lz-blutbildung",
+      "typ": "einfachwahl",
+      "frage": "Wie viele rote Blutzellen bildet das Knochenmark eines Erwachsenen ungefähr neu?",
+      "optionen": [
+        "einige Hundert pro Tag",
+        "einige Tausend pro Jahr",
+        "gar keine – rote Blutzellen leben ein Leben lang",
+        "einige Millionen pro Sekunde"
+      ],
+      "richtig": 3,
+      "erklaerung": "Damit die Gesamtzahl von rund 25 Billionen erhalten bleibt, werden **Millionen pro Sekunde** neu gebildet (etwa 2,4 Millionen pro Sekunde, über 200 Milliarden pro Tag). Erythrocyten leben nur 100–120 Tage.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bildung-08",
+      "lernzielId": "lz-blutbildung",
+      "typ": "offen",
+      "frage": "Erkläre, warum das Knochenmark ständig neue rote Blutzellen bilden muss.",
+      "musterloesung": "Rote Blutzellen haben nur eine **begrenzte Lebensdauer von 100–120 Tagen**; danach werden sie in **Leber und Milz abgebaut**. Weil sie bei der Reifung ihren **Zellkern verloren** haben, können sie sich nicht selbst teilen und sich nicht erneuern. Damit ihre Gesamtzahl (rund 25 Billionen) gleich bleibt, muss das **rote Knochenmark** aus **Stammzellen** laufend Nachschub bilden – Millionen pro Sekunde.",
+      "stichworte": [
+        "Lebensdauer 100–120 Tage",
+        "Abbau in Leber und Milz",
+        "kein Zellkern → keine Teilung",
+        "Gesamtzahl erhalten",
+        "Neubildung aus Stammzellen im roten Knochenmark"
+      ],
+      "erklaerung": "Kern: begrenzte Lebensdauer + Abbau → ständiger Ersatz nötig. Dass Zellen ohne Kern sich nicht teilen können, ist ergänzt.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-blut-bildung-09",
+      "lernzielId": "lz-blutbildung",
+      "typ": "offen",
+      "frage": "Bei manchen Krebstherapien (Chemotherapie) wird auch das Knochenmark geschädigt, sodass es weniger Blutzellen bildet. Welche Folgen erwartest du? Begründe mit den Aufgaben der drei Blutzelltypen.",
+      "musterloesung": "Das Knochenmark bildet alle drei Blutzelltypen, deshalb fehlen alle:\n- weniger **Erythrocyten** → weniger Sauerstofftransport → Müdigkeit, Schwäche, Atemnot bei Anstrengung (tiefer Hämatokrit, Blutarmut)\n- weniger **Leukocyten** → schwächere Abwehr → häufigere Infektionen\n- weniger **Thrombocyten** → schlechtere Blutgerinnung → Blutungen, blaue Flecken, Wunden schliessen sich langsamer",
+      "stichworte": [
+        "Knochenmark bildet alle Blutzellen",
+        "Erythrocyten ↓ → weniger O2, Müdigkeit",
+        "Leukocyten ↓ → Infektionen",
+        "Thrombocyten ↓ → Blutungen"
+      ],
+      "erklaerung": "Transfer: Bildungsort und Aufgaben der Blutzellen verknüpfen. Chemotherapie und die genannten Symptome sind ergänzt.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-blut-bildung-10",
+      "lernzielId": "lz-blutbildung",
+      "typ": "einfachwahl",
+      "frage": "Nach einer Blutspende ersetzt der Körper die fehlenden roten Blutzellen. Wie geschieht das?",
+      "optionen": [
+        "Das rote Knochenmark bildet aus Stammzellen neue Erythrocyten.",
+        "Die verbliebenen Erythrocyten teilen sich im Blut.",
+        "Die Leber baut aus den abgebauten alten Erythrocyten neue zusammen.",
+        "Die Lunge bildet neue Erythrocyten, wenn sie Sauerstoff aufnimmt."
+      ],
+      "richtig": 0,
+      "erklaerung": "Neue Erythrocyten entstehen nur im **roten Knochenmark** aus **Stammzellen**. Reife Erythrocyten haben keinen Zellkern und teilen sich nicht. Die Leber baut alte Erythrocyten ab, sie baut keine neuen auf; die Lunge ist für den Gasaustausch zuständig.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bildung-11",
+      "lernzielId": "lz-blutbildung",
+      "typ": "kurzantwort",
+      "frage": "Milz, Thymusdrüse, Mandeln und Wurmfortsatz sind Organe, in denen Leukocyten entstehen können. Wie heisst der Oberbegriff für diese Organe? (zwei Wörter)",
+      "akzeptiert": [
+        "lymphatische Organe",
+        "lymphatisches Organ",
+        "die lymphatischen Organe",
+        "lymphatischen Organe",
+        "Lymphorgane",
+        "Organe des Lymphsystems"
+      ],
+      "erklaerung": "Es sind **lymphatische Organe** (sie gehören zum Lymphsystem). Leukocyten entstehen aus Stammzellen des Knochenmarks **oder** in diesen lymphatischen Organen; in den Lymphknoten vermehren sie sich.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bildung-12",
+      "lernzielId": "lz-blutbildung",
+      "typ": "reihenfolge",
+      "frage": "Bringe den Lebenslauf einer roten Blutzelle in die richtige Reihenfolge.",
+      "elemente": [
+        "Eine Stammzelle im roten Knochenmark teilt sich.",
+        "Die junge rote Blutzelle verliert ihren Zellkern.",
+        "Die reife rote Blutzelle transportiert im Blut Sauerstoff.",
+        "Nach 100–120 Tagen wird sie in Leber oder Milz abgebaut."
+      ],
+      "erklaerung": "Bildung aus einer **Stammzelle** im roten Knochenmark → Verlust des **Zellkerns** bei der Reifung → **Sauerstofftransport** im Blut → **Abbau** in Leber und Milz nach 100–120 Tagen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-blut-bildung-13",
+      "lernzielId": "lz-blutbildung",
+      "typ": "wahrfalsch",
+      "frage": "Bei einer Infektion schwellen Lymphknoten oft an. Das passt dazu, dass sich dort weisse Blutzellen vermehren.",
+      "richtig": true,
+      "erklaerung": "Richtig: In den **Lymphknoten** vermehren sich die weissen Blutzellen und bilden Antikörper. Bei einer Infektion geschieht das verstärkt, die Lymphknoten werden dicker (ergänzt: das Anschwellen steht nicht im Material).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    }
+  ]
+}

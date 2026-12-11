@@ -1,0 +1,243 @@
+{
+  "id": "biologie-pruefung-2",
+  "format": 1,
+  "version": 1,
+  "fach": "Biologie",
+  "titel": "Prüfung 2: Herz, Kreislauf, Blutgefässe und Blut",
+  "beschreibung": "Geschlossener und doppelter Blutkreislauf, Arterien, Venen und Kapillaren, Stoffaustausch, Bau und Arbeit des Herzens (Klappen, Systole und Diastole, Sinusknoten, Coronargefässe, Blutdruck, Puls), Windkessel und Venenklappen sowie Zusammensetzung und Aufgaben des Blutes, Blutzellen, Blutgerinnung, Thrombose und Embolie.",
+  "klasse": "FMS1A",
+  "hinweise": [
+    "Die Prüfung findet im Dezember 2026 statt; das genaue Datum steht nicht in den Lernzielen.",
+    "Abbildungen beschriften können: das Herz (Ziffern wie im Arbeitsblatt «Lage und Bau des Herzens») und den Blutkreislauf. Die Kreislaufskizze mit Lungen- und Körperkreislauf solltest du selbst zeichnen können.",
+    "Fachbegriffe müssen bekannt sein und korrekt geschrieben werden (Erythrocyten, Leukocyten, Thrombocyten, Hämoglobin, Systole, Diastole, Coronargefässe …). Beide Schreibweisen -cyten und -zyten sind üblich.",
+    "Zahlen «in etwa» kennen: Blutmenge, Herzgewicht, Ruhe-Herzfrequenz, Blutdruck-Normwerte, Lebensdauer der Erythrocyten. Wo die Unterlagen leicht verschiedene Werte nennen, akzeptiert die Lektion den ganzen Bereich."
+  ],
+  "quellen": [
+    {
+      "id": "lernziele",
+      "titel": "Lernziele Humanbiologie FMS 1A, Dezember 2026: Blutkreislauf, Herz, Blutgefässe, Blut"
+    },
+    {
+      "id": "kreislauf",
+      "titel": "Arbeitsblätter Blutkreislauf und Blutgefässe (geschlossener/doppelter Kreislauf, Bezeichnungen, Kreislaufsystem mit Ziffern, Blutverteilung, Versuch, Aufgaben 1–7 inkl. Krampfadern)"
+    },
+    {
+      "id": "buch-gefaesse",
+      "titel": "Lehrbuch Humanbiologie, Kapitel 7: Bau der Blutgefässe, Arterien (Windkessel, Gefässweite), Kapillaren, Venen"
+    },
+    {
+      "id": "herz",
+      "titel": "Arbeitsblätter «Das Herz»: Zahlen, Lage und Bau (Ziffern 1–16), Funktionsweise und Leistung, Erregungsbildung"
+    },
+    {
+      "id": "buch-herz",
+      "titel": "Lehrbuch Humanbiologie, Kapitel 7.3: Herztöne, Puls und Blutdruck, Leistung, Ablauf einer Herzaktion, Gefässversorgung, Blutdruckmessung"
+    },
+    {
+      "id": "herzstiftung",
+      "titel": "Schweizerische Herzstiftung: Richtiges Verhalten bei Notfällen (Herzinfarkt, Hirnschlag, Herz-Kreislauf-Stillstand)"
+    },
+    {
+      "id": "blut",
+      "titel": "Arbeitsblätter und Lehrbuchseiten Blut: Zahlen, Zusammensetzung und Aufgaben, Lymphsystem, Kreuzworträtsel, Hämatokrit, Wundverschluss, Thrombose und Embolie"
+    }
+  ],
+  "lernziele": [
+    {
+      "id": "lz-geschlossen",
+      "thema": "Blutkreislauf",
+      "text": "Sie können erklären, weshalb man beim menschlichen Blutkreislauf von einem geschlossenen Blutkreislauf spricht.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Der Blutkreislauf des Menschen»"
+    },
+    {
+      "id": "lz-doppelt",
+      "thema": "Blutkreislauf",
+      "text": "Sie können erklären, weshalb man beim menschlichen Blutkreislauf von einem doppelten Blutkreislauf spricht.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Der Blutkreislauf des Menschen»; Buch «Links und rechts» (Doppelpumpe)"
+    },
+    {
+      "id": "lz-kreislauf-skizze",
+      "thema": "Blutkreislauf",
+      "text": "Sie können den Blutkreislauf des Menschen schematisch korrekt aufzeichnen und Ihre Skizze mit folgenden Begriffen beschriften: Körperkreislauf, Lungenkreislauf, sauerstoffreiches und sauerstoffarmes Blut. Sie können eine Abbildung zum menschlichen Blutkreislauf korrekt beschriften und verschiedene Blutgefässe benennen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Der Blutkreislauf des Menschen»; AB «Das Blutkreislaufsystem des Menschen» (Ziffern 1–13)"
+    },
+    {
+      "id": "lz-gefaesse-begriffe",
+      "thema": "Blutkreislauf",
+      "text": "Sie wissen, wie die Begriffe Arterien, Arteriolen, Venen und Venolen definiert sind.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Bezeichnungen Blutgefässe»; Buch «Bau der Blutgefässe»"
+    },
+    {
+      "id": "lz-kapillaren",
+      "thema": "Blutkreislauf",
+      "text": "Sie wissen, was man als Kapillaren bezeichnet und Sie können erläutern, weshalb der Stoffaustausch zwischen dem Blut und dem Gewebe in den Kapillaren erfolgt.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Blutgefässe», Aufgabe 4; Buch «Kapillaren»"
+    },
+    {
+      "id": "lz-stoffaustausch",
+      "thema": "Blutkreislauf",
+      "text": "Sie wissen, welche Stoffe zwischen dem Blut und den Zellen bzw. dem Gewebe ausgetauscht werden und welche Bedingungen für einen optimalen Stoffaustausch wichtig sind.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Bezeichnungen Blutgefässe»; Buch «Kapillaren» (Wasseraustausch, Ödeme); Buch «Stofftransport im Kapillarbereich»"
+    },
+    {
+      "id": "lz-durchblutung",
+      "thema": "Blutkreislauf",
+      "text": "Sie wissen, wie die Durchblutung einzelner Körperregionen reguliert werden kann.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Blutgefässe», Aufgabe 5; Buch «Regulation der Gefässweite»; Schema «Blutverteilung»"
+    },
+    {
+      "id": "lz-herz-lage",
+      "thema": "Herz",
+      "text": "Sie wissen über die Lage des Herzens in unserem Körper Bescheid und Sie wissen, wie gross bzw. schwer ein menschliches Herz in etwa ist.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Lage und Bau des Herzens»; Tabelle «Herz: Abmessungen, Gewicht und Volumen»"
+    },
+    {
+      "id": "lz-herz-bau",
+      "thema": "Herz",
+      "text": "Sie wissen, wie das menschliche Herz aufgebaut ist und Sie können eine entsprechende Abbildung korrekt beschriften (inklusiv Fachbegriffen).",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Lage und Bau des Herzens», Aufgabe 1 (Ziffern 1–16)"
+    },
+    {
+      "id": "lz-blutfluss-herz",
+      "thema": "Herz",
+      "text": "Sie können den Blutfluss im Herz aufzeigen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Lage und Bau des Herzens», Aufgabe 2"
+    },
+    {
+      "id": "lz-systole-diastole",
+      "thema": "Herz",
+      "text": "Sie können die Herztätigkeit erläutern. Dabei sind Sie mit den Begriffen Systole und Diastole vertraut und können erklären, was in diesen Phasen passiert.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Funktionsweise und Leistung des Herzens»; Buch 7.3 (Ablauf einer Herzaktion, Zusammenfassung, Aufgaben 85–87)"
+    },
+    {
+      "id": "lz-herzklappen",
+      "thema": "Herz",
+      "text": "Sie können die verschiedenen Herzklappen benennen und ihre Aufgaben erläutern.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Lage und Bau des Herzens»; Buch 7.3.4 und Zusammenfassung"
+    },
+    {
+      "id": "lz-koronargefaesse",
+      "thema": "Herz",
+      "text": "Sie können erläutern, welche Bedeutung den Coronargefässen zukommt. Auch können Sie erläutern, was man als Herzinfarkt bezeichnet bzw. was bei einem Herzinfarkt passiert.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch «Gefässversorgung des Herzens»; Merkblatt Schweizerische Herzstiftung"
+    },
+    {
+      "id": "lz-sinusknoten",
+      "thema": "Herz",
+      "text": "Sie können erläutern, was mit der Aussage gemeint ist, dass das Herz autonom arbeitet und Sie kennen die Aufgabe des Sinusknoten und wissen, wo sich der Sinusknoten befindet.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Erregungsbildung am Herzen»"
+    },
+    {
+      "id": "lz-blutdruck",
+      "thema": "Herz",
+      "text": "Sie wissen, welches die Norm-Blutdruckwerte sind.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch 7.3.2 «Puls und Blutdruck»; Buch «Messung des Blutdruckes»"
+    },
+    {
+      "id": "lz-herzfrequenz",
+      "thema": "Herz",
+      "text": "Sie wissen, in welchem Bereich die Ruhe-Herzfrequenz bei «Untrainierten» in etwa liegt.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch 7.3.3 «Leistung des Herzens»; Tabelle «Herzfrequenz»"
+    },
+    {
+      "id": "lz-gefaesse-bau",
+      "thema": "Blutgefässe",
+      "text": "Sie können Auskunft geben über den Bau der verschiedenen Blutgefässe.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch «Bau der Blutgefässe» (Abb. 7-8, Tabelle); Buch «Kapillaren», «Venen»"
+    },
+    {
+      "id": "lz-windkessel",
+      "thema": "Blutgefässe",
+      "text": "Sie wissen, was man als Windkesselfunktion der Arterien bezeichnet bzw. Sie können erläutern, weshalb das Blut in den Arterien kontinuierlich fliesst.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch «Die Windkesselfunktion der grossen Arterien» (Abb. 7-9); AB «Blutgefässe», Aufgabe 3"
+    },
+    {
+      "id": "lz-venenklappen",
+      "thema": "Blutgefässe",
+      "text": "Sie können erklären, wie Venenklappen funktionieren und welche weiteren Mechanismen den Blutfluss in den Venen unterstützen resp. ein Zurückfliessen des Blutes verhindern.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch «Venen» (Abb. 7-12); AB «Blutgefässe», Versuch und Aufgaben 1, 2, 7 (Krampfadern)"
+    },
+    {
+      "id": "lz-blutmenge",
+      "thema": "Blut",
+      "text": "Sie wissen, wie viel Blut eine erwachsene Person in etwa besitzt.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Das Blut» (Zahlen zum Staunen); Buch «Zusammensetzung und Aufgaben des Blutes»"
+    },
+    {
+      "id": "lz-blut-aufgaben",
+      "thema": "Blut",
+      "text": "Sie kennen die Aufgaben des Blutes.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Schema «Blut: Das Transportmittel unseres Körpers»; Buch «Zusammensetzung und Aufgaben des Blutes»"
+    },
+    {
+      "id": "lz-blut-bestandteile",
+      "thema": "Blut",
+      "text": "Sie können erläutern, aus welchen Bestandteilen Blut besteht (inklusiv Fachbegriffen).",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch «Zusammensetzung und Aufgaben des Blutes» (Abb. 1); AB Kreuzworträtsel S. 4; AB «Hämatokrit»"
+    },
+    {
+      "id": "lz-blutbildung",
+      "thema": "Blut",
+      "text": "Sie wissen in den Grundzügen, wo und wie die Blutzellen entstehen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch «Zusammensetzung und Aufgaben des Blutes»; Kasten «Das Lymphsystem»"
+    },
+    {
+      "id": "lz-erythrozyten",
+      "thema": "Blut",
+      "text": "Sie können Auskunft geben zu den Erythrocyten: Dauer der Funktionstüchtigkeit, Bildungs- und Abbauort, Funktion von Hämoglobin.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch «Zusammensetzung und Aufgaben des Blutes»; AB «Das Blut»; AB «Hämatokrit» (Berge, EPO)"
+    },
+    {
+      "id": "lz-leukozyten",
+      "thema": "Blut",
+      "text": "Sie wissen, welche Aufgabe den Leukozyten zukommt.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch «Zusammensetzung und Aufgaben des Blutes»"
+    },
+    {
+      "id": "lz-thrombozyten",
+      "thema": "Blut",
+      "text": "Sie wissen, welche Funktion die Thrombocyten erfüllen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Buch «Zusammensetzung und Aufgaben des Blutes»; AB «Blutstillung und Wundverschluss» S. 6"
+    },
+    {
+      "id": "lz-blutgerinnung",
+      "thema": "Blut",
+      "text": "Sie können den Ablauf des Wundverschlusses bzw. der Blutgerinnung in den Grundzügen erläutern.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Blutstillung und Wundverschluss» S. 6"
+    },
+    {
+      "id": "lz-thrombose-embolie",
+      "thema": "Blut",
+      "text": "Sie können erklären, was eine Thrombose bzw. eine Embolie ist.",
+      "zusammenfassung": "",
+      "quellenhinweis": "AB «Thrombose», «Embolie» S. 7 mit Aufgaben a–d"
+    }
+  ]
+}
