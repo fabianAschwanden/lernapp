@@ -1,0 +1,1515 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-dezimal-arten",
+      "zusammenfassung": "Teilst du den Zähler eines Bruchs durch den Nenner, entsteht eine Dezimalzahl. Es gibt genau **drei Arten**:\n\n| Art | Erklärung | Beispiel |\n| --- | --- | --- |\n| **abbrechend** | Die Division geht auf, endlich viele Nachkommastellen. | 7/8 = 0,875 |\n| **rein periodisch** | Direkt nach dem Komma wiederholt sich ein Ziffernblock, die **Periode**. | 5/11 = 0,4̅5̅ |\n| **gemischt periodisch** | Zwischen Komma und Periode stehen Ziffern, die sich nicht wiederholen: die **Vorperiode**. | 1/6 = 0,16̅ |\n\n### Der Periodenstrich\n\nDer Strich steht **nur über den Ziffern, die sich wiederholen**:\n- 0,1̅2̅ = 0,121212… (Periode 12)\n- 0,12̅ = 0,12222… (Vorperiode 1, Periode 2)\n\n### Schriftliche Division: auf die Reste achten\n\nBeispiel 5/6: Schreibe bei jedem Schritt den **Rest** auf.\n\n| Rechnung | Ziffer | Rest |\n| --- | --- | --- |\n| 5 : 6 | 0 | 5 |\n| 50 : 6 | 8 | 2 |\n| 20 : 6 | 3 | 2 |\n| 20 : 6 | 3 | 2 … |\n\nDer Rest 2 kommt wieder, also wiederholt sich ab dort alles: 5/6 = 0,83̅ (Vorperiode 8, Periode 3). **Kontrolle:** 0,8333… · 6 = 5,0 ✓\n\n### Warum sich die Reste wiederholen müssen\n\nBei der Division durch n sind nur die Reste 0, 1, 2, …, n − 1 möglich.\n- Kommt der Rest 0, bricht die Division ab.\n- Sonst taucht spätestens nach n − 1 Schritten ein Rest zum zweiten Mal auf. Ab dort wiederholt sich alles: Die Periode ist **höchstens n − 1 Stellen** lang.\n\nEine dritte Möglichkeit gibt es nicht: **Jeder Bruch ergibt eine abbrechende oder eine periodische Dezimalzahl.**\n\n> Abbrechend, rein periodisch oder gemischt periodisch – eine andere Art gibt es bei Brüchen nicht. Bei der Division durch n ist die Periode höchstens n − 1 Stellen lang.\n\n### Achtung\n\n- **Der Taschenrechner rundet:** Er zeigt bei 2 : 3 die Anzeige 0.666666667. Der exakte Wert ist 0,6̅ – die Sechsen gehen endlos weiter.\n- **Periode genau abgrenzen:** 0,1̅6̅ = 0,1616… (Periode 16) ist nicht dasselbe wie 0,16̅ = 0,1666… (Vorperiode 1, Periode 6).\n- **Abbrechend erkennen (Vertiefung):** Ein vollständig gekürzter Bruch bricht genau dann ab, wenn sein Nenner nur die Primfaktoren 2 und 5 enthält (z. B. 7/20, 20 = 2² · 5). Erst kürzen: 6/15 = 2/5 = 0,4 bricht ab.",
+      "merksaetze": [
+        "Drei Arten: abbrechend (7/8 = 0,875), rein periodisch (5/11 = 0,4̅5̅), gemischt periodisch (1/6 = 0,16̅).",
+        "Der Periodenstrich steht nur über den Ziffern, die sich endlos wiederholen.",
+        "Bei der Division durch n gibt es nur die Reste 0 bis n − 1: Entweder Rest 0 (abbrechend) oder ein Rest wiederholt sich (periodisch, Periode höchstens n − 1 Stellen).",
+        "Die Rechneranzeige ist gerundet, sie zeigt nie die ganze Periode."
+      ]
+    },
+    {
+      "id": "lz-dezimal-bruch",
+      "zusammenfassung": "### Abbrechende Dezimalzahl → Bruch\n\nSo viele Nachkommastellen, so viele Nullen im Nenner (10, 100, 1000 …), dann **vollständig kürzen**:\n\n0,48 = 48/100 = **12/25** (zwei Nachkommastellen → Nenner 100, kürzen durch 4)\n\n### Rein periodisch: der Kommaverschiebe-Trick\n\nNenne die Zahl x. Multipliziere mit 10ᵏ (k = **Länge der Periode**), dann subtrahiere x. Die Perioden heben sich weg.\n\n| Rechnung | Begründung |\n| --- | --- |\n| x = 0,2̅7̅ | Periode 27, zwei Stellen |\n| 100x = 27,2̅7̅ | Komma um eine Periodenlänge verschieben |\n| 100x − x = 27 | die Perioden heben sich auf |\n| 99x = 27 | zusammenfassen |\n| x = 27/99 = **3/11** | kürzen durch 9 |\n\n**Kontrolle:** 3 : 11 = 0,2727… ✓\n\n### Gemischt periodisch: zuerst die Vorperiode weg\n\nZuerst mit 10ᵐ die **Vorperiode** vor das Komma schieben (m = Länge der Vorperiode), dann zusätzlich um eine Periode weiter. Die beiden Zahlen haben dieselben Nachkommastellen.\n\n| Rechnung | Begründung |\n| --- | --- |\n| x = 0,38̅ | Vorperiode 3, Periode 8 |\n| 10x = 3,8̅ | Vorperiode vor das Komma |\n| 100x = 38,8̅ | eine Periode weiter |\n| 100x − 10x = 38 − 3 = 35 | die Perioden heben sich auf |\n| 90x = 35 | zusammenfassen |\n| x = 35/90 = **7/18** | kürzen durch 5 |\n\n**Kontrolle:** 7 : 18 = 0,3888… ✓\n\nBei Vorperiode 1 und zweistelliger Periode (z. B. 0,13̅6̅): 10x = 1,3̅6̅ und 1000x = 136,3̅6̅, also 990x = 135 und x = 135/990 = **3/22**.\n\n| Zahl | multiplizieren mit | subtrahieren |\n| --- | --- | --- |\n| 0,7̅ (Periode 1 Stelle) | 10x | 10x − x = 9x |\n| 0,2̅7̅ (Periode 2 Stellen) | 100x | 100x − x = 99x |\n| 0,38̅ (1 + 1 Stellen) | 10x und 100x | 100x − 10x = 90x |\n| 0,13̅6̅ (1 + 2 Stellen) | 10x und 1000x | 1000x − 10x = 990x |\n\n> In der Prüfung zählt der **Trick**: x, 100x bzw. 10x und 100x untereinander schreiben, subtrahieren, nach x auflösen, **vollständig kürzen**. Ohne gezeigten Trick gibt es nur die halbe Punktzahl.\n\n### Rationale Zahl: zwei Gesichter\n\nBruch → Dezimalzahl: schriftlich dividieren. Dezimalzahl → Bruch: Komma verschieben. Darum gilt: **Eine Zahl ist genau dann rational, wenn ihre Dezimaldarstellung abbricht oder periodisch ist.** Eine Dezimalzahl, die weder abbricht noch periodisch ist (z. B. 0,1010010001…), ist kein Bruch.\n\n### Achtung\n\n- **Die Zehnerpotenz richtet sich nach der Periodenlänge,** nicht nach der Anzahl sichtbarer Ziffern: 0,2̅7̅ braucht 100x.\n- **Gemischt periodisch nicht mit − x:** Bei 0,38̅ ist 100x − x = 38,5 keine ganze Zahl. Erst 100x − 10x geht auf.\n- **Kürzen nicht vergessen:** 27/99 ist richtig, aber erst 3/11 ist fertig.\n- **0,9̅ = 1 exakt:** 10x − x = 9, also 9x = 9 und x = 1.",
+      "merksaetze": [
+        "Abbrechend: Nenner 10, 100, 1000 … (so viele Nullen wie Nachkommastellen), dann kürzen.",
+        "Rein periodisch mit k-stelliger Periode: 10ᵏ · x − x, z. B. 100x − x = 99x.",
+        "Gemischt periodisch: Vorperiode mit 10ᵐ vor das Komma schieben, dann noch eine Periode weiter und die beiden subtrahieren, z. B. 100x − 10x = 90x.",
+        "Am Schluss immer vollständig kürzen und mit einer Division kontrollieren.",
+        "Rational ⇔ Dezimaldarstellung abbrechend oder periodisch."
+      ]
+    },
+    {
+      "id": "lz-irrational",
+      "zusammenfassung": "Eine Zahl heisst **irrational**, wenn sie sich **nicht** als Bruch a/b zweier ganzer Zahlen schreiben lässt. Ihre Dezimaldarstellung bricht **nie ab** und ist **nie periodisch**.\n\n### Beispiele\n\n- √2 = 1,41421356… (Diagonale im Quadrat mit Seite 1)\n- π = 3,14159265… (Umfang eines Kreises mit Durchmesser 1)\n- √n für jede natürliche Zahl n, die **keine Quadratzahl** ist: √3, √5, √6, √7, √8, √10, …\n- erfundene Muster, die nie periodisch werden: 0,1010010001… (nach jeder 1 eine Null mehr)\n\n### Die reellen Zahlen ℝ\n\nDie **reellen Zahlen** ℝ sind die rationalen und die irrationalen Zahlen zusammen. Die irrationalen Zahlen schreibt man als **ℝ \\ ℚ** («ℝ ohne ℚ»). Jede reelle Zahl hat genau einen Punkt auf der Zahlengeraden, und jeder Punkt der Zahlengeraden ist eine reelle Zahl.\n\n| Menge | Inhalt | Beispiele |\n| --- | --- | --- |\n| ℕ | natürliche Zahlen 1, 2, 3, … | 4, √16 |\n| ℤ | ganze Zahlen …, −2, −1, 0, 1, 2, … | −2, 0 |\n| ℚ | Brüche a/b mit a, b ∈ ℤ, b ≠ 0 | 2/3, −1,5, 0,47̅ |\n| ℝ | alle Punkte der Zahlengeraden | zusätzlich √3, π |\n\n> **ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ**: Jede natürliche Zahl ist ganz, jede ganze Zahl rational, jede rationale Zahl reell. Irrationale Zahlen liegen in ℝ, aber nicht in ℚ.\n\n### Achtung\n\n- **Die Rechneranzeige ist immer rational:** 1.414213562 bricht ab, ist also ein Bruch. √2 selbst ist es nicht. Die Anzeige ist nur eine Näherung: 1,41² = 1,9881, nicht 2.\n- **π ist nicht 3,14 und nicht 22/7.** Das sind rationale Näherungen.\n- **Irrational heisst nicht «ungenau»:** √2 ist eine exakte Zahl mit festem Punkt auf der Zahlengeraden. Nur ihre Dezimaldarstellung wird nie fertig.\n- **Nicht jede Wurzel ist irrational:** √49 = 7.",
+      "merksaetze": [
+        "Irrational: kein Bruch, Dezimaldarstellung weder abbrechend noch periodisch (√2, √3, π).",
+        "ℝ = rationale und irrationale Zahlen zusammen; ℝ \\ ℚ sind die irrationalen Zahlen.",
+        "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.",
+        "Rechneranzeigen und Näherungen wie 3,14 oder 22/7 sind rational, π und √2 selbst nicht."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/zb-mengenbild-zahlen-beispiele.svg",
+          "alt": "Mengenbild: Das Rechteck ℝ enthält links ℚ, darin ℤ, darin ℕ. In ℕ stehen 4, √16 und 12/3, in ℤ ausserhalb ℕ −2, 0 und −8/4, in ℚ ausserhalb ℤ 2/3, −1,5, 0,47 mit Periode 7 und 40 %. Rechts, in ℝ aber ausserhalb ℚ, stehen die irrationalen Zahlen √3, π, −√5 und 0,1010010001…",
+          "legende": "Die Zahlenmengen sind ineinander verschachtelt: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ. Rechts liegen die irrationalen Zahlen ℝ \\ ℚ."
+        }
+      ]
+    },
+    {
+      "id": "lz-mengen-zuordnen",
+      "zusammenfassung": "### Erst vereinfachen, dann zuordnen\n\n| Schreibweise | so vereinfachen | Beispiel |\n| --- | --- | --- |\n| Wurzel | Quadratzahl? Dann ganz | √49 = 7 ∈ ℕ, √10 irrational |\n| Bruch | kürzen, ganz? | 36/9 = 4 ∈ ℕ, −12/3 = −4 ∈ ℤ |\n| Prozent | durch 100 teilen | 120 % = 6/5 ∈ ℚ, 300 % = 3 ∈ ℕ |\n| Dezimalzahl | abbrechend oder periodisch? | 0,75 = 3/4 ∈ ℚ |\n\n### Die Tabelle wie in der Prüfung\n\nKreuze **jede** Menge an, in der die Zahl liegt – wegen ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ also ab der kleinsten Menge alle weiteren nach rechts.\n\n| Zahl | ℕ | ℤ | ℚ | ℝ | Begründung |\n| --- | --- | --- | --- | --- | --- |\n| −4 |  | × | × | × | negative ganze Zahl |\n| √49 | × | × | × | × | √49 = 7 |\n| 0,75 |  |  | × | × | 0,75 = 3/4 |\n| √10 |  |  |  | × | 10 ist keine Quadratzahl |\n| 36/9 | × | × | × | × | 36/9 = 4 |\n| 0 |  | × | × | × | 0 ∉ ℕ, aber 0 ∈ ℕ₀ |\n\n### Jede, manche, keine\n\n- **Jede**: kein einziges Gegenbeispiel. «Jede ganze Zahl ist rational»: −5 = −5/1.\n- **Manche**: ein Ja-Beispiel und ein Nein-Beispiel. «Manche Wurzeln sind irrational»: √2 ja, √9 = 3 nein.\n- **Keine**: kein einziges Ja-Beispiel. «Keine periodische Dezimalzahl ist irrational»: 0,3̅ = 1/3.\n\n> Für «falsch» bei einer «jede»-Aussage genügt **ein einziges Gegenbeispiel**.\n\n### Achtung\n\n- −12/3 sieht aus wie ein Bruch, ist aber die ganze Zahl −4.\n- √0,25 = 0,5 ist rational: Nicht jede Wurzel ist irrational.\n- 0 ist keine natürliche Zahl (0 ∉ ℕ), aber 0 ∈ ℕ₀ und 0 ∈ ℤ.\n- In der Tabelle nicht nur die kleinste Menge ankreuzen.",
+      "merksaetze": [
+        "Erst vereinfachen (Wurzel ziehen, kürzen, Prozent durch 100), dann zuordnen.",
+        "Eine Zahl liegt in ihrer kleinsten Menge und in allen grösseren: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.",
+        "Jede = kein Gegenbeispiel, manche = Ja- und Nein-Beispiel, keine = kein Ja-Beispiel.",
+        "0 ∉ ℕ, aber 0 ∈ ℕ₀ und 0 ∈ ℤ."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/zb-mengenbild-zahlen-beispiele.svg",
+          "alt": "Mengenbild: Das Rechteck ℝ enthält links ℚ, darin ℤ, darin ℕ. In ℕ stehen 4, √16 und 12/3, in ℤ ausserhalb ℕ −2, 0 und −8/4, in ℚ ausserhalb ℤ 2/3, −1,5, 0,47 mit Periode 7 und 40 %. Rechts, in ℝ aber ausserhalb ℚ, stehen die irrationalen Zahlen √3, π, −√5 und 0,1010010001…",
+          "legende": "Jede Zahl steht im innersten Feld, zu dem sie gehört – und liegt damit auch in allen äusseren Mengen."
+        }
+      ]
+    },
+    {
+      "id": "lz-dicht",
+      "zusammenfassung": "Zwischen zwei verschiedenen rationalen Zahlen liegt **immer** eine weitere rationale Zahl. Wiederholt man das, findet man **unendlich viele**, egal wie nahe die beiden Zahlen beieinander liegen. Man sagt: **ℚ ist dicht.**\n\n### Weg 1: der Mittelwert\n\nDer Mittelwert (a + b)/2 liegt genau in der Mitte. Beispiel zwischen 1/3 und 1/2:\n\n(1/3 + 1/2)/2 = (2/6 + 3/6)/2 = (5/6)/2 = **5/12**\n\nKontrolle: 1/3 = 4/12 < 5/12 < 6/12 = 1/2 ✓\n\n### Weg 2: gleichnamig machen und weiter erweitern\n\nBeispiel: drei Zahlen zwischen 2/5 und 1/2.\n\n| Schritt | Rechnung |\n| --- | --- |\n| gleichnamig (Nenner 10) | 2/5 = 4/10, 1/2 = 5/10: zwischen 4 und 5 ist kein Platz |\n| mit 4 erweitern (Nenner 40) | 2/5 = 16/40, 1/2 = 20/40 |\n| Zahlen dazwischen | 17/40, 18/40 = 9/20, 19/40 |\n\nKontrolle: 0,4 < 0,425 < 0,45 < 0,475 < 0,5 ✓\n\n### Mit Dezimalzahlen\n\nZwischen 2,3 und 2,4 liegen 2,31, 2,35, 2,399 … Zwischen 1,4 und √2 = 1,41421… liegen zum Beispiel 1,41 und 1,414.\n\n> Zwischen zwei Zahlen ist immer Platz: Mittelwert bilden oder den Nenner stärker erweitern. Es gibt keine «nächste» rationale Zahl.\n\n### Achtung\n\n- «4/10 und 5/10 liegen nebeneinander» heisst nicht, dass nichts dazwischen liegt – erweitern!\n- Grenzen gehören nicht dazu: 0,6̅ liegt nicht zwischen 3/5 und 2/3, denn 0,6̅ = 2/3.\n- Auch zwischen negativen Zahlen: zwischen −3 und −2 liegt −2,5.",
+      "merksaetze": [
+        "ℚ ist dicht: Zwischen zwei verschiedenen rationalen Zahlen liegen unendlich viele weitere.",
+        "Mittelwert (a + b)/2 liegt immer dazwischen und ist wieder rational.",
+        "Zweiter Weg: gleichnamig machen und so stark erweitern, bis zwischen den Zählern Platz ist."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/zb-dicht-zahlengerade.svg",
+          "alt": "Zahlengerade von 16/40 bis 20/40. Links ist 2/5 = 16/40, rechts 1/2 = 20/40 blau markiert. Dazwischen sind 17/40, 18/40 (= 9/20) und 19/40 rot markiert.",
+          "legende": "Mit dem Nenner 40 entsteht Platz für drei Zahlen zwischen 2/5 und 1/2."
+        }
+      ]
+    },
+    {
+      "id": "lz-wurzel2",
+      "zusammenfassung": "### Primfaktoren und Quadratzahlen\n\nJede natürliche Zahl n > 1 hat eine **eindeutige Primfaktorzerlegung** (bis auf die Reihenfolge). Beim Quadrieren **verdoppelt sich jeder Exponent**: (pᵏ)² = p²ᵏ.\n\nBeispiel: 360 = 2³ · 3² · 5, also 360² = 2⁶ · 3⁴ · 5² (Exponenten 6, 4, 2: alle gerade) und 2 · 360² = 2⁷ · 3⁴ · 5² (die 2 jetzt **ungerade** oft).\n\n> In der Primfaktorzerlegung einer **Quadratzahl** kommt jeder Primfaktor **gerade oft** vor. Kommt ein Primfaktor ungerade oft vor, ist die Zahl keine Quadratzahl. (0-mal zählt als gerade.)\n\n### Beweis durch Widerspruch\n\nMan will zeigen: «A ist wahr». Man **nimmt das Gegenteil an** und zieht korrekte Schlüsse, bis etwas Unmögliches herauskommt (**Widerspruch**). Dann war die Annahme falsch, also ist A wahr.\n\n### Satz: √2 ist irrational\n\n| Schritt | Begründung |\n| --- | --- |\n| Annahme: √2 = a/b mit a, b ∈ ℕ | Gegenteil der Behauptung |\n| 2 = a²/b² | beide Seiten quadrieren |\n| 2 · b² = a² | mit b² multiplizieren |\n| rechts: in a² kommt die 2 **gerade** oft vor | a² ist eine Quadratzahl |\n| links: in b² gerade oft, in 2 · b² also **ungerade** oft | ein Faktor 2 mehr |\n| gleiche Zahl, verschieden viele Faktoren 2 | **Widerspruch** zur eindeutigen Zerlegung |\n| Annahme falsch: √2 ist irrational | ■ |\n\nDer Beweis gilt für **alle** a und b gleichzeitig, auch für Nenner über einer Million. Probieren könnte das nie.\n\n### Übertragen und Grenzen\n\n- **√3, √5, √7 …:** genau gleich mit dem Primfaktor 3, 5, 7 (3 · b² = a²).\n- **√18 = √(2 · 3²):** mit der 2 argumentieren, denn sie kommt in 18 ungerade oft vor.\n- **√4 scheitert:** 4 · b² = 2² · b² enthält die 2 gerade oft – kein Widerspruch. Richtig so: √4 = 2 ist rational.\n\n> √n ist genau dann rational, wenn n eine Quadratzahl ist.\n\n### Achtung\n\n- «Nicht gefunden» ist kein Beweis: Es gibt unendlich viele Brüche.\n- Der Widerspruch trifft die **Annahme**, nicht den Satz.",
+      "merksaetze": [
+        "Quadrieren verdoppelt jeden Exponenten: In einer Quadratzahl kommt jeder Primfaktor gerade oft vor.",
+        "Widerspruchsbeweis: Gegenteil annehmen, korrekt folgern, Widerspruch finden, Annahme verwerfen.",
+        "Aus √2 = a/b folgt 2b² = a²: links kommt die 2 ungerade oft vor, rechts gerade oft – unmöglich.",
+        "Bei √4 scheitert der Beweis, weil 4 = 2² die 2 gerade oft enthält; √4 = 2 ist rational."
+      ]
+    },
+    {
+      "id": "lz-heron",
+      "zusammenfassung": "Gesucht ist √n, die Seite eines Quadrats mit Fläche n. Das **Heron-Verfahren** macht aus einem Rechteck mit Fläche n Schritt für Schritt ein Quadrat.\n\n### Das Rezept\n\n1. **Startwert** a₀ > 0 wählen (Schätzung für √n).\n2. Zweite Seite b₀ = n/a₀ berechnen: Rechteck a₀ × b₀ mit Fläche n.\n3. **Mittelwert** a₁ = (a₀ + b₀)/2 ist die neue, bessere Schätzung.\n4. Schritte 2 und 3 mit dem neuesten Wert wiederholen.\n\n> **aᵢ₊₁ = ½ · (aᵢ + n/aᵢ)** – √n liegt immer zwischen aᵢ und bᵢ = n/aᵢ: Ist der eine zu gross, ist der andere zu klein (weil aᵢ · bᵢ = n).\n\n### Beispiel: √2 mit Startwert 2, mit Brüchen\n\n| Runde | Breite aᵢ | Höhe bᵢ = 2/aᵢ | Kontrolle aᵢ² |\n| --- | --- | --- | --- |\n| 0 | 2 | 2/2 = 1 | 4 |\n| 1 | (2 + 1)/2 = 3/2 | 2 : 3/2 = 4/3 | 9/4 = 2,25 |\n| 2 | ½ · (3/2 + 4/3) = ½ · 17/6 = 17/12 | 24/17 | 289/144 ≈ 2,0069 |\n\n17/12 = 1,41666…, √2 = 1,41421… Die Zahl der richtigen Stellen verdoppelt sich etwa pro Runde.\n\n### Warum das Verfahren nie «fertig» wird\n\nIst der Startwert rational, sind **alle** Werte rational: n/aᵢ, die Summe und das Halbieren bleiben in ℚ (ℚ ist abgeschlossen bezüglich +, −, ·, :). Ist n keine Quadratzahl, ist √n irrational. Eine rationale Zahl ist nie gleich einer irrationalen – das Verfahren kommt √n beliebig nahe, trifft es aber nie exakt.\n\n### Achtung\n\n- **Startwert 0 ist verboten:** n/0 gibt es nicht.\n- **Mittelwert von a und b = n/a**, nicht von a und n: (a₀ + n)/2 ist falsch.\n- **b = n : a**, nicht n − a.\n- Immer mit dem **neuesten** Wert weiterrechnen: b₂ = n/a₂.\n- «Das Display ändert sich nicht mehr» heisst nicht «exakt».",
+      "merksaetze": [
+        "Heron: aᵢ₊₁ = ½ · (aᵢ + n/aᵢ) – Mittelwert aus Breite aᵢ und Höhe n/aᵢ.",
+        "√n liegt immer zwischen aᵢ und n/aᵢ, weil ihr Produkt n ist.",
+        "Startwert > 0; mit Brüchen rechnen vermeidet Rundungsfehler.",
+        "Rationaler Startwert → alle Werte rational → √n (n keine Quadratzahl) wird nie exakt erreicht."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/zb-heron-rechtecke.svg",
+          "alt": "Drei Rechtecke mit Fläche 2 nebeneinander: Start 2 mal 1, nach der ersten Runde 3/2 mal 4/3, nach der zweiten Runde 17/12 mal 24/17. Die Rechtecke werden immer quadratischer.",
+          "legende": "Heron-Verfahren für √2: Breite und Höhe rücken mit jeder Runde näher zusammen."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-zb-01",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "einfachwahl",
+      "schwierigkeit": 1,
+      "frage": "Welche Art von Dezimalzahl ist 0,473̅ (Vorperiode 47, Periode 3)?",
+      "optionen": [
+        "abbrechend",
+        "gemischt periodisch",
+        "rein periodisch",
+        "irrational"
+      ],
+      "richtig": 1,
+      "erklaerung": "0,473̅ = 0,47333…: Zwischen Komma und Periode stehen die Ziffern 4 und 7, die sich nicht wiederholen (Vorperiode). Darum **gemischt periodisch**. Rein periodisch wäre sie nur, wenn die Periode direkt nach dem Komma beginnt. Irrational ist sie nicht: Jede periodische Dezimalzahl ist ein Bruch."
+    },
+    {
+      "id": "f-zb-02",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "zuordnen",
+      "schwierigkeit": 1,
+      "frage": "Ordne jede Dezimalzahl ihrer Art zu.",
+      "paare": [
+        {
+          "links": "0,625",
+          "rechts": "abbrechend"
+        },
+        {
+          "links": "0,3̅6̅ (Periode 36)",
+          "rechts": "rein periodisch"
+        },
+        {
+          "links": "0,13̅6̅ (Vorperiode 1, Periode 36)",
+          "rechts": "gemischt periodisch"
+        },
+        {
+          "links": "2,7̅ (Periode 7)",
+          "rechts": "rein periodisch"
+        },
+        {
+          "links": "0,083̅ (Vorperiode 08, Periode 3)",
+          "rechts": "gemischt periodisch"
+        },
+        {
+          "links": "4,05",
+          "rechts": "abbrechend"
+        }
+      ],
+      "erklaerung": "Ohne Periodenstrich: abbrechend (0,625 und 4,05). Strich direkt nach dem Komma: rein periodisch (0,3̅6̅ und 2,7̅ – die Ganzen vor dem Komma zählen nicht zur Vorperiode). Ziffern ohne Strich zwischen Komma und Periode: gemischt periodisch (0,13̅6̅ mit Vorperiode 1, 0,083̅ mit Vorperiode 08)."
+    },
+    {
+      "id": "f-zb-03",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "zuordnen",
+      "schwierigkeit": 2,
+      "frage": "Wandle jeden Bruch im Kopf oder schriftlich in eine Dezimalzahl um und ordne die Art zu.",
+      "paare": [
+        {
+          "links": "3/16",
+          "rechts": "abbrechend"
+        },
+        {
+          "links": "4/11",
+          "rechts": "rein periodisch"
+        },
+        {
+          "links": "5/6",
+          "rechts": "gemischt periodisch"
+        },
+        {
+          "links": "7/9",
+          "rechts": "rein periodisch"
+        },
+        {
+          "links": "11/20",
+          "rechts": "abbrechend"
+        },
+        {
+          "links": "7/15",
+          "rechts": "gemischt periodisch"
+        }
+      ],
+      "erklaerung": "3/16 = 0,1875 und 11/20 = 0,55 brechen ab (Rest 0). 4/11 = 0,3̅6̅ und 7/9 = 0,7̅ sind rein periodisch. 5/6 = 0,83̅ und 7/15 = 0,46̅ sind gemischt periodisch. Kontrolle über die Nenner: 16 = 2⁴ und 20 = 2² · 5 enthalten nur 2 und 5, darum abbrechend."
+    },
+    {
+      "id": "f-zb-04",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "einfachwahl",
+      "schwierigkeit": 1,
+      "frage": "Wie lautet 0,31̅8̅ (Vorperiode 3, Periode 18) ausgeschrieben?",
+      "optionen": [
+        "0,3181818…",
+        "0,318318318…",
+        "0,3188888…",
+        "0,318"
+      ],
+      "richtig": 0,
+      "erklaerung": "Nur die Ziffern unter dem Strich (1 und 8) wiederholen sich, die 3 steht einmal davor: 0,3181818… Die Variante 0,318318… wäre 0,3̅1̅8̅ (Strich über allen drei Ziffern), 0,31888… wäre 0,318̅. 0,318 ohne Strich bricht ab."
+    },
+    {
+      "id": "f-zb-05",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "frage": "Rechne 3/7 schriftlich aus. Wie viele Ziffern hat die Periode?",
+      "einheit": "Ziffern",
+      "richtig": 6,
+      "toleranz": 0,
+      "erklaerung": "3/7 = 0,4̅2̅8̅5̅7̅1̅: Die Reste sind 3, 2, 6, 4, 5, 1 und dann wieder 3. Alle sechs möglichen Reste (1 bis 6) kommen vor, deshalb ist die Periode mit 6 Ziffern so lang wie überhaupt möglich (höchstens 7 − 1 = 6)."
+    },
+    {
+      "id": "f-zb-06",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "frage": "Wie viele Ziffern kann die Periode von 5/19 **höchstens** haben? (Ohne zu rechnen, nur mit den möglichen Resten begründen.)",
+      "einheit": "Ziffern",
+      "richtig": 18,
+      "toleranz": 0,
+      "erklaerung": "Bei der Division durch 19 sind nur die Reste 0 bis 18 möglich. Rest 0 kommt nicht vor (19 ist eine Primzahl und teilt 5 nicht), also bleiben 18 verschiedene Reste. Spätestens nach 18 Schritten wiederholt sich ein Rest: Die Periode hat höchstens **19 − 1 = 18** Ziffern."
+    },
+    {
+      "id": "f-zb-07",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "einfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Bei der schriftlichen Division 7 : 22 entstehen die Ziffern 3, 1, 8, 1, 8, … und die Reste 4, 18, 4, 18, … Wie schreibst du das Ergebnis richtig?",
+      "optionen": [
+        "0,3̅1̅8̅ (Periode 318)",
+        "0,318̅ (Vorperiode 31, Periode nur 8)",
+        "0,318 (abbrechend)",
+        "0,31̅8̅ (Vorperiode 3, Periode 18)"
+      ],
+      "richtig": 3,
+      "erklaerung": "7/22 = 0,31818…: Die 3 kommt nur einmal, danach wiederholt sich der Block 18 (die Reste 4 und 18 wechseln sich ab). Also 0,31̅8̅. Typische Fehler: den Strich über alle Ziffern setzen (0,3̅1̅8̅ = 0,318318…) oder nur über die letzte Ziffer (0,318̅ = 0,31888…)."
+    },
+    {
+      "id": "f-zb-08",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 2,
+      "frage": "«Bei einer Division durch 8 kann eine Periode mit 9 Ziffern entstehen.»",
+      "richtig": false,
+      "erklaerung": "Bei der Division durch 8 gibt es nur die Reste 0 bis 7, eine Periode hätte also höchstens 7 Ziffern. Tatsächlich bricht jede Division durch 8 sogar ab, z. B. 1/8 = 0,125, weil 8 = 2³ nur den Primfaktor 2 enthält."
+    },
+    {
+      "id": "f-zb-09",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 1,
+      "frage": "«Der Taschenrechner zeigt bei 2 : 3 die Anzeige 0.666666667. Das ist der exakte Wert von 2/3.»",
+      "richtig": false,
+      "erklaerung": "Der Rechner schneidet nach wenigen Stellen ab und rundet die letzte Stelle auf. Der exakte Wert ist 0,6̅ = 0,666…, die Sechsen gehen endlos weiter. Die Anzeige 0.666666667 bricht ab und ist darum ein anderer (etwas grösserer) Bruch."
+    },
+    {
+      "id": "f-zb-10",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "mehrfachwahl",
+      "schwierigkeit": 3,
+      "frage": "Welche Brüche ergeben eine **abbrechende** Dezimalzahl? Tipp: Kürze zuerst und zerlege den Nenner in Primfaktoren.",
+      "optionen": [
+        "7/20",
+        "3/14",
+        "9/25",
+        "5/12",
+        "6/15",
+        "2/15"
+      ],
+      "richtig": [
+        0,
+        2,
+        4
+      ],
+      "erklaerung": "Ein gekürzter Bruch bricht ab, wenn der Nenner nur die Primfaktoren 2 und 5 hat. 7/20 = 0,35 (20 = 2² · 5), 9/25 = 0,36 (25 = 5²) und 6/15 = 2/5 = 0,4 (erst kürzen!) brechen ab. 3/14 = 0,21̅4̅2̅8̅5̅7̅ (Faktor 7), 5/12 = 0,416̅ (Faktor 3) und 2/15 = 0,13̅ (Faktor 3) sind periodisch. Typischer Fehler: 6/15 wegen der 3 im Nenner als periodisch einstufen, ohne zu kürzen."
+    },
+    {
+      "id": "f-zb-11",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "reihenfolge",
+      "schwierigkeit": 2,
+      "frage": "Ordne die Dezimalzahlen der Grösse nach, die kleinste zuerst.",
+      "elemente": [
+        "0,45",
+        "0,4̅5̅ (Periode 45)",
+        "0,45̅ (Vorperiode 4, Periode 5)",
+        "0,46"
+      ],
+      "erklaerung": "Ausschreiben und Stelle für Stelle vergleichen: 0,450000… < 0,454545… < 0,455555… < 0,46. Bei 0,4̅5̅ und 0,45̅ entscheidet die dritte Nachkommastelle: 0,454… gegen 0,455…, also 4 < 5."
+    },
+    {
+      "id": "f-zb-12",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "kurzantwort",
+      "schwierigkeit": 1,
+      "frage": "Wie heissen die Ziffern zwischen Komma und Periode, die sich **nicht** wiederholen (z. B. die 2 in 0,26̅)?",
+      "akzeptiert": [
+        "Vorperiode",
+        "die Vorperiode"
+      ],
+      "erklaerung": "Das ist die **Vorperiode**. Bei 0,26̅ = 0,2666… ist 2 die Vorperiode und 6 die Periode. Eine Zahl mit Vorperiode heisst gemischt periodisch."
+    },
+    {
+      "id": "f-zb-13",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "einfachwahl",
+      "schwierigkeit": 3,
+      "frage": "Lea schreibt: «1/6 = 0,1̅6̅» (Strich über 1 und 6, also Periode 16). Was ist falsch?",
+      "optionen": [
+        "Nur die 6 wiederholt sich: 1/6 = 0,16̅.",
+        "Nichts, denn 0,1̅6̅ und 0,16̅ bedeuten genau dasselbe.",
+        "1/6 bricht ab, die richtige Schreibweise ist 0,16.",
+        "Die Periode ist 61: richtig ist 1/6 = 0,6̅1̅."
+      ],
+      "richtig": 0,
+      "erklaerung": "1 : 6: Reste 1, 4, 4, 4, … und Ziffern 1, 6, 6, 6, … Also 1/6 = 0,1666… = 0,16̅ (Vorperiode 1, Periode 6). Leas 0,1̅6̅ bedeutet 0,161616… – ein anderer Wert (16/99). 1/6 bricht nicht ab, weil 6 = 2 · 3 den Faktor 3 enthält."
+    },
+    {
+      "id": "f-zb-14",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "offen",
+      "schwierigkeit": 2,
+      "frage": "Wandle 11/12 durch **schriftliche Division** in eine Dezimalzahl um. Notiere bei jedem Schritt den Rest, schreibe das Ergebnis mit Periodenstrich und gib die Art an.",
+      "musterloesung": "| Rechnung | Ziffer | Rest |\n| --- | --- | --- |\n| 11 : 12 | 0 | 11 |\n| 110 : 12 | 9 | 2 |\n| 20 : 12 | 1 | 8 |\n| 80 : 12 | 6 | 8 |\n| 80 : 12 | 6 | 8 … |\n\nDer Rest 8 wiederholt sich, also auch die Ziffer 6.\n\n**11/12 = 0,916̅** (Vorperiode 91, Periode 6): gemischt periodisch.\n\nKontrolle: 0,91666… · 12 = 11,0 ✓",
+      "stichworte": [
+        "Reste notiert",
+        "Rest 8 wiederholt sich",
+        "0,916̅",
+        "gemischt periodisch"
+      ],
+      "erklaerung": "Entscheidend ist der Rest: Sobald ein Rest zum zweiten Mal auftaucht (hier 8), wiederholen sich ab dort alle Ziffern. Die Ziffern 9 und 1 davor bilden die Vorperiode."
+    },
+    {
+      "id": "f-zb-15",
+      "lernzielId": "lz-dezimal-arten",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Begründe mit den möglichen Resten, warum die Dezimalzahl von 4/7 nicht «ewig ohne Muster» weitergehen kann, und gib an, wie lang die Periode höchstens sein kann.",
+      "musterloesung": "| Aussage | Begründung |\n| --- | --- |\n| Mögliche Reste: 0, 1, 2, 3, 4, 5, 6 | Rest ist immer kleiner als der Teiler 7 |\n| Rest 0 kommt nie vor | 4 · 10 · 10 · … hat nur die Primfaktoren 2 und 5, ist also nie durch 7 teilbar |\n| Es bleiben 6 Reste: 1 bis 6 | |\n| Spätestens nach 6 Schritten kommt ein Rest zum zweiten Mal | es gibt nur 6 verschiedene |\n| Ab dort wiederholt sich alles | gleicher Rest → gleiche nächste Ziffer |\n\n**Antwort:** Die Dezimalzahl von 4/7 muss periodisch werden, die Periode ist höchstens 6 Ziffern lang. (Tatsächlich: 4/7 = 0,5̅7̅1̅4̅2̅8̅, genau 6 Ziffern.)",
+      "stichworte": [
+        "nur Reste 0 bis 6",
+        "Rest wiederholt sich",
+        "ab dort wiederholt sich alles",
+        "höchstens 6 Ziffern"
+      ],
+      "erklaerung": "Das Argument funktioniert für jeden Bruch: Bei der Division durch n gibt es nur endlich viele Reste. Deshalb hat jede rationale Zahl eine abbrechende oder periodische Dezimaldarstellung."
+    },
+    {
+      "id": "f-zb-16",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "zahl",
+      "schwierigkeit": 1,
+      "richtig": 0.45,
+      "toleranz": 0.0005,
+      "frage": "Schreibe 0,45 als vollständig gekürzten Bruch (Eingabe z. B. 3/4).",
+      "erklaerung": "**9/20.** 0,45 = 45/100 (zwei Nachkommastellen → Nenner 100), kürzen durch 5: 9/20. Kontrolle: 9 : 20 = 0,45 ✓"
+    },
+    {
+      "id": "f-zb-17",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "richtig": 1.075,
+      "toleranz": 0.0005,
+      "frage": "Schreibe 1,075 als vollständig gekürzten Bruch (Eingabe z. B. 3/4 oder als gemischte Zahl 1 3/4).",
+      "erklaerung": "**43/40 = 1 3/40.** 1,075 = 1075/1000 (drei Nachkommastellen → Nenner 1000), kürzen durch 25: 43/40. Kontrolle: 43 : 40 = 1,075 ✓"
+    },
+    {
+      "id": "f-zb-18",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "zahl",
+      "schwierigkeit": 1,
+      "richtig": 0.555556,
+      "toleranz": 0.0005,
+      "frage": "Schreibe 0,5̅ (Periode 5) als gekürzten Bruch (Eingabe z. B. 3/4).",
+      "erklaerung": "**5/9.** x = 0,5̅; 10x = 5,5̅ (Periode einstellig → mal 10); 10x − x = 5, also 9x = 5 und x = 5/9. Kontrolle: 5 : 9 = 0,555… ✓"
+    },
+    {
+      "id": "f-zb-19",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "richtig": 0.363636,
+      "toleranz": 0.0005,
+      "frage": "Schreibe 0,3̅6̅ (Periode 36) mit dem Kommaverschiebe-Trick als vollständig gekürzten Bruch (Eingabe z. B. 3/4).",
+      "erklaerung": "**4/11.** x = 0,3̅6̅; 100x = 36,3̅6̅; 100x − x = 36, also 99x = 36 und x = 36/99 = 4/11 (kürzen durch 9). Kontrolle: 4 : 11 = 0,3636… ✓ Wer 36/99 eingibt, hat den richtigen Wert, in der Prüfung gäbe es aber Abzug fürs fehlende Kürzen."
+    },
+    {
+      "id": "f-zb-20",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "richtig": 0.108108,
+      "toleranz": 0.0005,
+      "frage": "Schreibe 0,1̅0̅8̅ (Periode 108) als vollständig gekürzten Bruch (Eingabe z. B. 3/4).",
+      "erklaerung": "**4/37.** Die Periode hat drei Stellen → mal 1000: x = 0,1̅0̅8̅; 1000x = 108,1̅0̅8̅; 1000x − x = 108, also 999x = 108 und x = 108/999 = 4/37 (kürzen durch 27). Kontrolle: 37 · 0,108108… = 4 ✓"
+    },
+    {
+      "id": "f-zb-21",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "richtig": 0.433333,
+      "toleranz": 0.0005,
+      "frage": "Schreibe 0,43̅ (Vorperiode 4, Periode 3) als vollständig gekürzten Bruch (Eingabe z. B. 3/4).",
+      "erklaerung": "**13/30.** x = 0,43̅; 10x = 4,3̅ (Vorperiode vor das Komma); 100x = 43,3̅; 100x − 10x = 43 − 4 = 39, also 90x = 39 und x = 39/90 = 13/30 (kürzen durch 3). Kontrolle: 13 : 30 = 0,4333… ✓"
+    },
+    {
+      "id": "f-zb-22",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "zahl",
+      "schwierigkeit": 3,
+      "richtig": 1.388889,
+      "toleranz": 0.0005,
+      "frage": "Schreibe 1,38̅ (Vorperiode 3, Periode 8) als vollständig gekürzten Bruch (Eingabe z. B. 7/4 oder 1 3/4).",
+      "erklaerung": "**25/18 = 1 7/18.** x = 1,38̅; 10x = 13,8̅; 100x = 138,8̅; 100x − 10x = 138 − 13 = 125, also 90x = 125 und x = 125/90 = 25/18 (kürzen durch 5). Kontrolle: 25 : 18 = 1,3888… ✓"
+    },
+    {
+      "id": "f-zb-23",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "zahl",
+      "schwierigkeit": 3,
+      "richtig": 0.318182,
+      "toleranz": 0.0005,
+      "frage": "Schreibe 0,31̅8̅ (Vorperiode 3, Periode 18) als vollständig gekürzten Bruch (Eingabe z. B. 3/4).",
+      "erklaerung": "**7/22.** x = 0,31̅8̅; 10x = 3,1̅8̅ (Vorperiode weg); 1000x = 318,1̅8̅ (zusätzlich zwei Stellen für die Periode); 1000x − 10x = 318 − 3 = 315, also 990x = 315 und x = 315/990 = 7/22 (kürzen durch 45). Kontrolle: 7 : 22 = 0,31818… ✓"
+    },
+    {
+      "id": "f-zb-24",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "einfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Du willst 0,57̅2̅ (Vorperiode 5, Periode 72) in einen Bruch umwandeln. Welche zwei Vielfachen von x subtrahierst du?",
+      "optionen": [
+        "100x − x",
+        "1000x − x",
+        "1000x − 10x",
+        "100x − 10x"
+      ],
+      "richtig": 2,
+      "erklaerung": "Mit 10x kommt die Vorperiode vor das Komma: 10x = 5,7̅2̅. Die Periode hat zwei Stellen, also noch zweimal weiter: 1000x = 572,7̅2̅. Beide haben dieselben Nachkommastellen, darum 1000x − 10x = 567. 100x − x lässt die Vorperiode stehen; 100x − 10x passt nur bei einstelliger Periode."
+    },
+    {
+      "id": "f-zb-25",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "einfachwahl",
+      "schwierigkeit": 3,
+      "frage": "Noah rechnet: «0,4̅ = 4/10 = 2/5» (0,4̅ mit Periode 4). Welche Rückmeldung ist richtig?",
+      "optionen": [
+        "Richtig, nur hätte er den Bruch 4/10 nicht kürzen dürfen.",
+        "Falsch: Bei einer Periode muss man mit 100 multiplizieren, also 0,4̅ = 4/100 = 1/25.",
+        "Falsch: 0,4̅ ist irrational und lässt sich nicht als Bruch schreiben.",
+        "Falsch: 4/10 = 0,4. Mit dem Trick: 9x = 4, also 4/9."
+      ],
+      "richtig": 3,
+      "erklaerung": "Noah behandelt die periodische Zahl wie eine abbrechende. 2/5 = 0,4, aber 0,4̅ = 0,444… ist grösser. Richtig: x = 0,4̅, 10x = 4,4̅, 10x − x = 4, also x = 4/9. Die Zehnerpotenz richtet sich nach der Periodenlänge (hier 1), und periodische Zahlen sind immer rational."
+    },
+    {
+      "id": "f-zb-26",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "mehrfachwahl",
+      "schwierigkeit": 3,
+      "frage": "Welche Umwandlungen sind **richtig**?",
+      "optionen": [
+        "0,2̅7̅ (Periode 27) = 27/99 = 3/11",
+        "0,27̅ (Vorperiode 2, Periode 7) = 27/99 = 3/11",
+        "0,75 = 75/10 = 15/2",
+        "0,9̅ (Periode 9) = 1",
+        "0,12̅ (Vorperiode 1, Periode 2) = 11/90"
+      ],
+      "richtig": [
+        0,
+        3,
+        4
+      ],
+      "erklaerung": "0,2̅7̅ = 3/11 stimmt (100x − x = 27). 0,27̅ ist gemischt periodisch: 100x − 10x = 27,7̅ − 2,7̅ = 25, also 90x = 25 und x = 5/18 – nicht 3/11. 0,75 hat zwei Nachkommastellen: 75/100 = 3/4, nicht 75/10. 0,9̅ = 1 stimmt (10x − x = 9, also x = 1). 0,12̅ = 11/90 stimmt (100x − 10x = 12 − 1 = 11, also 90x = 11)."
+    },
+    {
+      "id": "f-zb-27",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "reihenfolge",
+      "schwierigkeit": 2,
+      "frage": "Bringe die Schritte für 0,83̅ (Vorperiode 8, Periode 3) in die richtige Reihenfolge.",
+      "elemente": [
+        "x = 0,83̅",
+        "10x = 8,3̅",
+        "100x = 83,3̅",
+        "100x − 10x = 83 − 8 = 75",
+        "90x = 75, also x = 75/90",
+        "x = 5/6 (kürzen durch 15)"
+      ],
+      "erklaerung": "Erst die Vorperiode vor das Komma (10x), dann eine Periode weiter (100x). Beide haben die Nachkommastellen 333…, darum fallen sie beim Subtrahieren weg. 75/90 = 5/6. Kontrolle: 5 : 6 = 0,8333… ✓"
+    },
+    {
+      "id": "f-zb-28",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "offen",
+      "schwierigkeit": 2,
+      "frage": "Schreibe 0,6̅3̅ (Periode 63) als vollständig gekürzten Bruch. Zeige den Kommaverschiebe-Trick mit Begründung pro Zeile.",
+      "musterloesung": "| Rechnung | Begründung |\n| --- | --- |\n| x = 0,6̅3̅ | Periode 63, zwei Stellen |\n| 100x = 63,6̅3̅ | Komma um eine Periodenlänge verschieben |\n| 100x − x = 63 | die Perioden heben sich auf |\n| 99x = 63 | zusammenfassen |\n| x = 63/99 = **7/11** | kürzen durch 9 |\n\nKontrolle: 7 : 11 = 0,6363… ✓",
+      "stichworte": [
+        "x = 0,6̅3̅",
+        "100x",
+        "99x = 63",
+        "gekürzt 7/11"
+      ],
+      "erklaerung": "In der Probeprüfung gibt es je einen halben Punkt für das Verschieben (100x) und für das Subtrahieren (99x = 63) und einen Punkt für das gekürzte Ergebnis."
+    },
+    {
+      "id": "f-zb-29",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Schreibe 0,72̅ (Vorperiode 7, Periode 2) als vollständig gekürzten Bruch. Zeige den Trick mit Begründung pro Zeile und kontrolliere.",
+      "musterloesung": "| Rechnung | Begründung |\n| --- | --- |\n| x = 0,72̅ | gemischt periodisch: Vorperiode 7, Periode 2 |\n| 10x = 7,2̅ | Vorperiode vor das Komma |\n| 100x = 72,2̅ | eine Periode weiter |\n| 100x − 10x = 72 − 7 = 65 | beide haben dieselbe Periode, sie hebt sich auf |\n| 90x = 65 | zusammenfassen |\n| x = 65/90 = **13/18** | kürzen durch 5 |\n\nKontrolle: 13 : 18 = 0,7222… ✓",
+      "stichworte": [
+        "10x und 100x",
+        "90x = 65",
+        "gekürzt 13/18",
+        "Kontrolle"
+      ],
+      "erklaerung": "Häufiger Fehler: 100x − x rechnen. Dann bleibt 72,2̅ − 0,72̅ = 71,5 – keine ganze Zahl, weil x noch die Vorperiode hat. Erst 10x und 100x haben genau dieselben Nachkommastellen."
+    },
+    {
+      "id": "f-zb-30",
+      "lernzielId": "lz-dezimal-bruch",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Begründe: a) Jede rationale Zahl hat eine abbrechende oder periodische Dezimaldarstellung. b) Die Zahl 0,1010010001… (nach jeder 1 eine Null mehr) ist keine rationale Zahl.",
+      "musterloesung": "**a)** Eine rationale Zahl ist ein Bruch a/b. Bei der schriftlichen Division durch b sind nur die Reste 0 bis b − 1 möglich. Entweder kommt Rest 0 (die Zahl bricht ab), oder spätestens nach b − 1 Schritten kommt ein Rest zum zweiten Mal, und ab dort wiederholt sich alles (periodisch).\n\n**b)** Die Nullenblöcke werden immer länger, deshalb wiederholt sich nie ein fester Ziffernblock: Die Zahl ist nicht periodisch. Sie bricht auch nicht ab, weil immer wieder eine 1 kommt. Nach a) hätte jeder Bruch eine abbrechende oder periodische Darstellung – also ist 0,1010010001… kein Bruch, sondern irrational.",
+      "stichworte": [
+        "nur endlich viele Reste",
+        "Rest 0 oder Wiederholung",
+        "weder abbrechend noch periodisch",
+        "irrational"
+      ],
+      "erklaerung": "Die beiden Richtungen gehören zusammen: Bruch → Dezimalzahl (schriftlich dividieren) ergibt immer abbrechend oder periodisch; Dezimalzahl → Bruch (Komma verschieben) klappt immer, wenn sie abbricht oder periodisch ist."
+    },
+    {
+      "id": "f-zb-31",
+      "lernzielId": "lz-irrational",
+      "typ": "kurzantwort",
+      "schwierigkeit": 1,
+      "frage": "Wie nennt man eine reelle Zahl, die sich **nicht** als Bruch zweier ganzer Zahlen schreiben lässt?",
+      "akzeptiert": [
+        "irrational",
+        "irrationale Zahl",
+        "eine irrationale Zahl"
+      ],
+      "erklaerung": "Solche Zahlen heissen **irrational**, z. B. √2 oder π. Ihre Dezimaldarstellung bricht nie ab und ist nie periodisch."
+    },
+    {
+      "id": "f-zb-32",
+      "lernzielId": "lz-irrational",
+      "typ": "mehrfachwahl",
+      "schwierigkeit": 1,
+      "frage": "Welche Zahlen sind **irrational**?",
+      "optionen": [
+        "√7",
+        "π",
+        "√49",
+        "22/7",
+        "0,3̅ (Periode 3)",
+        "0,1211211121111… (nach jeder 2 eine 1 mehr)",
+        "3,14"
+      ],
+      "richtig": [
+        0,
+        1,
+        5
+      ],
+      "erklaerung": "√7 (7 ist keine Quadratzahl), π und die Zahl mit den immer längeren Einerblöcken (nie periodisch, bricht nie ab) sind irrational. √49 = 7 ist natürlich, 22/7 ist ein Bruch, 0,3̅ = 1/3 und 3,14 = 157/50 sind rational."
+    },
+    {
+      "id": "f-zb-33",
+      "lernzielId": "lz-irrational",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 1,
+      "frage": "«π ist genau 22/7.»",
+      "richtig": false,
+      "erklaerung": "22/7 = 3,1̅4̅2̅8̅5̅7̅ ist ein Bruch und nur eine Näherung (π = 3,14159…, 22/7 = 3,14285…). π ist irrational und lässt sich gar nicht als Bruch schreiben."
+    },
+    {
+      "id": "f-zb-34",
+      "lernzielId": "lz-irrational",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 2,
+      "frage": "«Die Anzeige 1.732050808, die der Rechner für √3 zeigt, ist eine rationale Zahl.»",
+      "richtig": true,
+      "erklaerung": "Die Anzeige bricht nach neun Nachkommastellen ab, also ist sie der Bruch 1732050808/1000000000. √3 selbst ist irrational; die Anzeige ist nur eine (gerundete) Näherung."
+    },
+    {
+      "id": "f-zb-35",
+      "lernzielId": "lz-irrational",
+      "typ": "einfachwahl",
+      "schwierigkeit": 1,
+      "frage": "Was bedeutet die Schreibweise ℝ \\ ℚ?",
+      "optionen": [
+        "die irrationalen Zahlen: reell, aber nicht rational",
+        "die rationalen Zahlen ohne die ganzen Zahlen",
+        "alle reellen Zahlen geteilt durch alle rationalen Zahlen",
+        "die Zahlen, die in ℝ und in ℚ liegen"
+      ],
+      "richtig": 0,
+      "erklaerung": "«ℝ \\ ℚ» liest man «ℝ ohne ℚ»: alle reellen Zahlen, aus denen man die rationalen herausnimmt. Übrig bleiben die irrationalen Zahlen wie √2 und π. Der Schrägstrich ist keine Division."
+    },
+    {
+      "id": "f-zb-36",
+      "lernzielId": "lz-irrational",
+      "typ": "einfachwahl",
+      "schwierigkeit": 1,
+      "frage": "Welche Kette der Zahlenmengen ist richtig?",
+      "optionen": [
+        "ℕ ⊂ ℚ ⊂ ℤ ⊂ ℝ",
+        "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ",
+        "ℝ ⊂ ℚ ⊂ ℤ ⊂ ℕ",
+        "ℤ ⊂ ℕ ⊂ ℚ ⊂ ℝ"
+      ],
+      "richtig": 1,
+      "erklaerung": "Jede natürliche Zahl ist ganz (ℕ ⊂ ℤ), jede ganze Zahl ein Bruch mit Nenner 1 (ℤ ⊂ ℚ), jede rationale Zahl liegt auf der Zahlengeraden (ℚ ⊂ ℝ). Das Zeichen ⊂ heisst «ist Teilmenge von»: Die kleinere Menge steht links."
+    },
+    {
+      "id": "f-zb-37",
+      "lernzielId": "lz-irrational",
+      "typ": "zuordnen",
+      "schwierigkeit": 2,
+      "frage": "Ordne jede Beschreibung der passenden Menge zu.",
+      "paare": [
+        {
+          "links": "1, 2, 3, 4, …",
+          "rechts": "ℕ"
+        },
+        {
+          "links": "0, 1, 2, 3, …",
+          "rechts": "ℕ₀"
+        },
+        {
+          "links": "…, −2, −1, 0, 1, 2, …",
+          "rechts": "ℤ"
+        },
+        {
+          "links": "alle Brüche a/b mit a, b ganz und b ≠ 0",
+          "rechts": "ℚ"
+        },
+        {
+          "links": "Dezimaldarstellung weder abbrechend noch periodisch",
+          "rechts": "ℝ \\ ℚ"
+        },
+        {
+          "links": "alle Punkte der Zahlengeraden",
+          "rechts": "ℝ"
+        }
+      ],
+      "erklaerung": "ℕ beginnt bei 1, ℕ₀ zusätzlich mit 0. ℤ enthält auch die negativen ganzen Zahlen. ℚ sind alle Brüche (abbrechende und periodische Dezimalzahlen). ℝ \\ ℚ sind die irrationalen Zahlen, ℝ füllt die ganze Zahlengerade."
+    },
+    {
+      "id": "f-zb-38",
+      "lernzielId": "lz-irrational",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 2,
+      "frage": "«Irrationale Zahlen sind ungenau, weil man sie nie ganz aufschreiben kann.»",
+      "richtig": false,
+      "erklaerung": "Eine irrationale Zahl wie √2 ist exakt: Sie hat einen festen Punkt auf der Zahlengeraden (z. B. die Länge der Diagonale im Quadrat mit Seite 1). Nur ihre **Dezimaldarstellung** wird nie fertig. Mit dem Zeichen √2 schreibst du sie exakt auf."
+    },
+    {
+      "id": "f-zb-39",
+      "lernzielId": "lz-irrational",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "frage": "Jonas meint, √2 sei genau 1,41. Berechne 1,41² exakt (ohne Rechner) als Dezimalzahl.",
+      "richtig": 1.9881,
+      "toleranz": 0,
+      "erklaerung": "1,41² = 1,41 · 1,41 = 1,9881 (141 · 141 = 19881, vier Nachkommastellen). Das ist nicht 2, also ist 1,41 nicht √2, sondern nur eine Näherung. Kein abbrechender Dezimalbruch hat genau das Quadrat 2."
+    },
+    {
+      "id": "f-zb-40",
+      "lernzielId": "lz-irrational",
+      "typ": "einfachwahl",
+      "schwierigkeit": 3,
+      "frage": "Ein Quadrat hat die Seitenlänge 3 cm. Für die Diagonale d gilt nach Pythagoras d² = 3² + 3² = 18. Welche Aussage stimmt?",
+      "optionen": [
+        "d = √18 ist irrational; 4,24 cm ist nur gerundet.",
+        "d = 4,24 cm genau, darum ist d eine rationale Zahl.",
+        "d = 18/2 = 9 cm, weil man die Wurzel halbiert.",
+        "d ist irrational, weil die Seitenlänge 3 ungerade ist."
+      ],
+      "richtig": 0,
+      "erklaerung": "d = √18, und 18 ist keine Quadratzahl (16 < 18 < 25), also ist √18 irrational. 4,24² = 17,9776 ≠ 18, darum ist 4,24 nur gerundet. 18/2 verwechselt Wurzel und Halbieren. Mit «ungerade» hat es nichts zu tun: Bei Seite 4 wäre d = √32 ebenfalls irrational."
+    },
+    {
+      "id": "f-zb-41",
+      "lernzielId": "lz-irrational",
+      "typ": "einfachwahl",
+      "schwierigkeit": 3,
+      "frage": "Mara sagt: «Mein Rechner zeigt √3 = 1.732. Also ist √3 = 1732/1000 und damit rational.» Was antwortest du?",
+      "optionen": [
+        "Sie hat recht: Der Rechner zeigt immer die exakte Wurzel.",
+        "1,732² ≠ 3: Die Anzeige ist nur eine Näherung.",
+        "Sie hat recht, aber gekürzt: √3 = 433/250.",
+        "√3 ist irrational, weil 3 eine ungerade Zahl ist."
+      ],
+      "richtig": 1,
+      "erklaerung": "Quadriere die Anzeige: 1,732² = 2,999824, also nicht 3. Die Anzeige (wie jede abbrechende Dezimalzahl) ist rational, √3 aber nicht, weil 3 keine Quadratzahl ist. 433/250 ist zwar gekürzt, aber immer noch nur die Näherung. «Ungerade» ist kein Grund: √9 = 3 ist rational."
+    },
+    {
+      "id": "f-zb-42",
+      "lernzielId": "lz-irrational",
+      "typ": "mehrfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Welche Aussagen sind richtig?",
+      "optionen": [
+        "Jede reelle Zahl hat genau einen Punkt auf der Zahlengeraden.",
+        "Jeder Punkt der Zahlengeraden ist eine rationale Zahl.",
+        "Die Dezimaldarstellung von π wird irgendwann periodisch.",
+        "Jede rationale Zahl ist auch eine reelle Zahl."
+      ],
+      "richtig": [
+        0,
+        3
+      ],
+      "erklaerung": "Richtig: Die reellen Zahlen füllen die Zahlengerade, und ℚ ⊂ ℝ. Falsch: Auf der Zahlengeraden liegen auch irrationale Zahlen wie √2 (z. B. als Diagonale abgetragen). π ist irrational, seine Dezimaldarstellung wird nie periodisch."
+    },
+    {
+      "id": "f-zb-43",
+      "lernzielId": "lz-irrational",
+      "typ": "offen",
+      "schwierigkeit": 2,
+      "frage": "Erkläre, was eine irrationale Zahl ist, nenne drei Beispiele und beschreibe, wie ℝ aus ℚ und den irrationalen Zahlen entsteht.",
+      "musterloesung": "Eine **irrationale Zahl** lässt sich nicht als Bruch a/b zweier ganzer Zahlen schreiben. Ihre Dezimaldarstellung bricht nie ab und ist nie periodisch.\n\nBeispiele: √2, √5, π (auch 0,1010010001…).\n\nDie **reellen Zahlen** ℝ sind die rationalen und die irrationalen Zahlen zusammen. Die irrationalen Zahlen sind ℝ \\ ℚ. Es gilt ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ; jeder Punkt der Zahlengeraden ist eine reelle Zahl.",
+      "stichworte": [
+        "nicht als Bruch",
+        "weder abbrechend noch periodisch",
+        "Beispiele √2, π",
+        "ℝ = ℚ und irrationale Zahlen",
+        "ℝ \\ ℚ"
+      ],
+      "erklaerung": "Zu einer guten Antwort gehören beide Merkmale (kein Bruch / Dezimaldarstellung weder abbrechend noch periodisch), korrekte Beispiele (nicht √9 oder 22/7) und die Beschreibung von ℝ."
+    },
+    {
+      "id": "f-zb-44",
+      "lernzielId": "lz-irrational",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Zeige ohne Rechner, dass weder 3/2 noch 24/17 genau √2 ist. Quadriere dazu als Bruch und vergleiche mit 2.",
+      "musterloesung": "| Rechnung | Begründung |\n| --- | --- |\n| (3/2)² = 9/4 | Zähler und Nenner quadrieren |\n| 2 = 8/4, und 9/4 ≠ 8/4 | 9/4 = 2,25 ist zu gross |\n| (24/17)² = 576/289 | 24² = 576, 17² = 289 |\n| 2 = 578/289, und 576/289 ≠ 578/289 | knapp zu klein |\n\n**Antwort:** Keiner der beiden Brüche hat das Quadrat 2. 24/17 ist sehr nahe (Unterschied nur 2/289), aber nicht exakt. Kein Bruch erreicht genau 2: √2 ist irrational.",
+      "stichworte": [
+        "als Bruch quadriert",
+        "9/4 ≠ 2",
+        "576/289 ≠ 578/289",
+        "nur Näherung"
+      ],
+      "erklaerung": "Gleichnamig machen zeigt den Unterschied exakt: 2 = 8/4 bzw. 2 = 578/289. Dass man mit Brüchen beliebig nahe herankommt, aber nie genau 2 trifft, beweist Kapitel 5 allgemein."
+    },
+    {
+      "id": "f-zb-45",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "zuordnen",
+      "schwierigkeit": 1,
+      "frage": "Ordne jeder Zahl die **kleinste** Zahlenmenge zu, in der sie liegt.",
+      "paare": [
+        {
+          "links": "√64",
+          "rechts": "ℕ"
+        },
+        {
+          "links": "−35/7",
+          "rechts": "ℤ"
+        },
+        {
+          "links": "1,75",
+          "rechts": "ℚ"
+        },
+        {
+          "links": "√11",
+          "rechts": "ℝ \\ ℚ (irrational)"
+        },
+        {
+          "links": "45 %",
+          "rechts": "ℚ"
+        },
+        {
+          "links": "0",
+          "rechts": "ℤ"
+        }
+      ],
+      "erklaerung": "√64 = 8 ∈ ℕ. −35/7 = −5 ∈ ℤ. 1,75 = 7/4 ∈ ℚ. √11 ist irrational (11 ist keine Quadratzahl). 45 % = 45/100 = 9/20 ∈ ℚ. 0 ist nicht natürlich (0 ∉ ℕ), aber ganz: kleinste Menge ℤ."
+    },
+    {
+      "id": "f-zb-46",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "zuordnen",
+      "schwierigkeit": 3,
+      "bild": {
+        "src": "bilder/mathematik/zb-mengenbild-zahlen-leer.svg",
+        "alt": "Leeres Mengenbild: ℝ enthält ℚ, darin ℤ, darin ℕ. Bereich A ist ℕ, Bereich B ist ℤ ausserhalb von ℕ, Bereich C ist ℚ ausserhalb von ℤ, Bereich D liegt in ℝ ausserhalb von ℚ (irrationale Zahlen)."
+      },
+      "frage": "In welchen Bereich des Mengenbilds gehört jede Zahl? (A = ℕ, B = ℤ ohne ℕ, C = ℚ ohne ℤ, D = irrational)",
+      "paare": [
+        {
+          "links": "18/6",
+          "rechts": "A"
+        },
+        {
+          "links": "−√16",
+          "rechts": "B"
+        },
+        {
+          "links": "0,6̅ (Periode 6)",
+          "rechts": "C"
+        },
+        {
+          "links": "π/2",
+          "rechts": "D"
+        },
+        {
+          "links": "300 %",
+          "rechts": "A"
+        },
+        {
+          "links": "−0,5",
+          "rechts": "C"
+        }
+      ],
+      "erklaerung": "18/6 = 3 und 300 % = 3 sind natürlich (A). −√16 = −4 ist ganz, aber negativ (B). 0,6̅ = 2/3 und −0,5 = −1/2 sind Brüche, aber keine ganzen Zahlen (C). π/2 bleibt irrational, weil π irrational ist (D)."
+    },
+    {
+      "id": "f-zb-47",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "einfachwahl",
+      "schwierigkeit": 1,
+      "frage": "Wie füllst du die Tabellenzeile für **√36** richtig aus?",
+      "optionen": [
+        "nur Kreuz bei ℕ (kleinste Menge)",
+        "nur Kreuz bei ℝ (wegen der Wurzel)",
+        "Kreuz bei ℚ und ℝ",
+        "Kreuz bei ℕ, ℤ, ℚ und ℝ"
+      ],
+      "richtig": 3,
+      "erklaerung": "√36 = 6 ist eine natürliche Zahl. Wegen ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ liegt 6 auch in ℤ, ℚ und ℝ: vier Kreuze. Nur bei ℝ ankreuzen hiesse «irrational» – das gilt nur für Wurzeln aus Nicht-Quadratzahlen."
+    },
+    {
+      "id": "f-zb-48",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "mehrfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Kreuze alle Mengen an, in denen **2,4** liegt.",
+      "optionen": [
+        "ℕ",
+        "ℤ",
+        "ℚ",
+        "ℝ"
+      ],
+      "richtig": [
+        2,
+        3
+      ],
+      "erklaerung": "2,4 = 24/10 = 12/5 ist ein Bruch, aber keine ganze Zahl: Sie liegt in ℚ und damit auch in ℝ, nicht aber in ℕ oder ℤ."
+    },
+    {
+      "id": "f-zb-49",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "mehrfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Kreuze alle Mengen an, in denen **−56/8** liegt.",
+      "optionen": [
+        "ℕ",
+        "ℤ",
+        "ℚ",
+        "ℝ"
+      ],
+      "richtig": [
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Erst vereinfachen: −56/8 = −7. Das ist eine negative ganze Zahl: in ℤ, ℚ und ℝ, aber nicht in ℕ."
+    },
+    {
+      "id": "f-zb-50",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "mehrfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Kreuze alle Mengen an, in denen **√20** liegt.",
+      "optionen": [
+        "ℕ",
+        "ℤ",
+        "ℚ",
+        "ℝ"
+      ],
+      "richtig": [
+        3
+      ],
+      "erklaerung": "20 ist keine Quadratzahl (16 < 20 < 25), also ist √20 irrational: nur in ℝ. Typischer Fehler: «Wurzel aus einer natürlichen Zahl, also natürlich»."
+    },
+    {
+      "id": "f-zb-51",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "einfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Welches ist die kleinste Zahlenmenge, in der **500 %** liegt?",
+      "optionen": [
+        "ℤ",
+        "ℚ",
+        "ℕ",
+        "ℝ \\ ℚ"
+      ],
+      "richtig": 2,
+      "erklaerung": "500 % = 500/100 = 5, also eine natürliche Zahl. Prozentzahlen sind Brüche mit Nenner 100 – erst vereinfachen. Typischer Fehler: «Prozent ist immer ein Bruch, also ℚ»."
+    },
+    {
+      "id": "f-zb-52",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 1,
+      "frage": "«√81 ist irrational.»",
+      "richtig": false,
+      "erklaerung": "√81 = 9 ∈ ℕ, weil 81 = 9² eine Quadratzahl ist. Irrational sind nur Wurzeln aus natürlichen Zahlen, die keine Quadratzahlen sind."
+    },
+    {
+      "id": "f-zb-53",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 1,
+      "frage": "«Jede natürliche Zahl ist eine reelle Zahl.»",
+      "richtig": true,
+      "erklaerung": "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ: Jede natürliche Zahl ist ganz, rational und reell, z. B. 5 = 5/1 hat einen Punkt auf der Zahlengeraden."
+    },
+    {
+      "id": "f-zb-54",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 2,
+      "frage": "«Jede Wurzel aus einer natürlichen Zahl ist irrational.»",
+      "richtig": false,
+      "erklaerung": "Gegenbeispiel: √9 = 3 ist natürlich. Richtig wäre: «**Manche** Wurzeln aus natürlichen Zahlen sind irrational» (z. B. √2), nämlich genau die aus Nicht-Quadratzahlen."
+    },
+    {
+      "id": "f-zb-55",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "zuordnen",
+      "schwierigkeit": 3,
+      "frage": "Welches Wort macht den Satz wahr: «Jede», «Manche» oder «Keine»?",
+      "paare": [
+        {
+          "links": "… rationale Zahl ist eine ganze Zahl.",
+          "rechts": "Manche"
+        },
+        {
+          "links": "… negative Zahl ist eine natürliche Zahl.",
+          "rechts": "Keine"
+        },
+        {
+          "links": "… ganze Zahl ist eine reelle Zahl.",
+          "rechts": "Jede"
+        },
+        {
+          "links": "… abbrechende Dezimalzahl ist irrational.",
+          "rechts": "Keine"
+        },
+        {
+          "links": "… reelle Zahl ist rational.",
+          "rechts": "Manche"
+        },
+        {
+          "links": "… Prozentzahl wie 40 % oder 250 % ist rational.",
+          "rechts": "Jede"
+        }
+      ],
+      "erklaerung": "Manche rationale Zahlen sind ganz (6/3 = 2), andere nicht (1/2). Keine negative Zahl ist natürlich (ℕ = 1, 2, 3, …). Jede ganze Zahl ist reell (ℤ ⊂ ℝ). Keine abbrechende Dezimalzahl ist irrational (0,125 = 1/8). Manche reelle Zahlen sind rational (0,5), andere nicht (√2). Jede Prozentzahl p % = p/100 ist ein Bruch."
+    },
+    {
+      "id": "f-zb-56",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 3,
+      "frage": "«Das Produkt zweier irrationaler Zahlen ist immer irrational.»",
+      "richtig": false,
+      "erklaerung": "Ein Gegenbeispiel genügt: √2 · √2 = 2, und 2 ist natürlich. Es gibt aber auch irrationale Produkte, z. B. √2 · √3 = √6. Für «immer» bräuchte es eine Begründung ohne Ausnahme."
+    },
+    {
+      "id": "f-zb-57",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "reihenfolge",
+      "schwierigkeit": 2,
+      "frage": "Vereinfache zuerst und ordne dann aufsteigend (die kleinste Zahl zuerst).",
+      "elemente": [
+        "−√9",
+        "−5/2",
+        "0,3̅ (Periode 3)",
+        "√2",
+        "150 %",
+        "7/4"
+      ],
+      "erklaerung": "Vereinfachen: −√9 = −3; −5/2 = −2,5; 0,3̅ = 0,333…; √2 ≈ 1,414; 150 % = 1,5; 7/4 = 1,75. Also −3 < −2,5 < 0,333… < 1,414… < 1,5 < 1,75."
+    },
+    {
+      "id": "f-zb-58",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "offen",
+      "schwierigkeit": 2,
+      "frage": "Fülle die Tabelle aus (Kreuz in jeder Menge, in der die Zahl liegt) und begründe kurz: −6, √49, 0,8, √12, 45/9.",
+      "musterloesung": "| Zahl | ℕ | ℤ | ℚ | ℝ | Begründung |\n| --- | --- | --- | --- | --- | --- |\n| −6 |  | × | × | × | negative ganze Zahl |\n| √49 | × | × | × | × | √49 = 7 |\n| 0,8 |  |  | × | × | 0,8 = 4/5 |\n| √12 |  |  |  | × | 12 ist keine Quadratzahl, also irrational |\n| 45/9 | × | × | × | × | 45/9 = 5 |",
+      "stichworte": [
+        "vorher vereinfacht",
+        "alle Mengen ab der kleinsten angekreuzt",
+        "√12 nur in ℝ",
+        "45/9 = 5"
+      ],
+      "erklaerung": "In der Probeprüfung gab es pro vollständig richtiger Zeile 1 Punkt. Verlangt sind die Kreuze; die Begründung hilft dir, Fehler zu vermeiden."
+    },
+    {
+      "id": "f-zb-59",
+      "lernzielId": "lz-mengen-zuordnen",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Ergänze mit «Jede», «Manche» oder «Keine» und belege mit zwei Beispielen: a) … Prozentzahl ist eine natürliche Zahl. b) … Zahl aus ℤ ist rational. c) … irrationale Zahl ist eine ganze Zahl.",
+      "musterloesung": "**a) Manche.** 300 % = 3 ∈ ℕ (Ja-Beispiel), aber 45 % = 9/20 ∉ ℕ (Nein-Beispiel).\n\n**b) Jede.** −4 = −4/1 und 0 = 0/1: Jede ganze Zahl ist ein Bruch mit Nenner 1 (ℤ ⊂ ℚ).\n\n**c) Keine.** √2 und π sind keine ganzen Zahlen; jede ganze Zahl ist ein Bruch, irrationale Zahlen sind es nie.",
+      "stichworte": [
+        "a) Manche mit Ja- und Nein-Beispiel",
+        "b) Jede, Nenner 1",
+        "c) Keine",
+        "ℤ ⊂ ℚ"
+      ],
+      "erklaerung": "Bei «Manche» braucht es ein Ja- **und** ein Nein-Beispiel. Bei «Jede» und «Keine» belegen Beispiele die Aussage nur; die eigentliche Begründung ist die allgemeine Regel (Nenner 1 bzw. ℤ ⊂ ℚ)."
+    },
+    {
+      "id": "f-zb-60",
+      "lernzielId": "lz-dicht",
+      "typ": "zahl",
+      "schwierigkeit": 1,
+      "richtig": 0.416667,
+      "toleranz": 0.0005,
+      "frage": "Berechne den Mittelwert von 1/3 und 1/2 als gekürzten Bruch (Eingabe z. B. 3/4).",
+      "erklaerung": "**5/12.** (1/3 + 1/2)/2 = (2/6 + 3/6)/2 = (5/6)/2 = 5/12. Kontrolle: 4/12 < 5/12 < 6/12 ✓"
+    },
+    {
+      "id": "f-zb-61",
+      "lernzielId": "lz-dicht",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "richtig": 0.357143,
+      "toleranz": 0.0005,
+      "frage": "Berechne den Mittelwert von 2/7 und 3/7 als gekürzten Bruch (Eingabe z. B. 3/4).",
+      "erklaerung": "**5/14.** (2/7 + 3/7)/2 = (5/7)/2 = 5/14. Kontrolle mit Nenner 14: 4/14 < 5/14 < 6/14 ✓ Obwohl die Zähler 2 und 3 «nebeneinander» liegen, ist dazwischen Platz."
+    },
+    {
+      "id": "f-zb-62",
+      "lernzielId": "lz-dicht",
+      "typ": "zahl",
+      "schwierigkeit": 3,
+      "richtig": -0.041667,
+      "toleranz": 0.0005,
+      "frage": "Berechne den Mittelwert von −1/4 und 1/6 als gekürzten Bruch (Eingabe z. B. −3/4).",
+      "erklaerung": "**−1/24.** −1/4 + 1/6 = −3/12 + 2/12 = −1/12; halbiert: −1/12 : 2 = −1/24. Kontrolle: −6/24 < −1/24 < 4/24 ✓ Typischer Fehler: das Minus beim Addieren verlieren (+5/12 statt −1/12)."
+    },
+    {
+      "id": "f-zb-63",
+      "lernzielId": "lz-dicht",
+      "typ": "einfachwahl",
+      "schwierigkeit": 1,
+      "frage": "Wie viele rationale Zahlen liegen zwischen 0,7 und 0,71?",
+      "optionen": [
+        "keine, 0,7 und 0,71 sind Nachbarn",
+        "unendlich viele",
+        "genau 9 (0,701 bis 0,709)",
+        "genau 99"
+      ],
+      "richtig": 1,
+      "erklaerung": "ℚ ist dicht: Zwischen zwei verschiedenen rationalen Zahlen liegen unendlich viele weitere, z. B. 0,701, 0,705, 0,7051, 0,70511 … Mit immer mehr Nachkommastellen gibt es keine Grenze. 9 wären nur die Zahlen mit drei Nachkommastellen."
+    },
+    {
+      "id": "f-zb-64",
+      "lernzielId": "lz-dicht",
+      "typ": "mehrfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Welche Zahlen liegen **zwischen** 3/5 und 2/3?",
+      "optionen": [
+        "5/8",
+        "0,65",
+        "7/10",
+        "0,6̅ (Periode 6)",
+        "19/30",
+        "0,59"
+      ],
+      "richtig": [
+        0,
+        1,
+        4
+      ],
+      "erklaerung": "3/5 = 0,6 und 2/3 = 0,666… 5/8 = 0,625, 0,65 und 19/30 = 0,6333… liegen dazwischen. 7/10 = 0,7 ist zu gross, 0,59 zu klein, und 0,6̅ = 2/3 ist die Grenze selbst, liegt also nicht dazwischen."
+    },
+    {
+      "id": "f-zb-65",
+      "lernzielId": "lz-dicht",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 1,
+      "frage": "«Zwischen 5/9 und 6/9 liegt keine rationale Zahl, weil 5 und 6 nebeneinanderliegen.»",
+      "richtig": false,
+      "erklaerung": "Erweitern mit 2: 10/18 und 12/18, dazwischen liegt 11/18. Oder der Mittelwert (5/9 + 6/9)/2 = 11/18. Zwischen zwei verschiedenen rationalen Zahlen ist immer Platz."
+    },
+    {
+      "id": "f-zb-66",
+      "lernzielId": "lz-dicht",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 1,
+      "frage": "«Zwischen 1/5 und 1/4 liegen unendlich viele rationale Zahlen.»",
+      "richtig": true,
+      "erklaerung": "Richtig, ℚ ist dicht. Zum Beispiel: Nenner 20 → 4/20 und 5/20; mit Nenner 40 → 8/40 … 10/40, dazwischen 9/40; mit Nenner 400 (80/400 und 100/400) passen schon 19 Zahlen dazwischen, und so weiter ohne Ende."
+    },
+    {
+      "id": "f-zb-67",
+      "lernzielId": "lz-dicht",
+      "typ": "einfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Mit welcher **kleinsten** Zahl musst du 3/8 und 4/8 erweitern, damit genau drei Brüche mit dem neuen Nenner dazwischen Platz haben?",
+      "optionen": [
+        "mit 2",
+        "mit 4",
+        "mit 3",
+        "mit 10"
+      ],
+      "richtig": 1,
+      "erklaerung": "Mit 4: 12/32 und 16/32, dazwischen 13/32, 14/32, 15/32 – genau drei. Mit 2 (6/16, 8/16) passt nur 7/16, mit 3 (9/24, 12/24) nur 10/24 und 11/24. Mit 10 hätten sogar neun Platz, das ist aber nicht der kleinste Faktor."
+    },
+    {
+      "id": "f-zb-68",
+      "lernzielId": "lz-dicht",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "richtig": 0.183333,
+      "toleranz": 0.0005,
+      "frage": "Mache 1/6 und 1/5 gleichnamig mit dem Nenner 60. Welcher Bruch mit Nenner 60 liegt dazwischen? Gib ihn gekürzt ein (Eingabe z. B. 3/4).",
+      "erklaerung": "**11/60.** 1/6 = 10/60 und 1/5 = 12/60, dazwischen liegt 11/60 (lässt sich nicht kürzen). Mit dem Hauptnenner 30 (5/30 und 6/30) wäre kein Platz gewesen – darum der doppelte Nenner."
+    },
+    {
+      "id": "f-zb-69",
+      "lernzielId": "lz-dicht",
+      "typ": "reihenfolge",
+      "schwierigkeit": 2,
+      "frage": "Alle diese Zahlen liegen zwischen 1/3 und 3/8 (Grenzen eingeschlossen). Ordne sie aufsteigend.",
+      "elemente": [
+        "1/3",
+        "0,34̅ (Vorperiode 3, Periode 4)",
+        "7/20",
+        "9/25",
+        "3/8"
+      ],
+      "erklaerung": "Als Dezimalzahlen: 1/3 = 0,3333…; 0,34̅ = 0,3444…; 7/20 = 0,35; 9/25 = 0,36; 3/8 = 0,375. Alle liegen zwischen 1/3 und 3/8 – ein Beispiel dafür, wie dicht die rationalen Zahlen liegen."
+    },
+    {
+      "id": "f-zb-70",
+      "lernzielId": "lz-dicht",
+      "typ": "einfachwahl",
+      "schwierigkeit": 3,
+      "frage": "Welche rationale Zahl liegt zwischen 1,7 und √3? (√3 = 1,7320…)",
+      "optionen": [
+        "1,74",
+        "1,73̅ (Vorperiode 7, Periode 3)",
+        "1,69",
+        "1,73"
+      ],
+      "richtig": 3,
+      "erklaerung": "1,7 < 1,73 < 1,7320… ✓ 1,74 ist grösser als √3, 1,69 kleiner als 1,7. Die Falle: 1,73̅ = 1,7333… ist grösser als √3 = 1,7320…, obwohl es mit 1,73 beginnt. Kontrolle ohne Rechner: 1,73² = 2,9929 < 3, also 1,73 < √3."
+    },
+    {
+      "id": "f-zb-71",
+      "lernzielId": "lz-dicht",
+      "typ": "offen",
+      "schwierigkeit": 2,
+      "frage": "Gib drei rationale Zahlen an, die zwischen −2 und −1,9 liegen, und kontrolliere die Reihenfolge.",
+      "musterloesung": "Mit zwei Nachkommastellen ist Platz: −2 = −2,00 und −1,9 = −1,90.\n\nZum Beispiel: **−1,99, −1,95, −1,91** (auch −1,999 oder der Mittelwert −1,95).\n\nKontrolle: −2 < −1,99 < −1,95 < −1,91 < −1,9 ✓ (bei negativen Zahlen ist die Zahl näher bei 0 die grössere)",
+      "stichworte": [
+        "mehr Nachkommastellen",
+        "drei Zahlen dazwischen",
+        "Reihenfolge bei negativen Zahlen",
+        "Kontrolle"
+      ],
+      "erklaerung": "Typischer Fehler: −2,05 angeben. Das ist kleiner als −2 und liegt ausserhalb. Auf der Zahlengeraden liegt −1,9 rechts von −2."
+    },
+    {
+      "id": "f-zb-72",
+      "lernzielId": "lz-dicht",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Finde drei rationale Zahlen zwischen 4/9 und 1/2, indem du gleichnamig machst und weiter erweiterst. Gib sie gekürzt an.",
+      "musterloesung": "| Rechnung | Begründung |\n| --- | --- |\n| 4/9 = 8/18, 1/2 = 9/18 | Hauptnenner 18: zwischen 8 und 9 kein Platz |\n| 4/9 = 32/72, 1/2 = 36/72 | mit 4 erweitern |\n| 33/72, 34/72, 35/72 | drei Zähler dazwischen |\n| **11/24, 17/36, 35/72** | kürzen durch 3 bzw. 2 |\n\nKontrolle: 0,444… < 0,458… < 0,472… < 0,486… < 0,5 ✓",
+      "stichworte": [
+        "Hauptnenner 18",
+        "mit 4 erweitert",
+        "33/72, 34/72, 35/72",
+        "gekürzt"
+      ],
+      "erklaerung": "Auch andere Lösungen sind richtig, z. B. der Mittelwert 17/36 und danach die Mittelwerte zu den Rändern. Wichtig ist, dass die Zahlen wirklich zwischen 4/9 und 1/2 liegen und gekürzt sind."
+    },
+    {
+      "id": "f-zb-73",
+      "lernzielId": "lz-dicht",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Begründe, warum zwischen zwei verschiedenen rationalen Zahlen a < b immer **unendlich viele** rationale Zahlen liegen. Warum gibt es keine «nächstgrössere» rationale Zahl nach 0?",
+      "musterloesung": "Der Mittelwert m = (a + b)/2 liegt genau in der Mitte, also a < m < b. Er ist wieder rational: Summe und Division durch 2 von Brüchen ergeben wieder einen Bruch.\n\nJetzt wiederhole ich das mit a und m, dann mit a und dem neuen Mittelwert und so weiter. Jedes Mal entsteht eine neue Zahl dazwischen, das hört nie auf: unendlich viele.\n\nGäbe es eine kleinste positive rationale Zahl r, dann wäre r/2 auch rational, positiv und kleiner als r – Widerspruch. Also gibt es keine «nächste» Zahl nach 0.",
+      "stichworte": [
+        "Mittelwert liegt dazwischen",
+        "Mittelwert ist rational",
+        "wiederholen",
+        "r/2 ist kleiner"
+      ],
+      "ergaenzt": true,
+      "erklaerung": "Der Kern ist: Der Mittelwert zweier Brüche ist wieder ein Bruch (ℚ ist abgeschlossen bezüglich Addition und Division durch 2). Deshalb kann man das Halbieren beliebig oft wiederholen."
+    },
+    {
+      "id": "f-zb-74",
+      "lernzielId": "lz-wurzel2",
+      "typ": "zahl",
+      "schwierigkeit": 1,
+      "frage": "Wie oft kommt der Primfaktor 2 in der Zerlegung von 72² vor? (72 = 2³ · 3²)",
+      "richtig": 6,
+      "toleranz": 0,
+      "einheit": "Mal",
+      "erklaerung": "72² = (2³ · 3²)² = 2⁶ · 3⁴: Beim Quadrieren verdoppelt sich der Exponent 3 zu 6. Die 2 kommt also 6-mal vor – eine gerade Anzahl, wie bei jeder Quadratzahl."
+    },
+    {
+      "id": "f-zb-75",
+      "lernzielId": "lz-wurzel2",
+      "typ": "einfachwahl",
+      "schwierigkeit": 1,
+      "frage": "Welches ist die Primfaktorzerlegung von 180?",
+      "optionen": [
+        "2² · 3² · 5",
+        "2 · 3² · 10",
+        "2³ · 3 · 5",
+        "2² · 3 · 15"
+      ],
+      "richtig": 0,
+      "erklaerung": "180 = 18 · 10 = 2 · 3² · 2 · 5 = 2² · 3² · 5. In den anderen Varianten sind 10 und 15 keine Primzahlen, und 2³ · 3 · 5 = 120."
+    },
+    {
+      "id": "f-zb-76",
+      "lernzielId": "lz-wurzel2",
+      "typ": "mehrfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Welche Zahlen sind **Quadratzahlen**? Entscheide nur anhand der Zerlegung.",
+      "optionen": [
+        "2⁴ · 3²",
+        "2³ · 5²",
+        "3² · 5² · 7²",
+        "2 · 3⁴",
+        "2⁶ · 11²",
+        "5⁴ · 7"
+      ],
+      "richtig": [
+        0,
+        2,
+        4
+      ],
+      "erklaerung": "Quadratzahl ⇔ alle Exponenten gerade. 2⁴ · 3² = 12², 3² · 5² · 7² = 105², 2⁶ · 11² = 88². Bei 2³ · 5² (Exponent 3), 2 · 3⁴ (Exponent 1) und 5⁴ · 7 (Exponent 1) kommt ein Primfaktor ungerade oft vor."
+    },
+    {
+      "id": "f-zb-77",
+      "lernzielId": "lz-wurzel2",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "frage": "2⁴ · 3² · 5² ist eine Quadratzahl. Von welcher Zahl?",
+      "richtig": 60,
+      "toleranz": 0,
+      "erklaerung": "Exponenten halbieren: 2² · 3 · 5 = 4 · 3 · 5 = 60. Kontrolle: 60² = 3600 = 16 · 9 · 25 ✓"
+    },
+    {
+      "id": "f-zb-78",
+      "lernzielId": "lz-wurzel2",
+      "typ": "kurzantwort",
+      "schwierigkeit": 1,
+      "frage": "Wie heisst ein Beweis, bei dem man das Gegenteil der Behauptung annimmt und daraus etwas Unmögliches folgert?",
+      "akzeptiert": [
+        "Widerspruchsbeweis",
+        "Beweis durch Widerspruch",
+        "indirekter Beweis"
+      ],
+      "erklaerung": "Das ist ein **Widerspruchsbeweis** (Beweis durch Widerspruch): Annahme des Gegenteils → korrekte Schlüsse → Widerspruch → die Annahme war falsch, die Behauptung stimmt."
+    },
+    {
+      "id": "f-zb-79",
+      "lernzielId": "lz-wurzel2",
+      "typ": "reihenfolge",
+      "schwierigkeit": 2,
+      "frage": "Bringe die Schritte des Beweises «√3 ist irrational» in die richtige Reihenfolge.",
+      "elemente": [
+        "Annahme: √3 = a/b mit natürlichen Zahlen a und b",
+        "Quadrieren: 3 = a²/b²",
+        "Mit b² multiplizieren: 3 · b² = a²",
+        "Primfaktor 3 zählen: in a² gerade oft, in 3 · b² ungerade oft",
+        "Widerspruch, denn die Primfaktorzerlegung ist eindeutig",
+        "Die Annahme ist falsch: √3 ist irrational"
+      ],
+      "erklaerung": "Gleicher Aufbau wie bei √2, nur mit dem Primfaktor 3: a² und b² sind Quadratzahlen (3 gerade oft), 3 · b² hat einen Faktor 3 mehr (ungerade oft). Dieselbe Zahl kann nicht zwei verschiedene Zerlegungen haben."
+    },
+    {
+      "id": "f-zb-80",
+      "lernzielId": "lz-wurzel2",
+      "typ": "einfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Warum funktioniert der Beweis bei √4 **nicht**?",
+      "optionen": [
+        "4 · b² = 2² · b²: Die 2 kommt beidseitig gerade oft vor, kein Widerspruch – √4 = 2 ist rational.",
+        "Weil 4 keine Primzahl ist; bei Zahlen, die keine Primzahlen sind, funktioniert der Beweis grundsätzlich nie.",
+        "Er funktioniert schon: Auch √4 ist irrational, der Rechner zeigt nur gerundet 2 an.",
+        "Weil man bei √4 die Gleichung nicht quadrieren darf, sonst entsteht 4 = a²/b²."
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Beweis muss bei √4 scheitern, sonst wäre er falsch: √4 = 2 = 2/1. «Keine Primzahl» ist kein Grund – bei √6 oder √18 klappt der Beweis, weil dort ein Primfaktor ungerade oft vorkommt."
+    },
+    {
+      "id": "f-zb-81",
+      "lernzielId": "lz-wurzel2",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 1,
+      "frage": "«Niemand in der Klasse hat einen Bruch gefunden, dessen Quadrat genau 2 ist. Damit ist bewiesen, dass √2 irrational ist.»",
+      "richtig": false,
+      "erklaerung": "Es gibt unendlich viele Brüche, man kann nie alle prüfen. Vielleicht hätte man nur länger suchen müssen. Ein Beweis muss alle Brüche gleichzeitig ausschliessen – das leistet der Widerspruchsbeweis mit der Primfaktorzerlegung."
+    },
+    {
+      "id": "f-zb-82",
+      "lernzielId": "lz-wurzel2",
+      "typ": "einfachwahl",
+      "schwierigkeit": 3,
+      "frage": "Du willst beweisen, dass √18 irrational ist. Aus √18 = a/b folgt 18 · b² = a², also 2 · 3² · b² = a². Mit welchem Primfaktor argumentierst du?",
+      "optionen": [
+        "mit der 3, denn sie kommt in 18 · b² ungerade oft vor",
+        "mit der 18",
+        "mit der 2, denn sie kommt in 18 · b² ungerade oft vor",
+        "gar nicht, √18 ist rational"
+      ],
+      "richtig": 2,
+      "erklaerung": "18 = 2 · 3². Die 3 kommt in 18 · b² gerade oft vor (2 + gerade) – damit gibt es keinen Widerspruch. Die 2 kommt in 18 · b² ungerade oft vor (1 + gerade), in a² aber gerade oft: Widerspruch. 18 ist keine Primzahl, und √18 ist irrational, weil 18 keine Quadratzahl ist."
+    },
+    {
+      "id": "f-zb-83",
+      "lernzielId": "lz-wurzel2",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Beweise Schritt für Schritt, dass √5 irrational ist. Schreibe zu jedem Schritt die Begründung.",
+      "musterloesung": "| Schritt | Begründung |\n| --- | --- |\n| Annahme: √5 = a/b mit a, b ∈ ℕ | Gegenteil der Behauptung |\n| 5 = a²/b² | quadrieren |\n| 5 · b² = a² | mit b² multiplizieren |\n| in a² kommt die 5 gerade oft vor | Quadratzahl: Exponenten verdoppelt (0-mal ist gerade) |\n| in b² gerade oft, in 5 · b² ungerade oft | ein Faktor 5 mehr |\n| 5 · b² und a² sind dieselbe Zahl | Gleichung |\n| **Widerspruch** | die Primfaktorzerlegung ist eindeutig |\n\n**Also** war die Annahme falsch: √5 ist irrational. ■",
+      "stichworte": [
+        "Annahme √5 = a/b",
+        "5b² = a²",
+        "Faktor 5 gerade / ungerade oft",
+        "eindeutige Primfaktorzerlegung",
+        "Annahme falsch"
+      ],
+      "erklaerung": "Die zwei Zutaten des Beweises: Quadrieren verdoppelt die Exponenten (Quadratzahlen haben jeden Primfaktor gerade oft) und die Primfaktorzerlegung ist eindeutig."
+    },
+    {
+      "id": "f-zb-84",
+      "lernzielId": "lz-wurzel2",
+      "typ": "offen",
+      "schwierigkeit": 2,
+      "frage": "Erkläre in eigenen Worten, wie ein Widerspruchsbeweis funktioniert und warum der Beweis für √2 stärker ist als jede noch so lange Suche nach einem passenden Bruch.",
+      "musterloesung": "Beim **Widerspruchsbeweis** nimmt man das Gegenteil der Behauptung an (hier: «√2 = a/b ist ein Bruch»). Daraus zieht man nur korrekte Schlüsse, bis etwas Unmögliches herauskommt (hier: dieselbe Zahl 2b² = a² hätte den Faktor 2 einmal gerade und einmal ungerade oft). Weil die Schlüsse stimmen, muss die Annahme falsch sein.\n\nDer Beweis benutzt nirgends, wie gross a und b sind. Er schliesst **alle** Brüche auf einmal aus. Eine Suche prüft nur endlich viele Brüche – es gibt aber unendlich viele.",
+      "stichworte": [
+        "Gegenteil annehmen",
+        "korrekte Schlüsse",
+        "Widerspruch",
+        "Annahme falsch",
+        "alle Brüche auf einmal"
+      ],
+      "erklaerung": "Wichtig ist die Logik: Der Widerspruch trifft die Annahme, nicht die Behauptung. Und: Probieren kann nie alle unendlich vielen Brüche erfassen."
+    },
+    {
+      "id": "f-zb-85",
+      "lernzielId": "lz-wurzel2",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 3,
+      "frage": "«Ist b ungerade, kommt der Faktor 2 in b² 0-mal vor. Dann funktioniert der Beweis für √2 nicht mehr, weil 0 weder gerade noch ungerade ist.»",
+      "richtig": false,
+      "erklaerung": "0 ist eine gerade Zahl. Kommt die 2 in b² 0-mal vor, kommt sie in 2 · b² genau 1-mal vor – ungerade. In a² kommt sie gerade oft vor (eventuell 0-mal). Der Widerspruch bleibt bestehen."
+    },
+    {
+      "id": "f-zb-86",
+      "lernzielId": "lz-heron",
+      "typ": "einfachwahl",
+      "schwierigkeit": 1,
+      "frage": "Wie lautet die Formel des Heron-Verfahrens für √n?",
+      "optionen": [
+        "aᵢ₊₁ = ½ · (aᵢ + n)",
+        "aᵢ₊₁ = (aᵢ · n)/2",
+        "aᵢ₊₁ = ½ · (aᵢ + n/aᵢ)",
+        "aᵢ₊₁ = ½ · (aᵢ − n/aᵢ)"
+      ],
+      "richtig": 2,
+      "erklaerung": "Neue Schätzung = Mittelwert aus Breite aᵢ und Höhe n/aᵢ des Rechtecks mit Fläche n. Typischer Fehler: den Mittelwert von aᵢ und n bilden – dann ist die Fläche nicht mehr n."
+    },
+    {
+      "id": "f-zb-87",
+      "lernzielId": "lz-heron",
+      "typ": "zahl",
+      "schwierigkeit": 1,
+      "frage": "Heron-Verfahren für √12 mit Startwert a₀ = 3. Berechne a₁.",
+      "richtig": 3.5,
+      "toleranz": 0,
+      "erklaerung": "b₀ = 12 : 3 = 4 (Rechteck 3 × 4), a₁ = (3 + 4)/2 = 3,5 = 7/2. Kontrolle: 3,5² = 12,25, knapp über 12 ✓"
+    },
+    {
+      "id": "f-zb-88",
+      "lernzielId": "lz-heron",
+      "typ": "zahl",
+      "schwierigkeit": 2,
+      "richtig": 3.333333,
+      "toleranz": 0.0005,
+      "frage": "Heron-Verfahren für √11 mit Startwert a₀ = 3. Berechne a₁ als gekürzten Bruch (Eingabe z. B. 7/2).",
+      "erklaerung": "**10/3.** b₀ = 11/3, a₁ = ½ · (3 + 11/3) = ½ · (9/3 + 11/3) = ½ · 20/3 = 10/3 ≈ 3,333. Kontrolle: (10/3)² = 100/9 ≈ 11,1 ✓"
+    },
+    {
+      "id": "f-zb-89",
+      "lernzielId": "lz-heron",
+      "typ": "zahl",
+      "schwierigkeit": 3,
+      "richtig": 2.645833,
+      "toleranz": 0.0005,
+      "frage": "Heron-Verfahren für √7 mit Startwert a₀ = 3, ohne Rechner. Berechne a₂ als gekürzten Bruch (Eingabe z. B. 7/2).",
+      "erklaerung": "**127/48.** b₀ = 7/3; a₁ = ½ · (9/3 + 7/3) = 8/3. b₁ = 7 : 8/3 = 21/8; a₂ = ½ · (8/3 + 21/8) = ½ · (64/24 + 63/24) = 127/48 ≈ 2,6458. Der Rechner zeigt √7 ≈ 2,6458 – schon nach zwei Runden sehr nahe."
+    },
+    {
+      "id": "f-zb-90",
+      "lernzielId": "lz-heron",
+      "typ": "einfachwahl",
+      "schwierigkeit": 2,
+      "frage": "Warum liegt √n immer zwischen aᵢ und bᵢ = n/aᵢ?",
+      "optionen": [
+        "Weil aᵢ in jeder Runde kleiner als √n bleibt und bᵢ grösser.",
+        "Weil aᵢ · bᵢ = n: Ist einer zu gross, ist der andere zu klein.",
+        "Weil der Startwert immer zwischen 1 und n gewählt werden muss.",
+        "Weil aᵢ und bᵢ nach der ersten Runde immer gleich gross sind."
+      ],
+      "richtig": 1,
+      "erklaerung": "Wären beide grösser als √n, wäre ihr Produkt grösser als n; wären beide kleiner, wäre es kleiner. Da aᵢ · bᵢ = n gilt, liegt einer darüber und einer darunter. Der Mittelwert liegt dazwischen und ist darum besser als die schlechtere der beiden Seiten."
+    },
+    {
+      "id": "f-zb-91",
+      "lernzielId": "lz-heron",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 1,
+      "frage": "«Beim Heron-Verfahren darf man den Startwert a₀ = 0 wählen.»",
+      "richtig": false,
+      "erklaerung": "Dann müsste man b₀ = n/0 berechnen, und durch 0 kann man nicht teilen. Jeder Startwert a₀ > 0 funktioniert; ein schlechter braucht nur mehr Runden."
+    },
+    {
+      "id": "f-zb-92",
+      "lernzielId": "lz-heron",
+      "typ": "einfachwahl",
+      "schwierigkeit": 3,
+      "frage": "Kim berechnet √8 mit Startwert 2 und schreibt: «b₀ = 8 − 2 = 6, a₁ = (2 + 6)/2 = 4». Was ist der Fehler und was ist richtig?",
+      "optionen": [
+        "Der Mittelwert ist falsch: a₁ = (2 + 6) · 2 = 16.",
+        "Kein Fehler: a₁ = 4 stimmt, denn 4 · 2 = 8.",
+        "Der Startwert ist falsch: Bei √8 muss man mit 8 starten.",
+        "b₀ = 8 : 2 = 4, also a₁ = (2 + 4)/2 = 3."
+      ],
+      "richtig": 3,
+      "erklaerung": "Das Rechteck soll die Fläche 8 haben: b₀ = 8 : 2 = 4 (nicht 8 − 2). Dann a₁ = (2 + 4)/2 = 3. Kontrolle: 3² = 9, nahe bei 8 ✓ Mit Kims Wert 4 wäre 4² = 16, viel zu gross."
+    },
+    {
+      "id": "f-zb-93",
+      "lernzielId": "lz-heron",
+      "typ": "wahrfalsch",
+      "schwierigkeit": 2,
+      "frage": "«Ändert sich die Anzeige des Rechners von Runde zu Runde nicht mehr, ist √5 exakt erreicht.»",
+      "richtig": false,
+      "erklaerung": "Es heisst nur, dass die Näherung genauer ist als das Display. Alle Heron-Werte sind rational, √5 ist irrational – exakt wird √5 nie erreicht."
+    },
+    {
+      "id": "f-zb-94",
+      "lernzielId": "lz-heron",
+      "typ": "reihenfolge",
+      "schwierigkeit": 1,
+      "frage": "Bringe die Schritte des Heron-Verfahrens in die richtige Reihenfolge.",
+      "elemente": [
+        "Startwert a₀ > 0 wählen",
+        "zweite Seite b₀ = n/a₀ berechnen",
+        "Mittelwert a₁ = (a₀ + b₀)/2 bilden",
+        "mit a₁ neu b₁ = n/a₁ berechnen und wiederholen"
+      ],
+      "erklaerung": "Erst ein Rechteck mit Fläche n (a₀ × n/a₀), dann der Mittelwert als neue Breite, dann wieder die passende Höhe – immer mit dem neuesten Wert."
+    },
+    {
+      "id": "f-zb-95",
+      "lernzielId": "lz-heron",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Führe für √13 mit Startwert a₀ = 4 zwei Runden des Heron-Verfahrens **ohne Rechner** durch. Gib a₂ als gekürzten Bruch an.",
+      "musterloesung": "| Rechnung | Begründung |\n| --- | --- |\n| b₀ = 13/4 | Fläche 13: b₀ = n/a₀ |\n| a₁ = ½ · (16/4 + 13/4) = ½ · 29/4 = 29/8 | Mittelwert |\n| b₁ = 13 : 29/8 = 13 · 8/29 = 104/29 | mit Kehrwert multiplizieren |\n| a₂ = ½ · (29/8 + 104/29) | Mittelwert, Hauptnenner 232 |\n| = ½ · (841/232 + 832/232) = ½ · 1673/232 | 29 · 29 = 841, 104 · 8 = 832 |\n| = **1673/464** ≈ 3,6056 | 1673 = 7 · 239, 464 = 2⁴ · 29: nicht kürzbar |\n\nKontrolle: a₁ · b₁ = 29/8 · 104/29 = 13 ✓; Rechner: √13 ≈ 3,6056.",
+      "stichworte": [
+        "b₀ = 13/4",
+        "a₁ = 29/8",
+        "b₁ = 104/29",
+        "a₂ = 1673/464"
+      ],
+      "erklaerung": "Beim Rechnen mit Brüchen gibt es keine Rundungsfehler. Die Kontrolle a₁ · b₁ = 13 zeigt, dass das Rechteck die richtige Fläche hat."
+    },
+    {
+      "id": "f-zb-96",
+      "lernzielId": "lz-heron",
+      "typ": "offen",
+      "schwierigkeit": 3,
+      "frage": "Begründe, warum das Heron-Verfahren mit dem Startwert 3 den Wert √7 **nie exakt** erreicht. Welche zwei Tatsachen brauchst du?",
+      "musterloesung": "**Tatsache 1:** Alle Werte sind rational. Der Startwert 3 ist rational. Aus einem rationalen aᵢ entstehen nur mit +, : und Halbieren die nächsten Werte n/aᵢ und ½ · (aᵢ + n/aᵢ) – und ℚ ist abgeschlossen bezüglich dieser Rechenarten. Also ist jedes aᵢ ein Bruch (z. B. a₁ = 8/3, a₂ = 127/48).\n\n**Tatsache 2:** √7 ist irrational, weil 7 keine Quadratzahl ist (Widerspruchsbeweis wie bei √2).\n\n**Folgerung:** Eine rationale Zahl kann nie gleich einer irrationalen sein. Das Verfahren kommt √7 beliebig nahe, erreicht es aber nie exakt.",
+      "stichworte": [
+        "alle Werte rational",
+        "ℚ abgeschlossen",
+        "√7 irrational",
+        "rational ≠ irrational"
+      ],
+      "erklaerung": "Die Begründung verbindet Kapitel 5 (√7 irrational) mit der Abgeschlossenheit von ℚ. Dass sich die Anzeige nicht mehr ändert, ist kein Gegenargument – es zeigt nur die Grenze des Displays."
+    }
+  ]
+}

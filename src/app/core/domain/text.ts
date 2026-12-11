@@ -29,8 +29,18 @@ export function normalisiereText(s: string): string {
  * Dreiergruppen trennen. Gibt null zurück, wenn keine Zahl erkennbar ist.
  */
 export function parseZahl(eingabe: string): number | null {
-  let s = eingabe.trim();
+  // Typografisches Minus (−) wie ein normales behandeln
+  let s = eingabe.trim().replace(/^−/, '-');
   if (!s) return null;
+
+  // Bruch wie 3/4, -3/4 oder gemischte Zahl wie 1 1/2 (Nenner 0 ergibt keine Zahl)
+  const bruch = s.match(/^(-?)\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)(?![\d.,/])/);
+  if (bruch) {
+    const nenner = Number(bruch[4]);
+    if (nenner === 0) return null;
+    const betrag = Number(bruch[2] ?? 0) + Number(bruch[3]) / nenner;
+    return bruch[1] ? -betrag : betrag;
+  }
 
   // Potenz wie 2^10 oder 2**10
   const potenz = s.match(/^(-?\d+(?:[.,]\d+)?)\s*(?:\^|\*\*)\s*(-?\d+)/);
