@@ -1,0 +1,1350 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-n-z-mengen",
+      "zusammenfassung": "### Die natürlichen Zahlen ℕ\n\nℕ = {1, 2, 3, 4, …} entsteht durch **Zählen**: bei 1 beginnen und immer um 1 weiterzählen. Es gibt keine grösste natürliche Zahl. Mit der Null schreibt man ℕ₀ = {0, 1, 2, 3, …}.\n\n> In diesem Skript gilt: 0 ∉ ℕ, aber 0 ∈ ℕ₀.\n\nNatürliche Zahlen liegen auf dem **Zahlenstrahl**: Er hat einen Anfang (bei 0 oder 1) und kein Ende.\n\n### Die ganzen Zahlen ℤ\n\nℤ = {…, −3, −2, −1, 0, 1, 2, 3, …}: die natürlichen Zahlen, die Null und die negativen Zahlen. Sie liegen auf der **Zahlengeraden**, die in beide Richtungen kein Ende hat. Negative Zahlen braucht es überall, wo es ein «unter null» gibt: Temperatur (−11 °C), Höhe (Totes Meer −430 m), Lift (Tiefgarage −2).\n\n| Symbol | Bedeutung | Beispiel |\n|---|---|---|\n| ∈ | ist Element von | −4 ∈ ℤ |\n| ∉ | ist nicht Element von | −4 ∉ ℕ |\n| ⊂ | ist Teilmenge von | ℕ ⊂ ℕ₀ ⊂ ℤ |\n\n**ℕ ⊂ ℤ** heisst: Jede natürliche Zahl ist auch eine ganze Zahl.\n\n### Ordnen\n\nJe weiter rechts eine Zahl auf der Zahlengeraden liegt, desto grösser ist sie.\n\n**Beispiel:** Ordne 3, −8, 0, −1, −5. Lösung: −8 < −5 < −1 < 0 < 3.\n\n### Zuerst ausrechnen, dann zuordnen\n\n- (−3) · (−5) = 15 ∈ ℕ  (minus mal minus gibt plus)\n- 6 − 6 = 0 ∈ ℕ₀, aber 0 ∉ ℕ\n- 2 − 9 = −7 ∈ ℤ, aber −7 ∉ ℕ₀\n- 2 : 8 = 1/4 liegt in keiner der drei Mengen\n\n**Achtung:**\n- Null ist weder positiv noch negativ.\n- −7 < −2, obwohl 7 > 2: Bei negativen Zahlen ist die Zahl mit dem grösseren Betrag die kleinere.\n\n> Jede Zahl aus ℕ liegt auch in ℕ₀ und ℤ: ℕ ⊂ ℕ₀ ⊂ ℤ.",
+      "merksaetze": [
+        "ℕ = {1, 2, 3, …}, ℕ₀ = {0, 1, 2, …}, ℤ = {…, −2, −1, 0, 1, 2, …}.",
+        "Je weiter rechts auf der Zahlengeraden, desto grösser: −7 < −2.",
+        "Null ist weder positiv noch negativ: 0 ∈ ℕ₀, 0 ∉ ℕ."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/za-zahlengerade-ganz.svg",
+          "alt": "Zahlengerade von −6 bis 6. Links die negativen ganzen Zahlen (rot), rechts die positiven ganzen Zahlen = ℕ (blau), die 0 ist weder positiv noch negativ. Punkte bei −5, −2 und 3.",
+          "legende": "Die Zahlengerade: je weiter rechts, desto grösser."
+        }
+      ]
+    },
+    {
+      "id": "lz-abgeschlossen",
+      "zusammenfassung": "Eine Zahlenmenge heisst **abgeschlossen bezüglich** einer Rechenart, wenn das Ergebnis **immer** wieder in der Menge liegt – egal, welche Zahlen der Menge man nimmt.\n\n| Rechenart | ℕ | ℤ |\n|---|---|---|\n| Addition | abgeschlossen | abgeschlossen |\n| Subtraktion | nicht abgeschlossen: 3 − 8 = −5 ∉ ℕ | abgeschlossen |\n| Multiplikation | abgeschlossen | abgeschlossen |\n| Division | nicht abgeschlossen: 2 : 5 = 2/5 ∉ ℕ | nicht abgeschlossen: 1 : 3 = 1/3 ∉ ℤ |\n\n### Nicht abgeschlossen? Ein Gegenbeispiel genügt\n\nUm zu zeigen, dass eine Menge **nicht** abgeschlossen ist, genügt **ein einziges Gegenbeispiel**. Schreibe es vollständig auf: Beide Zahlen liegen in der Menge, das Ergebnis nicht.\n\n**Beispiel (wie in der Prüfung):** «ℕ ist abgeschlossen bezüglich der Subtraktion.» → **falsch**. Gegenbeispiel: 4 ∈ ℕ, 9 ∈ ℕ, aber 4 − 9 = −5 ∉ ℕ.\n\n### Abgeschlossen? Beispiele genügen nicht\n\nPassende Beispiele zeigen nur, dass es **manchmal** klappt: 12 : 4 = 3 ∈ ℤ beweist nicht, dass ℤ bezüglich Division abgeschlossen ist. Für «abgeschlossen» braucht es eine Regel, die für alle Zahlen gilt. Beispiel gerade Zahlen: 2k + 2m = 2 · (k + m) ist wieder gerade.\n\n### Warum immer grössere Mengen?\n\nJedes Mal, wenn eine Rechenart aus einer Menge herausführt, erweitert man die Menge: Die Subtraktion führt von ℕ zu ℤ, die Division von ℤ zu ℚ (Brüche).\n\n**Achtung:**\n- «Oft keine ganze Zahl» heisst nicht «nie»: «Der Quotient zweier ganzer Zahlen ist nie eine ganze Zahl» ist falsch (12 : 4 = 3).\n- Ein Gegenbeispiel muss Zahlen **aus der Menge** verwenden: (−8) : 2 ist kein Gegenbeispiel für ℕ, weil −8 ∉ ℕ.\n\n> Abgeschlossen = das Ergebnis liegt **immer** wieder in der Menge. Zum Widerlegen genügt ein Gegenbeispiel. ℕ: + und ·. ℤ: +, − und ·.",
+      "merksaetze": [
+        "Abgeschlossen bezüglich einer Rechenart: Das Ergebnis liegt immer wieder in der Menge.",
+        "Ein einziges Gegenbeispiel widerlegt die Abgeschlossenheit; Beispiele allein beweisen sie nicht.",
+        "ℕ ist abgeschlossen bezüglich + und ·, ℤ bezüglich +, − und ·."
+      ]
+    },
+    {
+      "id": "lz-q-kuerzen",
+      "zusammenfassung": "### Die rationalen Zahlen ℚ\n\nTeilt man ganze Zahlen, entstehen Brüche. Sie bilden die Menge der **rationalen Zahlen**:\n\nℚ = { a/b | a, b ∈ ℤ, b ≠ 0 }\n\nGesprochen: «alle Zahlen a/b, wobei a und b ganze Zahlen sind und b nicht null ist». Die Bedingung b ≠ 0 steht da, weil man durch null nicht dividieren kann. Die Zahl oben heisst **Zähler**, die Zahl unten **Nenner**: Der Nenner sagt, in wie viele Teile das Ganze geteilt wird, der Zähler zählt die Teile.\n\nℚ braucht es wegen der **Division**: 1 : 4 = 1/4 ist keine ganze Zahl. Jede ganze Zahl ist auch rational, z. B. −3 = −3/1. Also gilt ℕ ⊂ ℤ ⊂ ℚ.\n\n### Erweitern und Kürzen\n\n- **Erweitern** mit k: Zähler **und** Nenner mit derselben Zahl k ≠ 0 multiplizieren: 2/3 = (2 · 2)/(3 · 2) = 4/6\n- **Kürzen** durch k: Zähler **und** Nenner durch dieselbe Zahl k ≠ 0 dividieren: 15/25 = (15 : 5)/(25 : 5) = 3/5\n\nDer **Wert** bleibt gleich: Das Ganze wird nur feiner (Erweitern) oder gröber (Kürzen) unterteilt. Erweitern mit 2 halbiert jedes Stück und verdoppelt die Anzahl gefärbter Stücke – doppelt so viele, halb so grosse Stücke sind gleich viel.\n\n### Vollständig kürzen mit dem ggT\n\nEin Bruch ist **vollständig gekürzt**, wenn Zähler und Nenner keinen gemeinsamen Teiler ausser 1 mehr haben. In einem Schritt geht es mit dem **grössten gemeinsamen Teiler (ggT)**.\n\n**Beispiel:** Kürze 90/150 vollständig.\n- 90 = 2 · 3² · 5  (Zähler zerlegen)\n- 150 = 2 · 3 · 5²  (Nenner zerlegen)\n- ggT = 2 · 3 · 5 = 30  (jeder gemeinsame Primfaktor, so oft wie in beiden)\n- 90/150 = (90 : 30)/(150 : 30) = **3/5**\n\nKontrolle: 3 · 30 = 90 und 5 · 30 = 150 ✓\n\n**Achtung:**\n- Nur aus Produkten kürzen, nie aus Summen: (2 + 6)/2 = 8/2 = 4, nicht 6.\n- Nicht vollständig gekürzte Ergebnisse geben in der Prüfung Abzug.\n\n> Erweitern und Kürzen ändern den Wert eines Bruchs nicht. Vollständig gekürzt heisst: Der ggT von Zähler und Nenner ist 1.",
+      "merksaetze": [
+        "ℚ = { a/b | a, b ∈ ℤ, b ≠ 0 }: Jede ganze Zahl ist rational, z. B. −3 = −3/1.",
+        "Erweitern und Kürzen: Zähler und Nenner mit derselben Zahl multiplizieren bzw. dividieren – der Wert bleibt gleich.",
+        "Vollständig kürzen in einem Schritt: durch den ggT (Primfaktoren, die in beiden vorkommen)."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/za-bruch-erweitern.svg",
+          "alt": "Oben ein Rechteck in 3 Teile geteilt, 2 gefärbt (2/3). Unten dasselbe Rechteck, jedes Teil halbiert: 6 Teile, 4 gefärbt (4/6). Die gefärbte Fläche ist gleich gross.",
+          "legende": "Erweitern mit 2: 2/3 = 4/6 – die gefärbte Fläche bleibt gleich."
+        }
+      ]
+    },
+    {
+      "id": "lz-hauptnenner",
+      "zusammenfassung": "### Gleichnamig machen\n\nBrüche **gleichnamig machen** heisst: sie so erweitern, dass sie denselben Nenner haben. Erst dann kann man sie addieren oder subtrahieren. Der kleinste gemeinsame Nenner heisst **Hauptnenner**; er ist das **kleinste gemeinsame Vielfache (kgV)** der Nenner.\n\n### Rezept mit Primfaktoren\n\n1. Alle Nenner in Primfaktoren zerlegen.\n2. Jeden vorkommenden Primfaktor in der **höchsten** vorkommenden Potenz nehmen.\n3. Alles multiplizieren: Das ist der Hauptnenner.\n4. Jeden Bruch mit «Hauptnenner : Nenner» erweitern.\n\n**Beispiel:** Mache 5/12 und 7/30 gleichnamig.\n\n| Zahl | Faktor 2 | Faktor 3 | Faktor 5 |\n|---|---|---|---|\n| 12 | 2² | 3 | – |\n| 30 | 2 | 3 | 5 |\n| kgV | 2² | 3 | 5 |\n\nHauptnenner = 2² · 3 · 5 = 60. Erweitern mit 60 : 12 = 5 und 60 : 30 = 2: 5/12 = 25/60 und 7/30 = 14/60.\n\nKontrolle: 60 ist durch 12 und durch 30 teilbar ✓\n\n### Ohne Primfaktoren: Vielfache auflisten\n\nBei kleinen Nennern geht es auch so: Vielfache von 6: 6, 12, **18**, 24, … Vielfache von 9: 9, **18**, 27, … Die kleinste gemeinsame Zahl, 18, ist der Hauptnenner.\n\n**Achtung:**\n- Das Produkt der Nenner (12 · 30 = 360) ist auch ein gemeinsamer Nenner, aber oft viel zu gross – dann musst du am Schluss stark kürzen.\n- Nicht mit dem ggT verwechseln: Beim ggT nimmt man die gemeinsamen Primfaktoren in der **kleinsten** Potenz (ggT(12, 30) = 6), beim kgV jeden Primfaktor in der **höchsten** Potenz.\n\n> Hauptnenner = kgV der Nenner: jeden Primfaktor in der höchsten vorkommenden Potenz.",
+      "merksaetze": [
+        "Hauptnenner = kleinstes gemeinsames Vielfaches (kgV) der Nenner.",
+        "Rezept: Nenner zerlegen, jeden Primfaktor in der höchsten Potenz nehmen, multiplizieren.",
+        "Erweiterungszahl = Hauptnenner : Nenner."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/za-primfaktor-baum.svg",
+          "alt": "Primfaktor-Baum: 72 verzweigt in 8 und 9, 8 in 2 und 4, 4 in 2 und 2, 9 in 3 und 3. Darunter: 72 = 2 · 2 · 2 · 3 · 3 = 2³ · 3².",
+          "legende": "Primfaktorzerlegung mit einem Baum: so lange zerlegen, bis nur noch Primzahlen übrig sind."
+        }
+      ]
+    },
+    {
+      "id": "lz-bruch-rechnen",
+      "zusammenfassung": "### Rechenregeln\n\n| Rechenart | Regel | Beispiel |\n|---|---|---|\n| Addieren, Subtrahieren | gleichnamig machen, Zähler addieren bzw. subtrahieren, Nenner bleibt | 1/4 + 1/6 = 3/12 + 2/12 = 5/12 |\n| Multiplizieren | Zähler mal Zähler, Nenner mal Nenner (vorher kürzen) | 2/3 · 9/10 = 3/5 |\n| Dividieren | mit dem **Kehrwert** des **zweiten** Bruchs multiplizieren | 3/5 : 9/10 = 3/5 · 10/9 = 2/3 |\n\n### Vorzeichen\n\n- a − (−b) = a + b  (minus minus wird plus)\n- (−a) · (−b) = a · b und (−a) : (−b) = a : b  (minus mal bzw. durch minus gibt plus)\n- a · (−b) = −(a · b)  (plus mal minus gibt minus)\n- −3/5 = (−3)/5 = 3/(−5): Das Minus darf vor dem Bruch, im Zähler oder im Nenner stehen.\n- Mehrere Faktoren: ungerade Anzahl Minus → Ergebnis negativ.\n\n### Gemischte Zahlen\n\n2 3/4 bedeutet 2 + 3/4 = 11/4 (2 · 4 + 3 = 11). Vor dem Rechnen immer in einen Bruch umwandeln. Bei −2 3/4 gilt das Minus für beide Teile: −(2 + 3/4) = −11/4.\n\n### Durchgerechnete Beispiele (wie in der Prüfung)\n\n**Addieren mit Vorzeichen:** −7/12 − (−3/8)\n- = −7/12 + 3/8  (minus minus wird plus)\n- = −14/24 + 9/24  (Hauptnenner 24)\n- = **−5/24**  (Zähler addieren)\n\n**Multiplizieren:** 15/16 · (−8/25)\n- = −(15 · 8)/(16 · 25)  (plus mal minus gibt minus, ein Bruchstrich)\n- = −(3 · 1)/(2 · 5) = **−3/10**  (15 und 25 durch 5, 8 und 16 durch 8)\n\n**Dividieren:** (−14/15) : (−21/10)\n- = 14/15 · 10/21  (minus durch minus gibt plus, Kehrwert)\n- = (2 · 2)/(3 · 3) = **4/9**  (14 und 21 durch 7, 10 und 15 durch 5)\n\n**Gemischte Zahlen:** 2 1/6 − 3 3/4\n- = 13/6 − 15/4  (2 · 6 + 1 = 13 und 3 · 4 + 3 = 15)\n- = 26/12 − 45/12  (Hauptnenner 12)\n- = **−19/12** = −1 7/12\n\n**Doppelbruch:** Zähler und Nenner zuerst einzeln ausrechnen, dann dividieren. Zähler 1/2 + 1/4 = 3/4, Nenner 3/8, also 3/4 : 3/8 = 3/4 · 8/3 = **2**.\n\n**Reihenfolge:** Klammern zuerst, dann Punkt vor Strich (· und : vor + und −), sonst von links nach rechts.\n\n**Kontrolle** mit einem Überschlag: −5/24 ≈ −0,21 und −0,58 + 0,375 ≈ −0,21 ✓\n\n> Addieren und Subtrahieren: Hauptnenner. Multiplizieren: vorher kürzen. Dividieren: Kehrwert des zweiten Bruchs. Am Schluss vollständig kürzen.",
+      "merksaetze": [
+        "Dividieren heisst: mit dem Kehrwert des zweiten Bruchs multiplizieren.",
+        "Minus minus wird plus; minus mal minus gibt plus.",
+        "Gemischte Zahlen zuerst umwandeln: −2 3/4 = −11/4."
+      ]
+    },
+    {
+      "id": "lz-bruch-fehler",
+      "zusammenfassung": "### So gehst du vor\n\n1. Die Rechnung **Zeile für Zeile** nachrechnen.\n2. Die **erste** falsche Zeile finden.\n3. Den Fehler in **einem Satz** benennen.\n4. Ab dort richtig weiterrechnen und vollständig kürzen.\n5. Mit einem **Überschlag** kontrollieren.\n\n### Die typischen Fehler\n\n| Fehler | falsch | richtig |\n|---|---|---|\n| Zähler und Nenner addiert | 1/2 + 1/5 = 2/7 | 5/10 + 2/10 = 7/10 |\n| Kehrwert vom falschen Bruch | 2/5 : 4/7 = 5/2 · 4/7 | 2/5 · 7/4 = 7/10 |\n| Vorzeichen verloren | 1/4 − (−1/2) = 1/4 − 1/2 | 1/4 + 1/2 = 3/4 |\n| gemischte Zahl als Produkt | 3 1/2 = 3 · 1/2 = 3/2 | 3 + 1/2 = 7/2 |\n| Minus nur beim Ganzen | −1 2/3 = −1 + 2/3 = −1/3 | −(1 + 2/3) = −5/3 |\n| aus Summen gekürzt | (5 + 10)/5 = 10 | 15/5 = 3 |\n| nicht vollständig gekürzt | 10/12 | 5/6 |\n| Punkt vor Strich missachtet | 1/2 + 1/2 · 4 = 1 · 4 = 4 | 1/2 + 2 = 5/2 |\n\n### Der Überschlag entlarvt Fehler\n\nBei 1/2 + 1/5 = 2/7 merkt man sofort: 2/7 ≈ 0,29 ist kleiner als 1/2 allein. Eine Summe zweier positiver Zahlen kann nicht kleiner sein als ein Summand.\n\n**Beispiel (wie in der Prüfung):** Finde den Fehler in 5/8 : (−5/6) = −8/5 · 5/6 = −4/3.\n- Fehler: Es wurde der Kehrwert des **ersten** statt des zweiten Bruchs genommen.\n- Richtig: 5/8 : (−5/6) = 5/8 · (−6/5) = −6/8 = **−3/4**\n- Kontrolle: −3/4 · (−5/6) = 15/24 = 5/8 ✓\n\n> Nenner werden nie addiert. Beim Dividieren kippt nur der zweite Bruch. Minus minus wird plus. Das Minus vor einer gemischten Zahl gilt für beide Teile.",
+      "merksaetze": [
+        "Fehler finden: erste falsche Zeile suchen, in einem Satz benennen, ab dort richtig weiterrechnen.",
+        "Häufigste Fehler: Nenner addiert, falscher Bruch gekippt, Minus verloren, nicht gekürzt.",
+        "Ein Überschlag mit Dezimalzahlen deckt viele Fehler auf."
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-za-01",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Zahlen liegen in **ℕ**? Rechne zuerst aus, wo nötig.",
+      "optionen": [
+        "12",
+        "0",
+        "−3",
+        "20 : 4",
+        "6 − 6",
+        "(−2) · (−5)",
+        "2 : 8"
+      ],
+      "richtig": [
+        0,
+        3,
+        5
+      ],
+      "erklaerung": "12 ∈ ℕ, 20 : 4 = 5 ∈ ℕ und (−2) · (−5) = 10 ∈ ℕ (minus mal minus gibt plus). 0 und 6 − 6 = 0 liegen nur in ℕ₀, nicht in ℕ. −3 ist eine negative ganze Zahl, und 2 : 8 = 1/4 ist gar keine ganze Zahl.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-02",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "zuordnen",
+      "frage": "Rechne aus und ordne jedem Term die **kleinste** passende Menge zu.",
+      "paare": [
+        {
+          "links": "−8",
+          "rechts": "ℤ, aber nicht ℕ₀"
+        },
+        {
+          "links": "0",
+          "rechts": "ℕ₀, aber nicht ℕ"
+        },
+        {
+          "links": "(−3) · (−4)",
+          "rechts": "ℕ"
+        },
+        {
+          "links": "7 − 10",
+          "rechts": "ℤ, aber nicht ℕ₀"
+        },
+        {
+          "links": "3 : 6",
+          "rechts": "in keiner der drei Mengen"
+        },
+        {
+          "links": "(−15) : (−5)",
+          "rechts": "ℕ"
+        }
+      ],
+      "erklaerung": "(−3) · (−4) = 12 und (−15) : (−5) = 3 sind natürliche Zahlen. 0 gehört zu ℕ₀, aber nicht zu ℕ. −8 und 7 − 10 = −3 sind negative ganze Zahlen. 3 : 6 = 1/2 ist keine ganze Zahl und liegt in keiner der drei Mengen. Weil ℕ ⊂ ℕ₀ ⊂ ℤ, liegt eine Zahl aus ℕ automatisch auch in den beiden anderen Mengen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-03",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "wahrfalsch",
+      "frage": "Mit der Festlegung im Skript gilt: **0 ∈ ℕ**.",
+      "richtig": false,
+      "erklaerung": "Im Skript gilt 0 ∉ ℕ, aber 0 ∈ ℕ₀: ℕ = {1, 2, 3, …} beginnt beim Zählen mit 1. Nimmt man die Null dazu, schreibt man ℕ₀ = {0, 1, 2, …}. (Manche Bücher zählen die Null zu ℕ – darum sagt man dazu, welche Definition gilt.)",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-04",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "wahrfalsch",
+      "frage": "**ℕ ⊂ ℤ** bedeutet: Jede natürliche Zahl ist auch eine ganze Zahl.",
+      "richtig": true,
+      "erklaerung": "⊂ heisst «ist Teilmenge von». Alle Zahlen 1, 2, 3, … kommen auch in ℤ = {…, −2, −1, 0, 1, 2, …} vor. Umgekehrt gilt das nicht: −5 ∈ ℤ, aber −5 ∉ ℕ.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-05",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "einfachwahl",
+      "frage": "Zahlen aus ℕ trägt man auf dem **Zahlenstrahl** ein, Zahlen aus ℤ auf der **Zahlengeraden**. Worin unterscheiden sich die beiden?",
+      "optionen": [
+        "Auf dem Zahlenstrahl liegen auch die negativen Zahlen.",
+        "Der Zahlenstrahl hat ein Ende, die Zahlengerade nicht.",
+        "Der Zahlenstrahl hat einen Anfang, die Zahlengerade nicht.",
+        "Auf der Zahlengeraden gibt es keine Null."
+      ],
+      "richtig": 2,
+      "erklaerung": "Der Zahlenstrahl beginnt bei 0 (oder 1) und geht nach rechts ohne Ende – Platz für ℕ bzw. ℕ₀. Die Zahlengerade hat in **beide** Richtungen kein Ende; links von 0 liegen die negativen Zahlen. Darum braucht ℤ die Zahlengerade. Typischer Fehler: Der Strahl hat kein Ende, nur einen Anfang.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-06",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Zahlen von der **kleinsten** zur **grössten**.",
+      "elemente": [
+        "−10",
+        "−7",
+        "−1",
+        "0",
+        "1",
+        "6"
+      ],
+      "erklaerung": "Je weiter links auf der Zahlengeraden, desto kleiner: −10 < −7 < −1 < 0 < 1 < 6. Bei negativen Zahlen ist die Zahl mit dem grösseren Betrag die kleinere.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-07",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "zahl",
+      "frage": "Lies ab: Welche Zahl gehört zu Punkt **B**?",
+      "richtig": -3,
+      "toleranz": 0,
+      "bild": {
+        "src": "bilder/mathematik/za-zahlengerade-punkte.svg",
+        "alt": "Zahlengerade von −8 bis 8 mit einem Strich pro Einheit; beschriftet sind nur −5, 0 und 5. Darauf die Punkte A, B, C und D."
+      },
+      "erklaerung": "**B = −3.** Zwischen 0 und −5 liegen 5 Einheiten; B liegt drei Striche links von 0. Zur Kontrolle: A = −7, C = 1, D = 4.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-08",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "zahl",
+      "frage": "Wie viele Einheiten liegen die Punkte **A** und **D** auseinander?",
+      "richtig": 11,
+      "toleranz": 0,
+      "einheit": "Einheiten",
+      "bild": {
+        "src": "bilder/mathematik/za-zahlengerade-punkte.svg",
+        "alt": "Zahlengerade von −8 bis 8 mit einem Strich pro Einheit; beschriftet sind nur −5, 0 und 5. Darauf die Punkte A, B, C und D."
+      },
+      "erklaerung": "**11 Einheiten.** A = −7 und D = 4. Von A bis 0 sind es 7 Einheiten, von 0 bis D noch 4: zusammen 7 + 4 = 11. Als Rechnung: 4 − (−7) = 4 + 7 = 11.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-09",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "einfachwahl",
+      "frage": "Die Zahl zu Punkt **B** wird mit **−1** multipliziert. Wo liegt das Ergebnis?",
+      "optionen": [
+        "zwischen A und B",
+        "zwischen B und C",
+        "rechts von D",
+        "zwischen C und D"
+      ],
+      "richtig": 3,
+      "bild": {
+        "src": "bilder/mathematik/za-zahlengerade-punkte.svg",
+        "alt": "Zahlengerade von −8 bis 8 mit einem Strich pro Einheit; beschriftet sind nur −5, 0 und 5. Darauf die Punkte A, B, C und D."
+      },
+      "erklaerung": "B = −3, also (−3) · (−1) = 3. Die Zahl 3 liegt zwischen C = 1 und D = 4. Multiplizieren mit −1 spiegelt eine Zahl an der Null.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-10",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "zahl",
+      "frage": "Auf dem Säntis zeigt das Thermometer am Morgen **−8 °C**. Bis am Mittag steigt die Temperatur um 5 Grad, bis am Abend fällt sie um 9 Grad. Wie warm ist es am Abend?",
+      "richtig": -12,
+      "toleranz": 0,
+      "einheit": "°C",
+      "erklaerung": "**−12 °C.** −8 + 5 = −3 (Mittag), dann −3 − 9 = −12 (Abend). Auf der Zahlengeraden: 5 Schritte nach rechts, dann 9 nach links.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-11",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "zahl",
+      "frage": "Eine Taucherin ist **18 m unter** dem Meeresspiegel (−18 m). Eine Möwe fliegt **25 m über** dem Meer. Wie gross ist der Höhenunterschied?",
+      "richtig": 43,
+      "toleranz": 0,
+      "einheit": "m",
+      "erklaerung": "**43 m.** Unterschied = 25 − (−18) = 25 + 18 = 43. Von −18 bis 0 sind es 18 m, von 0 bis 25 noch 25 m.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-12",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst die Menge {…, −2, −1, 0, 1, 2, …} in Worten?",
+      "akzeptiert": [
+        "ganze Zahlen",
+        "die ganzen Zahlen",
+        "Menge der ganzen Zahlen",
+        "die Menge der ganzen Zahlen"
+      ],
+      "erklaerung": "Das ist die Menge der **ganzen Zahlen** ℤ: die natürlichen Zahlen, die Null und die negativen Zahlen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-13",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "einfachwahl",
+      "frage": "Ada sagt: «−12 ist grösser als −9, weil 12 grösser als 9 ist.» Was stimmt?",
+      "optionen": [
+        "Falsch: −12 liegt links von −9, also ist −12 kleiner.",
+        "Richtig: Der grössere Betrag gibt die grössere Zahl.",
+        "Falsch: Die beiden Zahlen sind gleich gross.",
+        "Richtig, aber nur bei Temperaturen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Auf der Zahlengeraden liegt −12 links von −9, also ist −12 < −9. Ada vergleicht die Beträge (12 > 9). Bei negativen Zahlen ist aber die Zahl mit dem grösseren Betrag die kleinere – z. B. sind −12 °C kälter als −9 °C.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-14",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "offen",
+      "frage": "Berechne und gib an, in welchen der Mengen **ℕ, ℕ₀, ℤ** das Ergebnis liegt:\n\na) 6 − 13  b) (−4) · (−9)  c) 0 · (−7)  d) (−21) : 7  e) 7 : 2",
+      "musterloesung": "- a) 6 − 13 = −7  (negativ: nur in ℤ)\n- b) (−4) · (−9) = 36  (minus mal minus gibt plus: in ℕ, ℕ₀ und ℤ)\n- c) 0 · (−7) = 0  (Null: in ℕ₀ und ℤ, nicht in ℕ)\n- d) (−21) : 7 = −3  (nur in ℤ)\n- e) 7 : 2 = 7/2 = 3,5  (keine ganze Zahl: in keiner der drei Mengen)\n\nKontrolle: Wer in ℕ liegt, liegt wegen ℕ ⊂ ℕ₀ ⊂ ℤ auch in ℕ₀ und ℤ (b).",
+      "stichworte": [
+        "−7 nur in ℤ",
+        "36 in allen drei",
+        "0 nicht in ℕ",
+        "−3 nur in ℤ",
+        "7/2 in keiner"
+      ],
+      "erklaerung": "Zuerst ausrechnen, dann zuordnen. Typische Fehler: 0 zu ℕ zählen, und vergessen, dass eine Zahl aus ℕ auch in ℕ₀ und ℤ liegt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-15",
+      "lernzielId": "lz-n-z-mengen",
+      "typ": "offen",
+      "frage": "Zeichne eine Zahlengerade von −6 bis 6 und trage −5, 2, −2, 0 und 4 ein. Ordne die Zahlen mit «<» und erkläre, warum −5 < −2 gilt, obwohl 5 > 2 ist.",
+      "musterloesung": "- Zahlengerade mit gleich grossen Abständen, 0 in der Mitte, negative Zahlen links.\n- Ordnung: −5 < −2 < 0 < 2 < 4  (von links nach rechts gelesen)\n- Begründung: Auf der Zahlengeraden ist eine Zahl umso kleiner, je weiter links sie liegt. −5 liegt links von −2. Der Betrag 5 ist grösser, aber die negative Zahl −5 liegt weiter von 0 entfernt auf der linken Seite – darum ist sie kleiner (−5 °C ist kälter als −2 °C).",
+      "stichworte": [
+        "weiter links = kleiner",
+        "−5 < −2 < 0 < 2 < 4",
+        "Betrag nicht mit Wert verwechseln"
+      ],
+      "erklaerung": "Entscheidend ist die Lage auf der Zahlengeraden, nicht der Betrag.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-16",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "zuordnen",
+      "frage": "Ist die Menge bezüglich der Rechenart **abgeschlossen**? Ordne zu.",
+      "paare": [
+        {
+          "links": "ℕ bezüglich Addition",
+          "rechts": "abgeschlossen"
+        },
+        {
+          "links": "ℕ bezüglich Subtraktion",
+          "rechts": "nicht abgeschlossen"
+        },
+        {
+          "links": "ℕ bezüglich Multiplikation",
+          "rechts": "abgeschlossen"
+        },
+        {
+          "links": "ℕ bezüglich Division",
+          "rechts": "nicht abgeschlossen"
+        },
+        {
+          "links": "ℤ bezüglich Subtraktion",
+          "rechts": "abgeschlossen"
+        },
+        {
+          "links": "ℤ bezüglich Division",
+          "rechts": "nicht abgeschlossen"
+        }
+      ],
+      "erklaerung": "ℕ ist abgeschlossen bezüglich + und ·, aber nicht bezüglich − (2 − 6 = −4 ∉ ℕ) und : (3 : 4 = 3/4 ∉ ℕ). ℤ ist abgeschlossen bezüglich +, − und ·, aber nicht bezüglich : (1 : 2 = 1/2 ∉ ℤ).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-17",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "wahrfalsch",
+      "frage": "ℤ ist abgeschlossen bezüglich der **Multiplikation**.",
+      "richtig": true,
+      "erklaerung": "Das Produkt zweier ganzer Zahlen ist immer eine ganze Zahl, z. B. (−4) · 6 = −24 ∈ ℤ und (−3) · (−5) = 15 ∈ ℤ. Es gibt kein Gegenbeispiel.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-18",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "wahrfalsch",
+      "frage": "ℕ ist abgeschlossen bezüglich der **Subtraktion**.",
+      "richtig": false,
+      "erklaerung": "Gegenbeispiel: 4 ∈ ℕ und 9 ∈ ℕ, aber 4 − 9 = −5 ∉ ℕ. Ein einziges Gegenbeispiel genügt. Dass 9 − 4 = 5 klappt, ändert daran nichts: Abgeschlossen verlangt «immer».",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-19",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "einfachwahl",
+      "frage": "Welche Rechnung ist ein **Gegenbeispiel** zur Behauptung «ℤ ist abgeschlossen bezüglich der Division»?",
+      "optionen": [
+        "(−18) : 6 = −3",
+        "0 : 5 = 0",
+        "(−6) : 4 = −3/2",
+        "12 : (−12) = −1"
+      ],
+      "richtig": 2,
+      "erklaerung": "−6 ∈ ℤ und 4 ∈ ℤ, aber (−6) : 4 = −3/2 ∉ ℤ. Die anderen Rechnungen haben ganze Ergebnisse – sie zeigen nur, dass die Division manchmal in ℤ bleibt, und widerlegen nichts.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-20",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "einfachwahl",
+      "frage": "Was bedeutet «ℕ ist **abgeschlossen** bezüglich der Addition»?",
+      "optionen": [
+        "Die Summe zweier natürlicher Zahlen ist manchmal eine natürliche Zahl.",
+        "In ℕ darf man nur addieren, aber nicht subtrahieren.",
+        "Die Summe zweier natürlicher Zahlen ist immer eine natürliche Zahl.",
+        "Beim Addieren erreicht man irgendwann die grösste natürliche Zahl."
+      ],
+      "richtig": 2,
+      "erklaerung": "Abgeschlossen heisst: Das Ergebnis liegt **immer** wieder in der Menge, egal welche Zahlen der Menge man nimmt. Die Summe zweier natürlicher Zahlen ist immer eine natürliche Zahl. «Manchmal» genügt nicht.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-21",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "kurzantwort",
+      "frage": "Wie nennt man ein einzelnes Beispiel, das eine «immer»-Aussage widerlegt?",
+      "akzeptiert": [
+        "Gegenbeispiel",
+        "ein Gegenbeispiel"
+      ],
+      "erklaerung": "Ein **Gegenbeispiel**. Für «nicht abgeschlossen» genügt ein einziges, z. B. 1 ∈ ℤ, 3 ∈ ℤ, aber 1 : 3 = 1/3 ∉ ℤ.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-22",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Rechnungen sind gültige **Gegenbeispiele** zur Behauptung «ℕ ist abgeschlossen bezüglich der Division»?",
+      "optionen": [
+        "15 : 5 = 3",
+        "4 : 8 = 1/2",
+        "7 : 2 = 7/2",
+        "9 : 9 = 1",
+        "(−8) : 2 = −4"
+      ],
+      "richtig": [
+        1,
+        2
+      ],
+      "erklaerung": "Ein Gegenbeispiel braucht zwei Zahlen **aus ℕ**, deren Ergebnis **nicht** in ℕ liegt: 4 : 8 = 1/2 und 7 : 2 = 7/2. Bei 15 : 5 und 9 : 9 bleibt das Ergebnis in ℕ. (−8) : 2 taugt nicht, weil −8 gar nicht in ℕ liegt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-23",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "einfachwahl",
+      "frage": "Lio behauptet: «ℤ ist abgeschlossen bezüglich der Division, denn 20 : 5 = 4, (−9) : 3 = −3 und 0 : 8 = 0 sind ganze Zahlen.» Was ist an seiner Begründung falsch?",
+      "optionen": [
+        "Beispiele zeigen nur «manchmal»; das Gegenbeispiel 1 : 3 = 1/3 ∉ ℤ widerlegt ihn.",
+        "Er hat sich verrechnet: (−9) : 3 ergibt +3, nicht −3.",
+        "Die Rechnung 0 : 8 ist nicht erlaubt, weil 0 nicht in ℤ liegt.",
+        "Er hätte nur natürliche Zahlen für seine Beispiele verwenden dürfen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Abgeschlossenheit verlangt, dass es für **alle** Zahlenpaare klappt. Drei passende Beispiele zeigen nur, dass es manchmal klappt. Ein Gegenbeispiel widerlegt die Behauptung: 1 ∈ ℤ, 3 ∈ ℤ, aber 1 : 3 = 1/3 ∉ ℤ. Seine Rechnungen selbst stimmen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-24",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "wahrfalsch",
+      "frage": "Die Menge der Vielfachen von 3, also {…, −6, −3, 0, 3, 6, …}, ist abgeschlossen bezüglich der **Addition**.",
+      "richtig": true,
+      "erklaerung": "Vielfache von 3 haben die Form 3k mit k ∈ ℤ. Summe: 3k + 3m = 3 · (k + m), wieder ein Vielfaches von 3. Beispiel: 6 + (−9) = −3. Weil das für alle k und m gilt, ist die Menge abgeschlossen – Beispiele allein würden nicht genügen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-25",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "wahrfalsch",
+      "frage": "Die Menge der **ungeraden** Zahlen {…, −3, −1, 1, 3, 5, …} ist abgeschlossen bezüglich der **Addition**.",
+      "richtig": false,
+      "erklaerung": "Gegenbeispiel: 3 und 5 sind ungerade, aber 3 + 5 = 8 ist gerade. Allgemein: (2k + 1) + (2m + 1) = 2 · (k + m + 1) ist immer gerade. (Bezüglich Multiplikation wäre die Menge dagegen abgeschlossen: ungerade mal ungerade gibt ungerade.)",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-26",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "einfachwahl",
+      "frage": "Welche Rechenart führt aus ℤ heraus und macht die rationalen Zahlen ℚ nötig?",
+      "optionen": [
+        "Addition",
+        "Subtraktion",
+        "Multiplikation",
+        "Division"
+      ],
+      "richtig": 3,
+      "erklaerung": "Die **Division**: 1 : 4 = 1/4 ist keine ganze Zahl. Addition, Subtraktion und Multiplikation bleiben in ℤ. (Die Subtraktion war der Grund, von ℕ zu ℤ zu erweitern.)",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-27",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte in die richtige Reihenfolge, um zu zeigen, dass ℕ **nicht** abgeschlossen bezüglich der Subtraktion ist.",
+      "elemente": [
+        "Zwei Zahlen aus der Menge wählen: 2 ∈ ℕ und 5 ∈ ℕ",
+        "Rechnen: 2 − 5 = −3",
+        "Prüfen: −3 ∉ ℕ",
+        "Folgern: Das ist ein Gegenbeispiel, ℕ ist nicht abgeschlossen bezüglich Subtraktion"
+      ],
+      "erklaerung": "Ein vollständiges Gegenbeispiel nennt zwei Zahlen aus der Menge, das Ergebnis und die Feststellung, dass es nicht in der Menge liegt. Danach folgt die Schlussfolgerung.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-28",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "offen",
+      "frage": "Richtig oder falsch? Begründe jede Antwort: «richtig» mit einer Regel, «falsch» mit einem Gegenbeispiel.\n\na) Die Differenz zweier ganzer Zahlen ist immer eine ganze Zahl.\nb) Der Quotient zweier natürlicher Zahlen ist immer eine natürliche Zahl.\nc) Das Produkt zweier negativer ganzer Zahlen ist immer eine natürliche Zahl.",
+      "musterloesung": "- a) **Richtig.** ℤ ist abgeschlossen bezüglich Subtraktion, z. B. (−3) − 5 = −8 ∈ ℤ.\n- b) **Falsch.** Gegenbeispiel: 3 ∈ ℕ, 4 ∈ ℕ, aber 3 : 4 = 3/4 ∉ ℕ.\n- c) **Richtig.** Minus mal minus gibt plus, und das Produkt zweier Zahlen mit Betrag mindestens 1 ist mindestens 1, z. B. (−2) · (−3) = 6 ∈ ℕ.",
+      "stichworte": [
+        "a richtig",
+        "b falsch mit Gegenbeispiel",
+        "c richtig: minus mal minus gibt plus"
+      ],
+      "erklaerung": "Für «immer»-Aussagen genügt zum Widerlegen ein Gegenbeispiel (b). Für «richtig» braucht es eine Regel, ein Beispiel allein beweist nichts (a, c).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-29",
+      "lernzielId": "lz-abgeschlossen",
+      "typ": "offen",
+      "frage": "Ist die Menge der **negativen** ganzen Zahlen {−1, −2, −3, …} abgeschlossen bezüglich\n\na) der Addition,\nb) der Multiplikation?\n\nBegründe jeweils.",
+      "musterloesung": "- a) **Ja.** Zwei negative Zahlen addiert ergeben wieder eine negative ganze Zahl: Auf der Zahlengeraden geht man von einer Zahl links von 0 noch weiter nach links. Beispiel: (−3) + (−5) = −8.\n- b) **Nein.** Gegenbeispiel: −2 und −3 sind negativ, aber (−2) · (−3) = 6 ist positiv (minus mal minus gibt plus) und liegt nicht in der Menge.",
+      "stichworte": [
+        "Addition: ja, bleibt links von 0",
+        "Multiplikation: nein",
+        "Gegenbeispiel (−2)·(−3) = 6"
+      ],
+      "erklaerung": "Transfer: Dieselben Begriffe gelten für jede Menge. Bei b) genügt ein einziges Gegenbeispiel.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-30",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "zahl",
+      "frage": "Kürze 48/72 vollständig. Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. 3/4.",
+      "richtig": 0.666667,
+      "toleranz": 0.0005,
+      "erklaerung": "**2/3.** ggT(48, 72) = 24: 48 = 2⁴ · 3 und 72 = 2³ · 3², gemeinsam 2³ · 3 = 24. 48 : 24 = 2 und 72 : 24 = 3. Wer nur durch 2 oder 12 kürzt (24/36, 4/6), ist noch nicht fertig.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-31",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "zahl",
+      "frage": "Ergänze die fehlende Zahl: 5/8 = ?/56",
+      "richtig": 35,
+      "toleranz": 0,
+      "erklaerung": "**35.** 56 : 8 = 7, also mit 7 erweitern: 5 · 7 = 35. Kontrolle: 35/56 gekürzt durch 7 ergibt 5/8.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-32",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "zahl",
+      "frage": "Ergänze die fehlende Zahl: 36/? = 4/7",
+      "richtig": 63,
+      "toleranz": 0,
+      "erklaerung": "**63.** 36 : 4 = 9, also wurde 4/7 mit 9 erweitert: 7 · 9 = 63.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-33",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "zahl",
+      "frage": "Kürze −54/90 vollständig. Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": -0.6,
+      "toleranz": 0.0005,
+      "erklaerung": "**−3/5.** ggT(54, 90) = 18: 54 = 2 · 3³ und 90 = 2 · 3² · 5, gemeinsam 2 · 3² = 18. 54 : 18 = 3, 90 : 18 = 5. Das Minus bleibt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-34",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "zahl",
+      "frage": "Kürze 180/252 vollständig. Zerlege dazu Zähler und Nenner in Primfaktoren. Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. 3/4.",
+      "richtig": 0.714286,
+      "toleranz": 0.0005,
+      "erklaerung": "**5/7.** 180 = 2² · 3² · 5 und 252 = 2² · 3² · 7. ggT = 2² · 3² = 36. 180 : 36 = 5 und 252 : 36 = 7. Kontrolle: 5 · 36 = 180, 7 · 36 = 252.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-35",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "einfachwahl",
+      "frage": "Welcher Bruch ist bereits **vollständig gekürzt**?",
+      "optionen": [
+        "21/35",
+        "33/56",
+        "26/39",
+        "45/60"
+      ],
+      "richtig": 1,
+      "erklaerung": "33/56: 33 = 3 · 11 und 56 = 2³ · 7 haben keinen gemeinsamen Primfaktor. 21/35 lässt sich durch 7 kürzen (3/5), 26/39 durch 13 (2/3) und 45/60 durch 15 (3/4).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-36",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Brüche haben **denselben Wert** wie 3/4?",
+      "optionen": [
+        "18/24",
+        "4/5",
+        "21/28",
+        "9/16",
+        "30/40"
+      ],
+      "richtig": [
+        0,
+        2,
+        4
+      ],
+      "erklaerung": "18/24 (mit 6 erweitert), 21/28 (mit 7) und 30/40 (mit 10) haben den Wert 3/4. 4/5 entsteht durch «+1» bei Zähler und Nenner – das ist kein Erweitern. 9/16 entsteht durch Quadrieren (3², 4²) und ist kleiner als 3/4.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-37",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "wahrfalsch",
+      "frage": "Beim Erweitern wird ein Bruch grösser, weil Zähler und Nenner grösser werden.",
+      "richtig": false,
+      "erklaerung": "Der Wert bleibt gleich: 2/3 = 4/6. Beim Erweitern mit 2 wird jedes Stück halbiert, dafür gibt es doppelt so viele gefärbte Stücke. Doppelt so viele, halb so grosse Stücke sind gleich viel.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-38",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "wahrfalsch",
+      "frage": "−5 ist eine **rationale** Zahl.",
+      "richtig": true,
+      "erklaerung": "−5 lässt sich als Bruch schreiben: −5 = −5/1 (a = −5, b = 1 ≠ 0). Jede ganze Zahl ist rational: ℤ ⊂ ℚ.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-39",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "einfachwahl",
+      "frage": "Warum steht in der Definition ℚ = { a/b | a, b ∈ ℤ, b ≠ 0 } die Bedingung **b ≠ 0**?",
+      "optionen": [
+        "Weil null keine ganze Zahl ist.",
+        "Weil man durch null nicht dividieren kann.",
+        "Weil der Bruch sonst negativ würde.",
+        "Weil a/0 immer null ergeben würde."
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Nenner b ist der Teiler. Durch null kann man nicht dividieren: 6 : 0 = x hiesse x · 0 = 6, und das erfüllt keine Zahl. Null ist sehr wohl eine ganze Zahl, und a/b darf durchaus negativ sein.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-40",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "einfachwahl",
+      "frage": "Das Bild zeigt zweimal dasselbe Rechteck. Warum gilt **2/3 = 4/6**?",
+      "optionen": [
+        "Die gefärbte Fläche wird doppelt so gross wie vorher.",
+        "Die Stücke werden doppelt so gross, es sind gleich viele.",
+        "Unten sind zwei Stücke mehr gefärbt, also 2/6 mehr.",
+        "Jedes Stück wird halbiert, dafür sind doppelt so viele gefärbt."
+      ],
+      "richtig": 3,
+      "bild": {
+        "src": "bilder/mathematik/za-bruch-erweitern.svg",
+        "alt": "Oben ein Rechteck in 3 Teile geteilt, 2 gefärbt (2/3). Unten dasselbe Rechteck, jedes Teil halbiert: 6 Teile, 4 gefärbt (4/6). Die gefärbte Fläche ist gleich gross."
+      },
+      "erklaerung": "Erweitern mit 2 halbiert jedes Teilstück und verdoppelt die Anzahl der gefärbten Stücke. Doppelt so viele, halb so grosse Stücke ergeben dieselbe Fläche – der Wert bleibt gleich.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-41",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Bruch seine **vollständig gekürzte** Form zu.",
+      "paare": [
+        {
+          "links": "42/56",
+          "rechts": "3/4"
+        },
+        {
+          "links": "35/49",
+          "rechts": "5/7"
+        },
+        {
+          "links": "27/45",
+          "rechts": "3/5"
+        },
+        {
+          "links": "64/96",
+          "rechts": "2/3"
+        },
+        {
+          "links": "−24/40",
+          "rechts": "−3/5"
+        }
+      ],
+      "erklaerung": "42/56: durch 14 → 3/4. 35/49: durch 7 → 5/7. 27/45: durch 9 → 3/5. 64/96: durch 32 → 2/3. −24/40: durch 8 → −3/5 (das Minus bleibt).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-42",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "kurzantwort",
+      "frage": "Durch welche Zahl kürzt man, um einen Bruch in **einem** Schritt vollständig zu kürzen? (Abkürzung oder Begriff)",
+      "akzeptiert": [
+        "ggT",
+        "grösster gemeinsamer Teiler",
+        "den grössten gemeinsamen Teiler",
+        "groesster gemeinsamer Teiler"
+      ],
+      "erklaerung": "Durch den **ggT** (grösster gemeinsamer Teiler) von Zähler und Nenner. Beispiel: ggT(84, 126) = 42, also 84/126 = 2/3.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-43",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "offen",
+      "frage": "Kürze **126/210** vollständig. Bestimme den ggT mit der Primfaktorzerlegung und mache eine Kontrolle.",
+      "musterloesung": "- 126 = 2 · 3² · 7  (Zähler zerlegen)\n- 210 = 2 · 3 · 5 · 7  (Nenner zerlegen)\n- ggT = 2 · 3 · 7 = 42  (jeder gemeinsame Primfaktor, so oft wie in beiden)\n- 126/210 = (126 : 42)/(210 : 42) = **3/5**  (durch 42 kürzen)\n\nKontrolle: 3 · 42 = 126 und 5 · 42 = 210 ✓",
+      "stichworte": [
+        "Primfaktorzerlegung",
+        "ggT = 42",
+        "3/5",
+        "Kontrolle"
+      ],
+      "erklaerung": "Der ggT enthält jeden gemeinsamen Primfaktor so oft, wie er in **beiden** Zahlen vorkommt: 2 einmal, 3 einmal (210 hat nur eine 3), 7 einmal.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-44",
+      "lernzielId": "lz-q-kuerzen",
+      "typ": "offen",
+      "frage": "Erkläre mit einer Skizze, warum **3/5 = 6/10** gilt, obwohl Zähler und Nenner grösser werden. Erkläre ausserdem, warum man für 3 : 5 überhaupt Brüche braucht.",
+      "musterloesung": "- Skizze: Ein Streifen in 5 gleiche Teile, 3 davon gefärbt. Dann jedes Fünftel halbieren: 10 Teile, 6 davon gefärbt.\n- Begründung: Erweitern mit 2 halbiert jedes Stück und verdoppelt die Anzahl der gefärbten Stücke. Die gefärbte Fläche bleibt gleich, also hat der Bruch denselben Wert.\n- Warum Brüche: 3 ∈ ℤ und 5 ∈ ℤ, aber 3 : 5 ist keine ganze Zahl. ℤ ist nicht abgeschlossen bezüglich Division, deshalb erweitert man zu ℚ.",
+      "stichworte": [
+        "Stücke halbiert",
+        "doppelt so viele gefärbt",
+        "Fläche bleibt gleich",
+        "Division führt aus ℤ heraus"
+      ],
+      "erklaerung": "Die Skizze muss zeigen, dass beide Brüche dieselbe Fläche färben. Der zweite Teil verbindet ℚ mit der Abgeschlossenheit.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-45",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "zahl",
+      "frage": "Bestimme den **Hauptnenner** von 1/6 und 1/9.",
+      "richtig": 18,
+      "toleranz": 0,
+      "erklaerung": "**18.** 6 = 2 · 3, 9 = 3². Jeden Primfaktor in der höchsten Potenz: 2 · 3² = 18. Oder Vielfache von 9: 9, 18 – und 18 ist durch 6 teilbar.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-46",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "zahl",
+      "frage": "Bestimme den **Hauptnenner** von 7/15 und 3/20.",
+      "richtig": 60,
+      "toleranz": 0,
+      "erklaerung": "**60.** 15 = 3 · 5, 20 = 2² · 5. Hauptnenner = 2² · 3 · 5 = 60. Das Produkt 15 · 20 = 300 wäre unnötig gross.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-47",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "zahl",
+      "frage": "Bestimme den **Hauptnenner** von 3/8, 5/12 und 1/18.",
+      "richtig": 72,
+      "toleranz": 0,
+      "erklaerung": "**72.** 8 = 2³, 12 = 2² · 3, 18 = 2 · 3². Höchste Potenzen: 2³ und 3². Hauptnenner = 8 · 9 = 72.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-48",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "zahl",
+      "frage": "Bestimme den **Hauptnenner** von 9/28 und 5/42.",
+      "richtig": 84,
+      "toleranz": 0,
+      "erklaerung": "**84.** 28 = 2² · 7, 42 = 2 · 3 · 7. Hauptnenner = 2² · 3 · 7 = 84. Kontrolle: 84 : 28 = 3 und 84 : 42 = 2.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-49",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "zahl",
+      "frage": "Die Brüche 5/14 und 3/35 sollen gleichnamig werden (Hauptnenner). Mit welcher Zahl musst du **3/35** erweitern?",
+      "richtig": 2,
+      "toleranz": 0,
+      "erklaerung": "**2.** 14 = 2 · 7, 35 = 5 · 7, Hauptnenner = 2 · 5 · 7 = 70. 70 : 35 = 2, also 3/35 = 6/70. (5/14 wird mit 5 erweitert: 25/70.)",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-50",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "einfachwahl",
+      "frage": "Welche Zahl ist der **Hauptnenner** von 1/10 und 1/15?",
+      "optionen": [
+        "30",
+        "150",
+        "5",
+        "60"
+      ],
+      "richtig": 0,
+      "erklaerung": "30: 10 = 2 · 5, 15 = 3 · 5, Hauptnenner = 2 · 3 · 5 = 30. 150 ist das Produkt der Nenner (gemeinsam, aber nicht der kleinste), 60 ist ebenfalls gemeinsam, aber nicht der kleinste, und 5 ist der ggT.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-51",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "einfachwahl",
+      "frage": "Es gilt 20 = 2² · 5 und 24 = 2³ · 3. Wie bildet man den **Hauptnenner**?",
+      "optionen": [
+        "2² · 5 · 2³ · 3 = 480",
+        "2² = 4",
+        "2³ · 3 · 5 = 120",
+        "2 · 3 · 5 = 30"
+      ],
+      "richtig": 2,
+      "erklaerung": "Jeden vorkommenden Primfaktor in der **höchsten** Potenz: 2³ (aus 24), 3 und 5. Hauptnenner = 2³ · 3 · 5 = 120. Alle Faktoren hintereinander (480) wäre das Produkt der Nenner, und 2² ist der ggT. 30 nimmt jeden Primfaktor nur einmal – 30 ist aber weder durch 20 noch durch 24 teilbar.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-52",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Zahl ihre **Primfaktorzerlegung** zu.",
+      "paare": [
+        {
+          "links": "36",
+          "rechts": "2² · 3²"
+        },
+        {
+          "links": "40",
+          "rechts": "2³ · 5"
+        },
+        {
+          "links": "45",
+          "rechts": "3² · 5"
+        },
+        {
+          "links": "54",
+          "rechts": "2 · 3³"
+        },
+        {
+          "links": "48",
+          "rechts": "2⁴ · 3"
+        }
+      ],
+      "erklaerung": "36 = 4 · 9 = 2² · 3². 40 = 8 · 5 = 2³ · 5. 45 = 9 · 5 = 3² · 5. 54 = 2 · 27 = 2 · 3³. 48 = 16 · 3 = 2⁴ · 3.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-53",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Zahlen sind **gemeinsame Nenner** von 3/4 und 5/6 (nicht unbedingt die kleinsten)?",
+      "optionen": [
+        "10",
+        "12",
+        "24",
+        "36",
+        "18",
+        "30"
+      ],
+      "richtig": [
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Ein gemeinsamer Nenner muss durch 4 **und** durch 6 teilbar sein, also ein Vielfaches des Hauptnenners 12: 12, 24, 36. 18 und 30 sind nicht durch 4 teilbar, 10 (= 4 + 6) ist weder durch 4 noch durch 6 teilbar.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-54",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "wahrfalsch",
+      "frage": "Das Produkt der Nenner ist immer ein gemeinsamer Nenner, aber nicht immer der Hauptnenner.",
+      "richtig": true,
+      "erklaerung": "b · d ist immer durch b und durch d teilbar. Haben die Nenner gemeinsame Primfaktoren, gibt es einen kleineren: Bei 1/6 und 1/8 ist 48 gemeinsam, der Hauptnenner aber 24. Mit dem Produkt rechnen ist erlaubt, man muss am Schluss aber mehr kürzen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-55",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "wahrfalsch",
+      "frage": "Der Hauptnenner von 1/6 und 1/15 ist 90.",
+      "richtig": false,
+      "erklaerung": "6 = 2 · 3, 15 = 3 · 5, Hauptnenner = 2 · 3 · 5 = **30**. 90 ist zwar auch ein gemeinsamer Nenner, aber nicht der kleinste (die 3 wurde doppelt genommen).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-56",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte in die richtige Reihenfolge, um 7/12 und 11/30 gleichnamig zu machen.",
+      "elemente": [
+        "Nenner zerlegen: 12 = 2² · 3 und 30 = 2 · 3 · 5",
+        "Jeden Primfaktor in der höchsten Potenz nehmen: 2², 3, 5",
+        "Multiplizieren: Hauptnenner = 60",
+        "Erweiterungszahlen: 60 : 12 = 5 und 60 : 30 = 2",
+        "Erweitern: 7/12 = 35/60 und 11/30 = 22/60"
+      ],
+      "erklaerung": "Erst zerlegen, dann den Hauptnenner aus den höchsten Potenzen bilden, dann für jeden Bruch die Erweiterungszahl bestimmen und erweitern.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-57",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der **kleinste** gemeinsame Nenner zweier Brüche?",
+      "akzeptiert": [
+        "Hauptnenner",
+        "der Hauptnenner"
+      ],
+      "erklaerung": "Der **Hauptnenner**. Er ist das kleinste gemeinsame Vielfache (kgV) der Nenner.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-58",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "offen",
+      "frage": "Mache **5/16** und **7/24** gleichnamig. Bestimme den Hauptnenner mit der Primfaktorzerlegung.",
+      "musterloesung": "- 16 = 2⁴, 24 = 2³ · 3  (Nenner zerlegen)\n- Hauptnenner = 2⁴ · 3 = 48  (2 höchstens viermal, 3 höchstens einmal)\n- 48 : 16 = 3 und 48 : 24 = 2  (Erweiterungszahlen)\n- 5/16 = 15/48 und 7/24 = 14/48  (erweitern)\n\nKontrolle: 15/48 gekürzt durch 3 ergibt 5/16 ✓",
+      "stichworte": [
+        "2⁴ und 2³ · 3",
+        "Hauptnenner 48",
+        "15/48",
+        "14/48"
+      ],
+      "erklaerung": "Bei der 2 zählt die höchste Potenz (2⁴ aus 16), nicht beide zusammen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-59",
+      "lernzielId": "lz-hauptnenner",
+      "typ": "offen",
+      "frage": "Noah sagt: «Der Hauptnenner von 1/14 und 1/21 ist 294, denn 14 · 21 = 294.» Nimm Stellung und bestimme den Hauptnenner. Berechne dann 1/14 + 1/21.",
+      "musterloesung": "- 294 ist zwar ein gemeinsamer Nenner, aber nicht der kleinste: 14 und 21 haben den gemeinsamen Primfaktor 7.\n- 14 = 2 · 7, 21 = 3 · 7  (Nenner zerlegen)\n- Hauptnenner = 2 · 3 · 7 = 42  (7 nur einmal)\n- 1/14 + 1/21 = 3/42 + 2/42 = **5/42**  (erweitern mit 3 und 2, Zähler addieren)\n\nKontrolle mit Noahs Nenner: 21/294 + 14/294 = 35/294 = 5/42 ✓ (gleiches Ergebnis, aber mehr Kürzen)",
+      "stichworte": [
+        "nicht der kleinste",
+        "gemeinsamer Faktor 7",
+        "Hauptnenner 42",
+        "5/42"
+      ],
+      "erklaerung": "Das Produkt der Nenner funktioniert immer, ist aber nur dann der Hauptnenner, wenn die Nenner keinen gemeinsamen Primfaktor haben.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-60",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zahl",
+      "frage": "Berechne −3/4 + 5/8. Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": -0.125,
+      "toleranz": 0.0005,
+      "erklaerung": "**−1/8.** −3/4 + 5/8 = −6/8 + 5/8 (Hauptnenner 8) = (−6 + 5)/8 = −1/8. Typischer Fehler: Zähler und Nenner addieren, (−3 + 5)/(4 + 8) = 2/12.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-61",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zahl",
+      "frage": "Berechne 5/12 − (−7/18). Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": 0.805556,
+      "toleranz": 0.0005,
+      "erklaerung": "**29/36.** 5/12 − (−7/18) = 5/12 + 7/18 (minus minus wird plus) = 15/36 + 14/36 (Hauptnenner 36) = 29/36. Wer das Minus verliert, erhält 15/36 − 14/36 = 1/36.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-62",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zahl",
+      "frage": "Berechne 12/35 · (−14/27). Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": -0.177778,
+      "toleranz": 0.0005,
+      "erklaerung": "**−8/45.** Plus mal minus gibt minus. Vor dem Ausmultiplizieren kürzen: 12 und 27 durch 3 (4 und 9), 14 und 35 durch 7 (2 und 5). −(4 · 2)/(5 · 9) = −8/45.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-63",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zahl",
+      "frage": "Berechne (−8/15) : (−16/25). Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": 0.833333,
+      "toleranz": 0.0005,
+      "erklaerung": "**5/6.** Minus durch minus gibt plus, dann mit dem Kehrwert multiplizieren: 8/15 · 25/16. Kürzen: 8 und 16 durch 8 (1 und 2), 25 und 15 durch 5 (5 und 3). (1 · 5)/(3 · 2) = 5/6.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-64",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zahl",
+      "frage": "Berechne 4 1/3 − 2 3/4. Gib das Ergebnis als gekürzten Bruch oder als gemischte Zahl ein, z. B. 19/12 oder 1 7/12.",
+      "richtig": 1.583333,
+      "toleranz": 0.0005,
+      "erklaerung": "**19/12 = 1 7/12.** Umwandeln: 4 1/3 = 13/3 (4 · 3 + 1), 2 3/4 = 11/4 (2 · 4 + 3). Hauptnenner 12: 52/12 − 33/12 = 19/12. Überschlag: 4,33 − 2,75 ≈ 1,58 ✓",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-65",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zahl",
+      "frage": "Berechne −2 1/2 + 1 5/6 − 3/4. Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": -1.416667,
+      "toleranz": 0.0005,
+      "erklaerung": "**−17/12.** −2 1/2 = −5/2 (das Minus gilt für beide Teile), 1 5/6 = 11/6. Hauptnenner 12: −30/12 + 22/12 − 9/12 = −17/12 (= −1 5/12).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-66",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zahl",
+      "frage": "Berechne 1 1/5 : (−3/10) + 2/3. Achte auf Punkt vor Strich. Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": -3.333333,
+      "toleranz": 0.0005,
+      "erklaerung": "**−10/3.** Zuerst die Division: 1 1/5 = 6/5, und 6/5 · (−10/3) = −60/15 = −4. Dann −4 + 2/3 = −12/3 + 2/3 = −10/3 (= −3 1/3). Falsch wäre, zuerst −3/10 + 2/3 zu rechnen (ergäbe 36/11).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-67",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zahl",
+      "frage": "Berechne den Doppelbruch: Zähler 3/4 − 1/6, Nenner 1 1/3 · (−3/8). Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": -1.166667,
+      "toleranz": 0.0005,
+      "erklaerung": "**−7/6.** Zähler: 3/4 − 1/6 = 9/12 − 2/12 = 7/12. Nenner: 4/3 · (−3/8) = −12/24 = −1/2. Doppelbruch: 7/12 : (−1/2) = 7/12 · (−2) = −14/12 = −7/6.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-68",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zahl",
+      "frage": "Welche Zahl muss man zu −5/6 addieren, um 1/4 zu erhalten? Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": 1.083333,
+      "toleranz": 0.0005,
+      "erklaerung": "**13/12.** Gesucht x mit −5/6 + x = 1/4, also x = 1/4 − (−5/6) = 1/4 + 5/6 = 3/12 + 10/12 = 13/12. Kontrolle: −10/12 + 13/12 = 3/12 = 1/4 ✓",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-69",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "einfachwahl",
+      "frage": "Welcher Bruch ist der **Kehrwert** von −3 1/2?",
+      "optionen": [
+        "2/7",
+        "−7/2",
+        "−2/7",
+        "7/2"
+      ],
+      "richtig": 2,
+      "erklaerung": "−3 1/2 = −7/2 (3 · 2 + 1 = 7). Kehrwert: Zähler und Nenner vertauschen, das Vorzeichen bleibt: −2/7. Kontrolle: (−7/2) · (−2/7) = 1 ✓. 2/7 hat das falsche Vorzeichen, −7/2 ist die Zahl selbst, und 7/2 ist die Gegenzahl (Vorzeichen gewechselt statt gekippt).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-70",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Terme haben den Wert **−3/5**?",
+      "optionen": [
+        "(−3)/5",
+        "3/(−5)",
+        "−(−3/5)",
+        "(−3)/(−5)",
+        "−6/10",
+        "−(3/5)"
+      ],
+      "richtig": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "erklaerung": "Das Minus darf vor dem Bruch, im Zähler oder im Nenner stehen: −3/5 = (−3)/5 = 3/(−5) = −(3/5). −6/10 ist erweitert und hat denselben Wert. −(−3/5) = +3/5 und (−3)/(−5) = +3/5 (minus durch minus gibt plus).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-71",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Rechnung ihr Ergebnis zu.",
+      "paare": [
+        {
+          "links": "1/2 + 1/3",
+          "rechts": "5/6"
+        },
+        {
+          "links": "1/2 − 1/3",
+          "rechts": "1/6"
+        },
+        {
+          "links": "1/2 · 1/3",
+          "rechts": "1/6"
+        },
+        {
+          "links": "1/2 : 1/3",
+          "rechts": "3/2"
+        },
+        {
+          "links": "−1/2 − (−1/3)",
+          "rechts": "−1/6"
+        }
+      ],
+      "erklaerung": "1/2 + 1/3 = 3/6 + 2/6 = 5/6. 1/2 − 1/3 = 3/6 − 2/6 = 1/6. 1/2 · 1/3 = 1/6. 1/2 : 1/3 = 1/2 · 3 = 3/2. −1/2 − (−1/3) = −3/6 + 2/6 = −1/6.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-72",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte für **2 1/4 : (−1 1/8)** in die richtige Reihenfolge.",
+      "elemente": [
+        "Gemischte Zahlen umwandeln: 9/4 : (−9/8)",
+        "Mit dem Kehrwert des zweiten Bruchs multiplizieren: 9/4 · (−8/9)",
+        "Ein Bruchstrich, Minus davor (plus mal minus): −(9 · 8)/(4 · 9)",
+        "Kürzen, 9 mit 9 und 4 mit 8: −(1 · 2)/(1 · 1)",
+        "Ergebnis: −2"
+      ],
+      "erklaerung": "Gemischte Zahlen immer zuerst umwandeln (2 · 4 + 1 = 9, 1 · 8 + 1 = 9). Dann Kehrwert des zweiten Bruchs, auf einen Bruchstrich mit Vorzeichen, kürzen: −(1 · 2)/(1 · 1) = −2. Typischer Fehler: den ersten Bruch kippen oder mit den gemischten Zahlen direkt rechnen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-73",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "offen",
+      "frage": "Berechne und gib das Ergebnis vollständig gekürzt an. Schreibe zu jeder Zeile eine kurze Begründung.\n\na) −7/10 + 4/15\nb) 9/14 − (−5/21)",
+      "musterloesung": "- a) −7/10 + 4/15 = −21/30 + 8/30  (Hauptnenner 30)\n- = **−13/30**  (Zähler addieren)\n- b) 9/14 − (−5/21) = 9/14 + 5/21  (minus minus wird plus)\n- = 27/42 + 10/42  (Hauptnenner 42)\n- = **37/42**  (Zähler addieren)\n\nKontrolle a): −0,70 + 0,27 = −0,43 ≈ −13/30 ✓",
+      "stichworte": [
+        "Hauptnenner 30",
+        "−13/30",
+        "minus minus wird plus",
+        "Hauptnenner 42",
+        "37/42"
+      ],
+      "erklaerung": "Wie in der Prüfung: pro Teilaufgabe ein Punkt für den Hauptnenner bzw. das Vorzeichen und einer für das gekürzte Ergebnis.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-74",
+      "lernzielId": "lz-bruch-rechnen",
+      "typ": "offen",
+      "frage": "Berechne und gib das Ergebnis vollständig gekürzt an. Begründe jede Zeile.\n\na) 15/28 · (−21/40)\nb) (−25/36) : (−10/27)\nc) 2 2/5 − 3 3/4",
+      "musterloesung": "- a) 15/28 · (−21/40) = −(15 · 21)/(28 · 40)  (plus mal minus gibt minus, ein Bruchstrich)\n- = −(3 · 3)/(4 · 8) = **−9/32**  (15 und 40 durch 5, 21 und 28 durch 7)\n- b) (−25/36) : (−10/27) = 25/36 · 27/10  (minus durch minus gibt plus, Kehrwert)\n- = (5 · 3)/(4 · 2) = **15/8**  (25 und 10 durch 5, 27 und 36 durch 9)\n- c) 2 2/5 − 3 3/4 = 12/5 − 15/4  (2 · 5 + 2 = 12, 3 · 4 + 3 = 15)\n- = 48/20 − 75/20 = **−27/20**  (Hauptnenner 20)\n\nKontrolle c): 2,4 − 3,75 = −1,35 = −27/20 ✓",
+      "stichworte": [
+        "−9/32",
+        "Kehrwert",
+        "15/8",
+        "gemischte Zahlen umwandeln",
+        "−27/20"
+      ],
+      "erklaerung": "Bei b) kippt nur der zweite Bruch. Bei c) ist das Ergebnis negativ, weil 3 3/4 grösser als 2 2/5 ist.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-75",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "einfachwahl",
+      "frage": "Kim rechnet **3/5 + 1/4 = 4/9**. Welcher Fehler steckt darin?",
+      "optionen": [
+        "Zähler und Nenner getrennt addiert",
+        "Kehrwert vom falschen Bruch genommen",
+        "Vorzeichen verloren",
+        "Ergebnis nicht vollständig gekürzt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kim hat Zähler und Nenner getrennt addiert (3 + 1, 5 + 4). Richtig: 12/20 + 5/20 = 17/20. Überschlag: 4/9 ≈ 0,44 ist kleiner als 3/5 = 0,6 allein – das kann bei einer Summe positiver Zahlen nicht sein.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-76",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "einfachwahl",
+      "frage": "Leo rechnet **5/6 : 2/3 = 6/5 · 2/3 = 4/5**. Welcher Fehler steckt darin?",
+      "optionen": [
+        "Zähler und Nenner getrennt dividiert",
+        "falsch gekürzt: 6/5 · 2/3 ist 4/15",
+        "Vorzeichen verloren",
+        "Kehrwert vom ersten statt vom zweiten Bruch"
+      ],
+      "richtig": 3,
+      "erklaerung": "Leo hat den Kehrwert des **ersten** Bruchs genommen. Beim Dividieren kippt nur der zweite Bruch: 5/6 · 3/2 = 15/12 = 5/4.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-77",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "zahl",
+      "frage": "Rechne Leos Aufgabe richtig: 5/6 : 2/3 = ? Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. 3/4.",
+      "richtig": 1.25,
+      "toleranz": 0.0005,
+      "erklaerung": "**5/4.** 5/6 : 2/3 = 5/6 · 3/2 (Kehrwert des zweiten Bruchs) = 15/12 = 5/4. Kontrolle: 5/4 · 2/3 = 10/12 = 5/6 ✓",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-78",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "einfachwahl",
+      "frage": "Mia rechnet:\n\n- Zeile 1: −3/8 − (−1/6) = −3/8 − 1/6\n- Zeile 2: = −9/24 − 4/24\n- Zeile 3: = −13/24\n\nIn welcher Zeile steckt der Fehler?",
+      "optionen": [
+        "Zeile 2",
+        "Zeile 1",
+        "Zeile 3",
+        "Die Rechnung stimmt."
+      ],
+      "richtig": 1,
+      "erklaerung": "In Zeile 1: Minus minus wird plus, also −3/8 + 1/6. Richtig: −9/24 + 4/24 = −5/24. Zeilen 2 und 3 sind für sich korrekt weitergerechnet (Folgefehler).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-79",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "zahl",
+      "frage": "Rechne Mias Aufgabe richtig: −3/8 − (−1/6) = ? Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": -0.208333,
+      "toleranz": 0.0005,
+      "erklaerung": "**−5/24.** −3/8 − (−1/6) = −3/8 + 1/6 (minus minus wird plus) = −9/24 + 4/24 (Hauptnenner 24) = −5/24.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-80",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "einfachwahl",
+      "frage": "Jan rechnet **−2 1/3 = −2 + 1/3 = −5/3**. Was ist falsch?",
+      "optionen": [
+        "Gemischte Zahlen sind Produkte: richtig ist −2/3.",
+        "Das Minus gilt für beide Teile: richtig ist −7/3.",
+        "Nichts, −2 1/3 ist tatsächlich −5/3.",
+        "Der Nenner muss 6 sein: richtig ist −13/6."
+      ],
+      "richtig": 1,
+      "erklaerung": "Das Minus vor der gemischten Zahl gilt für beide Teile: −2 1/3 = −(2 + 1/3) = −7/3. Jan hat das Minus nur auf die 2 angewendet.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-81",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "wahrfalsch",
+      "frage": "Die Rechnung **2 3/5 = 2 · 3/5 = 6/5** ist richtig.",
+      "richtig": false,
+      "erklaerung": "Eine gemischte Zahl ist eine Summe, kein Produkt: 2 3/5 = 2 + 3/5 = 13/5 (2 · 5 + 3 = 13).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-82",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "wahrfalsch",
+      "frage": "Die Rechnung **(4 + 8)/4 = 8** ist richtig, weil man die 4 kürzen darf.",
+      "richtig": false,
+      "erklaerung": "Aus Summen darf man nicht kürzen. Zuerst rechnen: (4 + 8)/4 = 12/4 = 3. Kürzen ist nur bei Produkten erlaubt, z. B. (4 · 8)/4 = 8.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-83",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "wahrfalsch",
+      "frage": "Wer richtig rechnet und als Ergebnis **18/24** hinschreibt, bekommt in der Prüfung die volle Punktzahl.",
+      "richtig": false,
+      "erklaerung": "18/24 ist nicht vollständig gekürzt: ggT(18, 24) = 6, also 18/24 = 3/4. Nicht vollständig gekürzte Ergebnisse geben laut Musterlösung einen halben Punkt Abzug.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-za-84",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Rechnungen sind **fehlerfrei**?",
+      "optionen": [
+        "−1/4 − 1/6 = −5/12",
+        "2/3 · (−9/10) = −3/5",
+        "−4/5 : 2/15 = −4/5 · 15/2 = −6",
+        "1 1/2 + 2/3 = 1 3/5",
+        "−5/9 − (−2/9) = −7/9"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "−1/4 − 1/6 = −3/12 − 2/12 = −5/12 ✓. 2/3 · (−9/10) = −18/30 = −3/5 ✓. −4/5 · 15/2 = −60/10 = −6 ✓. Falsch: 1 1/2 + 2/3 = 3/2 + 2/3 = 9/6 + 4/6 = 13/6 = 2 1/6 (Zähler und Nenner getrennt addiert). −5/9 − (−2/9) = −5/9 + 2/9 = −3/9 = −1/3 (Vorzeichen verloren).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-85",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "zuordnen",
+      "frage": "Jede Rechnung enthält einen typischen Fehler. Ordne die **Fehlerart** zu.",
+      "paare": [
+        {
+          "links": "1/2 + 2/3 = 3/5",
+          "rechts": "Zähler und Nenner addiert"
+        },
+        {
+          "links": "3/7 : 3/4 = 7/3 · 3/4",
+          "rechts": "Kehrwert vom falschen Bruch"
+        },
+        {
+          "links": "−1/3 − (−1/2) = −5/6",
+          "rechts": "Vorzeichen verloren"
+        },
+        {
+          "links": "3 1/2 = 3 · 1/2 = 3/2",
+          "rechts": "gemischte Zahl falsch umgewandelt"
+        },
+        {
+          "links": "1/3 + 1/6 = 3/6",
+          "rechts": "nicht vollständig gekürzt"
+        }
+      ],
+      "erklaerung": "1/2 + 2/3 = 7/6, nicht 3/5. 3/7 : 3/4 = 3/7 · 4/3 = 4/7. −1/3 − (−1/2) = −1/3 + 1/2 = 1/6 (wer das Minus verliert, rechnet −1/3 − 1/2 = −5/6). 3 1/2 = 7/2. 1/3 + 1/6 = 3/6 ist richtig gerechnet, muss aber zu 1/2 gekürzt werden.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-86",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "einfachwahl",
+      "frage": "Ben erhält für **7/8 + 2/3** das Ergebnis **9/11**. Woran erkennst du ohne genaues Rechnen, dass das nicht stimmen kann?",
+      "optionen": [
+        "Weil 9/11 nicht vollständig gekürzt ist.",
+        "Weil der Nenner 11 eine Primzahl ist.",
+        "Weil die Summe negativ sein müsste.",
+        "Weil die Summe grösser als 1 sein muss."
+      ],
+      "richtig": 3,
+      "erklaerung": "7/8 + 2/3 muss grösser als 1 sein, denn schon 7/8 + 1/8 = 1 und 2/3 ist grösser als 1/8. 9/11 ist aber kleiner als 1. Richtig: 21/24 + 16/24 = 37/24. Ben hat Zähler und Nenner getrennt addiert.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-87",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "zahl",
+      "frage": "Sara rechnet −1 1/4 + 2/3 = −1 + 1/4 + 2/3. Rechne richtig: −1 1/4 + 2/3 = ? Gib das Ergebnis als vollständig gekürzten Bruch ein, z. B. −3/4.",
+      "richtig": -0.583333,
+      "toleranz": 0.0005,
+      "erklaerung": "**−7/12.** −1 1/4 = −5/4 (das Minus gilt für beide Teile). −5/4 + 2/3 = −15/12 + 8/12 = −7/12. Saras Weg ergäbe −12/12 + 3/12 + 8/12 = −1/12.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-za-88",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "offen",
+      "frage": "Finde den Fehler, erkläre ihn in einem Satz und rechne richtig:\n\n4/9 · 1 1/2 = 4/9 · 1/2 = 2/9",
+      "musterloesung": "- Fehler: Die gemischte Zahl 1 1/2 wurde als 1/2 behandelt; der Ganze ist verloren gegangen.\n- 1 1/2 = 3/2  (1 · 2 + 1 = 3)\n- 4/9 · 3/2 = (4 · 3)/(9 · 2)  (Zähler mal Zähler, Nenner mal Nenner)\n- = (2 · 1)/(3 · 1) = **2/3**  (4 und 2 durch 2, 3 und 9 durch 3)\n\nKontrolle: 4/9 ≈ 0,44 und 0,44 · 1,5 ≈ 0,67 ≈ 2/3 ✓",
+      "stichworte": [
+        "gemischte Zahl falsch umgewandelt",
+        "1 1/2 = 3/2",
+        "2/3",
+        "Kontrolle"
+      ],
+      "erklaerung": "Gemischte Zahlen immer zuerst in einen Bruch umwandeln. Der Überschlag zeigt: Mit 1,5 multipliziert muss das Ergebnis grösser als 4/9 werden, 2/9 ist aber kleiner.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-za-89",
+      "lernzielId": "lz-bruch-fehler",
+      "typ": "offen",
+      "frage": "Jede Rechnung enthält genau einen Fehler. Finde ihn, erkläre ihn in einem Satz und rechne richtig.\n\na) −2/3 + 3/4 = 1/7\nb) (−6/7) : (−3/14) = −(6/7 · 14/3) = −4\nc) 1 3/4 − 2 1/2 = 7/4 − 10/4 = 3/4",
+      "musterloesung": "- a) Zähler und Nenner getrennt addiert. Richtig: −8/12 + 9/12 = **1/12**  (Hauptnenner 12)\n- b) Vorzeichen falsch: Minus durch minus gibt plus. Richtig: 6/7 · 14/3 = (2 · 2)/(1 · 1) = **4**  (Kehrwert, kürzen)\n- c) Vorzeichen beim Subtrahieren verloren: 7 − 10 = −3. Richtig: 7/4 − 10/4 = **−3/4**\n\nKontrolle c): 1,75 − 2,5 = −0,75 ✓",
+      "stichworte": [
+        "a: Zähler und Nenner addiert, 1/12",
+        "b: minus durch minus gibt plus, 4",
+        "c: 7 − 10 = −3, −3/4"
+      ],
+      "erklaerung": "Wie in der Fehlersuche-Aufgabe des Skripts: Fehler benennen, nicht nur das richtige Ergebnis hinschreiben.",
+      "schwierigkeit": 3
+    }
+  ]
+}

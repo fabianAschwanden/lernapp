@@ -1,0 +1,1628 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-proportional",
+      "zusammenfassung": "Zwei Grössen x und y heissen **proportional** zueinander (direkt proportional), wenn sie die vier Merkmale haben. Sind sie proportional, gelten **alle vier**. Um es nachzuweisen, genügt **eines**.\n\n| Merkmal | Woran du es erkennst |\n| --- | --- |\n| 1 Vervielfachen | x verdoppeln, verdreifachen, halbieren … → y ebenso |\n| 2 Quotientengleichheit | y₁/x₁ = y₂/x₂ = y₃/x₃ = m |\n| 3 Gleichung | y = m·x |\n| 4 Graph | Gerade durch den Ursprung (Ursprungsgerade) |\n\n> Proportionalitätsfaktor: **m = y/x** (y oben, x unten). In Sachaufgaben immer mit Einheit: «Einheit von y pro Einheit von x».\n\n### Tabelle ergänzen (wie in der Prüfung)\n\n| x | 6 | 10 | ? |\n| --- | --- | --- | --- |\n| y | 9 | ? | 24 |\n\n- m = y/x = 9/6 = **3/2** (Quotient eines vollständigen Wertepaars, gekürzt)\n- Gleichung: **y = 3/2·x**\n- fehlendes y: y = 3/2·10 = **15** (x einsetzen)\n- fehlendes x: x = 24 : 3/2 = 24·2/3 = **16** (durch m teilen)\n- Kontrolle: 15/10 = 3/2 ✓ und 24/16 = 3/2 ✓\n\n### m mit Einheit deuten\n\n7 kg Kartoffeln kosten 17,50 CHF: m = 17,50 CHF / 7 kg = **2,50 CHF/kg**. Das heisst: Jedes zusätzliche Kilogramm kostet 2,50 CHF mehr (Kilopreis).\n\n**Clever mit Differenzen:** 24 Hefte kosten 36 CHF, 34 Hefte 51 CHF. 10 Hefte mehr kosten 15 CHF mehr, also m = 15 CHF / 10 Hefte = 1,50 CHF/Heft. Kontrolle: 24·1,50 = 36 ✓\n\n### Achtung\n\n- **«Je mehr, desto mehr» reicht nicht.** Ein älterer Baum ist höher, aber nicht im gleichen Verhältnis. Prüfe immer ein Merkmal.\n- **Quotient verkehrt herum:** m = y/x, nicht x/y. Die Einheit hilft (CHF pro kg: CHF oben).\n- **Ein fester Betrag (Grundgebühr) zerstört die Proportionalität:** Der Graph geht dann nicht durch den Ursprung.",
+      "merksaetze": [
+        "Proportional: Vervielfachen · Quotientengleichheit · y = m·x · Ursprungsgerade. Ein Merkmal genügt als Nachweis.",
+        "Proportionalitätsfaktor m = y/x, in Sachaufgaben mit Einheit (z. B. CHF/kg).",
+        "Fehlendes y: y = m·x. Fehlendes x: x = y : m.",
+        "Grundgebühr oder Startwert ≠ 0 → nicht proportional."
+      ]
+    },
+    {
+      "id": "lz-y-mx",
+      "zusammenfassung": "Jede proportionale Zuordnung hat die Gleichung **y = m·x**. Ihr Graph ist eine **Ursprungsgerade**: Für x = 0 ist y = 0.\n\n### Gleichung aufstellen\n\nEin Punkt P(x|y) ≠ (0|0) der Geraden genügt: m = y/x.\n\nBeispiel: Die Ursprungsgerade geht durch P(10|−4).\n- m = −4/10 = **−2/5** (Quotient bei P, gekürzt)\n- y = −2/5·x (Gleichung)\n- y-Wert zu x = −15: y = −2/5·(−15) = **6**\n- x-Wert zu y = −8: x = −8 : (−2/5) = −8·(−5/2) = **20**\n\n### Graph zeichnen\n\nStarte im Ursprung und lies m als Bruch: **Nenner nach rechts, Zähler nach oben (+) oder unten (−).** Bei m = 3/2: 2 nach rechts, 3 nach oben → (2|3). Bei m = −4 = −4/1: 1 nach rechts, 4 nach unten.\n\n### Was m verrät\n\n| m | Verlauf des Graphen |\n| --- | --- |\n| m > 0 | **steigt** (von links unten nach rechts oben) |\n| m < 0 | **fällt** (von links oben nach rechts unten) |\n| m = 0 | waagrecht (die x-Achse) |\n\n> Je grösser der **Betrag** von m, desto **steiler** der Graph. y = −3x ist steiler als y = 2x, denn |−3| = 3 > 2. Deshalb heisst m auch **Steigung**.\n\n### Achtung\n\n- Steil heisst grosser **Betrag**, nicht grosses m: m = −5 ist steiler als m = 1.\n- Steigungsdreieck verdreht: Bei m = 2/5 gehst du 5 nach rechts und 2 nach oben, nicht umgekehrt.",
+      "merksaetze": [
+        "Proportionale Zuordnung: y = m·x, Graph ist eine Ursprungsgerade.",
+        "m > 0 steigend, m < 0 fallend; je grösser der Betrag von m, desto steiler.",
+        "Zeichnen: im Ursprung starten, Nenner nach rechts, Zähler nach oben oder unten."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/lf-wirkung-m.svg",
+          "alt": "Sechs Geraden durch den Ursprung mit m = 3, 1, 1/3, 0, −1/2 und −2",
+          "legende": "Ursprungsgeraden: Das Vorzeichen von m entscheidet über steigend oder fallend, der Betrag über die Steilheit."
+        }
+      ]
+    },
+    {
+      "id": "lz-linear-begriff",
+      "zusammenfassung": "Eine **lineare Funktion** ist eine Funktion, deren Graph eine Gerade ist. Ihre Gleichung lässt sich immer schreiben als\n\n> **f(x) = m·x + q** · m = **Steigung** (Änderung von y, wenn x um 1 wächst) · q = **y-Achsenabschnitt** (Schnitt mit der y-Achse in (0|q), denn f(0) = q)\n\n### Linear oder proportional?\n\n- q = 0: f(x) = m·x ist **proportional**. Jede proportionale Zuordnung ist also eine lineare Funktion.\n- q ≠ 0: linear, aber **nicht proportional**. Bei y = 3x + 2 gibt das Doppelte von x nicht das Doppelte von y (x = 1 → 5, x = 2 → 8).\n- m = 0: f(x) = q ist eine **konstante Funktion** (waagrechte Gerade).\n\n### m und q aus der Gleichung\n\nm ist immer der **Faktor bei x**, egal wo er steht. Wenn nötig zuerst umformen:\n\n| Gleichung | umgeformt | m | q |\n| --- | --- | --- | --- |\n| 7 − 2x | −2x + 7 | −2 | 7 |\n| (x − 9)/3 | 1/3·x − 3 | 1/3 | −3 |\n| 5 | 0·x + 5 | 0 | 5 |\n\n### m und q aus einer Tabelle\n\nBei einer linearen Funktion ist Δy/Δx zwischen je zwei Spalten **immer gleich** (= m). q ist der y-Wert bei x = 0, sonst mit einem Punkt ausrechnen.\n\n| x | 0 | 2 | 4 |\n| --- | --- | --- | --- |\n| y | 1 | 4 | 7 |\n\nm = 3/2 (pro 2 nach rechts 3 mehr), q = 1 → f(x) = 3/2·x + 1.\n\n### m und q aus dem Graphen\n\nq liest du auf der y-Achse ab. Für m zeichnest du ein **Steigungsdreieck** zwischen zwei Gitterpunkten: **m = Δy/Δx** (senkrecht durch waagrecht). Geht es nach unten, ist Δy negativ. Jedes Steigungsdreieck an derselben Geraden ergibt denselben Wert.\n\n### Achtung\n\n- **m und q vertauscht:** In f(x) = 5 − 3x ist m = −3 und q = 5.\n- **Kästchen statt Einheiten gezählt:** Sind die Achsen verschieden skaliert, liest du Δx und Δy an den Achsenwerten ab.\n- «Je mehr, desto mehr» beweist keine Proportionalität.",
+      "merksaetze": [
+        "Lineare Funktion: f(x) = m·x + q, Graph ist eine Gerade.",
+        "m = Steigung = Faktor bei x = Δy/Δx; q = y-Achsenabschnitt = f(0).",
+        "Proportional ist der Spezialfall q = 0; konstant ist der Spezialfall m = 0."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/lf-steigungsdreieck.svg",
+          "alt": "Gerade f mit q = −2 und Steigungsdreieck: 4 nach rechts, 3 nach oben",
+          "legende": "q auf der y-Achse ablesen, m mit dem Steigungsdreieck: m = Δy/Δx = 3/4, also f(x) = 3/4·x − 2."
+        }
+      ]
+    },
+    {
+      "id": "lz-funktionswerte",
+      "zusammenfassung": "**Funktionswert** f(a) = der y-Wert, der zu x = a gehört. Du setzt a für x ein und rechnest aus.\n\n### Funktionswert berechnen\n\nf(x) = −2/5·x + 4:\n- f(−10) = −2/5·(−10) + 4 (negative Zahl in Klammern)\n- = 4 + 4 = **8**\n\n### x-Wert zu einem gegebenen Funktionswert\n\nFür welches x gilt f(x) = −2?\n- −2 = −2/5·x + 4 (f(x) = −2 setzen)\n- −6 = −2/5·x (−4)\n- x = −6·(−5/2) = **15** (: (−2/5), also mal Kehrwert −5/2)\n\n### Vom Text zur Gleichung\n\nEin Velokurier verlangt 8 CHF pro Auftrag und 1,50 CHF pro Kilometer.\n- q = 8 (Kosten bei 0 km), m = 1,50 (pro km 1,50 CHF mehr)\n- K(s) = 1,50·s + 8\n- K(12) = 18 + 8 = **26**. Antwort: 12 km kosten 26 CHF.\n\n### m und q mit Einheit deuten\n\n> Einheit von m = «Einheit von y pro Einheit von x». Deute in der Form «Wenn x um 1 wächst, dann …». q ist der Wert zu Beginn (bei x = 0).\n\n| Funktion | m | q |\n| --- | --- | --- |\n| Kerze h(t) = −2·t + 20 (cm, h) | −2 cm/h: pro Stunde 2 cm kürzer | 20 cm: Höhe zu Beginn |\n| Abo K(n) = 0,20·n + 25 (CHF, SMS) | 0,20 CHF/SMS: jede SMS kostet 20 Rappen | 25 CHF: Grundgebühr |\n\n### Achtung\n\n- Nur x wird mit m multipliziert: g(2) bei g(x) = 3x + 4 ist 3·2 + 4 = 10, nicht 3·2 + 4·2.\n- Nimmt eine Grösse ab (Kerze, Tank, Reststrecke), ist m **negativ**.\n- Einheiten umrechnen, bevor du einsetzt (Minuten ↔ Sekunden).\n- Bei Sachaufgaben gehört ein **Antwortsatz** dazu.",
+      "merksaetze": [
+        "f(a): a für x einsetzen, negative Zahlen in Klammern.",
+        "x gesucht: f(x) = Wert setzen und nach x auflösen.",
+        "Text → Gleichung: q = Startwert/Grundgebühr, m = Änderung pro Einheit.",
+        "m und q immer mit Einheit deuten, Antwortsatz schreiben."
+      ]
+    },
+    {
+      "id": "lz-zeichnen",
+      "zusammenfassung": "### Methode 1: Wertetabelle\n\nWähle x-Werte, die **zum Nenner passen**, damit ganze Zahlen herauskommen. f(x) = −2/5·x + 3:\n\n| x | −5 | 0 | 5 |\n| --- | --- | --- | --- |\n| f(x) | 5 | 3 | 1 |\n\nPunkte eintragen und mit dem Lineal verbinden.\n\n### Methode 2: q und Steigungsdreieck\n\n1. **(0|q)** auf der **y-Achse** markieren: (0|3).\n2. m als Bauanleitung lesen: **Nenner nach rechts, Zähler nach oben (+) bzw. unten (−)**. m = −2/5: 5 nach rechts, 2 nach unten → (5|1).\n3. Beide Punkte mit dem Lineal verbinden.\n4. Kontrolle mit einem dritten Punkt: f(−5) = 2 + 3 = 5 → (−5|5) liegt auf der Geraden.\n\n> Ganze Zahlen als Bruch lesen: m = 3 = 3/1 heisst 1 nach rechts, 3 nach oben; m = −2 = −2/1 heisst 1 nach rechts, 2 nach unten.\n\n### Wie m und q die Lage verändern\n\n- **q verschiebt** die Gerade nach oben (q grösser) oder unten (q kleiner). Gleiches m, verschiedenes q → **parallel**.\n- **m dreht** die Gerade um den Punkt (0|q): m > 0 steigend, m = 0 waagrecht, m < 0 fallend. Je grösser der Betrag von m, desto steiler.\n\n### Achtung\n\n- **Start auf der falschen Achse:** q gehört auf die y-Achse, nicht auf die x-Achse.\n- **Steigungsdreieck verdreht:** Bei m = 3/4 zuerst 4 nach rechts, dann 3 nach oben.\n- Zeichnen immer mit Lineal; Ablesen nur an Gitterpunkten.",
+      "merksaetze": [
+        "Methode 1: Wertetabelle mit x-Werten passend zum Nenner.",
+        "Methode 2: Start bei (0|q) auf der y-Achse, dann Nenner nach rechts, Zähler nach oben/unten.",
+        "q verschiebt die Gerade (parallel), m dreht sie um (0|q)."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/lf-zeichnen-beispiel.svg",
+          "alt": "Graph von f(x) = −2/5·x + 3 mit Startpunkt (0|3), Steigungsdreieck und Kontrollpunkt",
+          "legende": "Zeichnen mit q und Steigungsdreieck: Start (0|3), 5 nach rechts, 2 nach unten."
+        },
+        {
+          "src": "bilder/mathematik/lf-wirkung-q.svg",
+          "alt": "Drei parallele Geraden mit m = 1/2 und q = 3, 0 und −2",
+          "legende": "Gleiches m, verschiedenes q: Die Geraden sind parallel verschoben."
+        }
+      ]
+    },
+    {
+      "id": "lz-punktprobe",
+      "zusammenfassung": "> **Punktprobe:** P(x₀|y₀) liegt genau dann auf dem Graphen von f, wenn **f(x₀) = y₀**. Ist y₀ > f(x₀), liegt P **oberhalb**, ist y₀ < f(x₀), **unterhalb** der Geraden.\n\n### Vorgehen\n\n1. x-Koordinate des Punkts in f einsetzen.\n2. Ergebnis mit der y-Koordinate vergleichen.\n3. Antwort: auf / oberhalb / unterhalb.\n\n### Beispiel: f(x) = 2/5·x − 1\n\n- A(10|3): f(10) = 4 − 1 = 3 = y_A → A liegt **auf** dem Graphen\n- B(−5|0): f(−5) = −2 − 1 = −3, und 0 > −3 → B liegt **oberhalb**\n- C(5|−2): f(5) = 2 − 1 = 1, und −2 < 1 → C liegt **unterhalb**\n\n### Fehlende Koordinate bestimmen\n\n- **y gesucht**, D(−10|y): x einsetzen: y = 2/5·(−10) − 1 = **−5**\n- **x gesucht**, E(x|5): y einsetzen und auflösen\n- 5 = 2/5·x − 1 (y einsetzen) · 6 = 2/5·x (+1) · x = 6·5/2 = **15** (: 2/5, also ·5/2)\n\n### Achtung\n\n- **Koordinaten vertauscht:** Bei P(7|3) wird x = 7 eingesetzt und das Ergebnis mit y = 3 verglichen, nicht umgekehrt.\n- Negative Werte vergleichen: −2 < 1, also unterhalb; 0 > −3, also oberhalb.\n- Durch einen Bruch teilen = mit dem Kehrwert multiplizieren.",
+      "merksaetze": [
+        "Punktprobe: x einsetzen, f(x₀) mit y₀ vergleichen.",
+        "y₀ = f(x₀) auf · y₀ > f(x₀) oberhalb · y₀ < f(x₀) unterhalb.",
+        "y fehlt: x einsetzen. x fehlt: y einsetzen und nach x auflösen."
+      ]
+    },
+    {
+      "id": "lz-lage-sonderfaelle",
+      "zusammenfassung": "### Parallel, identisch oder ein Schnittpunkt?\n\nZuerst beide Gleichungen in die Form y = m·x + q bringen, dann vergleichen:\n\n| Vergleich | Lage |\n| --- | --- |\n| m₁ = m₂ und q₁ ≠ q₂ | **parallel** (kein gemeinsamer Punkt) |\n| m₁ = m₂ und q₁ = q₂ | **identisch** (dieselbe Gerade) |\n| m₁ ≠ m₂ | **genau ein Schnittpunkt** |\n\nBeispiel: y = 0,6x + 1 und y = (3x − 10)/5 = 3/5·x − 2. Es ist 0,6 = 3/5, aber 1 ≠ −2 → parallel.\n\n**Parallele durch einen Punkt:** Gesucht ist die Parallele zu y = −1/2·x + 4 durch Q(2|5).\n- gleiche Steigung: y = −1/2·x + q (parallel)\n- 5 = −1/2·2 + q = −1 + q (Q einsetzen)\n- q = 6, also **y = −1/2·x + 6**\n\n### Sonderfälle\n\n| Gerade | Gleichung | Steigung |\n| --- | --- | --- |\n| waagrecht (parallel zur x-Achse) | y = c | m = 0 |\n| senkrecht (parallel zur y-Achse) | x = c | keine (keine Funktion) |\n| Winkelhalbierende 1./3. Quadrant | y = x | m = 1 |\n| Winkelhalbierende 2./4. Quadrant | y = −x | m = −1 |\n| x-Achse | y = 0 | m = 0 |\n| y-Achse | x = 0 | keine |\n\n> Eine senkrechte Gerade x = c ist **keine Funktion**: Zu einem x-Wert gehören unendlich viele y-Werte. Sie hat keine Steigung, weil Δx = 0 ist und man nicht durch null teilen kann.\n\nWaagrechte und senkrechte Gerade durch P(−2|5): **y = 5** und **x = −2**.\n\n### Achtung\n\n- Parallel heisst gleiche **Steigung**, nicht «dieselben Zahlen»: y = 2x + 3 und y = −2x + 3 schneiden sich in (0|3).\n- Dezimalzahl und Bruch vergleichen: 0,75 = 3/4.\n- Waagrecht durch P: y = y-Koordinate von P; senkrecht durch P: x = x-Koordinate von P. Nicht verwechseln!",
+      "merksaetze": [
+        "Parallel: m₁ = m₂ und q₁ ≠ q₂; identisch: gleiches m und gleiches q.",
+        "Waagrecht: y = c (m = 0). Senkrecht: x = c (keine Funktion, keine Steigung).",
+        "Winkelhalbierende: y = x (m = 1) und y = −x (m = −1)."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/lf-sonderfaelle.svg",
+          "alt": "Waagrechte Gerade y = 3, senkrechte Gerade x = −4 und die Winkelhalbierenden y = x und y = −x",
+          "legende": "Sonderfälle: waagrecht y = c, senkrecht x = c, Winkelhalbierende y = x und y = −x."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-lc-001",
+      "lernzielId": "lz-proportional",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Grössen sind **proportional** zueinander?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Anzahl gekaufter Hefte (je 2,50 CHF) und Gesamtpreis",
+        "Kantenlänge und Volumen eines Würfels",
+        "Seitenlänge und Umfang eines Quadrats",
+        "Gefahrene Kilometer und Taxipreis mit Grundtaxe",
+        "Fahrzeit und Strecke bei konstant 15 km/h",
+        "Alter und Gewicht eines Hundes"
+      ],
+      "richtig": [
+        0,
+        2,
+        4
+      ],
+      "erklaerung": "Proportional sind Hefte und Preis (P = 2,50·n, m = Preis pro Heft), Seitenlänge und Umfang (u = 4·a) und Fahrzeit und Strecke (s = 15·t, m = Geschwindigkeit). Beim Würfel gilt V = a³: doppelte Kante gibt achtfaches Volumen. Beim Taxi kostet schon die Grundtaxe etwas, der Graph geht nicht durch den Ursprung. Alter und Gewicht: «je älter, desto schwerer» genügt nicht, ein doppelt so alter Hund ist nicht doppelt so schwer."
+    },
+    {
+      "id": "f-lc-002",
+      "lernzielId": "lz-proportional",
+      "typ": "zahl",
+      "frage": "x und y sind proportional zueinander.\n\n| x | 6 | 9 | 15 |\n| --- | --- | --- | --- |\n| y | 4 | ? | 10 |\n\nBestimme den Proportionalitätsfaktor m. Gib ihn **als gekürzten Bruch** ein, z. B. 3/4.",
+      "schwierigkeit": 1,
+      "richtig": 0.666667,
+      "erklaerung": "m = 2/3. Rechnung: m = y/x = 4/6 = 2/3 (Quotient eines vollständigen Wertepaars, gekürzt). Kontrolle mit dem zweiten Paar: 10/15 = 2/3 ✓. Das fehlende y ist 2/3·9 = 6.",
+      "toleranz": 0.0005
+    },
+    {
+      "id": "f-lc-003",
+      "lernzielId": "lz-proportional",
+      "typ": "zahl",
+      "frage": "x und y sind proportional zueinander.\n\n| x | 8 | 12 | ? |\n| --- | --- | --- | --- |\n| y | 14 | ? | 35 |\n\nWelcher x-Wert gehört zu y = 35?",
+      "schwierigkeit": 3,
+      "richtig": 20,
+      "erklaerung": "m = y/x = 14/8 = 7/4 = 1,75. Fehlendes x: x = y : m = 35 : 7/4 = 35·4/7 = 20. Das fehlende y ist 1,75·12 = 21. Kontrolle: 35/20 = 1,75 ✓."
+    },
+    {
+      "id": "f-lc-004",
+      "lernzielId": "lz-proportional",
+      "typ": "zahl",
+      "frage": "x und y sind proportional zueinander.\n\n| x | −4 | 2 | ? |\n| --- | --- | --- | --- |\n| y | 10 | ? | −15 |\n\nWelcher y-Wert gehört zu x = 2?",
+      "schwierigkeit": 2,
+      "richtig": -5,
+      "erklaerung": "m = y/x = 10/(−4) = −5/2. Fehlendes y: y = −5/2·2 = −5. Das fehlende x ist −15 : (−5/2) = −15·(−2/5) = 6. Achtung Vorzeichen: Ein negatives m macht aus positiven x negative y."
+    },
+    {
+      "id": "f-lc-005",
+      "lernzielId": "lz-proportional",
+      "typ": "einfachwahl",
+      "frage": "Die Tabelle soll zu einer proportionalen Zuordnung gehören. **Genau ein y-Wert ist falsch.** Bei welchem x steht der falsche y-Wert?\n\n| x | 3 | 5 | 8 | 12 |\n| --- | --- | --- | --- | --- |\n| y | 7,5 | 12,5 | 21 | 30 |",
+      "schwierigkeit": 3,
+      "optionen": [
+        "bei x = 3",
+        "bei x = 5",
+        "bei x = 8",
+        "bei x = 12"
+      ],
+      "erklaerung": "Quotienten y/x: 7,5/3 = 2,5; 12,5/5 = 2,5; 30/12 = 2,5, aber 21/8 = 2,625. Also ist m = 2,5 und bei x = 8 müsste y = 2,5·8 = 20 stehen.",
+      "richtig": 2
+    },
+    {
+      "id": "f-lc-006",
+      "lernzielId": "lz-proportional",
+      "typ": "zahl",
+      "frage": "12 Liter Apfelsaft kosten 21 CHF. Der Preis ist proportional zur Menge. Wie gross ist der Proportionalitätsfaktor m?",
+      "schwierigkeit": 1,
+      "richtig": 1.75,
+      "einheit": "CHF/L",
+      "erklaerung": "m = 21 CHF / 12 L = 1,75 CHF/L (Preis oben, Menge unten). Das ist der Literpreis: Jeder zusätzliche Liter kostet 1,75 CHF mehr."
+    },
+    {
+      "id": "f-lc-007",
+      "lernzielId": "lz-proportional",
+      "typ": "zahl",
+      "frage": "Ein Fotoautomat verlangt für 36 Abzüge 12,60 CHF und für 46 Abzüge 16,10 CHF. Der Preis ist proportional zur Anzahl. Bestimme m möglichst geschickt (ohne Taschenrechner).",
+      "schwierigkeit": 2,
+      "richtig": 0.35,
+      "einheit": "CHF/Abzug",
+      "erklaerung": "Mit Differenzen: 46 − 36 = 10 Abzüge mehr kosten 16,10 − 12,60 = 3,50 CHF mehr. m = 3,50 CHF / 10 Abzüge = 0,35 CHF/Abzug. Kontrolle: 36·0,35 = 12,60 ✓ und 46·0,35 = 16,10 ✓."
+    },
+    {
+      "id": "f-lc-008",
+      "lernzielId": "lz-proportional",
+      "typ": "wahrfalsch",
+      "frage": "«Je älter ein Baum ist, desto höher ist er. Also sind Alter und Höhe eines Baums proportional zueinander.»",
+      "schwierigkeit": 1,
+      "richtig": false,
+      "erklaerung": "«Je mehr, desto mehr» reicht nicht. Gegenbeispiel: Ein 80-jähriger Baum ist nicht doppelt so hoch wie ein 40-jähriger, er wächst irgendwann kaum noch. Für Proportionalität müsste der Quotient Höhe/Alter immer gleich sein."
+    },
+    {
+      "id": "f-lc-009",
+      "lernzielId": "lz-proportional",
+      "typ": "wahrfalsch",
+      "frage": "Haben alle Wertepaare einer Tabelle denselben Quotienten y/x, dann sind x und y proportional zueinander.",
+      "schwierigkeit": 1,
+      "richtig": true,
+      "erklaerung": "Das ist das Merkmal **Quotientengleichheit**. Es genügt, eines der vier Merkmale nachzuweisen; dann gelten alle anderen auch (y = m·x, Vervielfachen, Ursprungsgerade)."
+    },
+    {
+      "id": "f-lc-010",
+      "lernzielId": "lz-proportional",
+      "typ": "einfachwahl",
+      "frage": "Ein Drucker druckt in 4 Minuten 72 Seiten. Die Zuordnung Zeit t [min] ↦ Seitenzahl S ist proportional mit m = 18. Was bedeutet m?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "Der Drucker druckt 18 Seiten pro Minute.",
+        "Für eine Seite braucht der Drucker 18 Minuten.",
+        "Nach 18 Minuten sind 72 Seiten gedruckt.",
+        "Der Drucker druckt insgesamt 18 Seiten."
+      ],
+      "erklaerung": "m = S/t = 72 Seiten / 4 min = 18 Seiten/min: Pro Minute kommen 18 Seiten dazu. «18 Minuten pro Seite» wäre der Quotient verkehrt herum (x/y statt y/x). Die Einheit verrät die Bedeutung: Seiten pro Minute.",
+      "richtig": 0
+    },
+    {
+      "id": "f-lc-011",
+      "lernzielId": "lz-proportional",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Merkmal proportionaler Grössen die passende Beschreibung zu.",
+      "schwierigkeit": 1,
+      "paare": [
+        {
+          "links": "Vervielfachen",
+          "rechts": "Wird x verdreifacht, wird auch y verdreifacht."
+        },
+        {
+          "links": "Quotientengleichheit",
+          "rechts": "y/x ist für alle Wertepaare gleich."
+        },
+        {
+          "links": "Gleichung",
+          "rechts": "Es gilt y = m·x."
+        },
+        {
+          "links": "Graph",
+          "rechts": "Alle Punkte liegen auf einer Ursprungsgeraden."
+        }
+      ],
+      "erklaerung": "Die vier Merkmale: Vervielfachen (Tabelle), Quotientengleichheit y₁/x₁ = y₂/x₂ = m (Tabelle), Gleichung y = m·x und Graph = Gerade durch den Ursprung. Gilt eines, gelten alle."
+    },
+    {
+      "id": "f-lc-012",
+      "lernzielId": "lz-proportional",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Graphen gehören zu einer **proportionalen** Zuordnung?",
+      "bild": {
+        "src": "bilder/mathematik/lf-proportional-graphen.svg",
+        "alt": "Vier Graphen A bis D: A steigende Gerade, die die y-Achse oberhalb des Ursprungs schneidet; B steigende Gerade durch den Ursprung; C gekrümmte Kurve durch den Ursprung; D fallende Gerade durch den Ursprung"
+      },
+      "schwierigkeit": 1,
+      "optionen": [
+        "Graph A",
+        "Graph B",
+        "Graph C",
+        "Graph D"
+      ],
+      "richtig": [
+        1,
+        3
+      ],
+      "erklaerung": "Proportional heisst: **Gerade durch den Ursprung**. Das sind B (steigend, m > 0) und D (fallend, m < 0). A ist eine Gerade, geht aber nicht durch den Ursprung (Startwert ≠ 0). C geht durch den Ursprung, ist aber gekrümmt, also keine Gerade."
+    },
+    {
+      "id": "f-lc-013",
+      "lernzielId": "lz-proportional",
+      "typ": "zahl",
+      "frage": "Eine Ursprungsgerade geht durch P(6|−4). Welcher x-Wert gehört zu y = 10?",
+      "schwierigkeit": 3,
+      "richtig": -15,
+      "erklaerung": "m = y/x = −4/6 = −2/3 (Quotient bei P). Gleichung y = −2/3·x. y = 10 einsetzen: 10 = −2/3·x, also x = 10 : (−2/3) = 10·(−3/2) = −15. Kontrolle: −2/3·(−15) = 10 ✓."
+    },
+    {
+      "id": "f-lc-014",
+      "lernzielId": "lz-proportional",
+      "typ": "offen",
+      "frage": "Die Grössen x und y sind proportional zueinander.\n\n| x | 4 | 18 | ? |\n| --- | --- | --- | --- |\n| y | 10 | ? | 55 |\n\na) Bestimme den Proportionalitätsfaktor und gib die Funktionsgleichung an.\nb) Ergänze die Tabelle. Schreibe jeden Schritt mit Begründung auf.",
+      "schwierigkeit": 3,
+      "musterloesung": "a) m = y/x = 10/4 = 5/2 = 2,5 (Quotient des vollständigen Wertepaars)\ny = 2,5·x (Funktionsgleichung)\n\nb) y = 2,5·18 = 45 (x = 18 einsetzen)\n55 = 2,5·x (y = 55 einsetzen)\nx = 55 : 2,5 = 22 (durch m teilen)\n\nKontrolle: 45/18 = 2,5 ✓ und 55/22 = 2,5 ✓",
+      "stichworte": [
+        "m = y/x = 2,5",
+        "y = 2,5·x",
+        "y = 45",
+        "x = 22",
+        "Kontrolle Quotient"
+      ],
+      "erklaerung": "Wie in der Prüfung: zuerst m aus dem vollständigen Paar (10/4 = 5/2, auch 2,5 ist korrekt), dann fehlendes y durch Einsetzen, fehlendes x durch Teilen durch m. Die Kontrolle mit dem Quotienten zeigt Rechenfehler sofort."
+    },
+    {
+      "id": "f-lc-015",
+      "lernzielId": "lz-proportional",
+      "typ": "offen",
+      "frage": "Lea kauft 250 g Bergkäse für 6,50 CHF. Der Preis ist proportional zum Gewicht.\n\na) Bestimme den Proportionalitätsfaktor m in CHF/kg und deute ihn.\nb) Wie viel kosten 400 g? Schreibe einen Antwortsatz.\nc) Ihr Bruder sagt: «Mit Verpackungsgebühr von 0,50 CHF pro Einkauf ist der Preis immer noch proportional.» Nimm Stellung.",
+      "schwierigkeit": 3,
+      "musterloesung": "a) 250 g = 0,25 kg (Einheit umrechnen)\nm = 6,50 CHF / 0,25 kg = 26 CHF/kg (Quotient y/x)\nDeutung: Ein Kilogramm Bergkäse kostet 26 CHF (Kilopreis).\n\nb) P(0,4) = 26·0,4 = 10,40 (400 g = 0,4 kg einsetzen)\nAntwort: 400 g Bergkäse kosten 10,40 CHF.\n\nc) Falsch. Mit der Gebühr gilt P = 26·x + 0,50 (x in kg). Bei 0 kg kostet es schon 0,50 CHF, der Graph geht nicht durch den Ursprung. Gegenbeispiel: 0,25 kg kosten 7 CHF, 0,5 kg aber 13,50 CHF und nicht 14 CHF.",
+      "stichworte": [
+        "0,25 kg",
+        "m = 26 CHF/kg",
+        "Kilopreis",
+        "10,40 CHF",
+        "Antwortsatz",
+        "nicht durch den Ursprung"
+      ],
+      "erklaerung": "Einheiten zuerst angleichen (g → kg), dann m = Preis/Gewicht. Eine feste Gebühr zerstört die Proportionalität, weil dann das Doppelte des Gewichts nicht mehr das Doppelte kostet."
+    },
+    {
+      "id": "f-lc-016",
+      "lernzielId": "lz-y-mx",
+      "typ": "einfachwahl",
+      "frage": "Wie verläuft der Graph von y = −4x?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "steigend durch den Ursprung",
+        "fallend durch (0|−4)",
+        "waagrecht auf der Höhe −4",
+        "fallend durch den Ursprung"
+      ],
+      "erklaerung": "y = −4x ist proportional (q = 0), also geht der Graph durch den Ursprung (0|0). Wegen m = −4 < 0 fällt er von links oben nach rechts unten. −4 ist die Steigung, nicht der Schnittpunkt mit der y-Achse.",
+      "richtig": 3
+    },
+    {
+      "id": "f-lc-017",
+      "lernzielId": "lz-y-mx",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Gleichung den passenden Verlauf des Graphen zu.",
+      "schwierigkeit": 2,
+      "paare": [
+        {
+          "links": "y = 3x",
+          "rechts": "steigt steil"
+        },
+        {
+          "links": "y = 1/3·x",
+          "rechts": "steigt flach"
+        },
+        {
+          "links": "y = −3x",
+          "rechts": "fällt steil"
+        },
+        {
+          "links": "y = −1/3·x",
+          "rechts": "fällt flach"
+        }
+      ],
+      "erklaerung": "Das Vorzeichen von m entscheidet: m > 0 steigend, m < 0 fallend. Der Betrag entscheidet über die Steilheit: |3| = 3 ist steil (1 nach rechts, 3 nach oben), |1/3| ist flach (3 nach rechts, 1 nach oben)."
+    },
+    {
+      "id": "f-lc-018",
+      "lernzielId": "lz-y-mx",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Graphen von **flach nach steil**.",
+      "schwierigkeit": 2,
+      "elemente": [
+        "y = −1/4·x",
+        "y = 0,5x",
+        "y = −x",
+        "y = 3/2·x",
+        "y = −3x"
+      ],
+      "erklaerung": "Massgebend ist der **Betrag** von m, nicht das Vorzeichen: |−1/4| = 0,25 < |0,5| = 0,5 < |−1| = 1 < |3/2| = 1,5 < |−3| = 3. y = −3x ist also am steilsten, obwohl −3 die kleinste Zahl ist."
+    },
+    {
+      "id": "f-lc-019",
+      "lernzielId": "lz-y-mx",
+      "typ": "einfachwahl",
+      "frage": "Welche Gleichung gehört zur Geraden g?",
+      "bild": {
+        "src": "bilder/mathematik/lf-ablesen-ursprung.svg",
+        "alt": "Fallende Gerade g durch den Ursprung; sie geht durch die Gitterpunkte (−3|4), (0|0) und (3|−4)"
+      },
+      "schwierigkeit": 2,
+      "optionen": [
+        "y = −3/4·x",
+        "y = −4/3·x",
+        "y = 4/3·x",
+        "y = −4x"
+      ],
+      "erklaerung": "g geht durch den Ursprung und durch (3|−4). Steigungsdreieck: 3 nach rechts, 4 nach unten, also m = −4/3. −3/4 wäre das Dreieck verdreht (Zähler und Nenner vertauscht), 4/3 hätte das falsche Vorzeichen (g fällt).",
+      "richtig": 1
+    },
+    {
+      "id": "f-lc-020",
+      "lernzielId": "lz-y-mx",
+      "typ": "zahl",
+      "frage": "Eine Ursprungsgerade geht durch P(−4|3). Bestimme ihre Steigung m **als gekürzten Bruch** (z. B. −2/5).",
+      "schwierigkeit": 2,
+      "richtig": -0.75,
+      "erklaerung": "m = −3/4. Rechnung: m = y/x = 3/(−4) = −3/4. Die Gerade fällt: Geht man 4 nach rechts, geht es 3 nach unten. Gleichung: y = −3/4·x."
+    },
+    {
+      "id": "f-lc-021",
+      "lernzielId": "lz-y-mx",
+      "typ": "zahl",
+      "frage": "Berechne für y = −2/3·x den y-Wert zu x = −12.",
+      "schwierigkeit": 2,
+      "richtig": 8,
+      "erklaerung": "y = −2/3·(−12) = 24/3 = 8. Minus mal Minus ergibt Plus. Negative Zahlen beim Einsetzen in Klammern setzen."
+    },
+    {
+      "id": "f-lc-022",
+      "lernzielId": "lz-y-mx",
+      "typ": "zahl",
+      "frage": "Gegeben ist y = 3/4·x. Für welchen x-Wert gilt y = −9?",
+      "schwierigkeit": 2,
+      "richtig": -12,
+      "erklaerung": "−9 = 3/4·x (y einsetzen), x = −9 : 3/4 = −9·4/3 = −12 (durch m teilen = mit dem Kehrwert multiplizieren). Kontrolle: 3/4·(−12) = −9 ✓."
+    },
+    {
+      "id": "f-lc-023",
+      "lernzielId": "lz-y-mx",
+      "typ": "wahrfalsch",
+      "frage": "Der Graph von y = m·x geht für jeden Wert von m durch den Punkt (0|0).",
+      "schwierigkeit": 1,
+      "richtig": true,
+      "erklaerung": "Setzt man x = 0 ein, ergibt sich y = m·0 = 0, egal wie gross m ist. Deshalb ist jeder Graph einer proportionalen Zuordnung eine Ursprungsgerade."
+    },
+    {
+      "id": "f-lc-024",
+      "lernzielId": "lz-y-mx",
+      "typ": "wahrfalsch",
+      "frage": "Der Graph von y = −5x ist steiler als der Graph von y = 2x.",
+      "schwierigkeit": 2,
+      "richtig": true,
+      "erklaerung": "Steilheit hängt vom **Betrag** von m ab: |−5| = 5 > 2. y = −5x fällt also steiler, als y = 2x steigt. Das Vorzeichen sagt nur, ob der Graph steigt oder fällt."
+    },
+    {
+      "id": "f-lc-025",
+      "lernzielId": "lz-y-mx",
+      "typ": "einfachwahl",
+      "frage": "Liegt Q(−9|6) auf der Geraden y = −2/3·x?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Nein, denn −2/3·(−9) = −6.",
+        "Ja, denn −2/3·(−9) = 6.",
+        "Nein, denn −2/3·6 = −4 ≠ −9.",
+        "Ja, denn 6/(−9) = 2/3."
+      ],
+      "erklaerung": "x = −9 einsetzen: −2/3·(−9) = 18/3 = 6 = y_Q, also liegt Q auf der Geraden. «−6» ist ein Vorzeichenfehler. 6 statt −9 einzusetzen vertauscht die Koordinaten. Und 6/(−9) ist −2/3, nicht 2/3.",
+      "richtig": 1
+    },
+    {
+      "id": "f-lc-026",
+      "lernzielId": "lz-y-mx",
+      "typ": "einfachwahl",
+      "frage": "Aus einem Hahn fliessen 8 Liter Wasser pro Minute in ein leeres Becken. Welche Gleichung beschreibt das Volumen V [L] nach t Minuten?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "V = t/8",
+        "V = t + 8",
+        "t = 8·V",
+        "V = 8·t"
+      ],
+      "erklaerung": "Pro Minute kommen 8 L dazu, das Becken ist zu Beginn leer: V = 8·t mit m = 8 L/min. t/8 wäre der Quotient verkehrt herum, t + 8 ist nicht proportional, und t = 8·V vertauscht die Grössen.",
+      "richtig": 3
+    },
+    {
+      "id": "f-lc-027",
+      "lernzielId": "lz-y-mx",
+      "typ": "einfachwahl",
+      "frage": "Hahn A füllt 15 L pro Minute, Hahn B 6 L pro Minute in je ein leeres Becken. Beide Graphen (t [min] nach rechts, V [L] nach oben) werden ins gleiche Koordinatensystem gezeichnet. Welche Aussage stimmt?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Der Graph von A ist steiler, weil m_A = 15 > m_B = 6.",
+        "Der Graph von B ist steiler, weil B länger zum Füllen braucht.",
+        "Beide sind gleich steil, weil beide durch den Ursprung gehen.",
+        "Der Graph von A schneidet die V-Achse bei 15."
+      ],
+      "erklaerung": "V_A = 15·t und V_B = 6·t. Pro Minute steigt A um 15 L, B nur um 6 L: Der grössere Faktor m gehört zum steileren Graphen, darum heisst m Steigung. Beide gehen durch den Ursprung (leeres Becken), das sagt aber nichts über die Steilheit.",
+      "richtig": 0
+    },
+    {
+      "id": "f-lc-028",
+      "lernzielId": "lz-y-mx",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Punkte liegen auf der Geraden y = −1,5x?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "(2|−3)",
+        "(−4|6)",
+        "(3|4,5)",
+        "(0|0)",
+        "(−1|−1,5)"
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "erklaerung": "Einsetzen: −1,5·2 = −3 ✓; −1,5·(−4) = 6 ✓; −1,5·0 = 0 ✓. Bei (3|4,5) wäre −1,5·3 = −4,5 (Vorzeichen), bei (−1|−1,5) wäre −1,5·(−1) = +1,5."
+    },
+    {
+      "id": "f-lc-029",
+      "lernzielId": "lz-y-mx",
+      "typ": "offen",
+      "frage": "Eine Ursprungsgerade geht durch P(−5|4).\n\na) Gib ihre Gleichung an.\nb) Berechne den y-Wert zu x = 10 und den x-Wert zu y = −2.\nc) Beschreibe den Verlauf des Graphen und begründe mit m.",
+      "schwierigkeit": 3,
+      "musterloesung": "a) m = y/x = 4/(−5) = −4/5 (Quotient bei P)\ny = −4/5·x (Gleichung)\n\nb) y = −4/5·10 = −8 (x = 10 einsetzen)\n−2 = −4/5·x (y = −2 einsetzen)\nx = −2 : (−4/5) = −2·(−5/4) = 5/2 = 2,5 (durch m teilen)\n\nc) m = −4/5 < 0, also fällt der Graph von links oben nach rechts unten. Weil |−4/5| < 1 ist, ist er flacher als die Winkelhalbierende y = −x: 5 nach rechts, 4 nach unten.",
+      "stichworte": [
+        "m = −4/5",
+        "y = −8",
+        "x = 5/2",
+        "fällt",
+        "m < 0",
+        "Betrag kleiner als 1: flach"
+      ],
+      "erklaerung": "Bei Ursprungsgeraden genügt ein Punkt: m = y/x. Teilen durch einen Bruch heisst mit dem Kehrwert multiplizieren. Am Vorzeichen von m liest du «steigend/fallend» ab, am Betrag die Steilheit."
+    },
+    {
+      "id": "f-lc-030",
+      "lernzielId": "lz-y-mx",
+      "typ": "offen",
+      "frage": "Beschreibe Schritt für Schritt, wie du den Graphen von y = 3/2·x zeichnest, und gib einen Kontrollpunkt an.",
+      "schwierigkeit": 2,
+      "musterloesung": "1. Start im Ursprung (0|0), weil q = 0 (proportional).\n2. m = 3/2 als Bauanleitung: 2 nach rechts (Nenner), 3 nach oben (Zähler) → Punkt (2|3).\n3. Ursprung und (2|3) mit dem Lineal verbinden.\nKontrolle: x = −2 einsetzen: y = 3/2·(−2) = −3 → (−2|−3) liegt auch auf der Geraden. Der Graph steigt, weil m > 0.",
+      "stichworte": [
+        "Ursprung",
+        "2 nach rechts",
+        "3 nach oben",
+        "(2|3)",
+        "Lineal",
+        "Kontrollpunkt"
+      ],
+      "erklaerung": "Bei y = m·x startest du immer im Ursprung. Der Nenner von m gibt den Schritt nach rechts, der Zähler den Schritt nach oben (bzw. unten bei negativem m). Ein dritter Punkt kontrolliert die Zeichnung."
+    },
+    {
+      "id": "f-lc-031",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "einfachwahl",
+      "frage": "Bestimme m und q von f(x) = 7 − 3x.",
+      "schwierigkeit": 1,
+      "optionen": [
+        "m = 7, q = −3",
+        "m = 3, q = 7",
+        "m = −3, q = 7",
+        "m = −3, q = −7"
+      ],
+      "erklaerung": "Umgeformt: f(x) = −3x + 7. m ist immer der Faktor bei x (mit Vorzeichen!), also m = −3; q ist die Zahl ohne x, also q = 7. «m = 7, q = −3» ist der typische Vertauschungsfehler.",
+      "richtig": 2
+    },
+    {
+      "id": "f-lc-032",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "zahl",
+      "frage": "Wie gross ist der y-Achsenabschnitt q von f(x) = (x − 8)/4?",
+      "schwierigkeit": 2,
+      "richtig": -2,
+      "erklaerung": "Umformen: (x − 8)/4 = x/4 − 8/4 = 1/4·x − 2. Also m = 1/4 und q = −2. Kontrolle: f(0) = (0 − 8)/4 = −2 ✓."
+    },
+    {
+      "id": "f-lc-033",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "zahl",
+      "frage": "Bestimme die Steigung m von f(x) = 6 − 2x/3. Gib sie **als gekürzten Bruch** ein (z. B. −3/4).",
+      "schwierigkeit": 3,
+      "richtig": -0.666667,
+      "erklaerung": "m = −2/3. Umgeformt: f(x) = −2/3·x + 6. m ist der Faktor bei x mit Vorzeichen; q = 6 steht vorne, ist aber der y-Achsenabschnitt.",
+      "toleranz": 0.0005
+    },
+    {
+      "id": "f-lc-034",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "zahl",
+      "frage": "Lies die Steigung m der Geraden g ab. Gib sie **als gekürzten Bruch** ein (z. B. 2/3).",
+      "bild": {
+        "src": "bilder/mathematik/lf-ablesen-1.svg",
+        "alt": "Fallende Gerade g im Koordinatensystem; sie geht durch die Gitterpunkte (−4|5), (0|2) und (4|−1)"
+      },
+      "schwierigkeit": 2,
+      "richtig": -0.75,
+      "erklaerung": "m = −3/4. Steigungsdreieck zwischen den Gitterpunkten (0|2) und (4|−1): 4 nach rechts, 3 nach unten, also m = Δy/Δx = −3/4. Die Gleichung ist g: y = −3/4·x + 2."
+    },
+    {
+      "id": "f-lc-035",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "einfachwahl",
+      "frage": "Welche Gleichung gehört zur Geraden h?",
+      "bild": {
+        "src": "bilder/mathematik/lf-ablesen-2.svg",
+        "alt": "Steigende Gerade h im Koordinatensystem; sie geht durch die Gitterpunkte (0|−3) und (2|2)"
+      },
+      "schwierigkeit": 2,
+      "optionen": [
+        "y = 2/5·x − 3",
+        "y = −5/2·x − 3",
+        "y = 5/2·x + 3",
+        "y = 5/2·x − 3"
+      ],
+      "erklaerung": "q = −3 (Schnitt mit der y-Achse bei (0|−3)). Steigungsdreieck von (0|−3) nach (2|2): 2 nach rechts, 5 nach oben, also m = 5/2. 2/5 ist das verdrehte Dreieck, −5/2 hätte die falsche Richtung (h steigt), +3 den falschen y-Achsenabschnitt.",
+      "richtig": 3
+    },
+    {
+      "id": "f-lc-036",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "einfachwahl",
+      "frage": "Die Wertetabelle gehört zu einer linearen Funktion. Welche Funktionsgleichung passt?\n\n| x | 0 | 2 | 4 | 6 |\n| --- | --- | --- | --- | --- |\n| y | 5 | 2 | −1 | −4 |",
+      "schwierigkeit": 3,
+      "optionen": [
+        "f(x) = −3x + 5",
+        "f(x) = 5x − 3/2",
+        "f(x) = −3/2·x + 5",
+        "f(x) = −2/3·x + 5"
+      ],
+      "erklaerung": "q = 5 (y-Wert bei x = 0). Von Spalte zu Spalte: Δx = 2, Δy = −3, also m = −3/2. −3x + 5 vergisst, durch Δx = 2 zu teilen; 5x − 3/2 vertauscht m und q; −2/3 ist der Kehrwert.",
+      "richtig": 2
+    },
+    {
+      "id": "f-lc-037",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "zahl",
+      "frage": "Die Wertetabelle gehört zu einer linearen Funktion. Bestimme den y-Achsenabschnitt q. Gib ihn als Dezimalzahl oder gekürzten Bruch ein (z. B. 2,5 oder 5/2).\n\n| x | −3 | 1 | 5 | 9 |\n| --- | --- | --- | --- | --- |\n| y | 8 | 6 | 4 | 2 |",
+      "schwierigkeit": 3,
+      "richtig": 6.5,
+      "erklaerung": "q = 13/2 = 6,5. Rechnung: m = Δy/Δx = −2/4 = −1/2 (von Spalte zu Spalte 4 nach rechts, 2 nach unten). Einen Punkt einsetzen, z. B. (1|6): 6 = −1/2·1 + q, also q = 6 + 1/2 = 6,5. Kontrolle mit (5|4): −1/2·5 + 6,5 = 4 ✓. Achtung: x = 0 steht nicht in der Tabelle, q darf man also nicht direkt ablesen."
+    },
+    {
+      "id": "f-lc-038",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "wahrfalsch",
+      "frage": "Jede proportionale Zuordnung ist eine lineare Funktion.",
+      "schwierigkeit": 1,
+      "richtig": true,
+      "erklaerung": "y = m·x ist der Spezialfall von f(x) = m·x + q mit q = 0. Die Umkehrung gilt nicht: y = 2x + 1 ist linear, aber nicht proportional."
+    },
+    {
+      "id": "f-lc-039",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "wahrfalsch",
+      "frage": "«y = 4x + 10 ist proportional, denn je grösser x wird, desto grösser wird y.»",
+      "schwierigkeit": 2,
+      "richtig": false,
+      "erklaerung": "«Je mehr, desto mehr» genügt nicht. Gegenbeispiel: x = 1 ergibt y = 14, x = 2 ergibt y = 18, nicht das Doppelte. Wegen q = 10 geht der Graph nicht durch den Ursprung. Die Funktion ist linear, aber nicht proportional."
+    },
+    {
+      "id": "f-lc-040",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Wertetabellen können zu einer **linearen** Funktion gehören?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "x: 0, 1, 2, 3 → y: 2, 5, 8, 11",
+        "x: 1, 2, 3, 4 → y: 2, 4, 8, 16",
+        "x: 0, 2, 4, 6 → y: 7, 6, 5, 4",
+        "x: −1, 0, 1, 2 → y: 1, 0, 1, 4"
+      ],
+      "richtig": [
+        0,
+        2
+      ],
+      "erklaerung": "Bei einer linearen Funktion ist Δy/Δx überall gleich. Tabelle 1: immer +3 pro Schritt (y = 3x + 2). Tabelle 3: immer −1 pro 2 Schritte (y = −1/2·x + 7). Tabelle 2 verdoppelt sich (+2, +4, +8), Tabelle 4 ist y = x² (−1, +1, +3): keine Geraden."
+    },
+    {
+      "id": "f-lc-041",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Situation die passenden Werte für m und q zu.",
+      "schwierigkeit": 2,
+      "paare": [
+        {
+          "links": "Eine 24 cm hohe Kerze brennt pro Stunde 2 cm ab.",
+          "rechts": "m = −2, q = 24"
+        },
+        {
+          "links": "Velomiete: 5 CHF Grundgebühr plus 2 CHF pro Stunde",
+          "rechts": "m = 2, q = 5"
+        },
+        {
+          "links": "In einem Tank sind 5 L, pro Minute kommen 24 L dazu.",
+          "rechts": "m = 24, q = 5"
+        },
+        {
+          "links": "Im Sparkässeli sind 24 CHF, jede Woche kommen 2 CHF dazu.",
+          "rechts": "m = 2, q = 24"
+        }
+      ],
+      "erklaerung": "q ist der Startwert (bei x = 0), m die Änderung pro Einheit von x. Kerze: Start 24 cm, pro Stunde −2 cm (abnehmend → m negativ). Velo: Start 5 CHF, pro Stunde +2. Tank: Start 5 L, pro Minute +24. Sparkässeli: Start 24 CHF, pro Woche +2."
+    },
+    {
+      "id": "f-lc-042",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "einfachwahl",
+      "frage": "Was gibt die Steigung m einer linearen Funktion f(x) = m·x + q an?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "Um wie viel sich y ändert, wenn x um 1 wächst",
+        "Den y-Wert an der Stelle x = 0",
+        "Die Stelle, an der der Graph die x-Achse schneidet",
+        "Den y-Wert an der Stelle x = 1"
+      ],
+      "erklaerung": "m ist die Änderung pro Schritt: f(x + 1) − f(x) = m. Der y-Wert bei x = 0 ist q (y-Achsenabschnitt), der Schnitt mit der x-Achse ist die Nullstelle, und f(1) = m + q.",
+      "richtig": 0
+    },
+    {
+      "id": "f-lc-043",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "zahl",
+      "frage": "Der Graph zeigt die Kosten K einer Velomiete in Abhängigkeit der Mietdauer t. Bestimme die Steigung m mit Einheit. Achte auf die Skalierung der Achsen.",
+      "bild": {
+        "src": "bilder/mathematik/lf-velomiete.svg",
+        "alt": "Graph der Mietkosten K in CHF in Abhängigkeit der Mietdauer t in Stunden; die Gerade geht durch (0|4), (4|10) und (8|16)"
+      },
+      "schwierigkeit": 3,
+      "richtig": 1.5,
+      "einheit": "CHF/h",
+      "erklaerung": "Steigungsdreieck von (0|4) nach (4|10): Δt = 4 h, ΔK = 6 CHF, also m = 6 CHF / 4 h = 1,5 CHF/h. Jede weitere Stunde kostet 1,50 CHF. Die Achsen sind verschieden skaliert (ein Kästchen nach oben = 2 CHF): Wer Kästchen zählt, erhält fälschlich 3/4."
+    },
+    {
+      "id": "f-lc-044",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "offen",
+      "frage": "Vergleiche f(x) = 3x und g(x) = 3x + 2: Was haben die Graphen gemeinsam, worin unterscheiden sie sich? Welche der beiden Funktionen ist proportional? Begründe mit einem Merkmal.",
+      "schwierigkeit": 2,
+      "musterloesung": "Gemeinsam: gleiche Steigung m = 3, beide Geraden steigen gleich steil, sie sind parallel.\nUnterschied: f schneidet die y-Achse im Ursprung (q = 0), g bei (0|2) (q = 2); g liegt überall 2 Einheiten über f.\nf ist proportional, g nicht. Begründung (Quotient): f(1)/1 = 3 und f(2)/2 = 3, gleich. g(1)/1 = 5, aber g(2)/2 = 8/2 = 4, verschieden. Auch: g geht nicht durch den Ursprung.",
+      "stichworte": [
+        "gleiche Steigung",
+        "parallel",
+        "q = 0 bzw. q = 2",
+        "f proportional",
+        "Quotient oder Ursprungsgerade"
+      ],
+      "erklaerung": "Linear heisst «Graph ist eine Gerade», proportional zusätzlich «durch den Ursprung» (q = 0). Gleiches m bedeutet parallele Geraden; q verschiebt sie nach oben oder unten."
+    },
+    {
+      "id": "f-lc-045",
+      "lernzielId": "lz-linear-begriff",
+      "typ": "offen",
+      "frage": "Eine Gerade schneidet die y-Achse bei −2. Geht man 3 Einheiten nach rechts, fällt sie um 4 Einheiten.\n\na) Bestimme m und q und gib die Funktionsgleichung an.\nb) Kontrolliere mit einem zweiten Punkt.\nc) Ist die Funktion proportional? Begründe.",
+      "schwierigkeit": 3,
+      "musterloesung": "a) q = −2 (Schnitt mit der y-Achse)\nm = Δy/Δx = −4/3 (3 nach rechts, 4 nach unten)\nf(x) = −4/3·x − 2 (Gleichung)\n\nb) Vom Punkt (0|−2) aus 3 nach rechts, 4 nach unten: (3|−6).\nKontrolle: f(3) = −4/3·3 − 2 = −4 − 2 = −6 ✓\n\nc) Nein, denn q = −2 ≠ 0: Der Graph geht nicht durch den Ursprung.",
+      "stichworte": [
+        "q = −2",
+        "m = −4/3",
+        "f(x) = −4/3·x − 2",
+        "(3|−6)",
+        "nicht proportional, q ≠ 0"
+      ],
+      "erklaerung": "Text in m und q übersetzen: «fällt» heisst Δy negativ, m = Δy/Δx. Die Kontrolle durch Einsetzen eines bekannten Punktes deckt Fehler auf."
+    },
+    {
+      "id": "f-lc-046",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "zahl",
+      "frage": "Gegeben ist f(x) = −5/2·x + 3. Berechne f(−4).",
+      "schwierigkeit": 2,
+      "richtig": 13,
+      "erklaerung": "f(−4) = −5/2·(−4) + 3 = 10 + 3 = 13. Die negative Zahl in Klammern einsetzen: Minus mal Minus gibt Plus."
+    },
+    {
+      "id": "f-lc-047",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "zahl",
+      "frage": "Gegeben ist f(x) = 2/3·x − 5. Berechne f(−6).",
+      "schwierigkeit": 1,
+      "richtig": -9,
+      "erklaerung": "f(−6) = 2/3·(−6) − 5 = −4 − 5 = −9."
+    },
+    {
+      "id": "f-lc-048",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "zahl",
+      "frage": "Gegeben ist f(x) = −0,4x + 7. Berechne f(15).",
+      "schwierigkeit": 1,
+      "richtig": 1,
+      "erklaerung": "f(15) = −0,4·15 + 7 = −6 + 7 = 1."
+    },
+    {
+      "id": "f-lc-049",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "zahl",
+      "frage": "Gegeben ist f(x) = 3/4·x − 2. Berechne f(−2) und gib das Ergebnis als Dezimalzahl ein.",
+      "schwierigkeit": 2,
+      "richtig": -3.5,
+      "erklaerung": "f(−2) = 3/4·(−2) − 2 = −3/2 − 2 = −1,5 − 2 = −3,5 (als Bruch −7/2)."
+    },
+    {
+      "id": "f-lc-050",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "zahl",
+      "frage": "Gegeben ist f(x) = −2/3·x + 1. Für welchen x-Wert gilt f(x) = 9?",
+      "schwierigkeit": 3,
+      "richtig": -12,
+      "erklaerung": "9 = −2/3·x + 1 (f(x) = 9 setzen); 8 = −2/3·x (−1); x = 8 : (−2/3) = 8·(−3/2) = −12 (durch m teilen). Kontrolle: f(−12) = 8 + 1 = 9 ✓."
+    },
+    {
+      "id": "f-lc-051",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "einfachwahl",
+      "frage": "Mia rechnet für g(x) = −2x + 5: «g(−3) = −2·−3 + 5 = −6 + 5 = −1.» Was stimmt?",
+      "schwierigkeit": 3,
+      "optionen": [
+        "Sie hätte auch 5 mit −3 multiplizieren müssen; richtig ist g(−3) = −9.",
+        "Sie hat −2·(−3) falsch gerechnet; richtig ist g(−3) = 11.",
+        "Die Rechnung ist richtig, g(−3) = −1.",
+        "Sie hat m und q vertauscht; richtig ist g(−3) = −17."
+      ],
+      "erklaerung": "−2·(−3) = +6 (Minus mal Minus), also g(−3) = 6 + 5 = 11. Mit Klammern um die negative Zahl passiert der Vorzeichenfehler nicht. Nur x wird mit m multipliziert, q bleibt stehen.",
+      "richtig": 1
+    },
+    {
+      "id": "f-lc-052",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "einfachwahl",
+      "frage": "Eine Handwerkerin verlangt 60 CHF für die Anfahrt und 85 CHF pro Arbeitsstunde. Welche Gleichung beschreibt die Kosten K [CHF] für t Stunden?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "K(t) = 60·t + 85",
+        "K(t) = 145·t",
+        "K(t) = 85·t + 60",
+        "K(t) = 85·(t + 60)"
+      ],
+      "erklaerung": "q = 60 CHF (Anfahrt, fällt auch bei 0 Stunden an), m = 85 CHF/h (pro Stunde). 60·t + 85 vertauscht m und q; 145·t würde die Anfahrt jede Stunde neu verrechnen.",
+      "richtig": 2
+    },
+    {
+      "id": "f-lc-053",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "zahl",
+      "frage": "Ein Schwimmbecken enthält 1'200 L Wasser. Pro Minute fliessen 40 L ab. Wie viele Liter sind nach 18 Minuten noch drin?",
+      "schwierigkeit": 2,
+      "richtig": 480,
+      "einheit": "L",
+      "erklaerung": "V(t) = −40·t + 1'200 (m negativ, weil Wasser abfliesst). V(18) = −40·18 + 1'200 = −720 + 1'200 = 480. Antwort: Nach 18 Minuten sind noch 480 L im Becken."
+    },
+    {
+      "id": "f-lc-054",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "zahl",
+      "frage": "Ein Fitnessabo kostet 120 CHF Einschreibegebühr und 45 CHF pro Monat. Nach wie vielen Monaten hat man insgesamt 660 CHF bezahlt?",
+      "schwierigkeit": 3,
+      "richtig": 12,
+      "einheit": "Monate",
+      "erklaerung": "K(n) = 45·n + 120. 660 = 45·n + 120 (K = 660 setzen); 540 = 45·n (−120); n = 12 (: 45). Antwort: Nach 12 Monaten hat man 660 CHF bezahlt."
+    },
+    {
+      "id": "f-lc-055",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "einfachwahl",
+      "frage": "Der Akkustand eines Handys wird beschrieben durch A(t) = 100 − 12·t (A in %, t in Stunden). Was bedeutet die Zahl −12?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "Pro Stunde sinkt der Akkustand um 12 Prozentpunkte.",
+        "Nach 12 Stunden ist der Akku vollständig leer.",
+        "Zu Beginn ist der Akku erst zu 12 % geladen.",
+        "Für jedes Prozent dauert es 12 Stunden."
+      ],
+      "erklaerung": "m = −12 %/h ist die Änderung pro Stunde: Jede Stunde sinkt der Akkustand um 12 Prozentpunkte. q = 100 % ist der Stand zu Beginn. Leer wäre er bei 100/12 ≈ 8,3 h, nicht nach 12 h.",
+      "richtig": 0
+    },
+    {
+      "id": "f-lc-056",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "mehrfachwahl",
+      "frage": "Ein Velotaxi verlangt K(s) = 2,40·s + 5 (K in CHF, s in km). Welche Aussagen stimmen?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "q = 5 CHF ist der Preis, bevor die Fahrt beginnt.",
+        "Jeder zusätzliche Kilometer kostet 2,40 CHF.",
+        "Eine Fahrt von 10 km kostet 29 CHF.",
+        "Die doppelte Strecke kostet doppelt so viel.",
+        "m = 5 CHF/km"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "m = 2,40 CHF/km (Kilometerpreis), q = 5 CHF (Grundpreis). K(10) = 24 + 5 = 29 CHF ✓. Wegen der Grundgebühr ist der Preis nicht proportional: 10 km kosten 29 CHF, 20 km aber 53 CHF, nicht 58 CHF."
+    },
+    {
+      "id": "f-lc-057",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "zuordnen",
+      "frage": "Zwei Funktionen: Reststrecke s(t) = 300 − 75·t (s in km, t in h) und Monatslohn L(n) = 3'800 + 40·n (L in CHF, n Überstunden). Ordne jedem Wert seine Deutung zu.",
+      "schwierigkeit": 2,
+      "paare": [
+        {
+          "links": "m = −75 km/h",
+          "rechts": "Pro Stunde wird die Reststrecke 75 km kürzer."
+        },
+        {
+          "links": "q = 300 km",
+          "rechts": "Reststrecke beim Start"
+        },
+        {
+          "links": "m = 40 CHF/Überstunde",
+          "rechts": "Jede Überstunde bringt 40 CHF mehr Lohn."
+        },
+        {
+          "links": "q = 3'800 CHF",
+          "rechts": "Lohn ohne Überstunden"
+        }
+      ],
+      "erklaerung": "m ist immer «Änderung pro Einheit von x» mit Einheit «y-Einheit pro x-Einheit», q der Wert bei x = 0. Bei der Reststrecke ist m negativ, weil sie abnimmt (das Auto fährt 75 km/h)."
+    },
+    {
+      "id": "f-lc-058",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "offen",
+      "frage": "Ein Partyraum kostet 150 CHF Miete plus 12 CHF pro Person für das Essen.\n\na) Stelle die Funktionsgleichung K(n) für n Personen auf.\nb) Gib m und q mit Einheit an und deute beide Werte.\nc) Was kostet ein Fest mit 35 Personen?\nd) Für wie viele Personen reicht ein Budget von 630 CHF?\nSchreibe Antwortsätze.",
+      "schwierigkeit": 3,
+      "musterloesung": "a) K(n) = 12·n + 150\n\nb) m = 12 CHF/Person: Jede zusätzliche Person kostet 12 CHF mehr.\nq = 150 CHF: Miete, die auch ohne Gäste anfällt.\n\nc) K(35) = 12·35 + 150 = 420 + 150 = 570 (n = 35 einsetzen)\nAntwort: Ein Fest mit 35 Personen kostet 570 CHF.\n\nd) 630 = 12·n + 150 (K = 630 setzen)\n480 = 12·n (−150)\nn = 40 (: 12)\nAntwort: Das Budget reicht für 40 Personen.\nKontrolle: 12·40 + 150 = 630 ✓",
+      "stichworte": [
+        "K(n) = 12·n + 150",
+        "m = 12 CHF/Person",
+        "q = 150 CHF",
+        "570 CHF",
+        "40 Personen",
+        "Antwortsätze"
+      ],
+      "erklaerung": "Typische Sachaufgabe: Startwert = q, Preis pro Einheit = m. Funktionswert gesucht → einsetzen; x gesucht → Gleichung aufstellen und auflösen. Antwortsatz und Kontrolle geben in der Prüfung Punkte."
+    },
+    {
+      "id": "f-lc-059",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "offen",
+      "frage": "Gegeben ist f(x) = m·x + 4 mit f(6) = −5.\n\na) Bestimme m.\nb) Berechne f(−2).\nc) Für welches x ist f(x) = 13?",
+      "schwierigkeit": 3,
+      "musterloesung": "a) −5 = m·6 + 4 (f(6) = −5 einsetzen)\n−9 = 6·m (−4)\nm = −9/6 = −3/2 (: 6, gekürzt)\n\nb) f(−2) = −3/2·(−2) + 4 = 3 + 4 = 7\n\nc) 13 = −3/2·x + 4 (f(x) = 13 setzen)\n9 = −3/2·x (−4)\nx = 9·(−2/3) = −6 (: (−3/2))\nKontrolle: f(−6) = 9 + 4 = 13 ✓",
+      "stichworte": [
+        "m = −3/2",
+        "f(−2) = 7",
+        "x = −6",
+        "Kontrolle"
+      ],
+      "erklaerung": "Rückwärts rechnen: Den bekannten Funktionswert einsetzen und nach dem fehlenden Parameter auflösen. Danach ist f vollständig, und Funktionswerte und x-Werte lassen sich wie gewohnt berechnen."
+    },
+    {
+      "id": "f-lc-060",
+      "lernzielId": "lz-funktionswerte",
+      "typ": "zahl",
+      "frage": "Für f(x) = −2x + q gilt f(−4) = 3. Bestimme q.",
+      "schwierigkeit": 3,
+      "richtig": -5,
+      "erklaerung": "3 = −2·(−4) + q (f(−4) = 3 einsetzen); 3 = 8 + q; q = −5. Also f(x) = −2x − 5. Kontrolle: f(−4) = 8 − 5 = 3 ✓."
+    },
+    {
+      "id": "f-lc-061",
+      "lernzielId": "lz-zeichnen",
+      "typ": "einfachwahl",
+      "frage": "Du zeichnest f(x) = 3/5·x − 1 mit q und Steigungsdreieck. Der Startpunkt ist markiert. Welcher Punkt ist der **zweite** Punkt?",
+      "bild": {
+        "src": "bilder/mathematik/lf-naechster-punkt.svg",
+        "alt": "Startpunkt (0|−1) auf der y-Achse und vier Punkte A(3|4), B(5|2), C(5|−4) und D(4|3)"
+      },
+      "schwierigkeit": 2,
+      "optionen": [
+        "Punkt A",
+        "Punkt C",
+        "Punkt D",
+        "Punkt B"
+      ],
+      "erklaerung": "Start bei (0|−1), dann m = 3/5: 5 nach rechts (Nenner), 3 nach oben (Zähler) → B(5|2). A(3|4) entsteht mit verdrehtem Dreieck (3 nach rechts, 5 nach oben), C(5|−4) mit falscher Richtung (nach unten), D(4|3) mit Start auf der x-Achse bei (−1|0).",
+      "richtig": 3
+    },
+    {
+      "id": "f-lc-062",
+      "lernzielId": "lz-zeichnen",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte zum Zeichnen von f(x) = −4/3·x + 3 mit q und Steigungsdreieck in die richtige Reihenfolge.",
+      "schwierigkeit": 1,
+      "elemente": [
+        "Punkt (0|3) auf der y-Achse markieren",
+        "Von dort 3 Schritte nach rechts gehen",
+        "4 Schritte nach unten gehen: Punkt (3|−1)",
+        "Beide Punkte mit dem Lineal verbinden",
+        "Mit einem dritten Punkt kontrollieren: f(−3) = 7"
+      ],
+      "erklaerung": "Start bei (0|q) = (0|3). m = −4/3: Nenner 3 nach rechts, Zähler 4 nach unten (negativ) → (3|−1). Verbinden, dann kontrollieren: f(−3) = 4 + 3 = 7, also liegt (−3|7) auf der Geraden."
+    },
+    {
+      "id": "f-lc-063",
+      "lernzielId": "lz-zeichnen",
+      "typ": "einfachwahl",
+      "frage": "Du zeichnest f(x) = 3x − 2 und startest bei (0|−2). Wie zeichnest du das Steigungsdreieck?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "3 nach rechts, 1 nach oben",
+        "1 nach rechts, 3 nach oben",
+        "1 nach rechts, 3 nach unten",
+        "3 nach rechts, 2 nach unten"
+      ],
+      "erklaerung": "m = 3 = 3/1: Nenner 1 nach rechts, Zähler 3 nach oben (positiv) → (1|1). «3 nach rechts, 1 nach oben» wäre m = 1/3 (verdreht), «nach unten» gehört zu negativem m.",
+      "richtig": 1
+    },
+    {
+      "id": "f-lc-064",
+      "lernzielId": "lz-zeichnen",
+      "typ": "einfachwahl",
+      "frage": "Du zeichnest f(x) = −5/2·x + 1 mit q und Steigungsdreieck. Bei welchem Punkt landest du nach dem ersten Steigungsdreieck?",
+      "schwierigkeit": 3,
+      "optionen": [
+        "(5|−1)",
+        "(2|−4)",
+        "(2|6)",
+        "(3|−5)"
+      ],
+      "erklaerung": "Start (0|1). m = −5/2: 2 nach rechts, 5 nach unten → (2|−4). Kontrolle: f(2) = −5 + 1 = −4 ✓. (5|−1) entsteht mit verdrehtem Dreieck, (2|6) mit falscher Richtung, (3|−5) mit Start auf der x-Achse bei (1|0).",
+      "richtig": 1
+    },
+    {
+      "id": "f-lc-065",
+      "lernzielId": "lz-zeichnen",
+      "typ": "einfachwahl",
+      "frage": "Du erstellst eine Wertetabelle für f(x) = 3/4·x + 1. Welche x-Werte sind am geschicktesten?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "−1, 0, 1",
+        "1, 2, 3",
+        "0, 3, 6",
+        "−4, 0, 4"
+      ],
+      "erklaerung": "Wähle x-Werte, die zum Nenner 4 passen: Dann kürzt sich der Bruch und es entstehen ganze Zahlen: f(−4) = −2, f(0) = 1, f(4) = 4. Bei x = 1, 2, 3 erhältst du Brüche wie 7/4, die sich schlecht einzeichnen lassen.",
+      "richtig": 3
+    },
+    {
+      "id": "f-lc-066",
+      "lernzielId": "lz-zeichnen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Punkte gehören in die Wertetabelle von f(x) = 1/2·x − 3?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "(−2|−4)",
+        "(0|−3)",
+        "(2|−4)",
+        "(4|−1)",
+        "(6|1)"
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "erklaerung": "f(−2) = −1 − 3 = −4 ✓; f(0) = −3 ✓; f(4) = 2 − 3 = −1 ✓. Falsch: f(2) = 1 − 3 = −2 (nicht −4) und f(6) = 3 − 3 = 0 (nicht 1)."
+    },
+    {
+      "id": "f-lc-067",
+      "lernzielId": "lz-zeichnen",
+      "typ": "einfachwahl",
+      "frage": "Bei der Geraden y = 2x + 1 wird q von 1 auf −3 geändert, m bleibt gleich. Wie verändert sich die Gerade?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "Sie wird um 4 Einheiten nach unten verschoben.",
+        "Sie dreht sich um den Punkt (0|1).",
+        "Sie wird flacher.",
+        "Sie wird um 3 Einheiten nach unten verschoben."
+      ],
+      "erklaerung": "q verschiebt die Gerade nach oben oder unten, die Steigung bleibt gleich (parallel). Von q = 1 zu q = −3 sind es 1 − (−3) = 4 Einheiten nach unten. Drehen würde eine Änderung von m bewirken.",
+      "richtig": 0
+    },
+    {
+      "id": "f-lc-068",
+      "lernzielId": "lz-zeichnen",
+      "typ": "einfachwahl",
+      "frage": "Bei der Geraden y = 2x + 1 wird m von 2 auf −2 geändert, q bleibt gleich. Wie verändert sich die Gerade?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Sie wird parallel nach unten verschoben und steigt weiter.",
+        "Sie wird an der x-Achse gespiegelt und geht durch (0|−1).",
+        "Sie dreht sich um (0|1) und fällt nun gleich steil.",
+        "Sie dreht sich um (0|1) und wird waagrecht."
+      ],
+      "erklaerung": "m dreht die Gerade um den Punkt (0|q) = (0|1). Mit m = −2 fällt sie, und weil |−2| = |2| ist, gleich steil. Eine Spiegelung an der x-Achse ergäbe y = −2x − 1 (auch q wechselt das Vorzeichen).",
+      "richtig": 2
+    },
+    {
+      "id": "f-lc-069",
+      "lernzielId": "lz-zeichnen",
+      "typ": "wahrfalsch",
+      "frage": "Alle Geraden y = m·x + 2 (mit verschiedenen m) gehen durch den Punkt (0|2).",
+      "schwierigkeit": 1,
+      "richtig": true,
+      "erklaerung": "Für x = 0 gilt y = m·0 + 2 = 2, für jedes m. Gleiches q heisst gleicher Schnittpunkt mit der y-Achse; m dreht die Gerade um diesen Punkt."
+    },
+    {
+      "id": "f-lc-070",
+      "lernzielId": "lz-zeichnen",
+      "typ": "wahrfalsch",
+      "frage": "«Je grösser m ist, desto steiler ist die Gerade.»",
+      "schwierigkeit": 2,
+      "richtig": false,
+      "erklaerung": "Massgebend ist der **Betrag** von m. Gegenbeispiel: m = −5 ist kleiner als m = 1, aber y = −5x ist viel steiler als y = x. Richtig: «Je grösser der Betrag von m, desto steiler.»"
+    },
+    {
+      "id": "f-lc-071",
+      "lernzielId": "lz-zeichnen",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Geraden im Bild ihre Gleichung zu.",
+      "bild": {
+        "src": "bilder/mathematik/lf-vier-geraden.svg",
+        "alt": "Vier Geraden a, b, c und d ohne Gleichungen im Koordinatensystem von −5 bis 5"
+      },
+      "schwierigkeit": 2,
+      "paare": [
+        {
+          "links": "Gerade a",
+          "rechts": "y = 1/3·x + 2"
+        },
+        {
+          "links": "Gerade b",
+          "rechts": "y = −2x + 1"
+        },
+        {
+          "links": "Gerade c",
+          "rechts": "y = x − 3"
+        },
+        {
+          "links": "Gerade d",
+          "rechts": "y = −3"
+        }
+      ],
+      "erklaerung": "Zuerst q auf der y-Achse ablesen, dann die Steigung: a schneidet bei 2 und steigt flach (3 nach rechts, 1 nach oben, m = 1/3). b schneidet bei 1 und fällt steil (1 nach rechts, 2 nach unten). c schneidet bei −3 und steigt mit m = 1. d ist waagrecht auf der Höhe −3 (m = 0)."
+    },
+    {
+      "id": "f-lc-072",
+      "lernzielId": "lz-zeichnen",
+      "typ": "zahl",
+      "frage": "Eine Gerade beginnt bei (0|−1) auf der y-Achse. Das Steigungsdreieck geht 4 nach rechts und 3 nach oben. Welchen y-Wert hat der Punkt der Geraden bei x = −8?",
+      "schwierigkeit": 3,
+      "richtig": -7,
+      "erklaerung": "q = −1 und m = 3/4, also f(x) = 3/4·x − 1. f(−8) = 3/4·(−8) − 1 = −6 − 1 = −7. Zeichnerisch: zweimal das Steigungsdreieck rückwärts (8 nach links, 6 nach unten) von (0|−1) aus."
+    },
+    {
+      "id": "f-lc-073",
+      "lernzielId": "lz-zeichnen",
+      "typ": "offen",
+      "frage": "Gegeben ist f(x) = −2/3·x + 4.\n\na) Gib m und q an.\nb) Beschreibe, wie du den Graphen mit q und Steigungsdreieck zeichnest.\nc) Gib einen dritten Punkt zur Kontrolle an.",
+      "schwierigkeit": 3,
+      "musterloesung": "a) m = −2/3, q = 4\n\nb) Start bei (0|4) auf der y-Achse (q).\nm = −2/3: 3 nach rechts (Nenner), 2 nach unten (Zähler negativ) → Punkt (3|2).\nBeide Punkte mit dem Lineal verbinden.\n\nc) f(6) = −2/3·6 + 4 = −4 + 4 = 0 → (6|0) liegt auf der Geraden (oder f(−3) = 6 → (−3|6)).",
+      "stichworte": [
+        "m = −2/3",
+        "q = 4",
+        "(0|4)",
+        "3 nach rechts, 2 nach unten",
+        "(3|2)",
+        "Lineal",
+        "Kontrollpunkt"
+      ],
+      "erklaerung": "Wie in der Prüfung: Start auf der y-Achse bei q, dann das Steigungsdreieck aus dem Bruch (Nenner nach rechts, Zähler nach oben/unten), mit Lineal verbinden. Teilpunkte gibt es für Start, Dreieck und Gerade."
+    },
+    {
+      "id": "f-lc-074",
+      "lernzielId": "lz-zeichnen",
+      "typ": "offen",
+      "frage": "Lars will f(x) = −3x + 2 zeichnen: «Ich starte bei 2 auf der x-Achse, gehe 3 nach rechts und 1 nach unten.» Finde und korrigiere die Fehler.",
+      "schwierigkeit": 2,
+      "musterloesung": "Fehler 1: q = 2 wird auf der **y-Achse** markiert, nicht auf der x-Achse. Start ist (0|2).\nFehler 2: Das Steigungsdreieck ist verdreht. m = −3 = −3/1 heisst 1 nach rechts, 3 nach unten.\nRichtig: Start (0|2), 1 nach rechts, 3 nach unten → (1|−1). Kontrolle: f(1) = −3 + 2 = −1 ✓",
+      "stichworte": [
+        "q auf der y-Achse",
+        "(0|2)",
+        "m = −3/1",
+        "1 nach rechts, 3 nach unten",
+        "(1|−1)"
+      ],
+      "erklaerung": "Zwei typische Fehler auf einmal: Start auf der falschen Achse und Steigungsdreieck verdreht. Ganze Zahlen als Bruch mit Nenner 1 lesen."
+    },
+    {
+      "id": "f-lc-075",
+      "lernzielId": "lz-zeichnen",
+      "typ": "einfachwahl",
+      "frage": "Welche Gerade ist steiler: g: y = −5/2·x + 1 oder h: y = 2x − 3?",
+      "schwierigkeit": 3,
+      "optionen": [
+        "h, weil 2 grösser ist als −5/2",
+        "Beide sind gleich steil.",
+        "h, weil der Betrag von q bei h grösser ist",
+        "g, weil der Betrag von −5/2 grösser ist als 2"
+      ],
+      "erklaerung": "Steilheit = Betrag von m: |−5/2| = 2,5 > |2| = 2, also ist g steiler (g fällt, h steigt). q hat keinen Einfluss auf die Steilheit, es verschiebt die Gerade nur.",
+      "richtig": 3
+    },
+    {
+      "id": "f-lc-076",
+      "lernzielId": "lz-punktprobe",
+      "typ": "einfachwahl",
+      "frage": "Wo liegt P(8|5) bezüglich des Graphen von f(x) = 3/4·x − 2?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "auf dem Graphen",
+        "unterhalb des Graphen",
+        "oberhalb des Graphen",
+        "Das kann man nur mit einer Zeichnung entscheiden."
+      ],
+      "erklaerung": "f(8) = 3/4·8 − 2 = 6 − 2 = 4. Weil y_P = 5 > 4 ist, liegt P **oberhalb** der Geraden. Die Punktprobe braucht keine Zeichnung.",
+      "richtig": 2
+    },
+    {
+      "id": "f-lc-077",
+      "lernzielId": "lz-punktprobe",
+      "typ": "einfachwahl",
+      "frage": "Wo liegt Q(−6|7) bezüglich des Graphen von f(x) = −2/3·x + 3?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "auf dem Graphen",
+        "oberhalb des Graphen",
+        "unterhalb des Graphen",
+        "Das kann man nur mit einer Zeichnung entscheiden."
+      ],
+      "erklaerung": "f(−6) = −2/3·(−6) + 3 = 4 + 3 = 7 = y_Q. Die Koordinaten erfüllen die Gleichung, Q liegt **auf** dem Graphen.",
+      "richtig": 0
+    },
+    {
+      "id": "f-lc-078",
+      "lernzielId": "lz-punktprobe",
+      "typ": "einfachwahl",
+      "frage": "Wo liegt R(−4|−3) bezüglich des Graphen von g(x) = −1/2·x − 4?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "auf dem Graphen",
+        "unterhalb des Graphen",
+        "oberhalb des Graphen",
+        "Das kann man nur mit einer Zeichnung entscheiden."
+      ],
+      "erklaerung": "g(−4) = −1/2·(−4) − 4 = 2 − 4 = −2. Weil y_R = −3 < −2 ist, liegt R **unterhalb**. Achtung bei negativen Zahlen: −3 ist kleiner als −2.",
+      "richtig": 1
+    },
+    {
+      "id": "f-lc-079",
+      "lernzielId": "lz-punktprobe",
+      "typ": "zahl",
+      "frage": "Der Punkt E(15|y) liegt auf dem Graphen von f(x) = 2/5·x − 3. Bestimme y.",
+      "schwierigkeit": 1,
+      "richtig": 3,
+      "erklaerung": "x = 15 einsetzen: y = 2/5·15 − 3 = 6 − 3 = 3. Also E(15|3)."
+    },
+    {
+      "id": "f-lc-080",
+      "lernzielId": "lz-punktprobe",
+      "typ": "zahl",
+      "frage": "Der Punkt F(x|−7) liegt auf dem Graphen von f(x) = 2/5·x − 3. Bestimme x.",
+      "schwierigkeit": 2,
+      "richtig": -10,
+      "erklaerung": "−7 = 2/5·x − 3 (y einsetzen); −4 = 2/5·x (+3); x = −4·5/2 = −10 (: 2/5, also mal Kehrwert 5/2). Kontrolle: f(−10) = −4 − 3 = −7 ✓."
+    },
+    {
+      "id": "f-lc-081",
+      "lernzielId": "lz-punktprobe",
+      "typ": "zahl",
+      "frage": "Der Punkt H(x|0) liegt auf dem Graphen von f(x) = 4/3·x − 2. Bestimme x **als gekürzten Bruch** (z. B. 5/3).",
+      "schwierigkeit": 3,
+      "richtig": 1.5,
+      "erklaerung": "x = 3/2. Rechnung: 0 = 4/3·x − 2 (y = 0 einsetzen); 2 = 4/3·x (+2); x = 2·3/4 = 6/4 = 3/2 (mal Kehrwert, gekürzt). H(3/2|0) ist der Schnittpunkt mit der x-Achse."
+    },
+    {
+      "id": "f-lc-082",
+      "lernzielId": "lz-punktprobe",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Punkte liegen auf dem Graphen von g(x) = −5/4·x + 1?",
+      "schwierigkeit": 3,
+      "optionen": [
+        "(4|−4)",
+        "(−8|11)",
+        "(0|−1)",
+        "(2|−1,5)",
+        "(−4|−4)"
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "erklaerung": "g(4) = −5 + 1 = −4 ✓; g(−8) = 10 + 1 = 11 ✓; g(2) = −2,5 + 1 = −1,5 ✓. Falsch: g(0) = 1 (nicht −1) und g(−4) = 5 + 1 = 6 (nicht −4)."
+    },
+    {
+      "id": "f-lc-083",
+      "lernzielId": "lz-punktprobe",
+      "typ": "zuordnen",
+      "frage": "Gegeben ist f(x) = 1/2·x + 1. Ordne jedem Punkt seine Lage bezüglich des Graphen zu.",
+      "schwierigkeit": 3,
+      "paare": [
+        {
+          "links": "A(4|3)",
+          "rechts": "auf dem Graphen"
+        },
+        {
+          "links": "B(−2|1)",
+          "rechts": "oberhalb"
+        },
+        {
+          "links": "C(6|2)",
+          "rechts": "unterhalb"
+        },
+        {
+          "links": "D(−6|−2)",
+          "rechts": "auf dem Graphen"
+        },
+        {
+          "links": "E(0|3)",
+          "rechts": "oberhalb"
+        }
+      ],
+      "erklaerung": "f(4) = 3 = y_A → auf. f(−2) = 0 < 1 → B oberhalb. f(6) = 4 > 2 → C unterhalb. f(−6) = −2 = y_D → auf. f(0) = 1 < 3 → E oberhalb."
+    },
+    {
+      "id": "f-lc-084",
+      "lernzielId": "lz-punktprobe",
+      "typ": "einfachwahl",
+      "frage": "Tim prüft, ob P(5|2) auf y = 3x − 13 liegt: «3·2 − 13 = −7 ≠ 5, also liegt P nicht auf der Geraden.» Was stimmt?",
+      "schwierigkeit": 3,
+      "optionen": [
+        "Tim hat recht, P liegt nicht auf der Geraden.",
+        "Tim hat sich verrechnet: 3·2 − 13 = −10, P liegt trotzdem nicht darauf.",
+        "Tim hat x und y vertauscht; mit 3·5 − 13 = 2 liegt P auf der Geraden.",
+        "Tim hätte y = 0 setzen müssen."
+      ],
+      "erklaerung": "Bei der Punktprobe wird die **x-Koordinate** eingesetzt und das Ergebnis mit der y-Koordinate verglichen: 3·5 − 13 = 2 = y_P. P liegt also auf der Geraden. Tim hat die Koordinaten vertauscht.",
+      "richtig": 2
+    },
+    {
+      "id": "f-lc-085",
+      "lernzielId": "lz-punktprobe",
+      "typ": "wahrfalsch",
+      "frage": "Ist f(x₀) > y₀, dann liegt der Punkt P(x₀|y₀) **oberhalb** des Graphen von f.",
+      "schwierigkeit": 1,
+      "richtig": false,
+      "erklaerung": "Ist f(x₀) > y₀, liegt der Graph an der Stelle x₀ höher als P, also liegt P **unterhalb**. Oberhalb liegt P, wenn y₀ > f(x₀)."
+    },
+    {
+      "id": "f-lc-086",
+      "lernzielId": "lz-punktprobe",
+      "typ": "zahl",
+      "frage": "Der Punkt P(6|y) soll auf dem Graphen von f(x) = −5/3·x + 4 liegen. Bestimme y.",
+      "schwierigkeit": 2,
+      "richtig": -6,
+      "erklaerung": "y = −5/3·6 + 4 = −10 + 4 = −6. Also P(6|−6)."
+    },
+    {
+      "id": "f-lc-087",
+      "lernzielId": "lz-punktprobe",
+      "typ": "zahl",
+      "frage": "Ein Taxi verlangt K(s) = 3,5·s + 7 (K in CHF, s in km). Wie viele Kilometer kann man für 49 CHF fahren?",
+      "schwierigkeit": 2,
+      "richtig": 12,
+      "einheit": "km",
+      "erklaerung": "49 = 3,5·s + 7 (K = 49 setzen); 42 = 3,5·s (−7); s = 42 : 3,5 = 12 (: 3,5). Antwort: Für 49 CHF kann man 12 km weit fahren. Der Punkt (12|49) liegt auf dem Graphen."
+    },
+    {
+      "id": "f-lc-088",
+      "lernzielId": "lz-punktprobe",
+      "typ": "offen",
+      "frage": "Gegeben ist f(x) = −3/2·x + 5.\n\na) Prüfe rechnerisch, ob A(4|−1), B(−2|9) und C(6|−5) auf, oberhalb oder unterhalb des Graphen liegen.\nb) Bestimme die fehlende Koordinate so, dass der Punkt auf dem Graphen liegt: E(−6|y) und F(x|−4).",
+      "schwierigkeit": 3,
+      "musterloesung": "a) f(4) = −3/2·4 + 5 = −6 + 5 = −1 = y_A → A liegt auf dem Graphen.\nf(−2) = −3/2·(−2) + 5 = 3 + 5 = 8 < 9 = y_B → B liegt oberhalb.\nf(6) = −3/2·6 + 5 = −9 + 5 = −4 > −5 = y_C → C liegt unterhalb.\n\nb) E: y = −3/2·(−6) + 5 = 9 + 5 = 14 (x einsetzen) → E(−6|14)\nF: −4 = −3/2·x + 5 (y einsetzen)\n−9 = −3/2·x (−5)\nx = −9·(−2/3) = 6 (: (−3/2)) → F(6|−4)",
+      "stichworte": [
+        "f(4) = −1, A auf",
+        "f(−2) = 8, B oberhalb",
+        "f(6) = −4, C unterhalb",
+        "E(−6|14)",
+        "F(6|−4)"
+      ],
+      "erklaerung": "Jede Punktprobe in einer Zeile: einsetzen, vergleichen, Lage nennen. Bei fehlendem x die Gleichung Schritt für Schritt auflösen; durch −3/2 teilen heisst mit −2/3 multiplizieren."
+    },
+    {
+      "id": "f-lc-089",
+      "lernzielId": "lz-punktprobe",
+      "typ": "offen",
+      "frage": "Die Gerade y = 3/4·x + q soll durch P(−4|1) gehen.\n\na) Bestimme q.\nb) Liegt Q(8|9) auf, oberhalb oder unterhalb dieser Geraden?",
+      "schwierigkeit": 3,
+      "musterloesung": "a) 1 = 3/4·(−4) + q (P einsetzen)\n1 = −3 + q\nq = 4 (+3)\nGleichung: y = 3/4·x + 4\n\nb) f(8) = 3/4·8 + 4 = 6 + 4 = 10 (x = 8 einsetzen)\ny_Q = 9 < 10 → Q liegt unterhalb der Geraden.",
+      "stichworte": [
+        "P einsetzen",
+        "q = 4",
+        "y = 3/4·x + 4",
+        "f(8) = 10",
+        "unterhalb"
+      ],
+      "erklaerung": "Die Punktprobe funktioniert auch rückwärts: Liegt P auf der Geraden, erfüllen seine Koordinaten die Gleichung, daraus folgt q. Danach normale Punktprobe für Q."
+    },
+    {
+      "id": "f-lc-090",
+      "lernzielId": "lz-punktprobe",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst das Verfahren, bei dem du die Koordinaten eines Punkts in die Funktionsgleichung einsetzt, um zu prüfen, ob er auf dem Graphen liegt?",
+      "schwierigkeit": 1,
+      "akzeptiert": [
+        "Punktprobe",
+        "die Punktprobe",
+        "Punkt-Probe"
+      ],
+      "erklaerung": "Das ist die **Punktprobe**: P(x₀|y₀) liegt auf dem Graphen, wenn f(x₀) = y₀."
+    },
+    {
+      "id": "f-lc-091",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst die Gerade y = x, die den Winkel zwischen der positiven x-Achse und der positiven y-Achse halbiert?",
+      "schwierigkeit": 1,
+      "akzeptiert": [
+        "Winkelhalbierende",
+        "die Winkelhalbierende",
+        "Winkelhalbierende des 1. und 3. Quadranten"
+      ],
+      "erklaerung": "y = x ist die **Winkelhalbierende** des 1. und 3. Quadranten (m = 1, 45° zur x-Achse). y = −x halbiert den 2. und 4. Quadranten."
+    },
+    {
+      "id": "f-lc-092",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "einfachwahl",
+      "frage": "Welche Gerade ist parallel zu y = −2x + 5?",
+      "schwierigkeit": 1,
+      "optionen": [
+        "y = −2x − 1",
+        "y = 2x + 5",
+        "y = −1/2·x + 5",
+        "y = 5x − 2"
+      ],
+      "erklaerung": "Parallel heisst gleiche Steigung: m = −2 (und anderes q). y = 2x + 5 hat das falsche Vorzeichen, y = −1/2·x + 5 den Kehrwert, und y = 5x − 2 vertauscht m und q.",
+      "richtig": 0
+    },
+    {
+      "id": "f-lc-093",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Geraden sind **parallel** zu y = 3/4·x − 1?",
+      "schwierigkeit": 3,
+      "optionen": [
+        "y = 0,75x + 2",
+        "y = 3/4·x",
+        "y = (3x + 8)/4",
+        "y = 4/3·x − 1",
+        "y = −3/4·x − 1"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Gesucht ist m = 3/4 und q ≠ −1. 0,75 = 3/4 ✓ (q = 2); 3/4·x ✓ (q = 0); (3x + 8)/4 = 3/4·x + 2 ✓. 4/3 ist der Kehrwert, −3/4 hat das falsche Vorzeichen: Diese Geraden schneiden die gegebene in (0|−1)."
+    },
+    {
+      "id": "f-lc-094",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "zuordnen",
+      "frage": "Ordne den vier Geraden im Bild ihre Gleichungen zu. Achte auf die Sonderfälle.",
+      "bild": {
+        "src": "bilder/mathematik/lf-sonderfaelle-zuordnen.svg",
+        "alt": "Vier Geraden a, b, c und d ohne Gleichungen: eine waagrechte, eine senkrechte und zwei schräge Geraden"
+      },
+      "schwierigkeit": 1,
+      "paare": [
+        {
+          "links": "Gerade a",
+          "rechts": "y = −2"
+        },
+        {
+          "links": "Gerade b",
+          "rechts": "x = 3"
+        },
+        {
+          "links": "Gerade c",
+          "rechts": "y = −x"
+        },
+        {
+          "links": "Gerade d",
+          "rechts": "y = x + 2"
+        }
+      ],
+      "erklaerung": "a ist waagrecht auf der Höhe −2: y = −2 (m = 0). b ist senkrecht durch x = 3: x = 3 (keine Funktion). c fällt durch den Ursprung mit 45°: Winkelhalbierende y = −x. d steigt mit m = 1, schneidet die y-Achse aber bei 2: y = x + 2 (parallel zur Winkelhalbierenden y = x)."
+    },
+    {
+      "id": "f-lc-095",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "einfachwahl",
+      "frage": "Welche Gleichung hat die **waagrechte** Gerade durch P(−4|3)?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "x = −4",
+        "y = −4",
+        "x = 3",
+        "y = 3"
+      ],
+      "erklaerung": "Auf einer waagrechten Geraden haben alle Punkte denselben y-Wert, hier den von P: y = 3. x = −4 ist die senkrechte Gerade durch P. y = −4 und x = 3 vertauschen die Koordinaten.",
+      "richtig": 3
+    },
+    {
+      "id": "f-lc-096",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "einfachwahl",
+      "frage": "Welche Gleichung hat die **senkrechte** Gerade durch P(5|−2)?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "y = −2",
+        "x = 5",
+        "x = −2",
+        "y = 5x"
+      ],
+      "erklaerung": "Auf einer senkrechten Geraden haben alle Punkte denselben x-Wert, hier den von P: x = 5. y = −2 ist die waagrechte Gerade durch P, x = −2 nimmt die falsche Koordinate.",
+      "richtig": 1
+    },
+    {
+      "id": "f-lc-097",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "wahrfalsch",
+      "frage": "Die senkrechte Gerade x = 2 ist der Graph einer linearen Funktion.",
+      "schwierigkeit": 1,
+      "richtig": false,
+      "erklaerung": "Zu x = 2 gehören unendlich viele y-Werte, eine Funktion ordnet aber jedem x genau ein y zu. x = 2 ist darum **keine Funktion** und hat keine Steigung."
+    },
+    {
+      "id": "f-lc-098",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "wahrfalsch",
+      "frage": "Die Gerade y = −x verläuft durch den 2. und den 4. Quadranten.",
+      "schwierigkeit": 2,
+      "richtig": true,
+      "erklaerung": "Für negative x ist y positiv (2. Quadrant, z. B. (−3|3)), für positive x ist y negativ (4. Quadrant, z. B. (3|−3)). y = −x ist die Winkelhalbierende des 2. und 4. Quadranten."
+    },
+    {
+      "id": "f-lc-099",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "einfachwahl",
+      "frage": "Wie liegen die Geraden y = 0,25x + 2 und y = (x − 8)/4 zueinander?",
+      "schwierigkeit": 3,
+      "optionen": [
+        "identisch",
+        "parallel",
+        "Sie haben genau einen Schnittpunkt.",
+        "Sie stehen senkrecht aufeinander."
+      ],
+      "erklaerung": "(x − 8)/4 = 1/4·x − 2. Beide haben m = 0,25 = 1/4, aber q₁ = 2 ≠ q₂ = −2. Gleiche Steigung, verschiedener y-Achsenabschnitt: parallel.",
+      "richtig": 1
+    },
+    {
+      "id": "f-lc-100",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "zuordnen",
+      "frage": "Entscheide ohne zu zeichnen: Sind die beiden Geraden parallel, identisch oder haben sie genau einen Schnittpunkt?",
+      "schwierigkeit": 3,
+      "paare": [
+        {
+          "links": "y = 3x + 1 und y = −3x + 1",
+          "rechts": "genau ein Schnittpunkt"
+        },
+        {
+          "links": "y = 1,5x − 2 und y = 3/2·x + 4",
+          "rechts": "parallel"
+        },
+        {
+          "links": "y = (6x − 4)/2 und y = 3x − 2",
+          "rechts": "identisch"
+        },
+        {
+          "links": "y = −2 und x = 5",
+          "rechts": "genau ein Schnittpunkt"
+        },
+        {
+          "links": "y = −x/2 und y = −0,5x + 3",
+          "rechts": "parallel"
+        }
+      ],
+      "erklaerung": "3 ≠ −3 → ein Schnittpunkt (bei (0|1)). 1,5 = 3/2, aber −2 ≠ 4 → parallel. (6x − 4)/2 = 3x − 2 → gleiches m und q, identisch. Waagrechte und Senkrechte schneiden sich in (5|−2). −x/2 = −0,5x, q = 0 ≠ 3 → parallel."
+    },
+    {
+      "id": "f-lc-101",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "einfachwahl",
+      "frage": "Warum hat eine senkrechte Gerade x = c keine Steigung?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Weil Δy = 0 ist und m = Δy/Δx deshalb 0 ergibt",
+        "Weil sie die y-Achse nicht schneidet und q darum fehlt",
+        "Weil c negativ sein kann und m dann nicht definiert ist",
+        "Weil Δx = 0 ist und man nicht durch null teilen kann"
+      ],
+      "erklaerung": "Alle Punkte von x = c haben denselben x-Wert, also Δx = 0. In m = Δy/Δx müsste man durch null teilen. Δy = 0 gilt bei waagrechten Geraden (m = 0). Dass x = c die y-Achse nicht schneidet, stimmt nur für c ≠ 0 und ist nicht der Grund.",
+      "richtig": 3
+    },
+    {
+      "id": "f-lc-102",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "zahl",
+      "frage": "Gesucht ist die Gerade, die parallel zu y = −2/3·x + 1 durch P(6|−1) verläuft. Bestimme ihren y-Achsenabschnitt q.",
+      "schwierigkeit": 3,
+      "richtig": 3,
+      "erklaerung": "Parallel → gleiche Steigung m = −2/3. P einsetzen: −1 = −2/3·6 + q = −4 + q, also q = 3. Die Parallele ist y = −2/3·x + 3."
+    },
+    {
+      "id": "f-lc-103",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "einfachwahl",
+      "frage": "Welche Gleichung beschreibt die **x-Achse**?",
+      "schwierigkeit": 2,
+      "optionen": [
+        "y = 0",
+        "x = 0",
+        "y = x",
+        "y = −x"
+      ],
+      "erklaerung": "Auf der x-Achse haben alle Punkte den y-Wert 0, also y = 0 (waagrecht, m = 0). x = 0 ist die y-Achse, y = x und y = −x sind die Winkelhalbierenden.",
+      "richtig": 0
+    },
+    {
+      "id": "f-lc-104",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "offen",
+      "frage": "Gegeben sind die Gerade g: y = 3/2·x − 4 und der Punkt P(−2|3).\n\na) Prüfe rechnerisch, ob P auf g liegt.\nb) Bestimme die Gleichung der Parallelen zu g durch P.\nc) Gib die Gleichungen der waagrechten und der senkrechten Geraden durch P an.",
+      "schwierigkeit": 3,
+      "musterloesung": "a) g(−2) = 3/2·(−2) − 4 = −3 − 4 = −7 (x einsetzen)\n3 > −7 → P liegt nicht auf g, sondern oberhalb.\n\nb) Parallel: gleiche Steigung m = 3/2, also y = 3/2·x + q\n3 = 3/2·(−2) + q (P einsetzen)\n3 = −3 + q\nq = 6 (+3)\nParallele: y = 3/2·x + 6\nKontrolle: 3/2·(−2) + 6 = 3 ✓\n\nc) waagrecht: y = 3; senkrecht: x = −2",
+      "stichworte": [
+        "g(−2) = −7",
+        "oberhalb",
+        "m = 3/2",
+        "q = 6",
+        "y = 3/2·x + 6",
+        "y = 3",
+        "x = −2"
+      ],
+      "erklaerung": "Parallele durch einen Punkt: m übernehmen, Punkt einsetzen, nach q auflösen, kontrollieren. Waagrecht durch P: y = y_P; senkrecht durch P: x = x_P."
+    },
+    {
+      "id": "f-lc-105",
+      "lernzielId": "lz-lage-sonderfaelle",
+      "typ": "offen",
+      "frage": "Lina sagt: «y = 2/3·x + 1 und y = 3/2·x − 2 sind parallel, weil in beiden Gleichungen die Zahlen 2 und 3 vorkommen.» Nimm Stellung und gib eine Gerade an, die wirklich parallel zu y = 2/3·x + 1 ist.",
+      "schwierigkeit": 2,
+      "musterloesung": "Lina hat nicht recht. Parallel heisst gleiche Steigung: m₁ = 2/3, aber m₂ = 3/2 (Kehrwert), also m₁ ≠ m₂. Die Geraden sind nicht parallel, sie haben genau einen Schnittpunkt.\nParallel zu y = 2/3·x + 1 ist z. B. y = 2/3·x − 2 (gleiches m, anderes q).",
+      "stichworte": [
+        "gleiche Steigung",
+        "m₁ = 2/3 ≠ m₂ = 3/2",
+        "ein Schnittpunkt",
+        "y = 2/3·x + q mit q ≠ 1"
+      ],
+      "erklaerung": "Nicht «dieselben Zahlen» entscheiden, sondern nur die Steigung m. 2/3 und 3/2 sind Kehrwerte, also verschiedene Steigungen."
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "mathematik-pruefung-1",
+  "format": 1,
+  "version": 1,
+  "fach": "Mathematik",
+  "titel": "Prüfung 1: Zahlenmengen und lineare Funktionen",
+  "beschreibung": "Zahlenmengen ℕ, ℤ, ℚ und ℝ, Bruchrechnen mit Vorzeichen, Brüche und periodische Dezimalzahlen, irrationale Zahlen (√2, Heron-Verfahren) sowie direkte Proportionalität, lineare Funktionen, Geraden zeichnen und aufstellen, Nullstellen, Schnittpunkte, Tarife und gleichförmige Bewegungen.",
+  "klasse": "FMS1A",
+  "hinweise": [
+    "Die Probeprüfung hat den gleichen Aufbau wie die Prüfung: 6 Aufgaben, 60 Punkte (Zahlenmengen, Bruchrechnen, Dezimalzahlen und Brüche, Proportionalität und lineare Funktion, Geradengleichungen und Schnittpunkt, Anwendungen). Die Kapitel «√2 ist irrational» und «Heron-Verfahren» kommen in der Probeprüfung nicht vor.",
+    "Ergebnisse als vollständig gekürzte Brüche angeben (nicht gekürzt gibt Abzug). In den Zahlenfeldern der App darfst du Brüche wie 3/4 oder −11/24 und gemischte Zahlen wie 1 5/12 eintippen; Dezimalzahlen gehen auch.",
+    "Periodische Dezimalzahlen: den Kommaverschiebe-Trick (100x − x bzw. 100x − 10x) zeigen — ohne gezeigten Trick gibt es nur die halbe Punktzahl.",
+    "Rechenweg und Antwortsatz zeigen: Teilpunkte gibt es pro Lösungsschritt, Folgefehler werden nur einmal abgezogen. Geraden mit dem Lineal zeichnen. Ob ein Taschenrechner erlaubt ist, steht nicht im Material — alle Rechnungen hier gehen ohne."
+  ],
+  "quellen": [
+    {
+      "id": "skript-z",
+      "titel": "Skript «Zahlenmengen» (Kap. 1–6, Formelsammlung, Probetest, Lösungen)"
+    },
+    {
+      "id": "skript-l",
+      "titel": "Skript «Lineare Funktionen» (Kap. 1–6, Formelsammlung, Probetest, Lösungen)"
+    },
+    {
+      "id": "probepruefung",
+      "titel": "Probeprüfung «Zahlenmengen und lineare Funktionen» mit Musterlösung (gleicher Aufbau wie die Prüfung)"
+    }
+  ],
+  "lernziele": [
+    {
+      "id": "lz-n-z-mengen",
+      "thema": "Natürliche und ganze Zahlen",
+      "text": "Die Mengen ℕ, ℕ₀ und ℤ mit ihren Symbolen beschreiben und Zahlen richtig zuordnen; Zahlen aus ℕ und ℤ auf dem Zahlenstrahl und auf der Zahlengeraden eintragen und ordnen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 1"
+    },
+    {
+      "id": "lz-abgeschlossen",
+      "thema": "Natürliche und ganze Zahlen",
+      "text": "Erklären, was «abgeschlossen» bedeutet, und für jede Grundrechenart entscheiden, ob ℕ bzw. ℤ abgeschlossen ist; mit einem Gegenbeispiel begründen, warum eine Rechenart aus einer Zahlenmenge herausführt.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 1; Probeprüfung Aufgabe 1b"
+    },
+    {
+      "id": "lz-q-kuerzen",
+      "thema": "Rationale Zahlen und Bruchrechnen",
+      "text": "Die Menge ℚ mit Symbolen beschreiben und erklären, warum die Division sie nötig macht; Brüche erweitern, vollständig kürzen und am Bild erklären, warum sich der Wert dabei nicht ändert.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 2"
+    },
+    {
+      "id": "lz-hauptnenner",
+      "thema": "Rationale Zahlen und Bruchrechnen",
+      "text": "Den Hauptnenner mit der Primfaktorzerlegung bestimmen und Brüche gleichnamig machen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 2"
+    },
+    {
+      "id": "lz-bruch-rechnen",
+      "thema": "Rationale Zahlen und Bruchrechnen",
+      "text": "Brüche mit Vorzeichen addieren, subtrahieren, multiplizieren und dividieren, auch gemischte Zahlen und Doppelbrüche.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 2; Probeprüfung Aufgabe 2"
+    },
+    {
+      "id": "lz-bruch-fehler",
+      "thema": "Rationale Zahlen und Bruchrechnen",
+      "text": "Fehler in fremden Bruchrechnungen finden und begründet korrigieren.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 2 (Achtung Fehler)"
+    },
+    {
+      "id": "lz-dezimal-arten",
+      "thema": "Brüche und Dezimalzahlen",
+      "text": "Abbrechende, rein periodische und gemischt periodische Dezimalzahlen unterscheiden und mit dem Periodenstrich schreiben; einen Bruch durch schriftliche Division in eine Dezimalzahl umwandeln und erklären, warum sich die Reste wiederholen müssen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 3"
+    },
+    {
+      "id": "lz-dezimal-bruch",
+      "thema": "Brüche und Dezimalzahlen",
+      "text": "Abbrechende und periodische Dezimalzahlen mit dem Kommaverschiebe-Trick in gekürzte Brüche umwandeln; begründen, warum jede rationale Zahl eine abbrechende oder periodische Dezimaldarstellung hat, und umgekehrt.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 3; Probeprüfung Aufgabe 3"
+    },
+    {
+      "id": "lz-irrational",
+      "thema": "Reelle Zahlen",
+      "text": "Erklären, was eine irrationale Zahl ist, und Beispiele nennen; die Menge ℝ als Vereinigung der rationalen und der irrationalen Zahlen beschreiben und die Kette ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 4"
+    },
+    {
+      "id": "lz-mengen-zuordnen",
+      "thema": "Reelle Zahlen",
+      "text": "Zahlen in jeder Schreibweise (Bruch, Prozent, Dezimalzahl, Wurzel) der richtigen Menge im Mengenbild zuordnen; Aussagen mit «jede», «manche», «keine» über Zahlenmengen beurteilen und mit Beispielen belegen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 4; Probeprüfung Aufgabe 1"
+    },
+    {
+      "id": "lz-dicht",
+      "thema": "Reelle Zahlen",
+      "text": "Beliebig viele rationale Zahlen zwischen zwei gegebenen Zahlen finden.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 4; Probeprüfung Aufgabe 1b"
+    },
+    {
+      "id": "lz-wurzel2",
+      "thema": "Vertiefung: √2 und Heron-Verfahren",
+      "text": "Die Primfaktorzerlegung einer Zahl und einer Quadratzahl bestimmen und erklären, warum jeder Primfaktor einer Quadratzahl gerade oft vorkommt; erklären, wie ein Widerspruchsbeweis funktioniert, den Beweis, dass √2 irrational ist, wiedergeben, auf √3 übertragen und erklären, warum er für √4 scheitert.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 5 (nicht in der Probeprüfung)"
+    },
+    {
+      "id": "lz-heron",
+      "thema": "Vertiefung: √2 und Heron-Verfahren",
+      "text": "Erklären, wie das Heron-Verfahren aus einem Rechteck Schritt für Schritt ein Quadrat macht, die Formel aᵢ₊₁ = ½·(aᵢ + n/aᵢ) anwenden (auch mit Brüchen ohne Taschenrechner) und begründen, warum das Verfahren für √n nie einen exakten Wert liefert, wenn n keine Quadratzahl ist.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Zahlenmengen, Kap. 6 (nicht in der Probeprüfung)"
+    },
+    {
+      "id": "lz-proportional",
+      "thema": "Direkte Proportionalität",
+      "text": "An vier Merkmalen erkennen, ob zwei Grössen proportional zueinander sind; den Proportionalitätsfaktor m bestimmen und in einer Sachsituation mit Einheit deuten.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 1; Probeprüfung Aufgabe 4a"
+    },
+    {
+      "id": "lz-y-mx",
+      "thema": "Direkte Proportionalität",
+      "text": "Die Funktionsgleichung y = m·x aufstellen und den Graphen zeichnen; am Vorzeichen und an der Grösse von m ablesen, wie der Graph verläuft.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 1"
+    },
+    {
+      "id": "lz-linear-begriff",
+      "thema": "Lineare Funktionen",
+      "text": "Erklären, was eine lineare Funktion ist und wie sie sich von einer proportionalen Zuordnung unterscheidet; aus einem Text, einer Tabelle oder einem Graphen die Steigung m und den y-Achsenabschnitt q bestimmen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 2; Probeprüfung Aufgabe 4b"
+    },
+    {
+      "id": "lz-funktionswerte",
+      "thema": "Lineare Funktionen",
+      "text": "Die Funktionsgleichung f(x) = m·x + q aufstellen und Funktionswerte berechnen; m und q in einer Sachsituation mit Einheit deuten.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 2; Probeprüfung Aufgaben 4c und 6a"
+    },
+    {
+      "id": "lz-zeichnen",
+      "thema": "Geraden zeichnen und ihre Lage",
+      "text": "Den Graphen einer linearen Funktion mit einer Wertetabelle und mit q und Steigungsdreieck zeichnen; beschreiben, wie m und q die Lage der Geraden verändern.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 3; Probeprüfung Aufgabe 4b"
+    },
+    {
+      "id": "lz-punktprobe",
+      "thema": "Geraden zeichnen und ihre Lage",
+      "text": "Rechnerisch prüfen, ob ein Punkt auf, über oder unter einer Geraden liegt, und fehlende Koordinaten bestimmen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 3; Probeprüfung Aufgabe 4c"
+    },
+    {
+      "id": "lz-lage-sonderfaelle",
+      "thema": "Geraden zeichnen und ihre Lage",
+      "text": "Parallele Geraden an ihren Steigungen erkennen; die Sonderfälle (waagrecht, senkrecht, Winkelhalbierende) mit Gleichungen beschreiben.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 3"
+    },
+    {
+      "id": "lz-zwei-punkte",
+      "thema": "Geradengleichungen aufstellen",
+      "text": "Die Steigung aus den Koordinaten zweier Punkte berechnen; die Gleichung der Geraden durch zwei gegebene Punkte aufstellen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 4; Probeprüfung Aufgabe 5a"
+    },
+    {
+      "id": "lz-parallel-orthogonal",
+      "thema": "Geradengleichungen aufstellen",
+      "text": "Die Gleichung aus einem Punkt und einer Steigung aufstellen, auch parallel zu einer gegebenen Geraden; orthogonale Geraden an ihren Steigungen erkennen und aufstellen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 4; Probeprüfung Aufgabe 5b"
+    },
+    {
+      "id": "lz-ablesen-sachsituation",
+      "thema": "Geradengleichungen aufstellen",
+      "text": "Gleichungen aus einem Graphen ablesen und die Sonderfälle waagrecht und senkrecht erkennen; aus zwei Angaben einer Sachsituation eine lineare Funktion aufstellen und deuten.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 4"
+    },
+    {
+      "id": "lz-nullstelle",
+      "thema": "Nullstelle und Schnittpunkte",
+      "text": "Die Schnittpunkte einer Geraden mit beiden Achsen berechnen und in Sachsituationen deuten; zu einem gegebenen y-Wert den passenden x-Wert berechnen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 5; Probeprüfung Aufgabe 4c"
+    },
+    {
+      "id": "lz-schnittpunkt",
+      "thema": "Nullstelle und Schnittpunkte",
+      "text": "Den Schnittpunkt zweier Geraden zeichnerisch und rechnerisch bestimmen; erkennen, wann zwei Geraden keinen oder unendlich viele gemeinsame Punkte haben.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 5; Probeprüfung Aufgabe 5c"
+    },
+    {
+      "id": "lz-tarife",
+      "thema": "Nullstelle und Schnittpunkte",
+      "text": "Angebote und Tarife mit linearen Funktionen vergleichen und eine Entscheidung begründen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 5; Probeprüfung Aufgabe 6a"
+    },
+    {
+      "id": "lz-bewegung",
+      "thema": "Gleichförmige Bewegungen",
+      "text": "Eine Bewegung mit konstanter Geschwindigkeit als lineare Funktion Zeit ↦ Ort beschreiben; Geschwindigkeit, Startort und Fahrtrichtung aus Gleichung und Graph ablesen und deuten.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 6"
+    },
+    {
+      "id": "lz-begegnung",
+      "thema": "Gleichförmige Bewegungen",
+      "text": "Einen späteren Start in der Funktionsgleichung berücksichtigen; berechnen, wann und wo sich zwei Personen begegnen oder einholen; beurteilen, für welche Zeiten ein lineares Modell sinnvoll ist.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Skript Lineare Funktionen, Kap. 6; Probeprüfung Aufgabe 6b"
+    }
+  ]
+}

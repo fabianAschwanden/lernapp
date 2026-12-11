@@ -1,0 +1,1718 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-zwei-punkte",
+      "zusammenfassung": "Eine Gerade ist durch **zwei Punkte** festgelegt. Aus ihren Koordinaten berechnest du zuerst die Steigung m, dann den y-Achsenabschnitt q.\n\n### Steigungsformel\n\n> Für P₁(x₁|y₁) und P₂(x₂|y₂) mit x₁ ≠ x₂ gilt: **m = Δy/Δx = (y₂ − y₁)/(x₂ − x₁)**\n\nWelchen Punkt du «Punkt 2» nennst, ist egal – er muss aber **oben und unten derselbe** sein. Negative Koordinaten setzt du **in Klammern** ein: 2 − (−4) = 6.\n\n### Gleichung aus zwei Punkten in drei Schritten\n\n1. **m berechnen** mit der Steigungsformel.\n2. **q berechnen:** m und die Koordinaten *eines* Punkts in y = m·x + q einsetzen und nach q auflösen.\n3. **Kontrolle:** den *anderen* Punkt in die fertige Gleichung einsetzen.\n\n### Beispiel: Gerade durch P₁(−4|1) und P₂(2|4)\n\nm = (4 − 1)/(2 − (−4)) = 3/6 = 1/2 (Steigungsformel)\n1 = 1/2·(−4) + q = −2 + q (P₁ einsetzen)\nq = 3 (+2)\n**y = 1/2·x + 3** (Gleichung)\nKontrolle mit P₂: 1/2·2 + 3 = 1 + 3 = 4 ✓\n\n### Achtung – typische Fehler\n\n- **Reihenfolge gemischt:** (y₂ − y₁)/(x₁ − x₂) liefert das falsche Vorzeichen.\n- **Δx und Δy vertauscht:** Die y-Differenz steht im Zähler.\n- **Minus mal Minus:** ohne Klammern wird aus 2 − (−4) schnell 2 − 4.\n- **q geraten:** q ist nicht einfach die y-Koordinate eines Punkts, es wird berechnet.\n- **Gleiche x-Koordinaten:** Im Nenner stünde 0. Die Gerade ist senkrecht (x = c) und gehört zu keiner Funktion.\n\n> Skizze zuerst: Geht es von links nach rechts bergauf, muss m positiv sein, bergab negativ.",
+      "merksaetze": [
+        "Steigungsformel: m = (y₂ − y₁)/(x₂ − x₁) – oben und unten mit demselben Punkt beginnen.",
+        "Gerade durch zwei Punkte: m berechnen, einen Punkt einsetzen und nach q auflösen, mit dem anderen Punkt kontrollieren.",
+        "Negative Koordinaten immer in Klammern einsetzen."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/ld-steigung.svg",
+          "alt": "Koordinatensystem mit der Geraden durch P₁(−4|1) und P₂(2|4) und rot eingezeichnetem Steigungsdreieck: Δx = 2 − (−4) = 6 nach rechts, Δy = 4 − 1 = 3 nach oben, also m = 3/6 = 1/2.",
+          "legende": "Steigungsdreieck zwischen zwei Punkten: m = Δy/Δx"
+        }
+      ]
+    },
+    {
+      "id": "lz-parallel-orthogonal",
+      "zusammenfassung": "### Gerade aus Punkt und Steigung\n\nKennst du m und einen Punkt, setzt du beides in y = m·x + q ein und löst nach q auf – wie im zweiten Schritt bei zwei Punkten.\n\n### Parallel und orthogonal\n\n| Lage | Bedingung | Beispiel zu m = 2 |\n| --- | --- | --- |\n| parallel | gleiche Steigung: m₂ = m₁ | m = 2 |\n| orthogonal (senkrecht) | m₁·m₂ = −1, also m₂ = −1/m₁ | m = −1/2 |\n\n> **Orthogonal: Kehrwert bilden und Vorzeichen wechseln.** Aus 3 wird −1/3, aus −2/5 wird 5/2. Kontrolle: Das Produkt der beiden Steigungen ist −1.\n\nDie Regel gilt, wenn beide Achsen gleich skaliert sind. Eine waagrechte und eine senkrechte Gerade stehen auch senkrecht aufeinander, die Formel greift dort aber nicht: Die senkrechte Gerade hat keine Steigung.\n\n### Beispiel: g: y = −1/2·x + 7 und P(4|−3)\n\n**Parallele durch P:**\nm = −1/2 (parallel: gleiche Steigung)\n−3 = −1/2·4 + q = −2 + q (P einsetzen)\nq = −1 ⇒ **y = −1/2·x − 1**\n\n**Orthogonale durch P:**\nm = 2 (Kehrwert von −1/2 ist −2, Vorzeichen wechseln)\n−3 = 2·4 + q = 8 + q (P einsetzen)\nq = −11 ⇒ **y = 2x − 11**\nKontrolle: −1/2 · 2 = −1 ✓\n\n### Achtung – typische Fehler\n\n- Orthogonal ist **nicht nur** «Vorzeichen wechseln»: Zu m = 2 gehört −1/2, nicht −2.\n- Orthogonal ist auch **nicht nur** «Kehrwert»: Zu m = 2 gehört nicht 1/2.\n- Die Parallele hat ein **anderes q** als g – sonst wäre es dieselbe Gerade. Das q von g wird nie übernommen.",
+      "merksaetze": [
+        "Parallel: gleiche Steigung, verschiedenes q.",
+        "Orthogonal: m₁·m₂ = −1 – Kehrwert bilden und Vorzeichen wechseln.",
+        "Gerade aus Punkt und Steigung: m und den Punkt in y = m·x + q einsetzen, nach q auflösen."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/ld-parallel-orthogonal.svg",
+          "alt": "Koordinatensystem mit g: y = 1/2·x + 1, der dazu parallelen gestrichelten Geraden h: y = 1/2·x − 2 und der roten Geraden k: y = −2x + 6, die g im Punkt (2|2) rechtwinklig schneidet.",
+          "legende": "Parallel: gleiche Steigung. Orthogonal: Produkt der Steigungen −1."
+        }
+      ]
+    },
+    {
+      "id": "lz-ablesen-sachsituation",
+      "zusammenfassung": "### Gleichung aus dem Graphen ablesen\n\n1. **q** am Schnittpunkt mit der y-Achse ablesen – nur, wenn er auf einem Gitterpunkt liegt.\n2. **m** mit einem Steigungsdreieck zwischen zwei Gitterpunkten: Δy/Δx. Fällt die Gerade, ist Δy negativ.\n3. Schneidet die Gerade die y-Achse **nicht** in einem Gitterpunkt, wählst du zwei Gitterpunkte, durch die sie genau geht, und **rechnest** wie bei «Gerade durch zwei Punkte».\n\n### Sonderfälle\n\n| Gerade | Erkennbar an | Gleichung |\n| --- | --- | --- |\n| waagrecht | gleiche y-Koordinaten, m = 0 | y = c |\n| senkrecht | gleiche x-Koordinaten, Nenner 0 | x = c, keine Funktion |\n| Winkelhalbierende | durch den Ursprung, m = 1 bzw. m = −1 | y = x bzw. y = −x |\n\n### Sachsituation mit zwei Angaben\n\n1. Festlegen, was x und was y ist (mit Einheiten).\n2. Die beiden Angaben als Punkte schreiben, m berechnen, dann q durch Einsetzen.\n3. **Deuten:** m ist die Änderung pro Einheit (z. B. L/min), q der Startwert bei x = 0.\n\n**Beispiel:** Aus einem Tank fliesst gleichmässig Wasser. Nach 3 min sind noch 340 L drin, nach 8 min noch 240 L. Punkte (3|340) und (8|240):\nm = (240 − 340)/(8 − 3) = −100/5 = −20 (Steigungsformel)\n340 = −20·3 + q = −60 + q (ersten Punkt einsetzen)\nq = 400 ⇒ **V(t) = −20t + 400**\nKontrolle: V(8) = −160 + 400 = 240 ✓\nDeutung: Zu Beginn sind 400 L im Tank, pro Minute fliessen 20 L ab (m = −20 L/min).\n\n> Bei abnehmenden Grössen ist m negativ. Die Einheit von m ist «Einheit von y pro Einheit von x».",
+      "merksaetze": [
+        "Ablesen: q am Schnitt mit der y-Achse, m mit einem Steigungsdreieck zwischen Gitterpunkten.",
+        "Waagrecht: y = c (m = 0). Senkrecht: x = c (keine Funktion, keine Steigung).",
+        "Sachsituation: zwei Angaben = zwei Punkte; m = Änderung pro Einheit, q = Startwert."
+      ]
+    },
+    {
+      "id": "lz-nullstelle",
+      "zusammenfassung": "### Schnittpunkte mit den Achsen\n\n- **y-Achse:** x = 0 einsetzen ergibt y = q, also S_y(0|q).\n- **x-Achse:** y = 0 setzen und 0 = m·x + q nach x auflösen. Die Lösung x₀ heisst **Nullstelle**, der Schnittpunkt ist S_x(x₀|0).\n\n> Nullstelle: **y = 0 setzen.** Allgemein gilt x₀ = −q/m (für m ≠ 0). Eine waagrechte Gerade y = c mit c ≠ 0 hat keine Nullstelle.\n\n### Beispiel: f(x) = 3/4·x − 6\n\nf(0) = −6 ⇒ S_y(0|−6) (x = 0 einsetzen)\n0 = 3/4·x − 6 (y = 0 setzen)\n3/4·x = 6 (+6)\nx₀ = 6 : 3/4 = 6·4/3 = 8 ⇒ S_x(8|0) (durch 3/4 teilen heisst mal 4/3)\n\n### x-Wert zu einem gegebenen y-Wert\n\nGleich wie bei der Nullstelle, nur steht statt 0 der gegebene y-Wert. Für welches x ist f(x) = 3?\n3 = 3/4·x − 6 ⇒ 9 = 3/4·x ⇒ x = 12. Kontrolle: f(12) = 9 − 6 = 3 ✓\n\n### In Sachsituationen deuten\n\n- **q** ist der **Startwert** (zur Zeit 0), z. B. die Füllung zu Beginn.\n- Die **Nullstelle** ist der Zeitpunkt, an dem nichts mehr übrig ist (Tank leer, Guthaben aufgebraucht).\n- Das Modell ist nur zwischen Start und Nullstelle sinnvoll (0 ≤ t ≤ t₀): Negative Füllmengen gibt es nicht.\n\n### Achtung – typische Fehler\n\n- Nullstelle und y-Achsenabschnitt nicht verwechseln: Die Nullstelle ist ein **x-Wert** (dort ist y = 0), q ist ein **y-Wert** (dort ist x = 0).\n- Durch einen Bruch teilen heisst mit dem Kehrwert multiplizieren.",
+      "merksaetze": [
+        "y-Achse: x = 0 einsetzen, S_y(0|q).",
+        "Nullstelle: y = 0 setzen und nach x auflösen, S_x(x₀|0).",
+        "x zu gegebenem y: den y-Wert einsetzen und nach x auflösen.",
+        "In Sachsituationen: q = Startwert, Nullstelle = «nichts mehr übrig»."
+      ]
+    },
+    {
+      "id": "lz-schnittpunkt",
+      "zusammenfassung": "### Schnittpunkt berechnen\n\nIm Schnittpunkt S(x_S|y_S) haben beide Funktionen an derselben Stelle denselben Wert.\n\n1. **Gleichsetzen:** m₁·x + q₁ = m₂·x + q₂\n2. **Nach x auflösen:** alle x auf eine Seite, die Zahlen auf die andere. Das ergibt x_S.\n3. **Einsetzen:** x_S in eine der beiden Gleichungen ergibt y_S.\n4. **Kontrolle:** x_S in die andere Gleichung einsetzen – es muss derselbe y-Wert herauskommen.\n\n### Beispiel: f(x) = 3x − 5 und g(x) = −1/2·x + 2\n\n3x − 5 = −1/2·x + 2 (gleichsetzen)\n7/2·x = 7 (+1/2·x, +5)\nx_S = 2 (: 7/2)\ny_S = f(2) = 6 − 5 = 1 (in f einsetzen)\nKontrolle: g(2) = −1 + 2 = 1 ✓ ⇒ **S(2|1)**\n\n### Zeichnerisch\n\nBeide Geraden zeichnen und S ablesen. Das geht schnell, ist aber nur so genau wie die Zeichnung. Liegt S nicht auf einem Gitterpunkt, wird gerechnet.\n\n### Wie viele gemeinsame Punkte?\n\n| Lage | Erkennbar an | Beim Gleichsetzen |\n| --- | --- | --- |\n| genau ein Schnittpunkt | m₁ ≠ m₂ | genau eine Lösung x_S |\n| parallel, kein gemeinsamer Punkt | m₁ = m₂ und q₁ ≠ q₂ | falsche Aussage, z. B. −3 = 1 |\n| identisch, unendlich viele | m₁ = m₂ und q₁ = q₂ | wahre Aussage, z. B. 4 = 4 |\n\n> Ein Schnittpunkt hat **zwei Koordinaten**: Nach x_S kommt immer noch y_S.\n\n### Achtung – typische Fehler\n\n- Vorzeichen beim Umformen: jeden Schritt in eine eigene Zeile schreiben.\n- Gleichungen vor dem Vergleichen ordnen: y = 2 − 3x ist dieselbe Gerade wie y = −3x + 2.",
+      "merksaetze": [
+        "Schnittpunkt: gleichsetzen, nach x auflösen, einsetzen, mit der anderen Gleichung kontrollieren.",
+        "Verschiedene Steigungen: genau ein Schnittpunkt.",
+        "Gleiche Steigung: parallel (falsche Aussage) oder identisch (wahre Aussage)."
+      ]
+    },
+    {
+      "id": "lz-tarife",
+      "zusammenfassung": "### Kosten als lineare Funktion\n\nKosten = Preis pro Einheit · Anzahl + Grundgebühr, also **K(x) = m·x + q**:\n- m: Preis pro Stunde, Tag, Seite … (Steigung)\n- q: Grundgebühr, einmalige Kosten (Startwert). Ohne Grundgebühr: K(x) = m·x. Eine Pauschale ist waagrecht: K(x) = q.\n\n### Vergleichen: gleichsetzen\n\nIm Schnittpunkt kosten beide Angebote gleich viel. **Davor** ist das Angebot mit der kleineren Grundgebühr günstiger, **danach** das mit dem kleineren Preis pro Einheit (die flachere Gerade).\n\n**Beispiel:** Tarif A: 15 CHF Grundgebühr und 6 CHF pro Stunde. Tarif B: 10 CHF pro Stunde.\nK_A(t) = 6t + 15 und K_B(t) = 10t\n6t + 15 = 10t (gleichsetzen)\n15 = 4t (−6t)\nt = 3,75 (: 4)\n**Antwort:** Bis 3 Stunden ist B günstiger, ab 4 Stunden ist A günstiger.\nKontrolle: K_A(3) = 33 CHF > K_B(3) = 30 CHF, K_A(4) = 39 CHF < K_B(4) = 40 CHF ✓\n\n> Der Schnittpunkt ist nur die **Grenze**. Die Antwort sagt, wer davor und wer danach günstiger ist. Bei ganzen Stunden, Tagen oder Besuchen auf die nächste ganze Zahl achten und mit den beiden Nachbarwerten kontrollieren.\n\n### Drei Angebote\n\nJedes Paar gleichsetzen und dann prüfen, welche Grenze wirklich zählt: Ein Schnittpunkt spielt keine Rolle, wenn dort ein drittes Angebot noch günstiger ist.\n\n### Achtung – typische Fehler\n\n- Grenze genau auf einer ganzen Zahl, z. B. t = 4: Dort kosten beide **gleich viel**, günstiger ist A erst ab 5.\n- Rappen in Franken umrechnen: 6 Rappen = 0,06 CHF.\n- Antwort ohne Deutung: Der Antwortsatz nennt, welches Angebot für welche Werte günstiger ist.",
+      "merksaetze": [
+        "Kosten: K(x) = Preis pro Einheit · x + Grundgebühr.",
+        "Angebote vergleichen: Kostenfunktionen gleichsetzen – der Schnittpunkt ist die Grenze.",
+        "Antwort: wer davor, wer danach günstiger ist – bei ganzen Einheiten mit den Nachbarwerten kontrollieren."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/ld-tarife.svg",
+          "alt": "Kosten in CHF über der Mietdauer t in Stunden: Tarif A beginnt bei 15 CHF und steigt flacher, Tarif B beginnt bei 0 CHF und steigt steiler. Die Geraden schneiden sich in S(3,75|37,5).",
+          "legende": "Links vom Schnittpunkt ist B günstiger, rechts davon A."
+        }
+      ]
+    },
+    {
+      "id": "lz-bewegung",
+      "zusammenfassung": "### Gleichförmige Bewegung\n\nBewegt sich etwas mit **konstanter Geschwindigkeit**, ist der Ort eine lineare Funktion der Zeit:\n\n> **s(t) = v·t + s₀** – v ist die Geschwindigkeit (Steigung), s₀ der Ort zur Zeit t = 0 (y-Achsenabschnitt).\n\n| Gleichung | Startort | Bewegung |\n| --- | --- | --- |\n| s(t) = 15t | am Bezugspunkt | entfernt sich mit 15 km/h |\n| s(t) = 15t + 8 | 8 km entfernt | entfernt sich mit 15 km/h |\n| s(t) = −15t + 45 | 45 km entfernt | nähert sich mit 15 km/h, nach 3 h am Bezugspunkt |\n| s(t) = 45 | 45 km entfernt | steht still (v = 0) |\n\n- **v > 0:** Der Abstand vom Bezugspunkt nimmt zu. **v < 0:** Der Abstand nimmt ab.\n- **Am Graphen:** Je steiler die Gerade, desto schneller. Ein waagrechtes Stück ist ein Halt.\n- **Ablesen:** v = Δs/Δt aus zwei Gitterpunkten, z. B. 20 km in 2 h ergibt v = 10 km/h.\n\n### Einheiten\n\nRechne in km, h und km/h. Minuten rechnest du in Stunden um (: 60):\n\n| Minuten | 10 | 12 | 15 | 20 | 30 | 40 | 45 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Stunden | 1/6 | 0,2 | 0,25 | 1/3 | 0,5 | 2/3 | 0,75 |\n\n### Beispiel\n\nEin Wanderer ist 15 km von der Hütte entfernt und geht mit 4 km/h auf sie zu.\ns(t) = −4t + 15 (Entfernung von der Hütte, nimmt ab)\ns(1,5) = −6 + 15 = 9 (nach 1 h 30 min noch 9 km)\n0 = −4t + 15 ⇒ t = 3,75 (Ankunft nach 3 h 45 min)\nDas Modell gilt nur für 0 ≤ t ≤ 3,75.\n\n### Achtung – typische Fehler\n\n- 15 Minuten sind 0,25 h – nicht 15 und nicht 0,15.\n- Bei s(t) = 30 − 5t ist die Geschwindigkeit −5 km/h (der Faktor bei t), 30 ist der Startort.\n- Zwei verschiedene Bezugspunkte: Miss alle Orte vom selben Punkt aus.",
+      "merksaetze": [
+        "Gleichförmige Bewegung: s(t) = v·t + s₀ (v = Steigung, s₀ = Ort bei t = 0).",
+        "v < 0: Der Abstand vom Bezugspunkt nimmt ab.",
+        "Minuten durch 60 teilen: 15 min = 0,25 h, 20 min = 1/3 h, 45 min = 0,75 h."
+      ]
+    },
+    {
+      "id": "lz-begegnung",
+      "zusammenfassung": "### Später starten\n\nStartet jemand erst zur Zeit t₀ am Ort s₀, ist er zur Zeit t erst t − t₀ unterwegs:\n\n> **s(t) = v·(t − t₀) + s₀** (gilt für t ≥ t₀). In der Klammer steht ein **Minus**: die Zeit, die die Person wirklich unterwegs ist.\n\nBeispiel: Start 30 min später am Ort 0 mit 18 km/h: s(t) = 18·(t − 0,5) = 18t − 9. Kontrolle: s(0,5) = 0 ✓\n\n### Begegnen und Einholen: wann und wo?\n\n1. **Einen** Bezugspunkt und **eine** Zeitmessung für beide wählen (t in h seit dem ersten Start).\n2. Beide Funktionsgleichungen aufstellen (Minuten in Stunden).\n3. **Gleichsetzen** und nach t auflösen: **wann**.\n4. t einsetzen: **wo**. Kontrolle mit der anderen Gleichung.\n5. Antwortsatz mit Uhrzeit und Ort, beide mit Einheit.\n\n### Beispiel: Einholen\n\nJana fährt um 13:00 Uhr mit 12 km/h los. Luca startet 30 min später am selben Ort und fährt mit 18 km/h hinterher.\nj(t) = 12t (Jana, t in h seit 13:00 Uhr)\nl(t) = 18·(t − 0,5) = 18t − 9 (Luca, 30 min = 0,5 h später)\n12t = 18t − 9 (gleichsetzen)\n9 = 6t (−12t, +9)\nt = 1,5 (: 6)\nj(1,5) = 18 (Ort einsetzen)\nKontrolle: l(1,5) = 27 − 9 = 18 ✓\n**Antwort:** Luca holt Jana um 14:30 Uhr ein, 18 km vom Startort entfernt.\n\n### Begegnen\n\nKommen sich zwei entgegen, hat eine Gerade eine positive und eine eine negative Steigung. Beispiel: Zwei Orte liegen 9 km auseinander, Person A geht mit 5 km/h los, Person B gleichzeitig mit 4 km/h ihr entgegen. a(t) = 5t, b(t) = −4t + 9, also 9t = 9 und t = 1 h. Sie treffen sich nach 1 Stunde, 5 km vom Start von A entfernt.\n\n### Wann ist das Modell sinnvoll?\n\n- Die Gleichung der später startenden Person gilt erst ab t ≥ t₀, vorher steht sie am Start.\n- Nur bis zum Ziel bzw. bis die Entfernung 0 ist.\n- Gleich schnell in dieselbe Richtung: parallele Geraden, das Gleichsetzen ergibt eine falsche Aussage – **nie** einholen.\n\n### Achtung – typische Fehler\n\n- Plus statt Minus beim späteren Start: richtig ist t − t₀.\n- Nur das «Wann» beantwortet: Zu «wann und wo» gehören Zeit **und** Ort.\n- t ist eine Zeit, kein Ort: t = 1,5 heisst 1 h 30 min.",
+      "merksaetze": [
+        "Späterer Start um t₀: s(t) = v·(t − t₀) + s₀, gültig ab t ≥ t₀.",
+        "Begegnen und Einholen: gleicher Bezugspunkt, Terme gleichsetzen (wann), einsetzen (wo).",
+        "Antwortsatz mit Uhrzeit und Ort; gleich schnell in dieselbe Richtung heisst: nie einholen."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/mathematik/ld-einholen.svg",
+          "alt": "Weg-Zeit-Diagramm: Jana startet bei t = 0 am Ort 0 (flachere blaue Gerade), Luca startet bei t = 0,5 h am Ort 0 (steilere rote Gerade). Die Geraden schneiden sich bei t = 1,5 h und s = 18 km: Dort holt Luca Jana ein.",
+          "legende": "Einholen: Die steilere Gerade gehört zur schnelleren Person."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-ld-zp-01",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "einfachwahl",
+      "frage": "Welche Formel liefert die Steigung m der Geraden durch P₁(x₁|y₁) und P₂(x₂|y₂)?",
+      "optionen": [
+        "m = (y₂ − y₁)/(x₂ − x₁)",
+        "m = (x₂ − x₁)/(y₂ − y₁)",
+        "m = (y₂ − y₁)/(x₁ − x₂)",
+        "m = (y₂ + y₁)/(x₂ + x₁)"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Steigung ist Δy/Δx: die **y-Differenz im Zähler**, die x-Differenz im Nenner, und oben und unten beginnst du mit **demselben Punkt**. (x₂ − x₁)/(y₂ − y₁) vertauscht Δx und Δy, (y₂ − y₁)/(x₁ − x₂) mischt die Reihenfolge und liefert das falsche Vorzeichen, Summen haben in der Formel nichts zu suchen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-zp-02",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "zahl",
+      "frage": "Berechne die Steigung der Geraden durch A(1|3) und B(5|11).",
+      "richtig": 2,
+      "erklaerung": "m = (11 − 3)/(5 − 1) = 8/4 = **2**. Kontrolle mit einer Skizze: Von A nach B geht es nach rechts und nach oben, die Gerade steigt, m ist positiv.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-zp-03",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "zahl",
+      "frage": "Berechne die Steigung der Geraden durch C(−3|4) und D(5|−2). Gib das Ergebnis als gekürzten Bruch ein, z. B. −2/5.",
+      "richtig": -0.75,
+      "toleranz": 0.0005,
+      "erklaerung": "**−3/4.** m = (−2 − 4)/(5 − (−3)) = −6/8 = −3/4. Die negative Koordinate kommt in Klammern: 5 − (−3) = 8. Die Gerade fällt (nach rechts geht es nach unten), also muss m negativ sein.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-zp-04",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "zahl",
+      "frage": "Berechne die Steigung der Geraden durch P(1/2|3) und Q(5/2|−1).",
+      "richtig": -2,
+      "erklaerung": "m = (−1 − 3)/(5/2 − 1/2) = −4/2 = **−2**. Mit Brüchen als Koordinaten rechnest du genau gleich: Die x-Differenz ist 5/2 − 1/2 = 4/2 = 2.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-zp-05",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "einfachwahl",
+      "frage": "Welche Gleichung hat die Gerade durch A(−1|−5) und B(3|3)?",
+      "optionen": [
+        "y = 2x − 5",
+        "y = 2x − 3",
+        "y = 1/2·x − 9/2",
+        "y = −2x − 7"
+      ],
+      "richtig": 1,
+      "erklaerung": "m = (3 − (−5))/(3 − (−1)) = 8/4 = 2. A einsetzen: −5 = 2·(−1) + q = −2 + q, also q = −3 und **y = 2x − 3**. Kontrolle mit B: 2·3 − 3 = 3 ✓. Typische Fehler: y = 2x − 5 hat q einfach von A übernommen (q geraten), y = 1/2·x − 9/2 hat Δx und Δy vertauscht, y = −2x − 7 hat ein Vorzeichen verloren.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-zp-06",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "zahl",
+      "frage": "Die Gerade g geht durch P(2|1) und Q(6|7). Berechne ihren y-Achsenabschnitt q.",
+      "richtig": -2,
+      "erklaerung": "m = (7 − 1)/(6 − 2) = 6/4 = 3/2. P einsetzen: 1 = 3/2·2 + q = 3 + q, also **q = −2**. Kontrolle mit Q: 3/2·6 − 2 = 9 − 2 = 7 ✓. Gleichung: y = 3/2·x − 2.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-zp-07",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "einfachwahl",
+      "frage": "Welche Gleichung hat die Gerade durch P(−6|1) und Q(3|−5)?",
+      "optionen": [
+        "y = −3/2·x − 8",
+        "y = 2/3·x + 5",
+        "y = −2/3·x − 3",
+        "y = −2/3·x + 1"
+      ],
+      "richtig": 2,
+      "erklaerung": "m = (−5 − 1)/(3 − (−6)) = −6/9 = −2/3. P einsetzen: 1 = −2/3·(−6) + q = 4 + q, also q = −3 und **y = −2/3·x − 3**. Kontrolle mit Q: −2/3·3 − 3 = −2 − 3 = −5 ✓. Die anderen Gleichungen entstehen durch typische Fehler: Δx und Δy vertauscht (−3/2), Vorzeichen von m verloren (2/3) oder q geraten (y-Koordinate von P übernommen).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-zp-08",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "mehrfachwahl",
+      "frage": "Die Gerade geht durch A(0|−1) und B(2|5). Welche Punkte liegen ebenfalls auf ihr?",
+      "optionen": [
+        "(1|2)",
+        "(3|9)",
+        "(−1|−4)",
+        "(4|11)",
+        "(−2|−5)"
+      ],
+      "richtig": [
+        0,
+        2,
+        3
+      ],
+      "erklaerung": "m = (5 − (−1))/(2 − 0) = 6/2 = 3, und A liegt auf der y-Achse, also q = −1: **y = 3x − 1**. Punktprobe: 3·1 − 1 = 2 ✓, 3·(−1) − 1 = −4 ✓, 3·4 − 1 = 11 ✓. Nicht auf der Geraden: (3|9), denn 3·3 − 1 = 8 ≠ 9, und (−2|−5), denn 3·(−2) − 1 = −7 ≠ −5.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-zp-09",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte zur Gleichung der Geraden durch zwei Punkte in die richtige Reihenfolge.",
+      "elemente": [
+        "Steigung m mit der Steigungsformel berechnen",
+        "m und die Koordinaten eines Punkts in y = m·x + q einsetzen",
+        "Die Gleichung nach q auflösen",
+        "Die Gleichung y = m·x + q mit den Zahlen hinschreiben",
+        "Kontrolle: den anderen Punkt einsetzen"
+      ],
+      "erklaerung": "Zuerst braucht es m, denn ohne m kannst du q nicht berechnen. Dann setzt du **einen** Punkt ein und löst nach q auf. Den **anderen** Punkt sparst du dir für die Kontrolle auf – setzt du denselben Punkt nochmals ein, merkst du keinen Fehler.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-zp-10",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "einfachwahl",
+      "frage": "Lara bestimmt die Steigung der Geraden durch A(−2|3) und B(4|−6) so:\n\nm = (−6 − 3)/(−2 − 4) = −9/−6 = 3/2\n\nWas ist falsch?",
+      "optionen": [
+        "Sie hat Δx und Δy vertauscht – richtig ist m = −6/−9 = 2/3",
+        "−9/−6 ist negativ – richtig ist m = −3/2, sonst stimmt alles",
+        "Nichts – minus durch minus ist plus, die Gerade steigt mit m = 3/2",
+        "Oben beginnt sie mit B, unten mit A – richtig ist m = −9/6 = −3/2"
+      ],
+      "richtig": 3,
+      "erklaerung": "Lara hat die **Reihenfolge gemischt**: oben y_B − y_A, unten aber x_A − x_B. Richtig: m = (−6 − 3)/(4 − (−2)) = −9/6 = **−3/2**. Eine Skizze zeigt es sofort: Von A nach B geht es nach rechts und nach unten, die Gerade fällt, m muss negativ sein. −9/−6 ist übrigens positiv (minus durch minus) – der Fehler liegt im Nenner.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-zp-11",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "wahrfalsch",
+      "frage": "Bei der Steigungsformel darfst du auch mit dem zweiten Punkt beginnen, also (y₁ − y₂)/(x₁ − x₂) rechnen.",
+      "richtig": true,
+      "erklaerung": "Beginnst du oben **und** unten mit dem anderen Punkt, ändern Zähler und Nenner beide das Vorzeichen – der Bruch bleibt gleich. Beispiel A(1|3), B(5|11): (11 − 3)/(5 − 1) = 8/4 = 2 und (3 − 11)/(1 − 5) = −8/−4 = 2. Falsch ist nur das Mischen (oben A zuerst, unten B zuerst).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-zp-12",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "zahl",
+      "frage": "Die Punkte A(−2|−4), B(2|2) und C(6|t) liegen auf derselben Geraden. Berechne t.",
+      "richtig": 8,
+      "erklaerung": "m = (2 − (−4))/(2 − (−2)) = 6/4 = 3/2. B einsetzen: 2 = 3/2·2 + q = 3 + q, also q = −1 und y = 3/2·x − 1. C liegt darauf: t = 3/2·6 − 1 = 9 − 1 = **8**. Kontrolle mit A: 3/2·(−2) − 1 = −4 ✓. Schneller Weg: Von B nach C geht es 4 nach rechts wie von A nach B, also auch wieder 6 nach oben: t = 2 + 6 = 8.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-zp-13",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "zahl",
+      "frage": "Die Gerade durch P(2|k) und Q(5|11) hat die Steigung 3. Berechne k.",
+      "richtig": 2,
+      "erklaerung": "Steigungsformel mit Q als «Punkt 2»: (11 − k)/(5 − 2) = 3, also 11 − k = 9 und **k = 2**. Kontrolle: (11 − 2)/(5 − 2) = 9/3 = 3 ✓.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-zp-14",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "offen",
+      "frage": "Bestimme die Gleichung der Geraden durch A(−4|7) und B(2|−2). Schreibe den Rechenweg Zeile für Zeile auf und mache die Kontrolle.",
+      "musterloesung": "m = (−2 − 7)/(2 − (−4)) = −9/6 = −3/2 (Steigungsformel)\n7 = −3/2·(−4) + q = 6 + q (A in y = m·x + q einsetzen)\nq = 1 (−6)\n**y = −3/2·x + 1** (Gleichung)\nKontrolle mit B: −3/2·2 + 1 = −3 + 1 = −2 ✓",
+      "stichworte": [
+        "Steigungsformel",
+        "m = −3/2",
+        "Punkt einsetzen",
+        "q = 1",
+        "Kontrolle mit dem anderen Punkt"
+      ],
+      "erklaerung": "So gibt es in der Prüfung alle Punkte: Steigungsformel mit Klammern bei negativen Koordinaten, Einsetzen **eines** Punkts, q ausrechnen, Gleichung hinschreiben und mit dem **anderen** Punkt kontrollieren. Wer B zum Einsetzen nimmt, rechnet −2 = −3 + q und erhält ebenfalls q = 1.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-zp-15",
+      "lernzielId": "lz-zwei-punkte",
+      "typ": "offen",
+      "frage": "a) Bestimme die Gleichung der Geraden durch P(−1|1/2) und Q(3|5/2).\nb) Prüfe rechnerisch, ob R(6|4) auf dieser Geraden liegt.",
+      "musterloesung": "a) m = (5/2 − 1/2)/(3 − (−1)) = 2/4 = 1/2 (Steigungsformel)\n1/2 = 1/2·(−1) + q = −1/2 + q (P einsetzen)\nq = 1 (+1/2)\n**y = 1/2·x + 1** (Gleichung)\nKontrolle mit Q: 1/2·3 + 1 = 3/2 + 1 = 5/2 ✓\nb) 1/2·6 + 1 = 3 + 1 = 4 = y_R (Punktprobe)\n**Antwort:** R liegt auf der Geraden.",
+      "stichworte": [
+        "m = 1/2",
+        "q = 1",
+        "Kontrolle mit Q",
+        "Punktprobe mit R"
+      ],
+      "erklaerung": "Mit Brüchen als Koordinaten bleibt das Verfahren gleich: 5/2 − 1/2 = 4/2 = 2 im Zähler, 3 − (−1) = 4 im Nenner. Für die Punktprobe setzt du x_R in die Gleichung ein und vergleichst mit y_R.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-po-01",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "zahl",
+      "frage": "Die Gerade h ist parallel zu g: y = 4x − 7. Wie gross ist die Steigung von h?",
+      "richtig": 4,
+      "erklaerung": "Parallele Geraden haben **dieselbe Steigung**: m = **4**. Nur der y-Achsenabschnitt ist ein anderer (sonst wäre es dieselbe Gerade).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-po-02",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "zahl",
+      "frage": "Die Gerade k steht senkrecht auf g: y = 4x − 7 (orthogonal). Wie gross ist die Steigung von k? Gib sie als gekürzten Bruch ein, z. B. −2/3.",
+      "richtig": -0.25,
+      "toleranz": 0.0005,
+      "erklaerung": "**−1/4.** Kehrwert von 4 ist 1/4, dann Vorzeichen wechseln: −1/4. Kontrolle: 4·(−1/4) = −1 ✓. Nur das Vorzeichen zu wechseln (−4) reicht nicht.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-po-03",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Steigung die Steigung einer **orthogonalen** Geraden zu.",
+      "paare": [
+        {
+          "links": "m = 3",
+          "rechts": "m = −1/3"
+        },
+        {
+          "links": "m = −2/5",
+          "rechts": "m = 5/2"
+        },
+        {
+          "links": "m = 1",
+          "rechts": "m = −1"
+        },
+        {
+          "links": "m = −1/4",
+          "rechts": "m = 4"
+        },
+        {
+          "links": "m = 3/2",
+          "rechts": "m = −2/3"
+        }
+      ],
+      "erklaerung": "Rezept: **Kehrwert bilden und Vorzeichen wechseln.** Kontrolle jeweils mit m₁·m₂ = −1, z. B. −2/5 · 5/2 = −1 und 3/2 · (−2/3) = −1. Aus 1 wird −1: Die beiden Winkelhalbierenden y = x und y = −x stehen senkrecht aufeinander.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-po-04",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "einfachwahl",
+      "frage": "Welche Gerade geht durch P(2|5) und hat die Steigung m = −3?",
+      "optionen": [
+        "y = −3x + 11",
+        "y = −3x + 5",
+        "y = −3x − 1",
+        "y = 3x − 1"
+      ],
+      "richtig": 0,
+      "erklaerung": "P einsetzen: 5 = −3·2 + q = −6 + q, also q = 5 + 6 = 11 und **y = −3x + 11**. Kontrolle: −3·2 + 11 = 5 ✓. y = −3x + 5 übernimmt einfach y_P als q, y = −3x − 1 rechnet 5 − 6 statt 5 + 6, und y = 3x − 1 hat die falsche Steigung.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-po-05",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "einfachwahl",
+      "frage": "Welche Gerade ist parallel zu g: y = 2/3·x − 4 und geht durch P(6|1)?",
+      "optionen": [
+        "y = 2/3·x − 4",
+        "y = 2/3·x − 3",
+        "y = −3/2·x + 10",
+        "y = 2/3·x + 5"
+      ],
+      "richtig": 1,
+      "erklaerung": "Parallel heisst gleiche Steigung: m = 2/3. P einsetzen: 1 = 2/3·6 + q = 4 + q, also q = −3 und **y = 2/3·x − 3**. Die Gerade g selbst geht nicht durch P (2/3·6 − 4 = 0 ≠ 1). y = −3/2·x + 10 ist die **Orthogonale** durch P, und bei y = 2/3·x + 5 ist beim Auflösen ein Vorzeichenfehler passiert.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-po-06",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "einfachwahl",
+      "frage": "Welche Gerade steht senkrecht auf g: y = 3/4·x + 1 und geht durch P(3|−2)?",
+      "optionen": [
+        "y = −3/4·x + 1/4",
+        "y = 4/3·x − 6",
+        "y = −4/3·x + 2",
+        "y = −4/3·x − 6"
+      ],
+      "richtig": 2,
+      "erklaerung": "Orthogonal: Kehrwert von 3/4 ist 4/3, Vorzeichen wechseln ergibt m = −4/3. P einsetzen: −2 = −4/3·3 + q = −4 + q, also q = 2 und **y = −4/3·x + 2**. Kontrolle: 3/4·(−4/3) = −1 ✓. Fehler in den anderen Antworten: nur das Vorzeichen gewechselt (−3/4), nur den Kehrwert gebildet (4/3) oder beim Auflösen −2 − 4 statt −2 + 4 gerechnet.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-po-07",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "zahl",
+      "frage": "Die Gerade k ist orthogonal zu g: y = 2x − 3 und geht durch P(4|1). Berechne den y-Achsenabschnitt q von k.",
+      "richtig": 3,
+      "erklaerung": "Orthogonale Steigung: m = −1/2 (Kehrwert von 2, Vorzeichen wechseln). P einsetzen: 1 = −1/2·4 + q = −2 + q, also **q = 3**. k: y = −1/2·x + 3.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-po-08",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "wahrfalsch",
+      "frage": "Zu einer Geraden mit m = 5 gehört die orthogonale Steigung −5.",
+      "richtig": false,
+      "erklaerung": "Nur das Vorzeichen zu wechseln reicht nicht: 5·(−5) = −25, nicht −1. Richtig ist **Kehrwert und Vorzeichenwechsel**: −1/5, denn 5·(−1/5) = −1.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-po-09",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "wahrfalsch",
+      "frage": "Die Geraden y = 1/3·x + 2 und y = −3x − 4 stehen senkrecht aufeinander.",
+      "richtig": true,
+      "erklaerung": "Produkt der Steigungen: 1/3·(−3) = −1. Also sind die Geraden **orthogonal**. Die y-Achsenabschnitte spielen dafür keine Rolle.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-po-10",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Geraden sind orthogonal zu g: y = −2/3·x + 1?",
+      "optionen": [
+        "y = 3/2·x",
+        "y = 3/2·x − 7",
+        "y = −3/2·x + 1",
+        "y = 2/3·x + 4",
+        "y = 1,5x + 2"
+      ],
+      "richtig": [
+        0,
+        1,
+        4
+      ],
+      "erklaerung": "Die orthogonale Steigung zu −2/3 ist **3/2** (Kehrwert 3/2, Vorzeichen wechseln). Das q ist beliebig, deshalb passen y = 3/2·x, y = 3/2·x − 7 und y = 1,5x + 2 (1,5 = 3/2). −3/2 ist nur der Kehrwert ohne Vorzeichenwechsel, 2/3 nur der Vorzeichenwechsel ohne Kehrwert.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-po-11",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "zahl",
+      "frage": "Die Gerade durch A(1|2) und B(4|k) steht senkrecht auf g: y = 3x + 5. Berechne k.",
+      "richtig": 1,
+      "erklaerung": "Die Gerade AB muss die Steigung −1/3 haben (orthogonal zu 3). Steigungsformel: (k − 2)/(4 − 1) = −1/3, also k − 2 = −1 und **k = 1**. Kontrolle: (1 − 2)/3 = −1/3 und 3·(−1/3) = −1 ✓.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-po-12",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "offen",
+      "frage": "Gegeben sind die Gerade g: y = −1/4·x + 3 und der Punkt P(2|6). Bestimme die Gleichung\na) der Parallelen zu g durch P,\nb) der Geraden, die orthogonal zu g durch P verläuft.",
+      "musterloesung": "a) m = −1/4 (parallel: gleiche Steigung)\n6 = −1/4·2 + q = −1/2 + q (P einsetzen)\nq = 13/2 (+1/2)\n**y = −1/4·x + 13/2**\nb) m = 4 (Kehrwert bilden, Vorzeichen wechseln)\n6 = 4·2 + q = 8 + q (P einsetzen)\nq = −2 (−8)\n**y = 4x − 2**\nKontrolle: −1/4 · 4 = −1 ✓",
+      "stichworte": [
+        "parallel: gleiche Steigung",
+        "orthogonal: m = 4",
+        "P einsetzen",
+        "q = 13/2",
+        "q = −2"
+      ],
+      "erklaerung": "Bei beiden Teilaufgaben bestimmst du zuerst m und setzt dann P ein. Für die Parallele gilt m = −1/4, für die Orthogonale Kehrwert und Vorzeichenwechsel: aus −1/4 wird 4. 13/2 darf auch als 6,5 stehen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-po-13",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "offen",
+      "frage": "Gegeben ist das Dreieck mit den Ecken A(−2|1), B(2|3) und C(4|−1). Entscheide nur mit den Steigungen der Seiten, ob das Dreieck einen rechten Winkel hat, und gib gegebenenfalls an, bei welcher Ecke.",
+      "musterloesung": "m_AB = (3 − 1)/(2 − (−2)) = 2/4 = 1/2 (Seite AB)\nm_BC = (−1 − 3)/(4 − 2) = −4/2 = −2 (Seite BC)\nm_AC = (−1 − 1)/(4 − (−2)) = −2/6 = −1/3 (Seite AC)\nm_AB · m_BC = 1/2 · (−2) = −1 (AB und BC sind orthogonal)\n**Antwort:** Das Dreieck hat bei B einen rechten Winkel.",
+      "stichworte": [
+        "drei Steigungen",
+        "m_AB = 1/2",
+        "m_BC = −2",
+        "Produkt −1",
+        "rechter Winkel bei B"
+      ],
+      "erklaerung": "Zwei Seiten stehen senkrecht aufeinander, wenn das Produkt ihrer Steigungen −1 ist. AB und BC treffen sich in B, also liegt der rechte Winkel dort. Die anderen Produkte sind nicht −1: 1/2·(−1/3) = −1/6 und −2·(−1/3) = 2/3.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-po-14",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "einfachwahl",
+      "frage": "Jonas sucht die Gerade durch P(4|3), die orthogonal zu g: y = −2x + 1 ist:\n\nm = 2\n3 = 2·4 + q, also q = −5\ny = 2x − 5\n\nWas stimmt?",
+      "optionen": [
+        "Alles richtig, denn −2 und 2 haben entgegengesetzte Vorzeichen",
+        "Er hat beim Auflösen falsch gerechnet; richtig ist y = 2x + 11",
+        "Er hätte q = 1 von g übernehmen müssen; richtig ist y = 2x + 1",
+        "Er hat nur das Vorzeichen gewechselt; richtig ist y = 1/2·x + 1"
+      ],
+      "richtig": 3,
+      "erklaerung": "Zur Steigung −2 gehört als orthogonale Steigung der **Kehrwert mit gewechseltem Vorzeichen**: −2 → −1/2 → **1/2**. Kontrolle: −2 · 1/2 = −1 ✓ (bei Jonas: −2 · 2 = −4). Dann P einsetzen: 3 = 1/2·4 + q = 2 + q, q = 1, also y = 1/2·x + 1. Das q von g hat mit der neuen Geraden nichts zu tun.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-po-15",
+      "lernzielId": "lz-parallel-orthogonal",
+      "typ": "kurzantwort",
+      "frage": "Ergänze das Rezept für orthogonale Geraden: «Den ___ bilden und das Vorzeichen wechseln.»",
+      "akzeptiert": [
+        "Kehrwert",
+        "den Kehrwert"
+      ],
+      "erklaerung": "Für die orthogonale Steigung bildest du den **Kehrwert** und wechselst das Vorzeichen, z. B. aus 2/5 wird −5/2. Dann gilt m₁·m₂ = −1.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-as-01",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "einfachwahl",
+      "frage": "Die Gerade g geht durch die Gitterpunkte P und Q. Welche Gleichung hat sie?",
+      "bild": {
+        "src": "bilder/mathematik/ld-zwei-punkte.svg",
+        "alt": "Koordinatensystem mit einer steigenden Geraden g durch die rot markierten Gitterpunkte P und Q. P liegt bei x = −3, y = −1, Q bei x = 3, y = 3. Die Gerade schneidet die y-Achse bei 1."
+      },
+      "optionen": [
+        "y = 2/3·x + 1",
+        "y = 3/2·x + 1",
+        "y = −2/3·x + 1",
+        "y = 2/3·x − 1"
+      ],
+      "richtig": 0,
+      "erklaerung": "Abgelesen: P(−3|−1) und Q(3|3), g schneidet die y-Achse bei 1, also q = 1. Steigungsdreieck von P nach Q: 6 nach rechts, 4 nach oben, m = 4/6 = 2/3. Also **y = 2/3·x + 1**. Kontrolle mit Q: 2/3·3 + 1 = 3 ✓. 3/2 vertauscht Δx und Δy, −2/3 passt zu einer fallenden Geraden, und −1 ist der falsche Achsenabschnitt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-as-02",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Punktepaar die Gleichung der Geraden durch die beiden Punkte zu.",
+      "paare": [
+        {
+          "links": "(−2|4) und (5|4)",
+          "rechts": "y = 4"
+        },
+        {
+          "links": "(4|−2) und (4|6)",
+          "rechts": "x = 4"
+        },
+        {
+          "links": "(−3|−3) und (2|2)",
+          "rechts": "y = x"
+        },
+        {
+          "links": "(1|−4) und (−6|−4)",
+          "rechts": "y = −4"
+        }
+      ],
+      "erklaerung": "Gleiche **y-Koordinaten**: waagrechte Gerade y = c (m = 0). Gleiche **x-Koordinaten**: senkrechte Gerade x = c – im Nenner der Steigungsformel stünde 0, es ist keine Funktion. Bei (−3|−3) und (2|2) ist y immer gleich x: die Winkelhalbierende y = x.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-as-03",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "wahrfalsch",
+      "frage": "Die waagrechte Gerade y = −2 ist der Graph einer linearen Funktion.",
+      "richtig": true,
+      "erklaerung": "**Richtig.** y = −2 ist f(x) = 0·x + (−2): Steigung **m = 0**, y-Achsenabschnitt **q = −2**. Jedem x wird genau ein y-Wert (−2) zugeordnet. Anders die senkrechte Gerade x = 2: Sie ist keine Funktion, weil zu x = 2 unendlich viele y-Werte gehören.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-as-04",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "zahl",
+      "frage": "Berechne die Steigung der Geraden durch (−3|−6) und (7|−6).",
+      "richtig": 0,
+      "erklaerung": "m = (−6 − (−6))/(7 − (−3)) = 0/10 = **0**. Gleiche y-Koordinaten ergeben eine **waagrechte** Gerade, hier y = −6.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-as-05",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "einfachwahl",
+      "frage": "Welche Gleichung hat die Gerade durch (5|−2) und (5|8)?",
+      "optionen": [
+        "y = 5",
+        "x = 5",
+        "y = 2x − 2",
+        "y = 5x"
+      ],
+      "richtig": 1,
+      "erklaerung": "Beide Punkte haben die x-Koordinate 5. Die Gerade ist **senkrecht**, ihre Gleichung ist **x = 5**. Die Steigungsformel versagt hier (10/0), denn durch null kann man nicht teilen. y = 5 wäre waagrecht.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-as-06",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "zahl",
+      "frage": "Ein Tank wird gleichmässig gefüllt. 2 Minuten nach dem Einschalten der Pumpe sind 130 L im Tank, nach 6 Minuten 250 L. Wie viele Liter waren beim Einschalten bereits im Tank?",
+      "richtig": 70,
+      "einheit": "L",
+      "erklaerung": "Punkte (2|130) und (6|250): m = (250 − 130)/(6 − 2) = 120/4 = 30 L/min. Einsetzen: 130 = 30·2 + q = 60 + q, also q = **70 L**. Das ist der Startwert bei t = 0. Funktion: V(t) = 30t + 70; Kontrolle: V(6) = 180 + 70 = 250 ✓.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-as-07",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "zahl",
+      "frage": "Eine Taxifahrt kostet für 8 km 30 CHF, für 15 km 47,50 CHF. Der Preis setzt sich aus einer Grundgebühr und einem festen Betrag pro Kilometer zusammen. Wie viel kostet ein Kilometer?",
+      "richtig": 2.5,
+      "einheit": "CHF",
+      "erklaerung": "Punkte (8|30) und (15|47,5): m = (47,5 − 30)/(15 − 8) = 17,5/7 = **2,50 CHF pro km**. Die Grundgebühr: 30 = 2,5·8 + q = 20 + q, also q = 10 CHF. Funktion: K(x) = 2,5x + 10.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-as-08",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "einfachwahl",
+      "frage": "Für das Taxi gilt K(x) = 2,5x + 10 (x in km, K in CHF). Was bedeutet die Zahl 10?",
+      "optionen": [
+        "Der Preis pro Kilometer: 10 CHF",
+        "Die Fahrt kostet bei 2,5 km genau 10 CHF",
+        "Die Grundgebühr: 10 CHF kostet die Fahrt schon bei 0 km",
+        "Nach 10 km kostet jeder weitere Kilometer 2,50 CHF"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der y-Achsenabschnitt q = 10 ist der Wert bei x = 0, also der **Startwert**: 10 CHF Grundgebühr. Die Steigung m = 2,5 ist der Preis pro Kilometer (2,50 CHF/km). Bei 2,5 km kostet die Fahrt 2,5·2,5 + 10 = 16,25 CHF.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-as-09",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "offen",
+      "frage": "Ein Handyakku entlädt sich gleichmässig. 2 Stunden nach dem Abziehen des Ladekabels zeigt er 76 %, nach 5 Stunden noch 52 %.\na) Stelle eine Funktionsgleichung auf (t in Stunden, A in %).\nb) Deute m und q.\nc) Nach wie vielen Stunden ist der Akku leer?",
+      "musterloesung": "a) Punkte (2|76) und (5|52)\nm = (52 − 76)/(5 − 2) = −24/3 = −8 (Steigungsformel)\n76 = −8·2 + q = −16 + q (Punkt (2|76) einsetzen)\nq = 92 (+16)\n**A(t) = −8t + 92**\nKontrolle: A(5) = −40 + 92 = 52 ✓\nb) q = 92: Beim Abziehen war der Akku zu 92 % geladen. m = −8 %/h: Pro Stunde nimmt die Ladung um 8 Prozentpunkte ab.\nc) 0 = −8t + 92 (A(t) = 0 setzen)\n8t = 92, t = 11,5 (: 8)\n**Antwort:** Nach 11,5 Stunden, also 11 h 30 min, ist der Akku leer.",
+      "stichworte": [
+        "m = −8",
+        "q = 92",
+        "A(t) = −8t + 92",
+        "Deutung mit Einheit",
+        "t = 11,5 h",
+        "Antwortsatz"
+      ],
+      "erklaerung": "Zwei Angaben einer Sachsituation sind zwei Punkte. Nach m und q kommt die **Deutung mit Einheit** (Startwert, Änderung pro Stunde) und für «wann leer» die Nullstelle: A(t) = 0 setzen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-as-10",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "offen",
+      "frage": "Eine Verkäuferin erhält einen festen Monatslohn und dazu für jedes verkaufte Abo denselben Betrag. Im März verkauft sie 12 Abos und verdient 1'540 CHF, im April 20 Abos und verdient 1'700 CHF. Stelle den Monatslohn als lineare Funktion der Anzahl Abos dar. Wie hoch ist der feste Lohn, wie viel gibt es pro Abo?",
+      "musterloesung": "Funktion L: Anzahl Abos n ↦ Monatslohn [CHF], Punkte (12|1'540) und (20|1'700)\nm = (1'700 − 1'540)/(20 − 12) = 160/8 = 20 (Steigungsformel)\n1'540 = 20·12 + q = 240 + q (März einsetzen)\nq = 1'300 (−240)\n**L(n) = 20n + 1'300**\nKontrolle April: 20·20 + 1'300 = 1'700 ✓\n**Antwort:** Der feste Lohn beträgt 1'300 CHF, pro Abo gibt es 20 CHF.",
+      "stichworte": [
+        "Punkte (12|1540) und (20|1700)",
+        "m = 20 CHF pro Abo",
+        "q = 1300 CHF",
+        "Kontrolle",
+        "Antwortsatz"
+      ],
+      "erklaerung": "Die Anzahl Abos ist x, der Lohn y. m ist der Betrag pro Abo, q der Lohn bei 0 Abos, also der feste Lohn.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-as-11",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "einfachwahl",
+      "frage": "Eine Gerade geht genau durch die Gitterpunkte (−1|3) und (2|1). Die y-Achse schneidet sie zwischen 2 und 3, also nicht in einem Gitterpunkt. Welche Gleichung hat sie?",
+      "optionen": [
+        "y = −2/3·x + 2",
+        "y = −3/2·x + 3/2",
+        "y = −2/3·x + 3",
+        "y = −2/3·x + 7/3"
+      ],
+      "richtig": 3,
+      "erklaerung": "Weil q kein Gitterpunkt ist, wird **gerechnet** statt geschätzt: m = (1 − 3)/(2 − (−1)) = −2/3. (−1|3) einsetzen: 3 = −2/3·(−1) + q = 2/3 + q, also q = 3 − 2/3 = 7/3 und **y = −2/3·x + 7/3**. Kontrolle mit (2|1): −4/3 + 7/3 = 3/3 = 1 ✓. q = 2 ist abgerundet geschätzt, q = 3 ist die y-Koordinate des Punkts, und −3/2 vertauscht Δx und Δy.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-as-12",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "mehrfachwahl",
+      "frage": "Für die Wassermenge in einem Fass gilt W(t) = −15t + 600 (t in Minuten, W in Litern). Welche Aussagen stimmen?",
+      "optionen": [
+        "Zu Beginn sind 600 L im Fass.",
+        "Pro Minute fliessen 15 L ab.",
+        "Nach 40 Minuten ist das Fass leer.",
+        "Nach 10 Minuten sind noch 150 L im Fass.",
+        "Pro Minute kommen 15 L dazu."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "q = 600 ist der Startwert, m = −15 L/min heisst: Pro Minute **nimmt** die Menge um 15 L ab. Leer: 0 = −15t + 600, t = 40 min. Nach 10 Minuten: W(10) = −150 + 600 = **450 L**, nicht 150 L (150 L sind abgeflossen).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-as-13",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "zahl",
+      "frage": "In einem Lager werden täglich gleich viel, nämlich 120 kg Streusalz verbraucht. 5 Tage nach der letzten Lieferung liegen noch 3'400 kg im Lager. Sinkt der Bestand auf 1'000 kg, wird nachbestellt. Wie viele Tage nach der Lieferung ist das der Fall?",
+      "richtig": 25,
+      "einheit": "Tage",
+      "erklaerung": "Funktion: m = −120 kg/Tag, Punkt (5|3'400) einsetzen: 3'400 = −120·5 + q = −600 + q, also q = 4'000 (aufgefüllt auf 4'000 kg). B(t) = −120t + 4'000. Nachbestellen: 1'000 = −120t + 4'000, −3'000 = −120t, **t = 25 Tage**. Kontrolle: B(25) = −3'000 + 4'000 = 1'000 ✓.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-as-14",
+      "lernzielId": "lz-ablesen-sachsituation",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte zum Aufstellen einer linearen Funktion aus zwei Angaben einer Sachsituation in die richtige Reihenfolge.",
+      "elemente": [
+        "Festlegen, was x und was y ist (mit Einheiten)",
+        "Die beiden Angaben als Punkte (x|y) schreiben",
+        "Steigung m mit der Steigungsformel berechnen",
+        "q durch Einsetzen eines Punkts berechnen",
+        "Kontrolle mit dem anderen Punkt",
+        "m und q mit Einheit deuten und die Frage beantworten"
+      ],
+      "erklaerung": "Zuerst die Grössen festlegen, dann werden aus den Angaben zwei Punkte, und es geht weiter wie bei «Gerade durch zwei Punkte». Am Schluss wird gedeutet: m als Änderung pro Einheit, q als Startwert, und die Frage mit einem Antwortsatz beantwortet.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ns-01",
+      "lernzielId": "lz-nullstelle",
+      "typ": "zahl",
+      "frage": "Berechne die Nullstelle von f(x) = 4x − 12.",
+      "richtig": 3,
+      "erklaerung": "0 = 4x − 12 (y = 0 setzen), 4x = 12, **x₀ = 3**. Der Graph schneidet die x-Achse in S_x(3|0). Kontrolle: f(3) = 12 − 12 = 0 ✓.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-ns-02",
+      "lernzielId": "lz-nullstelle",
+      "typ": "zahl",
+      "frage": "Wo schneidet die Gerade y = −2x + 7 die y-Achse? Gib die y-Koordinate des Schnittpunkts an.",
+      "richtig": 7,
+      "erklaerung": "Auf der y-Achse ist x = 0: y = −2·0 + 7 = **7**, also S_y(0|7). Das ist der y-Achsenabschnitt q.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-ns-03",
+      "lernzielId": "lz-nullstelle",
+      "typ": "zahl",
+      "frage": "Berechne die Nullstelle von f(x) = −3/5·x + 6.",
+      "richtig": 10,
+      "erklaerung": "0 = −3/5·x + 6 (y = 0 setzen), 3/5·x = 6 (+3/5·x), x₀ = 6 : 3/5 = 6·5/3 = **10**. Kontrolle: f(10) = −6 + 6 = 0 ✓.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ns-04",
+      "lernzielId": "lz-nullstelle",
+      "typ": "zahl",
+      "frage": "Berechne die Nullstelle von f(x) = 3/2·x + 5. Gib sie als gekürzten Bruch ein, z. B. −7/2.",
+      "richtig": -3.333333,
+      "toleranz": 0.0005,
+      "erklaerung": "**−10/3.** 0 = 3/2·x + 5 (y = 0 setzen), 3/2·x = −5 (−5), x₀ = −5 : 3/2 = −5·2/3 = −10/3. Steigende Gerade mit positivem q: Die Nullstelle liegt links vom Ursprung, sie muss negativ sein.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-ns-05",
+      "lernzielId": "lz-nullstelle",
+      "typ": "zahl",
+      "frage": "Gegeben ist f(x) = −4x + 9. Für welches x gilt f(x) = 21?",
+      "richtig": -3,
+      "erklaerung": "21 = −4x + 9 (y-Wert einsetzen), 12 = −4x (−9), **x = −3** (: (−4)). Kontrolle: f(−3) = 12 + 9 = 21 ✓. Gleich wie bei der Nullstelle, nur steht statt 0 der gegebene y-Wert.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ns-06",
+      "lernzielId": "lz-nullstelle",
+      "typ": "einfachwahl",
+      "frage": "Welche Schnittpunkte hat die Gerade y = 2x − 8 mit den Achsen?",
+      "optionen": [
+        "S_y(0|−8) und S_x(4|0)",
+        "S_y(0|−8) und S_x(−4|0)",
+        "S_y(0|4) und S_x(−8|0)",
+        "S_y(0|8) und S_x(4|0)"
+      ],
+      "richtig": 0,
+      "erklaerung": "y-Achse: x = 0, y = −8, also **S_y(0|−8)**. x-Achse: 0 = 2x − 8, x₀ = 4, also **S_x(4|0)**. Die Antwort mit (0|4) und (−8|0) verwechselt Nullstelle und y-Achsenabschnitt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-ns-07",
+      "lernzielId": "lz-nullstelle",
+      "typ": "wahrfalsch",
+      "frage": "Jede lineare Funktion hat genau eine Nullstelle.",
+      "richtig": false,
+      "erklaerung": "Gegenbeispiel: f(x) = 3 ist waagrecht und schneidet die x-Achse **nie** – keine Nullstelle. Genau eine Nullstelle hat jede **nicht waagrechte** Gerade (m ≠ 0), nämlich x₀ = −q/m.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-ns-08",
+      "lernzielId": "lz-nullstelle",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Funktion ihre Nullstelle zu.",
+      "paare": [
+        {
+          "links": "f(x) = 2x + 6",
+          "rechts": "x₀ = −3"
+        },
+        {
+          "links": "g(x) = −x + 5",
+          "rechts": "x₀ = 5"
+        },
+        {
+          "links": "h(x) = 1/2·x − 1",
+          "rechts": "x₀ = 2"
+        },
+        {
+          "links": "k(x) = −3x",
+          "rechts": "x₀ = 0"
+        },
+        {
+          "links": "p(x) = 4",
+          "rechts": "keine Nullstelle"
+        }
+      ],
+      "erklaerung": "Immer y = 0 setzen und nach x auflösen: 0 = 2x + 6 ⇒ x = −3; 0 = −x + 5 ⇒ x = 5; 0 = 1/2·x − 1 ⇒ x = 2; 0 = −3x ⇒ x = 0 (Ursprungsgerade). p(x) = 4 ist waagrecht und schneidet die x-Achse nie.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ns-09",
+      "lernzielId": "lz-nullstelle",
+      "typ": "einfachwahl",
+      "frage": "Mia soll die Nullstelle von f(x) = 5x + 10 bestimmen und schreibt: «f(0) = 10, also ist die Nullstelle 10.» Was stimmt?",
+      "optionen": [
+        "Alles richtig: Die Nullstelle ist der Funktionswert bei 0",
+        "Sie hat den y-Achsenabschnitt berechnet; richtig ist x₀ = −2",
+        "Sie hat nur das Vorzeichen vergessen; richtig ist x₀ = −10",
+        "Sie hätte durch 10 teilen müssen; richtig ist x₀ = 1/2"
+      ],
+      "richtig": 1,
+      "erklaerung": "f(0) = 10 ist der **y-Achsenabschnitt** (dort ist x = 0). Für die Nullstelle setzt man **y = 0**: 0 = 5x + 10, 5x = −10, x₀ = −2. Kontrolle: f(−2) = −10 + 10 = 0 ✓.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ns-10",
+      "lernzielId": "lz-nullstelle",
+      "typ": "zahl",
+      "frage": "Ein Pool wird gleichmässig abgelassen. Für die Wassermenge gilt V(t) = −0,5t + 36 (t in Stunden, V in m³). Nach wie vielen Stunden ist der Pool leer?",
+      "richtig": 72,
+      "einheit": "h",
+      "erklaerung": "0 = −0,5t + 36 (V(t) = 0 setzen), 0,5t = 36, **t = 72 h**. Die Nullstelle ist der Zeitpunkt, an dem nichts mehr übrig ist. Das Modell gilt nur für 0 ≤ t ≤ 72.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ns-11",
+      "lernzielId": "lz-nullstelle",
+      "typ": "zahl",
+      "frage": "Eine Seilschaft steigt gleichmässig auf. Für ihre Höhe gilt h(t) = 350t + 1'200 (t in Stunden seit dem Start, h in m ü. M.). Nach wie vielen Stunden erreicht sie den Gipfel auf 2'950 m ü. M.?",
+      "richtig": 5,
+      "einheit": "h",
+      "erklaerung": "2'950 = 350t + 1'200 (y-Wert einsetzen), 1'750 = 350t (−1'200), **t = 5 h** (: 350). Kontrolle: h(5) = 1'750 + 1'200 = 2'950 ✓.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ns-12",
+      "lernzielId": "lz-nullstelle",
+      "typ": "offen",
+      "frage": "Berechne die Schnittpunkte der Geraden f(x) = −5/4·x + 10 mit beiden Achsen. Schreibe den Rechenweg Zeile für Zeile auf.",
+      "musterloesung": "f(0) = 10 (x = 0 einsetzen)\n**S_y(0|10)**\n0 = −5/4·x + 10 (y = 0 setzen)\n5/4·x = 10 (+5/4·x)\nx₀ = 10 : 5/4 = 10·4/5 = 8 (mal Kehrwert)\n**S_x(8|0)**\nKontrolle: f(8) = −10 + 10 = 0 ✓",
+      "stichworte": [
+        "x = 0 einsetzen",
+        "S_y(0|10)",
+        "y = 0 setzen",
+        "x₀ = 8",
+        "S_x(8|0)"
+      ],
+      "erklaerung": "Für die y-Achse setzt du x = 0 ein, für die x-Achse y = 0. Durch einen Bruch teilst du, indem du mit dem Kehrwert multiplizierst. Zu einem Schnittpunkt gehören beide Koordinaten.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ns-13",
+      "lernzielId": "lz-nullstelle",
+      "typ": "offen",
+      "frage": "Auf einer Prepaid-Karte gilt für das Guthaben G(t) = −2,5t + 40 (t in Wochen, G in CHF).\na) Berechne die Schnittpunkte mit beiden Achsen und deute sie.\nb) Nach wie vielen Wochen sind noch 15 CHF übrig?\nc) Für welche Zeiten ist das Modell sinnvoll?",
+      "musterloesung": "a) G(0) = 40, S_y(0|40): Zu Beginn sind 40 CHF auf der Karte.\n0 = −2,5t + 40 (G(t) = 0 setzen)\n2,5t = 40, t = 16 (: 2,5)\nS_x(16|0): Nach 16 Wochen ist das Guthaben aufgebraucht.\nb) 15 = −2,5t + 40 (G(t) = 15 setzen)\n−25 = −2,5t, t = 10 (: (−2,5))\n**Antwort:** Nach 10 Wochen sind noch 15 CHF übrig.\nc) Sinnvoll nur für 0 ≤ t ≤ 16: Vor dem Start gibt es kein Guthaben, und ein negatives Guthaben gibt es auf einer Prepaid-Karte nicht.",
+      "stichworte": [
+        "S_y(0|40): Startguthaben",
+        "Nullstelle t = 16",
+        "Deutung: aufgebraucht",
+        "t = 10",
+        "0 ≤ t ≤ 16"
+      ],
+      "erklaerung": "Der y-Achsenabschnitt ist der **Startwert**, die Nullstelle der Zeitpunkt, an dem nichts mehr übrig ist. Zum Deuten gehören Einheiten. Ausserhalb von 0 ≤ t ≤ 16 liefert die Gleichung Zahlen, die in der Situation keinen Sinn ergeben.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-ns-14",
+      "lernzielId": "lz-nullstelle",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen gelten für jede Gerade f(x) = m·x + q mit m ≠ 0?",
+      "optionen": [
+        "Die Nullstelle ist x₀ = −q/m.",
+        "Ist q = 0, so ist die Nullstelle 0.",
+        "Sind m und q beide positiv, ist die Nullstelle negativ.",
+        "Die Nullstelle ist gleich q.",
+        "Eine fallende Gerade hat keine Nullstelle."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Aus 0 = m·x + q folgt m·x = −q und **x₀ = −q/m**. Für q = 0 ist x₀ = 0 (Ursprungsgerade). Sind m und q positiv, ist −q/m negativ. Die Nullstelle ist im Allgemeinen nicht q (Gegenbeispiel: f(x) = 2x + 4 hat x₀ = −2), und auch fallende Geraden schneiden die x-Achse (z. B. −x + 5 bei 5).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-ns-15",
+      "lernzielId": "lz-nullstelle",
+      "typ": "zahl",
+      "frage": "Bestimme q so, dass f(x) = 3x + q die Nullstelle 4 hat.",
+      "richtig": -12,
+      "erklaerung": "An der Nullstelle ist f(4) = 0: 0 = 3·4 + q = 12 + q, also **q = −12**. Kontrolle: f(x) = 3x − 12, f(4) = 12 − 12 = 0 ✓.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-sp-01",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "einfachwahl",
+      "frage": "Lies den Schnittpunkt S der Geraden f und g ab.",
+      "bild": {
+        "src": "bilder/mathematik/ld-schnittpunkt.svg",
+        "alt": "Koordinatensystem mit der steigenden blauen Geraden f und der fallenden roten Geraden g. Ihr Schnittpunkt S ist markiert. f geht durch (2|0) und (0|−2), g durch (0|4) und (8|0)."
+      },
+      "optionen": [
+        "S(2|4)",
+        "S(4|0)",
+        "S(4|2)",
+        "S(2|0)"
+      ],
+      "richtig": 2,
+      "erklaerung": "S liegt 4 nach rechts und 2 nach oben: **S(4|2)**. Zuerst kommt die x-Koordinate, dann die y-Koordinate – S(2|4) vertauscht sie. (4|0) und (2|0) liegen auf der x-Achse. Rechnerische Kontrolle mit f(x) = x − 2 und g(x) = −1/2·x + 4: f(4) = 2 und g(4) = −2 + 4 = 2 ✓.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-sp-02",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "zahl",
+      "frage": "Berechne die x-Koordinate des Schnittpunkts von y = 3x − 2 und y = x + 6.",
+      "richtig": 4,
+      "erklaerung": "3x − 2 = x + 6 (gleichsetzen), 2x = 8 (−x, +2), **x_S = 4** (: 2). Dazu y_S = 4 + 6 = 10, Kontrolle 3·4 − 2 = 10 ✓, also S(4|10).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-sp-03",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "zahl",
+      "frage": "Berechne die y-Koordinate des Schnittpunkts von f(x) = −2x + 9 und g(x) = x − 3.",
+      "richtig": 1,
+      "erklaerung": "−2x + 9 = x − 3 (gleichsetzen), 12 = 3x (+2x, +3), x_S = 4. Einsetzen: y_S = g(4) = 4 − 3 = **1**. Kontrolle: f(4) = −8 + 9 = 1 ✓. Also S(4|1).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-sp-04",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "einfachwahl",
+      "frage": "Berechne den Schnittpunkt von f(x) = 1/3·x + 1 und g(x) = −x + 9.",
+      "optionen": [
+        "S(3|6)",
+        "S(12|5)",
+        "S(−6|−1)",
+        "S(6|3)"
+      ],
+      "richtig": 3,
+      "erklaerung": "1/3·x + 1 = −x + 9 (gleichsetzen), 4/3·x = 8 (+x, −1), x_S = 8 : 4/3 = 8·3/4 = 6. y_S = g(6) = −6 + 9 = 3, Kontrolle f(6) = 2 + 1 = 3 ✓, also **S(6|3)**. S(3|6) vertauscht die Koordinaten, S(12|5) entsteht, wenn man 1/3·x + x als 2/3·x zusammenfasst, und S(−6|−1) aus einem Vorzeichenfehler beim Umformen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-sp-05",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "zuordnen",
+      "frage": "Wie liegen die beiden Geraden zueinander? Ordne zu.",
+      "paare": [
+        {
+          "links": "y = 2x + 1 und y = 2x − 3",
+          "rechts": "parallel, kein gemeinsamer Punkt"
+        },
+        {
+          "links": "y = −x + 4 und y = x + 4",
+          "rechts": "genau ein Schnittpunkt"
+        },
+        {
+          "links": "y = 0,5x + 2 und y = 1/2·x + 2",
+          "rechts": "identisch, unendlich viele gemeinsame Punkte"
+        },
+        {
+          "links": "y = 3x und y = 3x + 1",
+          "rechts": "parallel, kein gemeinsamer Punkt"
+        },
+        {
+          "links": "y = −2x + 1 und y = 1/2·x + 1",
+          "rechts": "genau ein Schnittpunkt"
+        }
+      ],
+      "erklaerung": "Zuerst die Steigungen vergleichen: **verschieden** ⇒ genau ein Schnittpunkt (auch wenn q gleich ist, wie bei −x + 4 und x + 4). **Gleich** und q verschieden ⇒ parallel. Gleich und q gleich ⇒ identisch (0,5 = 1/2).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-sp-06",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "einfachwahl",
+      "frage": "Beim Gleichsetzen zweier Geradengleichungen fallen alle x weg, und es bleibt 5 = −2 stehen. Was bedeutet das?",
+      "optionen": [
+        "Die Geraden sind parallel und haben keinen gemeinsamen Punkt",
+        "Die Geraden sind identisch und haben alle Punkte gemeinsam",
+        "Die Geraden schneiden sich bei x = 5",
+        "Die Geraden schneiden sich bei x = −2/5"
+      ],
+      "richtig": 0,
+      "erklaerung": "5 = −2 ist eine **falsche Aussage**: Es gibt kein x, das beide Gleichungen erfüllt. Die Geraden haben dieselbe Steigung (sonst wären die x nicht weggefallen), aber verschiedene Achsenabschnitte – sie sind **parallel**. Eine wahre Aussage wie 4 = 4 hiesse: identisch.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-sp-07",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "wahrfalsch",
+      "frage": "Zwei Geraden mit verschiedenen Steigungen schneiden sich immer in genau einem Punkt.",
+      "richtig": true,
+      "erklaerung": "Ist m₁ ≠ m₂, so wird aus m₁·x + q₁ = m₂·x + q₂ die Gleichung (m₁ − m₂)·x = q₂ − q₁, und weil m₁ − m₂ ≠ 0 ist, gibt es **genau eine** Lösung x_S.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-sp-08",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Geraden haben mit y = −3x + 2 **keinen** gemeinsamen Punkt?",
+      "optionen": [
+        "y = −3x",
+        "y = −3x − 2",
+        "y = 3x + 2",
+        "y = 2 − 3x",
+        "y = −3x + 5"
+      ],
+      "richtig": [
+        0,
+        1,
+        4
+      ],
+      "erklaerung": "Kein gemeinsamer Punkt heisst **parallel**: gleiche Steigung −3, aber anderes q. Das gilt für y = −3x, y = −3x − 2 und y = −3x + 5. y = 2 − 3x ist **dieselbe** Gerade (nur anders geordnet) und hat unendlich viele gemeinsame Punkte, y = 3x + 2 hat eine andere Steigung und schneidet in (0|2).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-sp-09",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "zahl",
+      "frage": "Berechne die y-Koordinate des Schnittpunkts von f(x) = 2/3·x − 1 und g(x) = −1/2·x + 6.",
+      "richtig": 3,
+      "erklaerung": "2/3·x − 1 = −1/2·x + 6 (gleichsetzen), 7/6·x = 7 (+1/2·x, +1; 2/3 + 1/2 = 7/6), x_S = 6. y_S = f(6) = 4 − 1 = **3**. Kontrolle: g(6) = −3 + 6 = 3 ✓, also S(6|3).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-sp-10",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "zahl",
+      "frage": "Berechne die x-Koordinate des Schnittpunkts von f(x) = 1/2·x + 1 und g(x) = −2x + 5. Gib sie als gekürzten Bruch ein, z. B. 7/4.",
+      "richtig": 1.6,
+      "toleranz": 0.0005,
+      "erklaerung": "**8/5.** 1/2·x + 1 = −2x + 5 (gleichsetzen), 5/2·x = 4 (+2x, −1), x_S = 4 : 5/2 = 4·2/5 = 8/5. Dazu y_S = 1/2·8/5 + 1 = 4/5 + 1 = 9/5, Kontrolle g(8/5) = −16/5 + 25/5 = 9/5 ✓. Hier wäre Ablesen ungenau – S(1,6|1,8) liegt auf keinem Gitterpunkt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-sp-11",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte zur Berechnung des Schnittpunkts zweier Geraden in die richtige Reihenfolge.",
+      "elemente": [
+        "Die beiden Funktionsterme gleichsetzen",
+        "Nach x auflösen: ergibt x_S",
+        "x_S in eine der beiden Gleichungen einsetzen: ergibt y_S",
+        "Kontrolle: x_S in die andere Gleichung einsetzen",
+        "Antwort: S(x_S|y_S)"
+      ],
+      "erklaerung": "Im Schnittpunkt haben beide Funktionen an derselben Stelle denselben Wert, deshalb wird **gleichgesetzt**. Nach x_S kommt immer noch y_S – ein Schnittpunkt hat zwei Koordinaten. Die Kontrolle mit der **anderen** Gleichung deckt Rechenfehler auf.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-sp-12",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "offen",
+      "frage": "Berechne den Schnittpunkt von f(x) = −3/2·x + 5 und g(x) = 2x − 9. Schreibe den Rechenweg Zeile für Zeile auf und mache die Kontrolle.",
+      "musterloesung": "−3/2·x + 5 = 2x − 9 (gleichsetzen)\n14 = 7/2·x (+3/2·x, +9)\nx_S = 14 : 7/2 = 14·2/7 = 4 (mal Kehrwert)\ny_S = f(4) = −6 + 5 = −1 (in f einsetzen)\n**Antwort: S(4|−1)**\nKontrolle mit g: g(4) = 8 − 9 = −1 ✓",
+      "stichworte": [
+        "gleichsetzen",
+        "x_S = 4",
+        "y_S = −1",
+        "S(4|−1)",
+        "Kontrolle mit g"
+      ],
+      "erklaerung": "Bringe die x-Terme auf eine Seite und die Zahlen auf die andere, und schreibe jeden Umformungsschritt in eine eigene Zeile. Die Kontrolle mit der zweiten Gleichung gehört dazu.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-sp-13",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "offen",
+      "frage": "Gegeben sind f(x) = m·x + 3 und g(x) = 4x − 1.\na) Für welches m haben die beiden Geraden keinen gemeinsamen Punkt?\nb) Für welches m schneiden sie sich an der Stelle x = 2?",
+      "musterloesung": "a) Kein gemeinsamer Punkt: parallel, also gleiche Steigung bei verschiedenem q.\nm = 4 (q = 3 und q = −1 sind verschieden)\n**Antwort:** Für m = 4 sind die Geraden parallel.\nb) g(2) = 4·2 − 1 = 7 (S liegt auf g)\nf(2) = 2m + 3 = 7 (S liegt auch auf f)\n2m = 4, m = 2\n**Antwort:** Für m = 2 schneiden sie sich in S(2|7).\nKontrolle: f(2) = 2·2 + 3 = 7 ✓",
+      "stichworte": [
+        "parallel: m = 4",
+        "q verschieden",
+        "g(2) = 7",
+        "f(2) = 7 setzen",
+        "m = 2"
+      ],
+      "erklaerung": "a) Gleiche Steigung und verschiedener Achsenabschnitt bedeutet parallel. b) Der Schnittpunkt liegt auf **beiden** Geraden: Zuerst mit g den y-Wert bei x = 2 berechnen, dann verlangen, dass f dort denselben Wert hat.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-sp-14",
+      "lernzielId": "lz-schnittpunkt",
+      "typ": "einfachwahl",
+      "frage": "Tim berechnet den Schnittpunkt von f(x) = 4x − 3 und g(x) = x + 6:\n\n4x − 3 = x + 6\n3x = 3\nx = 1, f(1) = 1, also S(1|1)\n\nWas stimmt?",
+      "optionen": [
+        "Alles richtig, die Kontrolle mit g ist bei Geraden überflüssig",
+        "Beim Umformen fehlt der Vorzeichenwechsel: richtig ist S(3|9)",
+        "Er hätte x = 1 in g einsetzen müssen: S(1|7)",
+        "4x − x ergibt 5x: richtig ist x = 3/5"
+      ],
+      "richtig": 1,
+      "erklaerung": "Aus 4x − 3 = x + 6 wird mit −x und **+3**: 3x = 9, also x_S = 3 und y_S = 3 + 6 = 9. Kontrolle: f(3) = 12 − 3 = 9 ✓, **S(3|9)**. Bei Tim fehlt die Kontrolle: g(1) = 7 ≠ 1 = f(1) hätte den Fehler sofort gezeigt. In welche Gleichung man einsetzt, ist egal, wenn x_S stimmt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-ta-01",
+      "lernzielId": "lz-tarife",
+      "typ": "einfachwahl",
+      "frage": "Ein Velo kostet 25 CHF Grundgebühr und 8 CHF pro Stunde. Welche Funktion beschreibt die Kosten K für t Stunden?",
+      "optionen": [
+        "K(t) = 25t + 8",
+        "K(t) = 8t − 25",
+        "K(t) = 8t + 25",
+        "K(t) = 33t"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der Preis pro Stunde ist die **Steigung** (8), die Grundgebühr der **Startwert** (25): K(t) = 8t + 25. Bei 25t + 8 sind m und q vertauscht, und 33t würde die Grundgebühr jede Stunde neu verrechnen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-ta-02",
+      "lernzielId": "lz-tarife",
+      "typ": "zahl",
+      "frage": "Im Kletterzentrum kostet Tarif A 30 CHF Jahresgebühr und 4 CHF pro Besuch, Tarif B 10 CHF pro Besuch ohne Gebühr. Bei wie vielen Besuchen kosten beide Tarife gleich viel?",
+      "richtig": 5,
+      "einheit": "Besuche",
+      "erklaerung": "A(n) = 4n + 30 und B(n) = 10n. Gleichsetzen: 4n + 30 = 10n, 30 = 6n, **n = 5**. Kontrolle: A(5) = 20 + 30 = 50 und B(5) = 50 ✓. Bis 4 Besuche ist B günstiger, ab 6 Besuchen A.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-ta-03",
+      "lernzielId": "lz-tarife",
+      "typ": "zahl",
+      "frage": "Kanuverleih A verlangt 18 CHF Grundgebühr und 5 CHF pro Stunde, Verleih B 9 CHF pro Stunde ohne Grundgebühr. Ab wie vielen ganzen Stunden ist A günstiger?",
+      "richtig": 5,
+      "einheit": "h",
+      "erklaerung": "5t + 18 = 9t (gleichsetzen), 18 = 4t, t = 4,5. Bei 4,5 h kosten beide gleich viel; danach ist A günstiger, weil seine Gerade flacher ist. Ganze Stunden: **ab 5 Stunden**. Kontrolle: A(5) = 43 < B(5) = 45, aber A(4) = 38 > B(4) = 36 ✓.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ta-04",
+      "lernzielId": "lz-tarife",
+      "typ": "einfachwahl",
+      "frage": "Die Grafik zeigt die Kosten zweier Tarife A und B für ein Mietauto in Abhängigkeit der Mietdauer t. Welche Aussage stimmt?",
+      "bild": {
+        "src": "bilder/mathematik/ld-tarife.svg",
+        "alt": "Kosten in CHF (0 bis 80) über der Mietdauer t in Stunden (0 bis 8). Tarif A beginnt bei 15 CHF und steigt flacher, Tarif B beginnt bei 0 CHF und steigt steiler. Die Geraden schneiden sich in S(3,75|37,5)."
+      },
+      "optionen": [
+        "A ist immer günstiger, weil seine Gerade flacher ist",
+        "B hat eine Grundgebühr von 10 CHF",
+        "Bei 15 Stunden kosten beide gleich viel",
+        "Für kurze Mietdauer ist B günstiger, für lange Mietdauer A"
+      ],
+      "richtig": 3,
+      "erklaerung": "B beginnt bei 0 CHF (keine Grundgebühr) und steigt um 10 CHF pro Stunde, A beginnt bei 15 CHF und steigt flacher. **Links vom Schnittpunkt** liegt die Gerade von B tiefer, **rechts davon** die von A. Die Grenze liegt bei 3,75 h, nicht bei 15 h – 15 CHF ist die Grundgebühr von A.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-ta-05",
+      "lernzielId": "lz-tarife",
+      "typ": "zahl",
+      "frage": "Lies in der Grafik ab: Wie viel kostet Tarif B bei einer Mietdauer von 6 Stunden?",
+      "bild": {
+        "src": "bilder/mathematik/ld-tarife.svg",
+        "alt": "Kosten in CHF (0 bis 80) über der Mietdauer t in Stunden (0 bis 8). Tarif A beginnt bei 15 CHF und steigt flacher, Tarif B beginnt bei 0 CHF und steigt steiler. Die Geraden schneiden sich in S(3,75|37,5)."
+      },
+      "richtig": 60,
+      "toleranz": 5,
+      "einheit": "CHF",
+      "erklaerung": "Bei t = 6 liegt die Gerade von Tarif B auf der Höhe **60 CHF**. Rechnerisch: K_B(6) = 10·6 = 60 CHF. Tarif A kostet dann nur 6·6 + 15 = 51 CHF.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-ta-06",
+      "lernzielId": "lz-tarife",
+      "typ": "wahrfalsch",
+      "frage": "Bei einem Tarifvergleich ist die Antwort fertig, sobald du den Schnittpunkt der beiden Kostengeraden berechnet hast.",
+      "richtig": false,
+      "erklaerung": "Der Schnittpunkt ist nur die **Grenze**, bei der beide gleich viel kosten. Zur Antwort gehört, **wer davor und wer danach** günstiger ist – und bei ganzen Einheiten (Stunden, Tage, Besuche), ab welcher ganzen Zahl.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ta-07",
+      "lernzielId": "lz-tarife",
+      "typ": "offen",
+      "frage": "Anbieter A vermietet E-Bikes für 22 CHF Grundgebühr und 5 CHF pro Stunde, Anbieter B für 9 CHF pro Stunde ohne Grundgebühr.\na) Gib für beide Anbieter die Kostenfunktion an (t in Stunden).\nb) Ab wie vielen ganzen Stunden ist A günstiger? Begründe mit einer Rechnung.",
+      "musterloesung": "a) K_A(t) = 5t + 22, K_B(t) = 9t\nb) 5t + 22 = 9t (gleichsetzen)\n22 = 4t (−5t)\nt = 5,5 (bei 5,5 Stunden kosten beide gleich viel)\n**Antwort:** Anbieter A ist ab 6 Stunden günstiger.\nKontrolle: K_A(6) = 52 CHF < K_B(6) = 54 CHF, aber K_A(5) = 47 CHF > K_B(5) = 45 CHF ✓",
+      "stichworte": [
+        "K_A(t) = 5t + 22",
+        "K_B(t) = 9t",
+        "gleichsetzen",
+        "t = 5,5",
+        "ab 6 Stunden",
+        "Kontrolle mit 5 und 6 Stunden"
+      ],
+      "erklaerung": "Wie in der Prüfung: Funktionen aufstellen, gleichsetzen, auflösen, und dann **auf ganze Stunden achten**: Bei 5,5 h ist die Grenze, also ist A ab 6 ganzen Stunden günstiger. Die Werte für 5 und 6 Stunden zeigen das.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ta-08",
+      "lernzielId": "lz-tarife",
+      "typ": "offen",
+      "frage": "Ein Fitnesscenter bietet drei Tarife an: Einzeleintritt 15 CHF; Mitgliedschaft 72 CHF pro Jahr und dazu 9 CHF pro Besuch; Jahresabo 600 CHF mit beliebig vielen Besuchen. Stelle für jeden Tarif die Jahreskosten in Abhängigkeit der Anzahl Besuche n auf und gib eine begründete Empfehlung, für welche Besuchszahlen welcher Tarif am günstigsten ist.",
+      "musterloesung": "E(n) = 15n, M(n) = 9n + 72, J(n) = 600\nE gegen M: 15n = 9n + 72 ⇒ 6n = 72 ⇒ n = 12 (beide 180 CHF)\nM gegen J: 9n + 72 = 600 ⇒ 9n = 528 ⇒ n = 58,6…\nKontrolle: M(58) = 594 CHF < 600 CHF, M(59) = 603 CHF > 600 CHF\nE gegen J: 15n = 600 ⇒ n = 40 (spielt keine Rolle, dort ist M mit 432 CHF günstiger)\n**Empfehlung:** Bis 11 Besuche Einzeleintritt, bei genau 12 Besuchen kosten Einzeleintritt und Mitgliedschaft gleich viel, von 13 bis 58 Besuchen Mitgliedschaft, ab 59 Besuchen Jahresabo.",
+      "stichworte": [
+        "drei Funktionen",
+        "Grenze bei 12 Besuchen",
+        "Grenze zwischen 58 und 59",
+        "unwichtiger Schnittpunkt E/J",
+        "Empfehlung mit ganzen Besuchen"
+      ],
+      "erklaerung": "Bei drei Angeboten setzt du jedes Paar gleich und prüfst, welche Grenze zählt. Der Schnittpunkt von E und J bei 40 Besuchen ist bedeutungslos, weil dort die Mitgliedschaft günstiger ist als beide. Die Abo-Grenze 528/9 = 58,6… ist keine ganze Zahl, deshalb wird mit 58 und 59 Besuchen kontrolliert.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-ta-09",
+      "lernzielId": "lz-tarife",
+      "typ": "mehrfachwahl",
+      "frage": "Handy-Abo A kostet 20 CHF pro Monat und 0,10 CHF pro Gesprächsminute, Abo B 0,30 CHF pro Minute ohne Grundgebühr. Welche Aussagen stimmen?",
+      "optionen": [
+        "Bei 100 Minuten pro Monat kosten beide 30 CHF.",
+        "Bei 60 Minuten ist B günstiger.",
+        "Ab 101 Minuten ist A günstiger.",
+        "Bei 50 Minuten ist A günstiger.",
+        "Bei 200 Minuten kostet B 50 CHF."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "A(x) = 0,1x + 20, B(x) = 0,3x. Gleichsetzen: 0,2x = 20, x = 100; beide kosten dann 30 CHF. Davor ist B günstiger (60 min: B 18 CHF, A 26 CHF; 50 min: B 15 CHF, A 25 CHF), danach A. Bei 200 Minuten kostet B 0,3·200 = **60 CHF**, nicht 50 CHF.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-ta-10",
+      "lernzielId": "lz-tarife",
+      "typ": "zahl",
+      "frage": "Drucker A kostet 80 CHF und 5 Rappen pro Seite, Drucker B kostet 140 CHF und 2 Rappen pro Seite. Bei wie vielen Seiten kosten beide insgesamt gleich viel?",
+      "richtig": 2000,
+      "einheit": "Seiten",
+      "erklaerung": "Rappen in Franken: A(n) = 0,05n + 80, B(n) = 0,02n + 140. Gleichsetzen: 0,05n + 80 = 0,02n + 140, 0,03n = 60, **n = 2'000 Seiten**. Kontrolle: A(2'000) = 100 + 80 = 180 CHF, B(2'000) = 40 + 140 = 180 CHF ✓. Wer mehr als 2'000 Seiten druckt, fährt mit B günstiger.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-ta-11",
+      "lernzielId": "lz-tarife",
+      "typ": "einfachwahl",
+      "frage": "Für K_A(t) = 5t + 22 und K_B(t) = 9t rechnet Lea: «5t + 22 = 9t, also t = 5,5. Antwort: A ist ab 5 Stunden günstiger.» Was stimmt?",
+      "optionen": [
+        "Bei 5 Stunden ist B noch günstiger: A ist erst ab 6 Stunden günstiger",
+        "Alles richtig: 5,5 wird auf 5 abgerundet, also ab 5 Stunden",
+        "Die Grenze ist falsch: 5t + 22 = 9t ergibt t = 22/14",
+        "Umgekehrt: A ist bis 5 Stunden günstiger, danach ist B günstiger"
+      ],
+      "richtig": 0,
+      "erklaerung": "t = 5,5 stimmt (22 = 4t). Aber bei 5 Stunden kostet A 47 CHF und B 45 CHF – B ist noch günstiger. Erst bei **6 Stunden** ist A günstiger (52 CHF gegen 54 CHF). Bei «ab wann günstiger» mit ganzen Stunden musst du die Werte links und rechts der Grenze prüfen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-ta-12",
+      "lernzielId": "lz-tarife",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Angebot die passende Kostenfunktion zu (d in Tagen, K in CHF).",
+      "paare": [
+        {
+          "links": "keine Grundgebühr, 12 CHF pro Tag",
+          "rechts": "K(d) = 12d"
+        },
+        {
+          "links": "12 CHF Grundgebühr und 3 CHF pro Tag",
+          "rechts": "K(d) = 3d + 12"
+        },
+        {
+          "links": "Pauschale 12 CHF, egal wie lange",
+          "rechts": "K(d) = 12"
+        },
+        {
+          "links": "3 CHF Grundgebühr und 12 CHF pro Tag",
+          "rechts": "K(d) = 12d + 3"
+        }
+      ],
+      "erklaerung": "Preis pro Tag = Steigung (Faktor bei d), Grundgebühr = y-Achsenabschnitt. Ohne Grundgebühr entsteht eine Ursprungsgerade, eine Pauschale ist eine waagrechte Gerade (m = 0).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-ta-13",
+      "lernzielId": "lz-tarife",
+      "typ": "zahl",
+      "frage": "Taxi A verlangt 6 CHF Grundgebühr und 3 CHF pro km, Taxi B 2 CHF Grundgebühr und 3,50 CHF pro km. Ab wie vielen ganzen Kilometern ist Taxi A **günstiger**?",
+      "richtig": 9,
+      "einheit": "km",
+      "erklaerung": "3x + 6 = 3,5x + 2 (gleichsetzen), 4 = 0,5x, x = 8. Bei genau 8 km kosten beide **gleich viel** (30 CHF) – günstiger ist A erst danach, also **ab 9 km**. Kontrolle: A(9) = 33 CHF < B(9) = 33,50 CHF ✓.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bw-01",
+      "lernzielId": "lz-bewegung",
+      "typ": "einfachwahl",
+      "frage": "Ein Velo ist zur Zeit t = 0 genau 3 km vom Bahnhof entfernt und fährt mit 18 km/h weiter vom Bahnhof weg. Welche Gleichung beschreibt seine Entfernung s vom Bahnhof (t in h, s in km)?",
+      "optionen": [
+        "s(t) = 3t + 18",
+        "s(t) = 18t + 3",
+        "s(t) = −18t + 3",
+        "s(t) = 18·(t − 3)"
+      ],
+      "richtig": 1,
+      "erklaerung": "s(t) = v·t + s₀ mit v = 18 km/h (entfernt sich, also positiv) und s₀ = 3 km: **s(t) = 18t + 3**. Bei 3t + 18 sind Geschwindigkeit und Startort vertauscht, −18 hiesse «nähert sich», und 18·(t − 3) beschreibt einen Start drei Stunden später am Ort 0.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-bw-02",
+      "lernzielId": "lz-bewegung",
+      "typ": "einfachwahl",
+      "frage": "Ein Zug ist 150 km vom Bahnhof entfernt und fährt mit 100 km/h auf ihn zu. Welche Gleichung beschreibt seine Entfernung vom Bahnhof?",
+      "optionen": [
+        "s(t) = 100t + 150",
+        "s(t) = −150t + 100",
+        "s(t) = −100t + 150",
+        "s(t) = 100t − 150"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der Zug startet 150 km entfernt (s₀ = 150), der Abstand **nimmt ab**, also ist die Steigung negativ: **s(t) = −100t + 150**. 100t + 150 würde wachsen, bei −150t + 100 sind v und s₀ vertauscht, und 100t − 150 beginnt bei −150 km.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bw-03",
+      "lernzielId": "lz-bewegung",
+      "typ": "zahl",
+      "frage": "Wie viele Stunden sind 45 Minuten? Gib das Ergebnis als Dezimalzahl ein.",
+      "richtig": 0.75,
+      "einheit": "h",
+      "erklaerung": "45 min : 60 = **0,75 h** (= 3/4 h). Nicht 0,45 – eine Stunde hat 60 Minuten, nicht 100.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-bw-04",
+      "lernzielId": "lz-bewegung",
+      "typ": "zahl",
+      "frage": "Wie viele Stunden sind 20 Minuten? Gib das Ergebnis als gekürzten Bruch ein, z. B. 1/4.",
+      "richtig": 0.333333,
+      "toleranz": 0.0005,
+      "einheit": "h",
+      "erklaerung": "**1/3.** 20 min = 20/60 h = 1/3 h. Als Dezimalzahl wäre es 0,3̅ (Periode 3) – deshalb rechnet man bei 10, 20 oder 40 Minuten besser mit Brüchen: 1/6, 1/3, 2/3.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bw-05",
+      "lernzielId": "lz-bewegung",
+      "typ": "zahl",
+      "frage": "Für die Entfernung eines Zugs vom Bahnhof gilt s(t) = −100t + 150 (t in h, s in km). Nach wie vielen Stunden kommt er im Bahnhof an?",
+      "richtig": 1.5,
+      "einheit": "h",
+      "erklaerung": "Im Bahnhof ist die Entfernung 0: 0 = −100t + 150, 100t = 150, **t = 1,5 h** (1 h 30 min). Das ist die Nullstelle; das Modell gilt nur für 0 ≤ t ≤ 1,5.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bw-06",
+      "lernzielId": "lz-bewegung",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Gleichung (t in h, s in km vom Bezugspunkt) die passende Beschreibung zu.",
+      "paare": [
+        {
+          "links": "s(t) = 5t",
+          "rechts": "startet am Bezugspunkt und entfernt sich mit 5 km/h"
+        },
+        {
+          "links": "s(t) = −5t + 20",
+          "rechts": "startet 20 km entfernt und nähert sich mit 5 km/h"
+        },
+        {
+          "links": "s(t) = 20t + 5",
+          "rechts": "startet 5 km entfernt und entfernt sich mit 20 km/h"
+        },
+        {
+          "links": "s(t) = 20",
+          "rechts": "steht 20 km entfernt still"
+        },
+        {
+          "links": "s(t) = −20t + 5",
+          "rechts": "startet 5 km entfernt und nähert sich mit 20 km/h"
+        }
+      ],
+      "erklaerung": "In s(t) = v·t + s₀ ist der Faktor bei t die Geschwindigkeit und die Zahl ohne t der Startort. Negatives v heisst: Der Abstand nimmt ab. s(t) = 20 hat v = 0 – die Person bewegt sich nicht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bw-07",
+      "lernzielId": "lz-bewegung",
+      "typ": "zahl",
+      "frage": "Lies im Diagramm ab: Mit welcher Geschwindigkeit fährt Anna?",
+      "bild": {
+        "src": "bilder/mathematik/ld-weg-zeit.svg",
+        "alt": "Weg-Zeit-Diagramm mit t in Stunden (0 bis 2,5, Raster 0,5) und s in Kilometern (0 bis 40, Raster 5). Die blaue Gerade «Anna» beginnt bei t = 0 am Ort 0 und erreicht bei t = 2 den Ort 20. Die rote Gerade «Ben» beginnt bei t = 0,5 am Ort 0 und erreicht bei t = 1,5 den Ort 20."
+      },
+      "richtig": 10,
+      "einheit": "km/h",
+      "erklaerung": "Annas Gerade geht durch (0|0) und (2|20): v = Δs/Δt = 20 km / 2 h = **10 km/h**. Die Geschwindigkeit ist die Steigung der Geraden im Weg-Zeit-Diagramm.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bw-08",
+      "lernzielId": "lz-bewegung",
+      "typ": "zahl",
+      "frage": "Ben startet später als Anna. Lies im Diagramm ab: Mit welcher Geschwindigkeit fährt Ben?",
+      "bild": {
+        "src": "bilder/mathematik/ld-weg-zeit.svg",
+        "alt": "Weg-Zeit-Diagramm mit t in Stunden (0 bis 2,5, Raster 0,5) und s in Kilometern (0 bis 40, Raster 5). Die blaue Gerade «Anna» beginnt bei t = 0 am Ort 0 und erreicht bei t = 2 den Ort 20. Die rote Gerade «Ben» beginnt bei t = 0,5 am Ort 0 und erreicht bei t = 1,5 den Ort 20."
+      },
+      "richtig": 20,
+      "einheit": "km/h",
+      "erklaerung": "Ben startet bei t = 0,5 h, also 30 Minuten nach Anna. Seine Gerade geht durch (0,5|0) und (1,5|20): v = 20 km / 1 h = **20 km/h**. Seine Gerade ist steiler – er ist schneller. Gleichung: b(t) = 20·(t − 0,5).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bw-09",
+      "lernzielId": "lz-bewegung",
+      "typ": "wahrfalsch",
+      "frage": "Bei s(t) = −8t + 40 bedeutet das Minus, dass sich die Person dem Bezugspunkt nähert.",
+      "richtig": true,
+      "erklaerung": "Die Steigung −8 km/h ist negativ: Pro Stunde **nimmt** der Abstand vom Bezugspunkt um 8 km ab. Die Person startet 40 km entfernt und ist nach 5 Stunden dort.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-bw-10",
+      "lernzielId": "lz-bewegung",
+      "typ": "einfachwahl",
+      "frage": "Elias sagt: «Bei s(t) = 45 − 15t (t in h, s in km) ist die Geschwindigkeit 45 km/h.» Was stimmt?",
+      "optionen": [
+        "Richtig: Die erste Zahl ist immer die Geschwindigkeit",
+        "Falsch: Die Geschwindigkeit ist 30 km/h, denn 45 − 15 = 30",
+        "Falsch: Die Geschwindigkeit ist 3 km/h, denn 45 : 15 = 3",
+        "Falsch: 45 km ist der Startort, die Person nähert sich mit 15 km/h"
+      ],
+      "richtig": 3,
+      "erklaerung": "Umgeordnet ist s(t) = −15t + 45. Die Geschwindigkeit ist der **Faktor bei t**: v = −15 km/h. Das Minus bedeutet, dass der Abstand abnimmt. 45 ist der Startort s₀ (in km). Die Reihenfolge der Summanden spielt keine Rolle.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bw-11",
+      "lernzielId": "lz-bewegung",
+      "typ": "mehrfachwahl",
+      "frage": "Für ein Auto gilt s(t) = 60t + 30 (t in h, s in km vom Bezugspunkt). Welche Aussagen stimmen?",
+      "optionen": [
+        "Zur Zeit t = 0 ist das Auto 30 km vom Bezugspunkt entfernt.",
+        "Nach 2 Stunden ist es 150 km entfernt.",
+        "Nach 30 Minuten ist es 60 km entfernt.",
+        "Es fährt mit 30 km/h.",
+        "Es fährt auf den Bezugspunkt zu."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "s₀ = 30 km, v = 60 km/h (positiv: Es entfernt sich). s(2) = 120 + 30 = 150 km, s(0,5) = 30 + 30 = 60 km – 30 Minuten sind 0,5 h, nicht 30. 30 km/h wäre der Startort mit der Geschwindigkeit verwechselt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bw-12",
+      "lernzielId": "lz-bewegung",
+      "typ": "offen",
+      "frage": "Ein Schiff ist 60 km vom Hafen entfernt und fährt mit 24 km/h auf ihn zu.\na) Gib eine Funktionsgleichung für die Entfernung vom Hafen an (t in h, s in km).\nb) Wie weit ist das Schiff nach 45 Minuten noch vom Hafen entfernt?\nc) Wann kommt es an?\nd) Für welche Zeiten ist das Modell sinnvoll?",
+      "musterloesung": "a) s(t) = −24t + 60 (Startort 60 km, Abstand nimmt ab, also v = −24 km/h)\nb) 45 min = 0,75 h (: 60)\ns(0,75) = −18 + 60 = 42 (einsetzen)\n**Antwort:** Nach 45 Minuten ist das Schiff noch 42 km vom Hafen entfernt.\nc) 0 = −24t + 60 (Ankunft: Entfernung 0)\n24t = 60, t = 2,5\n**Antwort:** Es kommt nach 2,5 h, also nach 2 h 30 min, an.\nd) 0 ≤ t ≤ 2,5: Danach wäre die Entfernung negativ, das Schiff liegt aber im Hafen.",
+      "stichworte": [
+        "s(t) = −24t + 60",
+        "45 min = 0,75 h",
+        "42 km",
+        "t = 2,5 h",
+        "0 ≤ t ≤ 2,5"
+      ],
+      "erklaerung": "Wer auf den Bezugspunkt zufährt, hat eine **negative** Steigung. Minuten werden in Stunden umgerechnet, und die Ankunft ist die Nullstelle. Zum Gültigkeitsbereich gehören Start und Ankunft.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bw-13",
+      "lernzielId": "lz-bewegung",
+      "typ": "offen",
+      "frage": "Ein Bus fährt gleichmässig auf einer Landstrasse. Um 08:15 Uhr ist er 14 km vom Depot entfernt, um 08:45 Uhr 34 km. Stelle die Funktionsgleichung s(t) auf (t in Stunden seit 08:00 Uhr, s in km) und deute Steigung und y-Achsenabschnitt.",
+      "musterloesung": "08:15 Uhr: t = 0,25; 08:45 Uhr: t = 0,75 (Minuten : 60)\nPunkte (0,25|14) und (0,75|34)\nm = (34 − 14)/(0,75 − 0,25) = 20/0,5 = 40 (Steigungsformel)\n14 = 40·0,25 + q = 10 + q (Punkt einsetzen)\nq = 4\n**s(t) = 40t + 4**\nKontrolle: s(0,75) = 30 + 4 = 34 ✓\nDeutung: Der Bus fährt mit 40 km/h vom Depot weg. Um 08:00 Uhr war er 4 km vom Depot entfernt.",
+      "stichworte": [
+        "t in Stunden umrechnen",
+        "m = 40 km/h",
+        "q = 4 km",
+        "s(t) = 40t + 4",
+        "Deutung"
+      ],
+      "erklaerung": "Zwei Zeitpunkte mit Ort sind zwei Punkte – es geht weiter wie bei «Gerade durch zwei Punkte». Wichtig ist die Umrechnung der Uhrzeiten in Stunden seit 08:00 Uhr: 15 min = 0,25 h, 45 min = 0,75 h.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bw-14",
+      "lernzielId": "lz-bewegung",
+      "typ": "zahl",
+      "frage": "Eine Velofahrerin fährt gleichmässig. Um 09:20 Uhr ist sie 22 km vom Start entfernt, um 10:05 Uhr 34 km. Mit welcher Geschwindigkeit fährt sie?",
+      "richtig": 16,
+      "einheit": "km/h",
+      "erklaerung": "Von 09:20 Uhr bis 10:05 Uhr sind es 45 min = 0,75 h. In dieser Zeit fährt sie 34 − 22 = 12 km. v = 12 km : 0,75 h = **16 km/h**. Das ist die Steigungsformel Δs/Δt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bg-01",
+      "lernzielId": "lz-begegnung",
+      "typ": "einfachwahl",
+      "frage": "Lea startet 15 Minuten nach t = 0 am Ort 0 und fährt mit 20 km/h. Welche Gleichung beschreibt ihren Ort (t in h seit t = 0, s in km)?",
+      "optionen": [
+        "s(t) = 20·(t − 0,25)",
+        "s(t) = 20·(t + 0,25)",
+        "s(t) = 20·(t − 15)",
+        "s(t) = 20t − 0,25"
+      ],
+      "richtig": 0,
+      "erklaerung": "Wer t₀ später startet, ist erst t − t₀ unterwegs: **s(t) = 20·(t − 0,25)** = 20t − 5. In der Klammer steht ein **Minus**, und die Zeit muss in Stunden stehen (15 min = 0,25 h, nicht 15). Bei 20t − 0,25 fehlt die Klammer.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-bg-02",
+      "lernzielId": "lz-begegnung",
+      "typ": "zahl",
+      "frage": "Für eine später startende Person gilt s(t) = 24·(t − 0,75). Multipliziere aus: Wie gross ist der y-Achsenabschnitt der Geraden?",
+      "richtig": -18,
+      "erklaerung": "s(t) = 24t − 24·0,75 = 24t − 18, der y-Achsenabschnitt ist **−18**. Die Steigung bleibt 24, die Gerade ist nur um 0,75 h nach rechts verschoben. Ein Ort von −18 km bei t = 0 hat keine Bedeutung: Die Gleichung gilt erst ab t ≥ 0,75.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bg-03",
+      "lernzielId": "lz-begegnung",
+      "typ": "einfachwahl",
+      "frage": "Ben fährt Anna hinterher. Lies im Diagramm ab: Wann und wo holt Ben Anna ein?",
+      "bild": {
+        "src": "bilder/mathematik/ld-weg-zeit.svg",
+        "alt": "Weg-Zeit-Diagramm mit t in Stunden (0 bis 2,5, Raster 0,5) und s in Kilometern (0 bis 40, Raster 5). Die blaue Gerade «Anna» beginnt bei t = 0 am Ort 0 und erreicht bei t = 2 den Ort 20. Die rote Gerade «Ben» beginnt bei t = 0,5 am Ort 0 und erreicht bei t = 1,5 den Ort 20."
+      },
+      "optionen": [
+        "Nach 0,5 h, am Start",
+        "Nach 1 h, 10 km vom Start entfernt",
+        "Nach 2 h, 20 km vom Start entfernt",
+        "Nach 1 h, 20 km vom Start entfernt"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Geraden schneiden sich im Punkt (1|10): **nach 1 Stunde, 10 km vom Start**. Rechnerisch: a(t) = 10t, b(t) = 20·(t − 0,5) = 20t − 10; 10t = 20t − 10 ergibt t = 1 und a(1) = 10 ✓. Bei t = 0,5 startet Ben erst.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-bg-04",
+      "lernzielId": "lz-begegnung",
+      "typ": "zahl",
+      "frage": "Nora joggt um 18:00 Uhr mit 8 km/h los. Tim startet 30 Minuten später am selben Ort und fährt mit dem Velo mit 12 km/h hinterher. Wie viele Stunden nach Noras Start holt Tim sie ein?",
+      "richtig": 1.5,
+      "einheit": "h",
+      "erklaerung": "Nora: s_N(t) = 8t, Tim: s_T(t) = 12·(t − 0,5) = 12t − 6 (t in h seit 18:00 Uhr). Gleichsetzen: 8t = 12t − 6, 6 = 4t, **t = 1,5 h**, also um 19:30 Uhr, 8·1,5 = 12 km vom Start. Tim selbst ist dann erst 1 Stunde unterwegs.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bg-05",
+      "lernzielId": "lz-begegnung",
+      "typ": "zahl",
+      "frage": "Zwei Dörfer A und B liegen 21 km auseinander. Lisa geht in A mit 4 km/h Richtung B los, gleichzeitig geht Kai in B mit 3 km/h Richtung A los. Wie weit von A entfernt treffen sie sich?",
+      "richtig": 12,
+      "einheit": "km",
+      "erklaerung": "Bezugspunkt A: l(t) = 4t, k(t) = −3t + 21 (Kai nähert sich A). 4t = −3t + 21, 7t = 21, t = 3 h. Ort: l(3) = **12 km** von A. Kontrolle: k(3) = −9 + 21 = 12 ✓.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bg-06",
+      "lernzielId": "lz-begegnung",
+      "typ": "einfachwahl",
+      "frage": "Eine Klasse wandert um 08:00 Uhr mit 4 km/h los. Eine Lehrerin fährt 30 Minuten später am selben Ort mit dem Velo mit 12 km/h hinterher. Um welche Uhrzeit holt sie die Klasse ein?",
+      "optionen": [
+        "09:15 Uhr",
+        "08:30 Uhr",
+        "08:45 Uhr",
+        "09:00 Uhr"
+      ],
+      "richtig": 2,
+      "erklaerung": "k(t) = 4t, l(t) = 12·(t − 0,5) = 12t − 6 (t in h seit 08:00 Uhr). 4t = 12t − 6, 6 = 8t, t = 0,75 h = 45 min, also **08:45 Uhr**, 3 km vom Start. 09:15 Uhr entsteht, wenn man 0,75 h als 75 min liest oder die Zeit ab dem Start der Lehrerin zählt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bg-07",
+      "lernzielId": "lz-begegnung",
+      "typ": "wahrfalsch",
+      "frage": "Fahren zwei Velos gleich schnell in dieselbe Richtung und hat das vordere einen Vorsprung, so wird es nie eingeholt.",
+      "richtig": true,
+      "erklaerung": "Gleiche Geschwindigkeit heisst gleiche Steigung: Die Geraden sind **parallel**. Beim Gleichsetzen, z. B. 15t + 3 = 15t, bleibt eine falsche Aussage (3 = 0) – es gibt keinen Treffpunkt, der Abstand bleibt immer gleich.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ld-bg-08",
+      "lernzielId": "lz-begegnung",
+      "typ": "einfachwahl",
+      "frage": "Mira startet eine halbe Stunde nach t = 0 am Ort 0 und fährt mit 16 km/h zu einem 24 km entfernten Ziel: m(t) = 16·(t − 0,5). Für welche Zeiten ist diese Gleichung ein sinnvolles Modell?",
+      "optionen": [
+        "0 ≤ t ≤ 2",
+        "0,5 ≤ t ≤ 24",
+        "0 ≤ t ≤ 1,5",
+        "0,5 ≤ t ≤ 2"
+      ],
+      "richtig": 3,
+      "erklaerung": "Die Gleichung gilt erst **ab dem Start**, also t ≥ 0,5 (vorher steht Mira am Ort 0, die Gleichung gäbe negative Orte). Am Ziel: 16·(t − 0,5) = 24, t − 0,5 = 1,5, t = 2. Also **0,5 ≤ t ≤ 2**. Die 1,5 h sind Miras Fahrzeit, nicht der Zeitpunkt der Ankunft.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bg-09",
+      "lernzielId": "lz-begegnung",
+      "typ": "mehrfachwahl",
+      "frage": "Paul startet 10 Minuten nach t = 0 am Ort 0 und fährt mit 30 km/h. Welche Gleichungen beschreiben seinen Ort richtig (t in h)?",
+      "optionen": [
+        "s(t) = 30·(t − 1/6)",
+        "s(t) = 30t − 5",
+        "s(t) = 30·(t − 10)",
+        "s(t) = 30·(t + 1/6)",
+        "s(t) = 30t − 1/6"
+      ],
+      "richtig": [
+        0,
+        1
+      ],
+      "erklaerung": "10 min = 1/6 h. Später starten: s(t) = 30·(t − 1/6), ausmultipliziert 30t − 30·1/6 = **30t − 5**. Falsch sind die Minuten statt Stunden (t − 10), das Plus in der Klammer und 30t − 1/6 (das 1/6 muss auch mit 30 multipliziert werden).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bg-10",
+      "lernzielId": "lz-begegnung",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte zur Lösung einer Einholaufgabe («Wann und wo holt B die Person A ein?») in die richtige Reihenfolge.",
+      "elemente": [
+        "Bezugspunkt und Zeitmessung für beide festlegen",
+        "Minuten in Stunden umrechnen",
+        "Beide Funktionsgleichungen aufstellen (späterer Start: t − t₀)",
+        "Terme gleichsetzen und nach t auflösen",
+        "t einsetzen und den Ort berechnen",
+        "Uhrzeit bestimmen und Antwortsatz mit Zeit und Ort schreiben"
+      ],
+      "erklaerung": "Beide Bewegungen brauchen **denselben** Bezugspunkt und dieselbe Zeitmessung. Nach dem Gleichsetzen kennst du nur das «Wann» – zum «Wo» gehört das Einsetzen. Der Antwortsatz nennt Uhrzeit und Ort mit Einheiten.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bg-11",
+      "lernzielId": "lz-begegnung",
+      "typ": "offen",
+      "frage": "Lina fährt um 09:00 Uhr mit dem Velo los und fährt gleichmässig mit 15 km/h. Marco startet 20 Minuten später am selben Ort und fährt mit 20 km/h hinterher.\na) Gib für beide eine Funktionsgleichung an (t in Stunden seit 09:00 Uhr, s in km).\nb) Um welche Uhrzeit und nach wie vielen Kilometern holt Marco Lina ein?",
+      "musterloesung": "a) Lina: l(t) = 15t\nMarco: m(t) = 20·(t − 1/3) = 20t − 20/3 (20 min = 1/3 h)\nb) 15t = 20t − 20/3 (gleichsetzen)\n20/3 = 5t (−15t, +20/3)\nt = 4/3 h = 1 h 20 min (: 5)\nl(4/3) = 15·4/3 = 20 km (Ort einsetzen)\nKontrolle: m(4/3) = 20·(4/3 − 1/3) = 20·1 = 20 ✓\n**Antwort:** Marco holt Lina um 10:20 Uhr ein, 20 km vom Startort entfernt.",
+      "stichworte": [
+        "l(t) = 15t",
+        "m(t) = 20·(t − 1/3)",
+        "gleichsetzen",
+        "t = 4/3 h",
+        "10:20 Uhr",
+        "20 km"
+      ],
+      "erklaerung": "Wie in der Probeprüfung: Minuten in Stunden (20 min = 1/3 h), Klammer mit Minus beim späteren Start, gleichsetzen, Ort einsetzen, Uhrzeit bestimmen. 4/3 h sind 1 h und 1/3 h, also 1 h 20 min nach 09:00 Uhr.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ld-bg-12",
+      "lernzielId": "lz-begegnung",
+      "typ": "offen",
+      "frage": "Die Orte A und B liegen 51 km auseinander. Emma fährt um 14:00 Uhr in A mit 18 km/h Richtung B los. Jonas startet 30 Minuten später in B und fährt ihr mit 24 km/h entgegen.\na) Gib für beide eine Funktionsgleichung an (Ort als Entfernung von A in km, t in Stunden seit 14:00 Uhr).\nb) Wann und wo treffen sie sich? Wie weit ist Jonas bis dahin gefahren?",
+      "musterloesung": "a) Emma: e(t) = 18t\nJonas: j(t) = −24·(t − 0,5) + 51 = −24t + 63 (Start bei t = 0,5 am Ort 51, fährt auf A zu)\nb) 18t = −24t + 63 (gleichsetzen)\n42t = 63, t = 1,5 (+24t, : 42)\ne(1,5) = 27 (Ort einsetzen)\nKontrolle: j(1,5) = −36 + 63 = 27 ✓\n51 − 27 = 24 (Strecke von Jonas)\n**Antwort:** Sie treffen sich um 15:30 Uhr, 27 km von A entfernt. Jonas ist bis dahin 24 km gefahren.",
+      "stichworte": [
+        "e(t) = 18t",
+        "j(t) = −24·(t − 0,5) + 51",
+        "gleichsetzen",
+        "t = 1,5 h",
+        "15:30 Uhr, 27 km von A",
+        "Jonas 24 km"
+      ],
+      "erklaerung": "Beim Begegnen hat eine Gerade eine positive, die andere eine negative Steigung. Jonas startet später **und** an einem anderen Ort: s(t) = v·(t − t₀) + s₀ mit v = −24, t₀ = 0,5 und s₀ = 51. Jonas fährt 1 Stunde mit 24 km/h – das passt zu den 24 km.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bg-13",
+      "lernzielId": "lz-begegnung",
+      "typ": "einfachwahl",
+      "frage": "Mia geht mit 6 km/h los, Leo startet 12 Minuten später am selben Ort mit dem Trottinett mit 15 km/h. Sara schreibt: m(t) = 6t und l(t) = 15·(t − 0,12). Was stimmt?",
+      "optionen": [
+        "12 min sind 0,2 h, nicht 0,12 h: richtig ist l(t) = 15·(t − 0,2) = 15t − 3",
+        "Alles richtig, 12 min sind 0,12 h",
+        "In der Klammer müsste ein Plus stehen: l(t) = 15·(t + 0,12)",
+        "Leo startet später, deshalb gehört die Klammer zu Mia: m(t) = 6·(t − 0,12)"
+      ],
+      "richtig": 0,
+      "erklaerung": "Minuten werden durch 60 geteilt: 12 min = 12/60 h = **0,2 h**. Richtig ist l(t) = 15·(t − 0,2) = 15t − 3. Dann 6t = 15t − 3, t = 1/3 h = 20 min, Ort 6·1/3 = 2 km. Das Minus in der Klammer und die Klammer bei Leo (der später startet) sind richtig.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bg-14",
+      "lernzielId": "lz-begegnung",
+      "typ": "zahl",
+      "frage": "Eine Klasse wandert um 08:00 Uhr mit 4 km/h los, ihr Ziel liegt 12 km entfernt. Alan startet um 10:00 Uhr am selben Ort mit dem Velo. Wie schnell muss er mindestens fahren, um die Klasse spätestens am Ziel einzuholen?",
+      "richtig": 12,
+      "einheit": "km/h",
+      "erklaerung": "Die Klasse erreicht das Ziel bei 4t = 12, also t = 3 (11:00 Uhr). Alan startet bei t = 2 und hat höchstens 1 h für 12 km: v ≥ 12 km : 1 h = **12 km/h**. Mit genau 12 km/h trifft er die Klasse am Ziel, schneller holt er sie schon vorher ein.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ld-bg-15",
+      "lernzielId": "lz-begegnung",
+      "typ": "wahrfalsch",
+      "frage": "Für eine Person, die erst bei t = 0,5 h am Ort 0 losfährt, gilt s(t) = 20·(t − 0,5). Also ist sie zur Zeit t = 0 am Ort −10 km.",
+      "richtig": false,
+      "erklaerung": "Die Gleichung gilt nur für **t ≥ 0,5**. Vor dem Start steht die Person am Ort 0. Der Wert s(0) = −10 ist nur der y-Achsenabschnitt der verlängerten Geraden und hat in der Situation keine Bedeutung.",
+      "schwierigkeit": 2
+    }
+  ]
+}
