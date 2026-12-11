@@ -1,0 +1,819 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-erythrozyten",
+      "zusammenfassung": "### Steckbrief\n\n| Merkmal | Erythrocyten (rote Blutzellen) |\n|---|---|\n| Form | flache, **beidseitig eingedellte Scheibchen**, Durchmesser **7 µm** |\n| Zellkern | **keiner** – sie **verlieren ihn** bald nach der Bildung |\n| Anzahl | **4,5–5 Millionen pro mm³**, insgesamt etwa **25 Billionen** |\n| Bildung | im **roten Knochenmark** aus **Stammzellen** durch Zellteilung |\n| Lebensdauer | **100–120 Tage** (Zahlenblatt: 120 Tage) |\n| Abbau | in **Leber** und **Milz** |\n| Bewegung | **passiv**, vom Blutstrom mitgenommen |\n| Aufgabe | **Sauerstofftransport**, ausserdem am **CO2-Transport** beteiligt |\n\n### Hämoglobin\n\nErythrocyten enthalten den roten Blutfarbstoff **Hämoglobin**. Er **bindet Sauerstoff**: In der Lunge nimmt das Blut O2 auf, im Gewebe wird er an die Zellen abgegeben. Das Hämoglobin macht das Blut rot.\n\n### Form und Grösse passen zur Aufgabe\n\n- Mit **7 µm** passen die Erythrocyten auch durch die engsten **Kapillaren** (Durchmesser ca. 10 µm, die feinsten unter 7 µm) – genau dort findet der Gasaustausch mit dem Gewebe statt.\n- Die flache, eingedellte Form ergibt eine riesige Oberfläche: alle Erythrocyten zusammen **2500–3100 m²**.\n- *Ergänzt:* Sie sind **verformbar** (so kommen sie auch durch Kapillaren, die enger als 7 µm sind), und ohne Zellkern bleibt mehr Platz für Hämoglobin.\n\n### Ständige Neubildung\n\nWeil jeder Erythrocyt nur rund 120 Tage lebt, muss das Knochenmark pausenlos nachliefern: **Millionen pro Sekunde** (Zahlenblatt: **2,4 Millionen pro Sekunde**, rund **200 Milliarden pro Tag**).\n\nÜberschlag mit gerundet 24 Billionen: 24 Billionen = 24 000 Milliarden; 24 000 Milliarden : 120 Tage = **200 Milliarden pro Tag**.\n\n### Mehr Erythrocyten: Höhe, EPO\n\nDer **Hämatokrit** (siehe Bestandteile des Blutes) zeigt ungefähr den Anteil der Erythrocyten am Blutvolumen.\n\n- **Längerer Aufenthalt in den Bergen:** Die Luft enthält weniger Sauerstoff → der Körper bildet **mehr Erythrocyten**, damit möglichst viel O2 gebunden werden kann → Hämatokrit steigt. *Ergänzt:* Zurück im Tiefland bleibt er noch Wochen erhöht, weil die Erythrocyten 100–120 Tage leben.\n- **EPO (Erythropoetin)** ist ein **Hormon**, das die Bildung der Erythrocyten anregt. **Doping:** mehr Erythrocyten → Muskeln bekommen mehr O2 → intensivere Zellatmung → mehr Energie (ATP).\n- **Gefahr von EPO:** viele Erythrocyten **und** Wasserverlust im langen Wettkampf (weniger Blutflüssigkeit) → **Blut wird dickflüssig** → es fliesst langsam bis gar nicht mehr → Gefässe können verstopfen (Thrombose).\n- Auch **Rauchen** führt über leichten O2-Mangel zu mehr Erythrocyten (siehe Thrombose und Embolie).\n\n> Erythrocyten: 100–120 Tage, gebildet im roten Knochenmark, abgebaut in Leber und Milz, Hämoglobin bindet O2.\n\n### Schreibweise\n\n**Erythrocyten** (auch Erythrozyten): E-ry-thro-cy-ten, mit «th» und «y». **Hämoglobin** mit «ä».",
+      "merksaetze": [
+        "Erythrocyten leben 100–120 Tage.",
+        "Sie werden im roten Knochenmark aus Stammzellen gebildet und verlieren dabei ihren Zellkern.",
+        "Abgebaut werden sie in Leber und Milz.",
+        "Hämoglobin bindet Sauerstoff; die Erythrocyten sind auch am CO2-Transport beteiligt.",
+        "Weniger O2 in der Höhe oder EPO → mehr Erythrocyten; zu viele machen das Blut dickflüssig (Thrombosegefahr)."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/blutzellen-beschriftet.svg",
+          "alt": "Blutzellen im ungefähren Grössenverhältnis, beschriftet: Erythrocyt von oben (runde Scheibe, in der Mitte heller) und von der Seite (beidseitig eingedellt, ohne Kern), grösserer Leukocyt mit gelapptem Zellkern, mehrere kleine Thrombocyten als Zellbruchstücke, Massstab 10 µm",
+          "legende": "Die drei Blutzellen im ungefähren Grössenverhältnis"
+        }
+      ]
+    },
+    {
+      "id": "lz-leukozyten",
+      "zusammenfassung": "### Steckbrief\n\n| Merkmal | Leukocyten (weisse Blutzellen) |\n|---|---|\n| Zellkern | **ja** – es gibt verschiedene Arten von Leukocyten |\n| Anzahl | **5000–8000 pro mm³** (rund 1000-mal weniger als Erythrocyten) |\n| Lebensdauer | **1 Tag bis mehrere Jahre** |\n| Bildung | aus **Stammzellen des Knochenmarks** oder in **lymphatischen Organen** (Milz, Thymusdrüse, Mandeln, Wurmfortsatz); in den **Lymphknoten** vermehren sie sich |\n| Sichtbar | erst im **angefärbten Blutausstrich** unter dem Mikroskop |\n| Bewegung | **aktiv wie Amöben** (amöboid) |\n| Aufgabe | **Abwehr**: Krankheitserreger und Fremdkörper **bekämpfen und fressen** |\n\n### Aktiv unterwegs\n\nErythrocyten werden **passiv** vom Blutstrom mitgenommen. Leukocyten dagegen bewegen sich **aktiv** wie Amöben:\n\n- sie wandern, **auch gegen den Blutstrom**,\n- sie **zwängen sich durch die Kapillarwände** in das Gewebe,\n- so erreichen sie **fast jeden Ort im Körper** – auch dort, wo Erreger eingedrungen sind.\n\n### Abwehr und Eiter\n\nIhre Hauptaufgabe ist die **Bekämpfung** und das **Fressen von Fremdkörpern und Krankheitserregern**. An einer Wunde bildet sich oft **Eiter**: Er besteht **überwiegend aus abgestorbenen weissen Blutzellen**, die im Kampf gegen die Erreger zugrunde gegangen sind.\n\nIn den Lymphknoten bilden sich zudem **Antikörper**, die Erreger bekämpfen.\n\n> Leukocyten = Abwehr: Sie haben einen Zellkern, bewegen sich aktiv (auch durch Kapillarwände) und fressen Krankheitserreger und Fremdkörper.\n\n*Ergänzt:* Leukocyten sind grösser als Erythrocyten. Die Untergruppen (z. B. Fresszellen, Lymphocyten) werden hier nicht verlangt.\n\n### Schreibweise\n\n**Leukocyten** (auch Leukozyten): Leu-ko-cy-ten, mit «eu».",
+      "merksaetze": [
+        "Leukocyten dienen der Abwehr: Sie bekämpfen und fressen Krankheitserreger und Fremdkörper.",
+        "Sie haben einen Zellkern und bewegen sich aktiv wie Amöben – auch gegen den Blutstrom und durch Kapillarwände.",
+        "Eiter besteht überwiegend aus abgestorbenen Leukocyten.",
+        "5000–8000 pro mm³, Lebensdauer 1 Tag bis mehrere Jahre."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/blutzellen-beschriftet.svg",
+          "alt": "Blutzellen im ungefähren Grössenverhältnis, beschriftet: Erythrocyt von oben (runde Scheibe, in der Mitte heller) und von der Seite (beidseitig eingedellt, ohne Kern), grösserer Leukocyt mit gelapptem Zellkern, mehrere kleine Thrombocyten als Zellbruchstücke, Massstab 10 µm",
+          "legende": "Leukocyt mit gelapptem Zellkern im Vergleich zu Erythrocyten und Thrombocyten"
+        }
+      ]
+    },
+    {
+      "id": "lz-thrombozyten",
+      "zusammenfassung": "### Steckbrief\n\n| Merkmal | Thrombocyten (Blutplättchen) |\n|---|---|\n| Was? | **kleine Zellbruchstücke**, keine vollständigen Zellen |\n| Bildung | im **Knochenmark** |\n| Anzahl | **200 000–300 000 pro mm³** |\n| Lebensdauer | **8–14 Tage** |\n| Aufgabe | **Blutgerinnung auslösen** und **Wunden verschliessen** |\n\n### Funktion\n\nZusammen mit dem Gerinnungsstoff **Fibrinogen** und weiteren Faktoren im Blutplasma lösen die Thrombocyten die **Blutgerinnung** aus. Bei einer Verletzung **haften** sie an der verletzten Gefässwand und **verklumpen** zu einem ersten, noch weichen Pfropf (**weisser Thrombus**); danach festigt ein Fibrinnetz den Pfropf. Den ganzen Ablauf behandelt das Lernziel zum Wundverschluss.\n\nAn der Wunde arbeiten sie mit den **Leukocyten** zusammen: Die Thrombocyten stoppen den Blutverlust, die Leukocyten bekämpfen eingedrungene Erreger.\n\n### Wenn die Gerinnung am falschen Ort passiert\n\nAn der **glatten** Innenwand gesunder Gefässe bleiben Thrombocyten kaum hängen. An **rauen Stellen** (Ablagerungen im Alter, Tabakgifte) haften sie leichter – es kann sich ein Gerinnsel **im Gefäss** bilden (**Thrombose**, siehe Thrombose und Embolie).\n\n> Thrombocyten = Blutplättchen: Zellbruchstücke aus dem Knochenmark, 8–14 Tage, lösen die Blutgerinnung aus und verschliessen Wunden.\n\n### Die drei Blutzellen im Vergleich\n\nBau, Anzahl und Aufgabe stehen in der Tabelle bei den Bestandteilen des Blutes; hier die Ergänzung:\n\n| | Erythrocyten | Leukocyten | Thrombocyten |\n|---|---|---|---|\n| Lebensdauer | 100–120 Tage | 1 Tag bis mehrere Jahre | 8–14 Tage |\n| Bildung | rotes Knochenmark | Knochenmark, lymphatische Organe | Knochenmark |\n| Bewegung | passiv | **aktiv** (amöboid) | passiv |\n\n*Ergänzt:* Dass Thrombocyten passiv mit dem Blut treiben, steht nicht ausdrücklich im Material.\n\n### Schreibweise\n\n**Thrombocyten** (auch Thrombozyten): mit «th» am Anfang und «b» vor dem «o».",
+      "merksaetze": [
+        "Thrombocyten (Blutplättchen) sind kleine Zellbruchstücke aus dem Knochenmark.",
+        "Sie lösen zusammen mit Fibrinogen und weiteren Faktoren die Blutgerinnung aus und verschliessen Wunden.",
+        "Sie verklumpen an der Wunde zum weissen Thrombus.",
+        "200 000–300 000 pro mm³, Lebensdauer 8–14 Tage."
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-zellen-01",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "einfachwahl",
+      "frage": "Wie lange bleibt ein **Erythrocyt** ungefähr funktionstüchtig?",
+      "optionen": [
+        "etwa 8–14 Tage",
+        "etwa 100–120 Tage",
+        "etwa 1 Tag bis mehrere Jahre",
+        "nur wenige Stunden"
+      ],
+      "richtig": 1,
+      "erklaerung": "Erythrocyten leben **100–120 Tage** (das Zahlenblatt nennt 120 Tage), danach werden sie in Leber und Milz abgebaut. 8–14 Tage gilt für die Thrombocyten, «1 Tag bis mehrere Jahre» für die Leukocyten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-02",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "kurzantwort",
+      "frage": "In welchem Gewebe werden die Erythrocyten gebildet?",
+      "akzeptiert": [
+        "rotes Knochenmark",
+        "im roten Knochenmark",
+        "rotem Knochenmark",
+        "das rote Knochenmark",
+        "Knochenmark",
+        "im Knochenmark",
+        "das Knochenmark"
+      ],
+      "erklaerung": "Erythrocyten entstehen im **roten Knochenmark** aus Stammzellen durch Zellteilung. Leber und Milz sind dagegen die Orte, an denen sie abgebaut werden.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-03",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "mehrfachwahl",
+      "frage": "Wo werden alte Erythrocyten **abgebaut**? Wähle alle richtigen Antworten.",
+      "optionen": [
+        "in der Leber",
+        "in der Milz",
+        "in den Nieren",
+        "im Knochenmark",
+        "in der Lunge"
+      ],
+      "richtig": [
+        0,
+        1
+      ],
+      "erklaerung": "Alte Erythrocyten werden in der **Leber** und in der **Milz** abgebaut. Im Knochenmark werden sie **gebildet**, nicht abgebaut. Die Nieren scheiden Abfallstoffe aus dem Blutplasma aus, und in der Lunge findet der Gasaustausch statt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-04",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der rote Blutfarbstoff in den Erythrocyten, der den Sauerstoff bindet? (Fachbegriff, korrekt geschrieben)",
+      "akzeptiert": [
+        "Hämoglobin",
+        "das Hämoglobin",
+        "Haemoglobin",
+        "das Haemoglobin"
+      ],
+      "erklaerung": "Der rote Blutfarbstoff heisst **Hämoglobin**. Er bindet in der Lunge den Sauerstoff, und die Erythrocyten bringen ihn zu den Zellen. Schreibweise: H**ä**m**o**gl**o**bin.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-05",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "wahrfalsch",
+      "frage": "Das Hämoglobin ist frei im Blutplasma gelöst und transportiert dort den Sauerstoff.",
+      "richtig": false,
+      "erklaerung": "Die Aussage ist falsch: Das Hämoglobin befindet sich **in den Erythrocyten**. Dort bindet es in der Lunge den Sauerstoff, und die Erythrocyten bringen ihn zu den Zellen. Das Plasma transportiert gelöste Stoffe wie Nährstoffe, Salze und Abfallstoffe.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-06",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "kurzantwort",
+      "frage": "Die Abbildung zeigt bei **Nummer 1** eine Blutzelle von oben und bei **Nummer 2** dieselbe Zellart von der Seite. Wie heisst diese Zellart? (Fachbegriff)",
+      "bild": {
+        "src": "bilder/biologie/blutzellen-nummeriert.svg",
+        "alt": "Blutzellen im ungefähren Grössenverhältnis mit den Nummern 1 bis 5, ohne Beschriftung"
+      },
+      "akzeptiert": [
+        "Erythrocyt",
+        "Erythrocyten",
+        "Erythrozyt",
+        "Erythrozyten",
+        "der Erythrocyt",
+        "der Erythrozyt",
+        "die Erythrocyten",
+        "die Erythrozyten",
+        "rote Blutzelle",
+        "rote Blutzellen",
+        "rotes Blutkörperchen",
+        "rote Blutkörperchen"
+      ],
+      "erklaerung": "Nummer 1 und 2 zeigen einen **Erythrocyten** (rote Blutzelle): von oben rund und in der Mitte heller, von der Seite beidseitig eingedellt – und ohne Zellkern.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-07",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "zahl",
+      "frage": "Unser Blut enthält gerundet **24 Billionen** Erythrocyten, jeder lebt etwa **120 Tage**. Wie viele **Milliarden** Erythrocyten müssen pro Tag ungefähr neu gebildet werden, damit ihre Zahl gleich bleibt? (1 Billion = 1000 Milliarden)",
+      "richtig": 200,
+      "toleranz": 10,
+      "einheit": "Milliarden pro Tag",
+      "tipp": "Rechne zuerst 24 000 : 12 und teile dann noch durch 10.",
+      "erklaerung": "24 Billionen = 24 000 Milliarden. Jeden Tag stirbt etwa der 120. Teil davon: 24 000 Milliarden : 120 = **200 Milliarden pro Tag**. Das Zahlenblatt nennt 208 Milliarden pro Tag (mit 25 Billionen gerechnet) – das sind rund 2,4 Millionen pro Sekunde.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-08",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "einfachwahl",
+      "frage": "Erythrocyten haben einen Durchmesser von etwa 7 µm. Warum ist diese Grösse für ihre Aufgabe wichtig?",
+      "optionen": [
+        "So passen sie auch durch die engsten Kapillaren.",
+        "So schlüpfen sie durch die Poren der Kapillarwand ins Gewebe.",
+        "So bleiben sie in den Lymphknoten hängen und vermehren sich dort.",
+        "So können sie aktiv gegen den Blutstrom schwimmen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Gasaustausch mit dem Gewebe findet in den **Kapillaren** statt. Diese sind nur etwa 10 µm weit – mit 7 µm passen die Erythrocyten hindurch und bringen den Sauerstoff bis ans Gewebe. Durch die Poren der Kapillarwand gelangen sie nicht, feste Bestandteile werden dort zurückgehalten. Aktiv durch Kapillarwände wandern nur die Leukocyten, und in den Lymphknoten vermehren sich ebenfalls die Leukocyten.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-09",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "einfachwahl",
+      "frage": "Eine Läuferin verbringt drei Wochen in einem Trainingslager auf 2500 m über Meer. Was geschieht mit ihrem Blut – und warum?",
+      "optionen": [
+        "Ihr Hämatokrit sinkt, weil sie in der Höhe mehr Wasser trinkt.",
+        "Sie bildet mehr Erythrocyten, weil die Luft weniger Sauerstoff enthält.",
+        "Ihre Erythrocyten werden grösser, damit jede mehr Hämoglobin tragen kann.",
+        "Ihre Erythrocyten leben länger, weil sie weniger Sauerstoff transportieren müssen."
+      ],
+      "richtig": 1,
+      "erklaerung": "In der Höhe enthält die Luft weniger Sauerstoff. Der Körper bildet deshalb **mehr Erythrocyten**, damit möglichst viel des vorhandenen O2 gebunden werden kann – der Hämatokrit steigt. Grösser werden die Erythrocyten nicht, und ihre Lebensdauer bleibt bei 100–120 Tagen. Mehr Wasser zu trinken würde den Hämatokrit höchstens verdünnen, erklärt aber keine Anpassung an die Höhe.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-10",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "offen",
+      "frage": "Erklär, warum manche Ausdauersportler **EPO** als Dopingmittel missbrauchen. Verknüpfe dabei Erythrocyten, Hämoglobin und Zellatmung.",
+      "musterloesung": "EPO ist ein Hormon, das die Bildung von Erythrocyten im roten Knochenmark anregt. Mit mehr Erythrocyten enthält das Blut mehr Hämoglobin und kann mehr Sauerstoff transportieren. Die Muskelzellen erhalten mehr O2, die Zellatmung läuft intensiver und liefert mehr Energie (ATP). Das steigert die Ausdauerleistung.",
+      "stichworte": [
+        "Hormon",
+        "mehr Erythrocyten",
+        "Hämoglobin",
+        "mehr Sauerstoff",
+        "Zellatmung",
+        "Energie (ATP)"
+      ],
+      "erklaerung": "EPO (Erythropoetin) ist ein Hormon, das im Knochenmark die Bildung von Erythrocyten anregt. Mehr Erythrocyten bedeuten mehr Hämoglobin, also kann das Blut mehr Sauerstoff binden und zu den Muskeln bringen. Mit mehr O2 läuft die Zellatmung in den Muskelzellen intensiver, es steht mehr Energie (ATP) zur Verfügung – die Ausdauerleistung steigt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-11",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "offen",
+      "frage": "Warum kann EPO-Doping gerade bei einem langen Wettkampf, zum Beispiel einem Radrennen bei Hitze, lebensgefährlich werden?",
+      "musterloesung": "EPO erhöht die Zahl der Erythrocyten. Im langen Wettkampf verliert der Körper zusätzlich viel Wasser durch Schwitzen, die Blutflüssigkeit nimmt ab. Viele Blutzellen in wenig Plasma machen das Blut dickflüssig (hoher Hämatokrit). Es fliesst langsamer, der Blutfluss kann zum Erliegen kommen, und es drohen Gerinnsel, die Gefässe verstopfen (Thrombose, Embolie).",
+      "stichworte": [
+        "mehr Erythrocyten",
+        "Wasserverlust",
+        "weniger Blutflüssigkeit",
+        "dickflüssig",
+        "Blutfluss stockt",
+        "Verstopfung der Gefässe"
+      ],
+      "erklaerung": "Entscheidend ist das Zusammenspiel: EPO erhöht die Zahl der Erythrocyten, gleichzeitig verliert der Körper beim Schwitzen Wasser und damit Blutflüssigkeit. Beides zusammen macht das Blut dickflüssig. Es fliesst immer langsamer, im schlimmsten Fall kommt der Blutfluss zum Erliegen und Gefässe verstopfen (Thrombose, Embolie).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-12",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen über die Aufgaben der Erythrocyten stimmen?",
+      "optionen": [
+        "Sie transportieren Sauerstoff, gebunden an Hämoglobin.",
+        "Sie sind am Transport von Kohlenstoffdioxid beteiligt.",
+        "Sie fressen eingedrungene Krankheitserreger.",
+        "Sie lösen bei Verletzungen die Blutgerinnung aus.",
+        "Sie wandern aktiv durch die Kapillarwände ins Gewebe."
+      ],
+      "richtig": [
+        0,
+        1
+      ],
+      "erklaerung": "Erythrocyten transportieren **Sauerstoff** (gebunden an Hämoglobin) und sind am **Transport von Kohlenstoffdioxid** beteiligt. Krankheitserreger fressen und aktiv durch Kapillarwände wandern können die Leukocyten; die Blutgerinnung lösen die Thrombocyten aus.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-13",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "reihenfolge",
+      "frage": "Bring den Weg des Sauerstoffs mit dem Erythrocyten von der Lunge bis zu einer Muskelzelle in die richtige Reihenfolge.",
+      "elemente": [
+        "Sauerstoff gelangt aus den Lungenbläschen ins Blut der Lungenkapillaren.",
+        "Das Hämoglobin im Erythrocyten bindet den Sauerstoff.",
+        "Der Erythrocyt wird über das linke Herz in die Aorta gepumpt.",
+        "In einer Kapillare des Muskels gibt das Hämoglobin den Sauerstoff ab.",
+        "Die Muskelzelle nutzt den Sauerstoff für die Zellatmung."
+      ],
+      "erklaerung": "In der **Lunge** bindet das **Hämoglobin** der Erythrocyten den Sauerstoff. Das sauerstoffreiche Blut fliesst über die Lungenvenen ins **linke Herz** und wird in die **Aorta** gepumpt. In den **Kapillaren** des Gewebes gibt das Hämoglobin den Sauerstoff wieder ab, und die Zellen nutzen ihn für die **Zellatmung**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-14",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "wahrfalsch",
+      "frage": "Eine Läuferin kommt nach drei Wochen Höhentraining zurück ins Tiefland. Ihr Hämatokrit bleibt noch einige Wochen erhöht, weil die zusätzlich gebildeten Erythrocyten 100–120 Tage funktionstüchtig bleiben.",
+      "richtig": true,
+      "erklaerung": "Die Aussage ist wahr: In der Höhe hat der Körper wegen des geringeren O2-Gehalts der Luft **mehr Erythrocyten** gebildet. Diese bleiben **100–120 Tage** funktionstüchtig und werden erst dann in Leber und Milz abgebaut. Deshalb sinkt der Hämatokrit im Tiefland nur langsam – darauf bauen Sportlerinnen und Sportler beim Höhentraining. *Ergänzt:* Der zeitliche Verlauf steht nicht im Material, er folgt aus der Lebensdauer.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-zellen-15",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "offen",
+      "frage": "Erklär, wie **Form, Grösse und Bau** der Erythrocyten zu ihrer Aufgabe passen.",
+      "musterloesung": "Erythrocyten sind mit 7 µm klein genug, um auch durch die engsten Kapillaren zu gelangen – dort wird der Sauerstoff ans Gewebe abgegeben. Als flache, beidseitig eingedellte Scheibchen haben sie eine sehr grosse Oberfläche (zusammen 2500–3100 m²) für die Aufnahme und Abgabe von Sauerstoff. Sie haben keinen Zellkern; so bleibt mehr Platz für Hämoglobin, das den Sauerstoff bindet (ergänzt).",
+      "stichworte": [
+        "7 µm",
+        "Kapillaren",
+        "eingedellte Scheibchen",
+        "grosse Oberfläche",
+        "kein Zellkern",
+        "Hämoglobin"
+      ],
+      "ergaenzt": true,
+      "erklaerung": "Bau und Aufgabe hängen zusammen: Die Grösse von 7 µm erlaubt den Weg durch die feinsten Kapillaren, wo der Gasaustausch stattfindet. Die flache, eingedellte Form ergibt eine riesige Oberfläche (alle Erythrocyten zusammen 2500–3100 m²). Ergänzt: Erythrocyten sind verformbar, und ohne Zellkern bleibt mehr Platz für Hämoglobin.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-16",
+      "lernzielId": "lz-erythrozyten",
+      "typ": "zuordnen",
+      "frage": "Zu welcher Zellart passt die Angabe? Ordne zu.",
+      "paare": [
+        {
+          "links": "lebt 100–120 Tage",
+          "rechts": "Erythrocyten"
+        },
+        {
+          "links": "lebt 1 Tag bis mehrere Jahre",
+          "rechts": "Leukocyten"
+        },
+        {
+          "links": "lebt 8–14 Tage",
+          "rechts": "Thrombocyten"
+        },
+        {
+          "links": "wird in Leber und Milz abgebaut",
+          "rechts": "Erythrocyten"
+        },
+        {
+          "links": "entsteht auch in Thymusdrüse und Mandeln",
+          "rechts": "Leukocyten"
+        },
+        {
+          "links": "Bruchstück einer Zelle aus dem Knochenmark",
+          "rechts": "Thrombocyten"
+        }
+      ],
+      "erklaerung": "**Erythrocyten** leben 100–120 Tage und werden in Leber und Milz abgebaut. **Leukocyten** leben 1 Tag bis mehrere Jahre und entstehen auch in lymphatischen Organen wie Thymusdrüse und Mandeln. **Thrombocyten** leben 8–14 Tage und sind Bruchstücke von Zellen aus dem Knochenmark.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-17",
+      "lernzielId": "lz-leukozyten",
+      "typ": "einfachwahl",
+      "frage": "Welche **Hauptaufgabe** haben die Leukocyten?",
+      "optionen": [
+        "Sauerstoff und Kohlenstoffdioxid transportieren",
+        "die Blutgerinnung auslösen und Wunden verschliessen",
+        "Krankheitserreger bekämpfen und fressen",
+        "Wärme an die Körperoberfläche leiten"
+      ],
+      "richtig": 2,
+      "erklaerung": "Leukocyten (weisse Blutzellen) dienen der **Abwehr**: Sie bekämpfen und fressen Krankheitserreger und Fremdkörper. Den Transport von O2 und CO2 übernehmen die Erythrocyten, die Blutgerinnung lösen die Thrombocyten aus, und die Wärme verteilt das Blut als Ganzes.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-18",
+      "lernzielId": "lz-leukozyten",
+      "typ": "kurzantwort",
+      "frage": "Transport, Wärmetransport, Blutgerinnung – welche vierte Aufgabe des Blutes übernehmen vor allem die Leukocyten? (ein Wort)",
+      "akzeptiert": [
+        "Abwehr",
+        "die Abwehr",
+        "Krankheitsabwehr",
+        "Immunabwehr",
+        "Infektabwehr",
+        "Abwehr von Krankheitserregern"
+      ],
+      "erklaerung": "Die Leukocyten (weisse Blutzellen) sind für die **Abwehr** zuständig: Sie bekämpfen und fressen Krankheitserreger und Fremdkörper. Transport (O2, CO2) übernehmen vor allem Erythrocyten und Plasma, die Gerinnung die Thrombocyten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-19",
+      "lernzielId": "lz-leukozyten",
+      "typ": "einfachwahl",
+      "frage": "Wie bewegen sich Leukocyten im Körper fort?",
+      "optionen": [
+        "passiv – der Blutstrom trägt sie mit, wie die Erythrocyten",
+        "aktiv wie Amöben, auch gegen den Blutstrom",
+        "nur in den Lymphgefässen, nie im Blut",
+        "nur so schnell, wie das Herz sie pumpt"
+      ],
+      "richtig": 1,
+      "erklaerung": "Leukocyten bewegen sich **aktiv wie Amöben** – sogar gegen den Blutstrom – und zwängen sich durch Kapillarwände ins Gewebe. **Passiv** vom Blutstrom mitgenommen werden die Erythrocyten. Leukocyten gibt es auch in der Lymphe und in den Lymphknoten, sie sind aber nicht auf die Lymphgefässe beschränkt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-20",
+      "lernzielId": "lz-leukozyten",
+      "typ": "mehrfachwahl",
+      "frage": "Leukocyten können fast jeden Ort im Körper erreichen. Welche Fähigkeiten machen das möglich?",
+      "optionen": [
+        "Sie bewegen sich aktiv wie Amöben.",
+        "Sie können gegen den Blutstrom wandern.",
+        "Sie zwängen sich durch Kapillarwände ins Gewebe.",
+        "Sie werden vom Herzen besonders schnell gepumpt.",
+        "Sie haben keinen Zellkern und sind darum sehr biegsam."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Leukocyten bewegen sich **aktiv** wie Amöben, wandern **auch gegen den Blutstrom** und **zwängen sich durch Kapillarwände** in das Gewebe. Sie haben einen Zellkern – die Aussage «ohne Zellkern» trifft auf die Erythrocyten zu. Und das Herz pumpt alle Blutzellen gleich schnell.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-21",
+      "lernzielId": "lz-leukozyten",
+      "typ": "kurzantwort",
+      "frage": "An einer entzündeten Wunde bildet sich oft eine gelbliche Masse, die überwiegend aus abgestorbenen weissen Blutzellen besteht. Wie heisst sie?",
+      "akzeptiert": [
+        "Eiter",
+        "der Eiter"
+      ],
+      "erklaerung": "Das ist **Eiter**. Er besteht überwiegend aus abgestorbenen Leukocyten, die im Kampf gegen eingedrungene Erreger zugrunde gegangen sind.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-22",
+      "lernzielId": "lz-leukozyten",
+      "typ": "zahl",
+      "frage": "Wie viele Leukocyten enthält **1 mm³** Blut ungefähr? Gib einen Wert an.",
+      "richtig": 6500,
+      "toleranz": 1500,
+      "einheit": "pro mm³",
+      "erklaerung": "In 1 mm³ Blut sind etwa **5000–8000 Leukocyten** – viel weniger als Erythrocyten (4,5–5 Millionen) und Thrombocyten (200 000–300 000).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-23",
+      "lernzielId": "lz-leukozyten",
+      "typ": "zahl",
+      "frage": "In 1 mm³ Blut zählt man rund **5 Millionen** Erythrocyten und **5000** Leukocyten. Wie viele Erythrocyten kommen auf einen Leukocyten?",
+      "richtig": 1000,
+      "toleranz": 0,
+      "einheit": "Erythrocyten",
+      "tipp": "Streiche bei beiden Zahlen gleich viele Nullen.",
+      "erklaerung": "5 000 000 : 5000 = **1000**. Auf einen Leukocyten kommen also rund 1000 Erythrocyten.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-24",
+      "lernzielId": "lz-leukozyten",
+      "typ": "einfachwahl",
+      "frage": "Leukocyten fressen nicht nur Krankheitserreger. Was beseitigen sie laut Lehrbuch ausserdem?",
+      "optionen": [
+        "Fremdkörper, z. B. Schmutzteilchen in einer Wunde",
+        "Kohlenstoffdioxid aus den Körperzellen",
+        "überschüssigen Traubenzucker im Blutplasma",
+        "Wasser, das sich im Gewebe angesammelt hat"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Hauptaufgabe der Leukocyten ist die **Bekämpfung** und das **Fressen von Fremdkörpern und Krankheitserregern**. Kohlenstoffdioxid bringt das Blut zur Lunge, Traubenzucker ist ein Nährstoff für die Zellen, und Wasser aus dem Gewebe holen die Kapillaren und das Lymphsystem zurück.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-25",
+      "lernzielId": "lz-leukozyten",
+      "typ": "offen",
+      "frage": "Du hast dir einen Holzsplitter eingezogen. Zwei Tage später ist die Stelle gerötet, und es hat sich Eiter gebildet. Erklär mit deinem Wissen über die Leukocyten, was passiert ist.",
+      "musterloesung": "Mit dem Splitter sind Krankheitserreger (und ein Fremdkörper) in das Gewebe gelangt. Leukocyten bewegen sich aktiv wie Amöben, auch gegen den Blutstrom, und zwängen sich durch die Kapillarwände zur verletzten Stelle. Dort bekämpfen und fressen sie die Erreger und Fremdkörper. Viele Leukocyten sterben dabei ab; der Eiter besteht überwiegend aus diesen abgestorbenen weissen Blutzellen. Eiter zeigt also, dass die Abwehr gearbeitet hat.",
+      "stichworte": [
+        "Erreger dringen ein",
+        "aktive Bewegung",
+        "durch Kapillarwände",
+        "fressen Erreger",
+        "abgestorbene Leukocyten",
+        "Eiter"
+      ],
+      "erklaerung": "Hier hängt alles an der aktiven Beweglichkeit der Leukocyten: Sie verlassen die Kapillaren und gelangen dorthin, wo Erreger eingedrungen sind. Dort bekämpfen und fressen sie die Erreger und Fremdkörper. Viele sterben dabei ab – Eiter besteht überwiegend aus abgestorbenen weissen Blutzellen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-26",
+      "lernzielId": "lz-leukozyten",
+      "typ": "offen",
+      "frage": "Vergleiche, wie sich Erythrocyten und Leukocyten im Körper bewegen. Erklär, warum dieser Unterschied zu ihren Aufgaben passt.",
+      "musterloesung": "Erythrocyten werden passiv vom Blutstrom mitgenommen und bleiben in den Blutgefässen. Das genügt, denn sie transportieren O2 und CO2 – und das Blut fliesst durch die Kapillaren an allen Zellen vorbei. Leukocyten bewegen sich aktiv wie Amöben, auch gegen den Blutstrom, und zwängen sich durch die Kapillarwände ins Gewebe. Das brauchen sie für die Abwehr: Krankheitserreger sitzen oft im Gewebe, und die Leukocyten müssen sie dort erreichen, bekämpfen und fressen.",
+      "stichworte": [
+        "Erythrocyten passiv",
+        "Leukocyten aktiv (amöboid)",
+        "gegen den Blutstrom",
+        "durch Kapillarwände",
+        "Transport",
+        "Abwehr im Gewebe"
+      ],
+      "erklaerung": "Erythrocyten müssen nur dort sein, wo das Blut hinfliesst – die passive Bewegung genügt. Leukocyten müssen dorthin, wo Erreger sind, also auch ins Gewebe; dafür brauchen sie die aktive, amöboide Bewegung durch die Kapillarwände.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-27",
+      "lernzielId": "lz-leukozyten",
+      "typ": "wahrfalsch",
+      "frage": "Leukocyten bleiben immer in den Blutgefässen; ins Gewebe gelangen nur die gelösten Stoffe des Blutplasmas.",
+      "richtig": false,
+      "erklaerung": "Die Aussage ist falsch: Leukocyten **zwängen sich aktiv durch die Kapillarwände** in das Gewebe und erreichen so fast jeden Ort im Körper. Zurückgehalten werden in den Kapillaren dagegen die übrigen festen Bestandteile wie Erythrocyten und Blutplättchen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-28",
+      "lernzielId": "lz-leukozyten",
+      "typ": "einfachwahl",
+      "frage": "Bei einer Blutuntersuchung zählt das Labor **15 000 Leukocyten pro mm³**. Was ist die naheliegendste Deutung?",
+      "optionen": [
+        "Die Person hat zu wenig Sauerstoff im Blut.",
+        "Das Blut der Person gerinnt nicht mehr richtig.",
+        "Der Wert ist normal, weil Leukocyten die häufigsten Blutzellen sind.",
+        "Der Körper bekämpft wahrscheinlich gerade eine Infektion."
+      ],
+      "richtig": 3,
+      "ergaenzt": true,
+      "erklaerung": "Normal sind **5000–8000 Leukocyten pro mm³**; 15 000 ist deutlich mehr. Da Leukocyten der Abwehr dienen, bekämpft der Körper sehr wahrscheinlich gerade eine Infektion (ergänzt: bei Entzündungen werden vermehrt Leukocyten gebildet). Mit dem Sauerstofftransport oder der Gerinnung haben Leukocyten nichts zu tun, und die häufigsten Blutzellen sind die Erythrocyten.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-29",
+      "lernzielId": "lz-leukozyten",
+      "typ": "wahrfalsch",
+      "frage": "Eine Person, deren Körper kaum noch Leukocyten bildet (zum Beispiel wegen einer Erkrankung des Knochenmarks), erkrankt besonders leicht an Infektionen.",
+      "richtig": true,
+      "ergaenzt": true,
+      "erklaerung": "Die Aussage ist wahr: Leukocyten werden u. a. im Knochenmark gebildet und sind für die **Abwehr** zuständig. Fehlen sie, können Krankheitserreger kaum noch bekämpft und gefressen werden – schon harmlose Infektionen werden gefährlich. *Ergänzt:* Das Beispiel einer Knochenmarkerkrankung steht nicht im Material.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-30",
+      "lernzielId": "lz-leukozyten",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Nummer der Abbildung den richtigen Begriff zu.",
+      "bild": {
+        "src": "bilder/biologie/blutzellen-nummeriert.svg",
+        "alt": "Blutzellen im ungefähren Grössenverhältnis mit den Nummern 1 bis 5, ohne Beschriftung"
+      },
+      "paare": [
+        {
+          "links": "Nummer 1",
+          "rechts": "Erythrocyt von oben"
+        },
+        {
+          "links": "Nummer 2",
+          "rechts": "Erythrocyt von der Seite"
+        },
+        {
+          "links": "Nummer 3",
+          "rechts": "Leukocyt"
+        },
+        {
+          "links": "Nummer 4",
+          "rechts": "Zellkern"
+        },
+        {
+          "links": "Nummer 5",
+          "rechts": "Thrombocyten"
+        }
+      ],
+      "erklaerung": "**1** Erythrocyt von oben (rund, in der Mitte heller), **2** Erythrocyt von der Seite (beidseitig eingedellt, ohne Kern), **3** Leukocyt (deutlich grösser), **4** sein gelappter Zellkern, **5** Thrombocyten (kleine Zellbruchstücke).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-31",
+      "lernzielId": "lz-leukozyten",
+      "typ": "reihenfolge",
+      "frage": "Ein Erreger dringt durch eine kleine Wunde ein. Bring die Abwehr durch die Leukocyten in die richtige Reihenfolge.",
+      "elemente": [
+        "Krankheitserreger gelangen durch die Wunde ins Gewebe.",
+        "Leukocyten bewegen sich im Blut aktiv zur verletzten Stelle.",
+        "Sie zwängen sich durch die Kapillarwand ins Gewebe.",
+        "Sie bekämpfen und fressen die Erreger und Fremdkörper.",
+        "Abgestorbene Leukocyten sammeln sich als Eiter an."
+      ],
+      "erklaerung": "Zuerst gelangen die Erreger ins Gewebe. Die Leukocyten bewegen sich **aktiv** dorthin und **zwängen sich durch die Kapillarwand** ins Gewebe. Dort **fressen** sie Erreger und Fremdkörper. Abgestorbene Leukocyten bleiben als **Eiter** zurück.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-32",
+      "lernzielId": "lz-leukozyten",
+      "typ": "zuordnen",
+      "frage": "Wie gehen die Leukocyten in der jeweiligen Lage vor? Ordne zu.",
+      "paare": [
+        {
+          "links": "Erreger sitzen im Gewebe neben einer Kapillare.",
+          "rechts": "Sie zwängen sich durch die Kapillarwand."
+        },
+        {
+          "links": "Ein Schmutzteilchen steckt in einer Schürfwunde.",
+          "rechts": "Sie fressen den Fremdkörper."
+        },
+        {
+          "links": "Die Erreger liegen stromaufwärts im Blutgefäss.",
+          "rechts": "Sie wandern aktiv gegen den Blutstrom."
+        },
+        {
+          "links": "An der entzündeten Wunde sammelt sich eine gelbliche Masse.",
+          "rechts": "Viele sind im Kampf abgestorben (Eiter)."
+        }
+      ],
+      "erklaerung": "Leukocyten bewegen sich **aktiv wie Amöben**: Sie wandern **auch gegen den Blutstrom** und **zwängen sich durch Kapillarwände** ins Gewebe. Dort **bekämpfen und fressen** sie Krankheitserreger und Fremdkörper. Viele sterben dabei ab – der **Eiter** besteht überwiegend aus abgestorbenen weissen Blutzellen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-33",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "einfachwahl",
+      "frage": "Was sind **Thrombocyten**?",
+      "optionen": [
+        "weisse Blutzellen mit gelapptem Zellkern",
+        "rote Blutzellen, die ihren Kern verloren haben",
+        "Zellbruchstücke aus dem Knochenmark",
+        "Eiweissfäden aus Fibrinogen im Blutplasma"
+      ],
+      "richtig": 2,
+      "erklaerung": "Thrombocyten (Blutplättchen) sind **kleine Zellbruchstücke**, die im Knochenmark entstehen. Weisse Blutzellen mit Zellkern sind die Leukocyten, rote Blutzellen ohne Kern die Erythrocyten. Die Eiweissfäden entstehen erst bei der Gerinnung aus Fibrinogen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-34",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "kurzantwort",
+      "frage": "Thrombocyten lösen zusammen mit Fibrinogen einen Vorgang aus, der Wunden verschliesst. Wie heisst dieser Vorgang?",
+      "akzeptiert": [
+        "Blutgerinnung",
+        "die Blutgerinnung",
+        "Gerinnung",
+        "Wundverschluss",
+        "Blutstillung"
+      ],
+      "erklaerung": "Die Thrombocyten (Blutplättchen) lösen zusammen mit dem **Fibrinogen** und weiteren Faktoren im Blutplasma die **Blutgerinnung** aus und verschliessen so Wunden.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-35",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "einfachwahl",
+      "frage": "Welche Funktion erfüllen die Thrombocyten?",
+      "optionen": [
+        "Sauerstoff an Hämoglobin binden und transportieren",
+        "Krankheitserreger bekämpfen und fressen",
+        "Blutgerinnung auslösen, Wunden verschliessen",
+        "Nährstoffe aus dem Darm zur Leber bringen"
+      ],
+      "richtig": 2,
+      "erklaerung": "Thrombocyten lösen zusammen mit Fibrinogen und weiteren Faktoren im Blutplasma die **Blutgerinnung** aus und **verschliessen Wunden**. Sauerstoff transportieren die Erythrocyten mit Hämoglobin, Erreger bekämpfen die Leukocyten, und Nährstoffe vom Darm zur Leber bringt das Blutplasma über die Pfortader.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-36",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "zahl",
+      "frage": "Wie viele Thrombocyten enthält **1 mm³** Blut ungefähr? Gib einen Wert an.",
+      "richtig": 250000,
+      "toleranz": 50000,
+      "einheit": "pro mm³",
+      "erklaerung": "In 1 mm³ Blut sind etwa **200 000–300 000 Thrombocyten**. Das ist weniger als die 4,5–5 Millionen Erythrocyten, aber viel mehr als die 5000–8000 Leukocyten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-37",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "zahl",
+      "frage": "In 1 mm³ Blut sind rund **5 Millionen** Erythrocyten und **250 000** Thrombocyten. Wie viele Erythrocyten kommen auf einen Thrombocyten?",
+      "richtig": 20,
+      "toleranz": 0,
+      "einheit": "Erythrocyten",
+      "tipp": "Streiche zuerst bei beiden Zahlen vier Nullen.",
+      "erklaerung": "5 000 000 : 250 000 = 500 : 25 = **20**. Auf einen Thrombocyten kommen also rund 20 Erythrocyten.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-38",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "wahrfalsch",
+      "frage": "Thrombocyten sind vollständige Zellen mit Zellkern, nur kleiner als die Erythrocyten.",
+      "richtig": false,
+      "erklaerung": "Die Aussage ist falsch: Thrombocyten sind **kleine Zellbruchstücke** aus dem Knochenmark, keine vollständigen Zellen. Rote und weisse Blutkörperchen sind Blutzellen, Blutplättchen sind Bruchstücke davon. Einen Zellkern haben nur die Leukocyten.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-39",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "mehrfachwahl",
+      "frage": "Was braucht es, damit das Blut gerinnt und eine Wunde verschlossen wird? Wähle alle richtigen Antworten.",
+      "optionen": [
+        "Thrombocyten",
+        "Fibrinogen aus dem Blutplasma",
+        "weitere Gerinnungsfaktoren im Blutplasma",
+        "Hämoglobin aus den Erythrocyten",
+        "Leukocyten, die Eiter bilden"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Die Thrombocyten lösen die Blutgerinnung **zusammen mit dem Fibrinogen und weiteren Faktoren im Blutplasma** aus. Hämoglobin bindet Sauerstoff und hat mit der Gerinnung nichts zu tun. Leukocyten bilden Eiter, wenn sie im Kampf gegen Erreger absterben – sie verschliessen aber keine Wunde.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-40",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "einfachwahl",
+      "frage": "Was tun die Thrombocyten, wenn ein Blutgefäss verletzt wird?",
+      "optionen": [
+        "Sie verengen das verletzte Gefäss mit ihrer Muskulatur.",
+        "Sie haften an der Wunde und verklumpen zu einem Pfropf.",
+        "Sie fressen die Erreger, die in die Wunde eindringen.",
+        "Sie bilden aus Hämoglobin unlösliche Fäden über der Wunde."
+      ],
+      "richtig": 1,
+      "erklaerung": "Thrombocyten **haften an der verletzten Gefässwand und verklumpen** zu einem ersten, noch weichen Pfropf (weisser Thrombus). Das Gefäss zieht sich selbst zusammen (Gefässverengung) – Thrombocyten haben keine Muskulatur. Erreger fressen die Leukocyten, und die Fibrinfäden entstehen aus Fibrinogen, nicht aus Hämoglobin.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-zellen-41",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "zahl",
+      "frage": "Thrombocyten sind kurzlebig: Wie viele **Tage** bleibt ein Thrombocyt ungefähr funktionstüchtig? Gib einen Wert an.",
+      "richtig": 11,
+      "toleranz": 3,
+      "einheit": "Tage",
+      "erklaerung": "Thrombocyten bleiben nur **8–14 Tage** funktionstüchtig – viel kürzer als Erythrocyten (100–120 Tage). Damit für jede Verletzung genug Blutplättchen bereitstehen (200 000–300 000 pro mm³), muss das Knochenmark laufend neue bilden.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-42",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "kurzantwort",
+      "frage": "Wie heissen die kleinen Gebilde mit der **Nummer 5**? (Fachbegriff, korrekt geschrieben)",
+      "bild": {
+        "src": "bilder/biologie/blutzellen-nummeriert.svg",
+        "alt": "Blutzellen im ungefähren Grössenverhältnis mit den Nummern 1 bis 5, ohne Beschriftung"
+      },
+      "akzeptiert": [
+        "Thrombocyten",
+        "Thrombozyten",
+        "Thrombocyt",
+        "Thrombozyt",
+        "die Thrombocyten",
+        "die Thrombozyten"
+      ],
+      "erklaerung": "Nummer 5 sind **Thrombocyten** (Blutplättchen): viel kleiner als die Blutzellen, unregelmässig geformt, denn es sind Zellbruchstücke. Schreibweise: **Th**rom**b**ocyten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-zellen-43",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "offen",
+      "frage": "An einer verschmutzten Schürfwunde arbeiten Thrombocyten und Leukocyten. Erklär, was jede der beiden Gruppen dort tut und weshalb es beide braucht.",
+      "musterloesung": "**Thrombocyten** haften an den verletzten Gefässwänden und verklumpen zu einem ersten Pfropf. Zusammen mit dem **Fibrinogen** und weiteren Faktoren im Blutplasma lösen sie die **Blutgerinnung** aus; die Wunde wird verschlossen, und die Blutung hört auf. **Leukocyten** bewegen sich aktiv wie Amöben, zwängen sich durch die Kapillarwände zur Wunde und **bekämpfen und fressen** eingedrungene Krankheitserreger und Fremdkörper (Schmutz); abgestorbene Leukocyten bilden Eiter. Beide sind nötig: Die Thrombocyten stoppen den **Blutverlust**, die Leukocyten verhindern eine **Infektion**.",
+      "stichworte": [
+        "Thrombocyten haften und verklumpen",
+        "Blutgerinnung mit Fibrinogen",
+        "Blutung stoppt",
+        "Leukocyten wandern durch Kapillarwand",
+        "Erreger und Fremdkörper fressen",
+        "Blutverlust und Infektion"
+      ],
+      "erklaerung": "Zwei Aufgaben an derselben Wunde: **Wundverschluss** (Thrombocyten) und **Abwehr** (Leukocyten). Fehlt eine Gruppe, blutet die Wunde länger bzw. entzündet sie sich leichter.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-44",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "offen",
+      "frage": "Thrombocyten sind lebenswichtig – und trotzdem können sie gefährlich werden. Erklär diesen scheinbaren Widerspruch an je einem Beispiel.",
+      "musterloesung": "Lebenswichtig: Bei einer Verletzung haften die Thrombocyten an der Wunde, verklumpen und lösen zusammen mit Fibrinogen die Blutgerinnung aus. So wird die Wunde verschlossen und wir verbluten nicht. Gefährlich: Bildet sich ein Gerinnsel innerhalb eines Gefässes, z. B. an einer rauen Stelle der Gefässwand, verstopft es das Gefäss (Thrombose). Löst es sich, kann es ein engeres Gefäss verschliessen (Embolie, z. B. in der Lunge); verstopft ein Coronargefäss, kommt es zum Herzinfarkt.",
+      "stichworte": [
+        "Wundverschluss",
+        "Blutgerinnung",
+        "nicht verbluten",
+        "Gerinnsel im Gefäss",
+        "Thrombose",
+        "Embolie oder Herzinfarkt"
+      ],
+      "erklaerung": "Es ist dieselbe Fähigkeit am richtigen oder falschen Ort: Gerinnung an der Wunde rettet Leben, ein Gerinnsel im Gefäss verstopft es. Herzinfarkt = Verstopfung eines Coronargefässes.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-45",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "einfachwahl",
+      "frage": "Bei einer Person zählt das Labor **viel mehr** Thrombocyten als normal. Welches Risiko ist dadurch am ehesten erhöht?",
+      "optionen": [
+        "Wunden bluten länger, weil sich die vielen Thrombocyten gegenseitig behindern.",
+        "Infektionen treten häufiger auf, weil Thrombocyten die Leukocyten verdrängen.",
+        "In den Gefässen bilden sich leichter Gerinnsel, es droht eine Thrombose.",
+        "Das Blut transportiert weniger Sauerstoff, weil Thrombocyten Hämoglobin binden."
+      ],
+      "richtig": 2,
+      "erklaerung": "Thrombocyten lösen die **Blutgerinnung** aus. Sind viel mehr vorhanden, gerinnt das Blut leichter – auch dort, wo es nicht soll: Im Gefäss kann sich ein Gerinnsel bilden (**Thrombose**). Mit der Abwehr (Leukocyten) und dem Sauerstofftransport (Hämoglobin in den Erythrocyten) haben Thrombocyten nichts zu tun, und länger bluten Wunden eher bei zu **wenigen** Thrombocyten. *Ergänzt:* Der Fall mit zu vielen Thrombocyten steht nicht im Material (Transferaufgabe).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-zellen-46",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "wahrfalsch",
+      "frage": "An der glatten Innenwand eines gesunden Gefässes bleiben Thrombocyten kaum hängen; leicht haften sie dagegen an verletzten oder aufgerauten Stellen – etwa durch Ablagerungen oder Giftstoffe aus dem Tabakrauch.",
+      "richtig": true,
+      "erklaerung": "Die Aussage ist wahr: Thrombocyten **haften an der verletzten Gefässwand**. Die Innenwand gesunder Gefässe ist dagegen **absolut glatt**. Ablagerungen (Arteriosklerose) oder Tabakgifte, die das Endothel angreifen, machen sie rau – dort bleiben Thrombocyten hängen, und es kann sich ein Gerinnsel im Gefäss bilden.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-zellen-47",
+      "lernzielId": "lz-thrombozyten",
+      "typ": "zuordnen",
+      "frage": "Bei der Blutgerinnung arbeiten Thrombocyten und Fibrinogen zusammen. Ordne jede Aussage dem richtigen Partner zu.",
+      "paare": [
+        {
+          "links": "kleine Zellbruchstücke aus dem Knochenmark",
+          "rechts": "Thrombocyten"
+        },
+        {
+          "links": "haften an der verletzten Gefässwand",
+          "rechts": "Thrombocyten"
+        },
+        {
+          "links": "verklumpen zu einem ersten, weichen Pfropf",
+          "rechts": "Thrombocyten"
+        },
+        {
+          "links": "Eiweiss, das im Blutplasma gelöst ist",
+          "rechts": "Fibrinogen"
+        },
+        {
+          "links": "wird zu unlöslichen Fäden umgewandelt",
+          "rechts": "Fibrinogen"
+        },
+        {
+          "links": "Blutserum ist Blutplasma ohne diesen Stoff",
+          "rechts": "Fibrinogen"
+        }
+      ],
+      "erklaerung": "Die **Thrombocyten** sind Zellbruchstücke; sie haften an der verletzten Gefässwand und verklumpen zum ersten Pfropf. Das **Fibrinogen** ist ein gelöstes Plasmaeiweiss; bei der Gerinnung wird es zu unlöslichen Fibrinfäden, und im Serum fehlt es. Erst beide zusammen verschliessen die Wunde dauerhaft.",
+      "schwierigkeit": 2
+    }
+  ]
+}

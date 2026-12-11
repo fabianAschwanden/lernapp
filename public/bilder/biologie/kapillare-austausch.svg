@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+  <rect width="600" height="470" fill="#fff"/>
+  <defs>
+    <linearGradient id="kap" x1="110" y1="0" x2="490" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d62828"/>
+      <stop offset=".5" stop-color="#7a3b7e"/>
+      <stop offset="1" stop-color="#1d4e89"/>
+    </linearGradient>
+    <marker id="pr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d62828"/></marker>
+    <marker id="pb" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4e89"/></marker>
+    <marker id="pg" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3f7d4e"/></marker>
+    <marker id="pw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker>
+  </defs>
+
+  <!-- Gewebe -->
+  <rect x="0" y="62" width="600" height="250" fill="#f6ecd9"/>
+  <text x="590" y="300" font-size="17" font-weight="600" text-anchor="end" fill="#7a6440">Gewebe</text>
+
+  <!-- Lymphgefäss (blind beginnend, führt nach oben weg) -->
+  <path d="M286 0 V158 A14 14 0 0 0 314 158 V0" fill="#dcefe0" stroke="#3f7d4e" stroke-width="3"/>
+  <path d="M300 150 V18" stroke="#3f7d4e" stroke-width="4" marker-end="url(#pg)"/>
+  <path d="M350 170 Q330 160 318 146" fill="none" stroke="#3f7d4e" stroke-width="3" marker-end="url(#pg)"/>
+  <text x="324" y="26" font-size="18" font-weight="700" fill="#3f7d4e">Lymphgefäss</text>
+  <text x="324" y="48" font-size="18" font-weight="700" fill="#3f7d4e">10 %</text>
+
+  <!-- Arteriole, Kapillare, Venole -->
+  <rect x="0" y="192" width="118" height="56" fill="#d62828"/>
+  <rect x="482" y="192" width="118" height="56" fill="#1d4e89"/>
+  <rect x="110" y="204" width="380" height="32" rx="4" fill="url(#kap)"/>
+  <ellipse cx="160" cy="220" rx="9" ry="6" fill="#9e1b1b"/>
+  <ellipse cx="440" cy="220" rx="9" ry="6" fill="#163a66"/>
+  <path d="M220 220 H380" stroke="#fff" stroke-width="4" marker-end="url(#pw)"/>
+  <path d="M20 220 H90" stroke="#fff" stroke-width="4" marker-end="url(#pw)"/>
+  <path d="M510 220 H580" stroke="#fff" stroke-width="4" marker-end="url(#pw)"/>
+
+  <!-- arterieller Teil: hinaus -->
+  <path d="M150 200 V124" stroke="#d62828" stroke-width="5" marker-end="url(#pr)"/>
+  <path d="M210 200 V124" stroke="#d62828" stroke-width="5" marker-end="url(#pr)"/>
+  <text x="180" y="88" font-size="17" font-weight="700" text-anchor="middle" fill="#d62828">Wasser, O2,</text>
+  <text x="180" y="109" font-size="17" font-weight="700" text-anchor="middle" fill="#d62828">Nährstoffe</text>
+
+  <!-- venöser Teil: zurück -->
+  <path d="M390 124 V198" stroke="#1d4e89" stroke-width="5" marker-end="url(#pb)"/>
+  <path d="M450 124 V198" stroke="#1d4e89" stroke-width="5" marker-end="url(#pb)"/>
+  <text x="420" y="88" font-size="17" font-weight="700" text-anchor="middle" fill="#1d4e89">Wasser, CO2,</text>
+  <text x="420" y="109" font-size="17" font-weight="700" text-anchor="middle" fill="#1d4e89">Abfallstoffe</text>
+  <text x="462" y="165" font-size="18" font-weight="700" fill="#1d4e89">90 %</text>
+
+  <!-- Beschriftungen unter den Gefässen -->
+  <text x="59" y="276" font-size="17" font-weight="600" text-anchor="middle" fill="#2b2f36">Arteriole</text>
+  <text x="300" y="276" font-size="17" font-weight="600" text-anchor="middle" fill="#2b2f36">Kapillare</text>
+  <text x="541" y="276" font-size="17" font-weight="600" text-anchor="middle" fill="#2b2f36">Venole</text>
+
+  <!-- Kästen -->
+  <rect x="10" y="326" width="280" height="64" rx="8" fill="#fff" stroke="#d62828" stroke-width="2"/>
+  <text x="150" y="352" font-size="17" font-weight="700" text-anchor="middle" fill="#d62828">arterieller Teil</text>
+  <text x="150" y="376" font-size="16" text-anchor="middle" fill="#2b2f36">Blutdruck grösser als Sog</text>
+  <rect x="310" y="326" width="280" height="64" rx="8" fill="#fff" stroke="#1d4e89" stroke-width="2"/>
+  <text x="450" y="352" font-size="17" font-weight="700" text-anchor="middle" fill="#1d4e89">venöser Teil</text>
+  <text x="450" y="376" font-size="16" text-anchor="middle" fill="#2b2f36">Sog grösser als Blutdruck</text>
+  <text x="300" y="420" font-size="16" text-anchor="middle" fill="#2b2f36">Sog = osmotische Wirkung der Plasmaproteine</text>
+  <text x="300" y="448" font-size="16" text-anchor="middle" fill="#2b2f36">täglich ca. 20 l hinaus, 18 l zurück, 2 l über die Lymphe</text>
+</svg>

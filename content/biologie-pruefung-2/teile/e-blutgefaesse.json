@@ -1,0 +1,687 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-gefaesse-bau",
+      "zusammenfassung": "### Drei Wandschichten bei Arterien und Venen\n\n| Schicht | Bau | Aufgabe |\n|---|---|---|\n| **aussen** | **Bindegewebe** | hält das Gefäss, verbindet es mit der Umgebung |\n| **Mitte** | **glatte Muskulatur** und **elastische Fasern** | Muskulatur verengt oder erweitert das Gefäss; elastische Fasern machen die Wand dehnbar (Windkessel) |\n| **innen** | einschichtiges **Epithel (Endothel)** und etwas Bindegewebe | kleidet das Gefäss aus |\n\n- Die **innere Oberfläche ist absolut glatt**: Unebenheiten würden den Blutstrom bremsen und zu **Ablagerungen** führen.\n- Die Zellen der Gefässwand werden durch **eigene Kapillaren** versorgt; nur bei sehr feinen Gefässen genügt die Diffusion aus dem Blut im Gefäss.\n- **Arteriolen** und **Venolen** (kleinste Arterien bzw. Venen): Die Mittelschicht besteht nur aus **einer Lage Muskelzellen**.\n- **Kapillaren**: Die hauchdünne Wand besteht **nur aus dem einschichtigen Endothel** (ganz flache Zellen) – keine Muskulatur, kein Bindegewebe aussen.\n\n### Vergleich der Gefässe\n\n| | Arterien | Arteriolen | Kapillaren | Venolen | Venen |\n|---|---|---|---|---|---|\n| Wanddicke | **1–2,5 mm** | 20 µm | **1 µm** | 10 µm | **0,5–1,5 mm** |\n| Durchmesser | **4–25 mm** | 40 µm | **ca. 10 µm** (feinste < 7 µm) | 60 µm | **5–30 mm** |\n\n| | Arterie | Vene | Kapillare |\n|---|---|---|---|\n| Wand | **dick**, kräftige Muskelschicht | **dünn**, schwächere Muskelschicht | nur Endothel |\n| Hohlraum | eher klein, rund | **grösser**, oft unregelmässig | so eng, dass sich Erythrocyten teils verformen |\n| Blutdruck | **hoch** | niedrig | fällt praktisch auf null |\n| Fliessgeschwindigkeit | schnell | langsamer | am langsamsten |\n| Besonderheit | elastisch (Windkessel) | **Venenklappen**; enthalten mit den Venolen **60–70 % des Bluts** | Ort des Stoffaustauschs |\n\n> **Venen sind grösser – Arterien sind dickwandiger!** Nicht verwechseln: Der Durchmesser ist bei den Venen etwas grösser, die Wand ist bei den Arterien dicker, weil sie einen **höheren Druck** aushalten müssen.\n\n### Die Aorta\n\nDie **Aorta** (Hauptschlagader) ist die grösste Arterie: Durchmesser etwa **2,5–3,5 cm**, Länge **30–40 cm**, geformt wie ein aufrechter **Spazierstock** (Bogen am Anfang, dann gerade nach unten bis ins Becken).\n\n### Schreibweise\n\n**Arterie, Arteriole, Kapillare, Venole, Vene, Endothel, Epithel, elastische Fasern**",
+      "merksaetze": [
+        "Arterien und Venen haben drei Wandschichten: aussen Bindegewebe, in der Mitte glatte Muskulatur und elastische Fasern, innen das Endothel (einschichtiges Epithel).",
+        "Venen sind grösser, Arterien dickwandiger: Arterien müssen den höheren Druck aushalten (Wand 1–2,5 mm gegenüber 0,5–1,5 mm).",
+        "Kapillaren bestehen nur aus dem einschichtigen Endothel (Wand ca. 1 µm, Durchmesser ca. 10 µm).",
+        "Venen haben eine schwächere Muskelschicht, Klappen und langsameren Blutfluss; Venen und Venolen enthalten 60–70 % des Bluts.",
+        "Die Innenwand aller Gefässe ist absolut glatt – Unebenheiten würden den Blutstrom bremsen und zu Ablagerungen führen."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/gefaesse-querschnitt-beschriftet.svg",
+          "alt": "Querschnitte von Arterie, Vene und Kapillare. Arterie und Vene zeigen je drei Schichten: aussen Bindegewebe, in der Mitte glatte Muskulatur und elastische Fasern, innen Endothel. Die Arterie hat eine dicke Wand und einen kleinen runden Hohlraum, die Vene ist grösser mit dünner Wand und unregelmässigem Hohlraum. Die stark vergrösserte Kapillare besteht nur aus einer Zellschicht (Endothel) und enthält einen Erythrocyten.",
+          "legende": "Arterie, Vene und Kapillare im Querschnitt (schematisch, nicht massstäblich)"
+        }
+      ]
+    },
+    {
+      "id": "lz-windkessel",
+      "zusammenfassung": "### Das Problem: Das Herz pumpt stossweise\n\nDas Herz drückt **nur während der Systole** Blut in die Gefässe. Wären die Arterien **starre Röhren**, käme der Blutstrom bei **jeder Diastole kurz zum Stillstand** («stop and go»).\n\n### Die Lösung: elastische Arterien\n\nDie Wand der **Aorta** und der **grossen Arterien** ist dank ihrer **elastischen Fasern** dehnbar.\n\n1. **Kammer-Systole:** Die linke Kammer presst Blut in die Aorta. Die Aortenwand wird **gedehnt** und nimmt einen **Teil des ausgeworfenen Bluts auf** (speichert es).\n2. **Kammer-Diastole:** Die **Taschenklappe** (Aortenklappe) ist geschlossen. Die Aorta **zieht sich wieder zusammen** und **stösst das gespeicherte Blut weiter**.\n3. Dadurch dehnt sich der **nächste Gefässabschnitt** usw. – eine **Pulswelle** läuft vom Herzen über die Arterien Richtung Peripherie (den Puls kannst du z. B. am Handgelenk tasten).\n\n**Ergebnis:** Das Blut fliesst **kontinuierlich** und relativ gleichmässig. Der Druck in den Arterien sinkt in der Diastole **nicht auf null**, sondern nur auf etwa **70–80 mm Hg** – das ist der **diastolische Wert** der Blutdruckmessung (z. B. 120/**80** mm Hg).\n\n> Elastische Arterienwand: in der Systole **dehnen und speichern**, in der Diastole **zusammenziehen und weiterschieben** → kontinuierlicher Blutstrom statt «stop and go».\n\n### Woher kommt der Name?\n\nEin **Windkessel** ist ein teilweise mit **Luft gefüllter Ausgleichsbehälter** an **Kolbenpumpen**, wie sie früher z. B. die **Feuerwehr** benutzte. Die Luft wird bei jedem Kolbenstoss zusammengedrückt und schiebt das Wasser in der Pause weiter – so kommt das Wasser **nicht stossweise, sondern kontinuierlich** aus dem Schlauch.\n\n| Feuerwehrpumpe | Kreislauf |\n|---|---|\n| Kolbenpumpe (stossweise) | Herz, linke Kammer (stossweise) |\n| Luftpolster im Windkessel | elastische Wand von Aorta und grossen Arterien |\n| gleichmässiger Wasserstrahl | kontinuierlicher Blutstrom |\n\n### Druck im Kreislauf\n\n- Starke **Druckschwankungen** gibt es in Herz, **Aorta und Arterien** (bis ca. 120 mm Hg) – sie entstehen durch das stossweise Pumpen des Herzens.\n- In Arteriolen und Kapillaren fällt der Druck stark ab; in den **Venen** ist er **niedrig**. Im Körperkreislauf ist der Druck höher als im Lungenkreislauf.\n\n### Transfer: steife Arterien\n\n*Ergänzt:* Bei **Arteriosklerose** (Arterienverkalkung, häufiger im Alter) werden die Arterienwände steifer. Sie speichern in der Systole weniger Blut: Der **systolische Druck steigt** stärker an, in der Diastole fällt der Druck stärker ab (der Abstand zwischen oberem und unterem Wert wird grösser), das Herz muss gegen einen höheren Druck arbeiten. Das passt dazu, dass im Alter vor allem der **obere (systolische) Wert** ansteigt (ca. 150/80 statt 120/70 mm Hg).",
+      "merksaetze": [
+        "Windkesselfunktion: Die elastische Aorta wird in der Systole gedehnt und speichert Blut; in der Diastole zieht sie sich zusammen und schiebt es weiter.",
+        "Dadurch fliesst das Blut in den Arterien kontinuierlich statt stossweise, und eine Pulswelle läuft Richtung Peripherie.",
+        "Dank dem Windkessel sinkt der Druck in den Arterien in der Diastole nicht auf null, sondern nur auf 70–80 mm Hg.",
+        "Wären die Arterien starre Röhren, käme der Blutstrom bei jeder Diastole zum Stillstand.",
+        "Der Name stammt vom luftgefüllten Ausgleichsbehälter an Feuerwehr-Kolbenpumpen, der das Wasser gleichmässig fliessen lässt."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/windkessel.svg",
+          "alt": "Linke Kammer, Taschenklappe und Aorta in zwei Zuständen. Links Kammer-Systole: Die Kammer zieht sich zusammen, die Taschenklappe ist offen, die Aorta wird nach aussen gedehnt und speichert Blut. Rechts Kammer-Diastole: Die Taschenklappe ist geschlossen, die Aorta zieht sich zusammen und schiebt das Blut weiter.",
+          "legende": "Windkesselfunktion der Aorta (vgl. Lehrbuch Abb. 7-9)"
+        }
+      ]
+    },
+    {
+      "id": "lz-venenklappen",
+      "zusammenfassung": "### Das Problem: kaum Druck in den Venen\n\nIn den Kapillaren sinkt der Blutdruck **praktisch auf null**. Der **Rücktransport** des Bluts zum Herzen ist deshalb schwierig – vor allem aus den **Beinen**, wo das Blut gegen die Schwerkraft nach oben muss.\n\n### Venenklappen\n\n- **Feine Taschen des Epithels** (Innenschicht der Venenwand), die **gleich funktionieren wie die Taschenklappen im Herz**.\n- Vorhanden in den **grossen Venen des Körperkreislaufs**.\n- Fliesst das Blut **Richtung Herz**, werden die Taschen an die Wand gedrückt → Klappe **offen**.\n- Will das Blut **zurückfliessen**, füllen sich die Taschen mit Blut, ihre Ränder legen sich aneinander → Klappe **geschlossen**.\n- Folge: Jeder Venenabschnitt kann nur **von unten gefüllt** und **nach oben entleert** werden. Die Klappen erzeugen selbst keinen Druck – sie geben nur die **Richtung** vor.\n\n### Helfer beim Rücktransport\n\n| Mechanismus | So wirkt er |\n|---|---|\n| **Muskelpumpe** | Skelettmuskeln kontrahieren, werden **kürzer und dicker** und drücken auf die Vene → Blut wird Richtung Herz gepresst. Bei Entspannung füllt sich die Vene von unten (von der Peripherie her) wieder. |\n| **Pulswelle der benachbarten Arterie** | Viele Venen liegen mit einer Arterie in einer **gemeinsamen Bindegewebshülle**. Die Pulswelle drückt die Vene an einer Stelle zusammen und presst das Blut in den nächsten Abschnitt. |\n| **Sogwirkung des Herzens** | Die Vorhöfe saugen Blut aus den grossen Venen an. |\n\nBeim Zusammendrücken einer Vene öffnet sich die **obere** Klappe, die **untere** schliesst sich – das Blut kann nur zum Herzen ausweichen.\n\n*Ergänzt:* Wer lange regungslos steht, dem fehlt die Muskelpumpe: Blut sammelt sich in den Beinvenen, weniger fliesst zum Herzen zurück – es kann einem schwindlig werden.\n\n### Warum haben Arterien keine Klappen?\n\nIn den Arterien treibt der **hohe Druck** des Herzens das Blut immer **vom Herzen weg**; die Windkesselfunktion hält den Strom auch in der Diastole aufrecht. Ein Zurückfliessen in die Kammer verhindert die **Taschenklappe** am Ausgang des Herzens. In den Venen dagegen ist der Druck so tief, dass das Blut ohne Klappen zurücksacken würde.\n\n### Versuch am Handrücken\n\n1. Arm kreisen lassen, Hand mit der Handfläche nach unten auf den Tisch legen.\n2. Mit dem **Mittelfinger** ein gut sichtbares Gefäss abdrücken, mit dem **Zeigefinger** das Blut **Richtung Arm ausstreichen**.\n3. **Beobachtung:** Das ausgestrichene Stück **bleibt leer** – von oben (Arm) fliesst kein Blut zurück, weil eine **Venenklappe** schliesst; von unten kommt nichts, weil der Mittelfinger abdrückt.\n4. **Mittelfinger loslassen:** Das Stück füllt sich **sofort von der Hand her**.\n\n**Deutung:** Das Blut fliesst nur **Richtung Herz** → es ist eine **Vene** (gut sichtbar, oberflächlich).\n\n### Krampfadern (Varizen)\n\nSichtbare, **erweiterte, geschlängelte und verlängerte Venen**, meist in den **Beinen**; **Besenreiser** sind Krampfadern kleiner Venen.\n\n**Teufelskreis:** (ererbte) **Venenwandschwäche** → Vene wird weiter → Klappen **schliessen nicht mehr vollständig** → Blut fliesst zurück und **staut sich** → Druck dehnt die Vene noch mehr → Klappen schliessen noch schlechter → …\n\n- Folge: **Ödeme** in den Beinen (Rückstau → mehr Wasser aus den Kapillaren ins Gewebe; siehe Stoffaustausch).\n- **Sport und Bewegung** beugen vor: Die **Muskelpumpe** fördert das Blut zum Herzen, es staut sich weniger.\n- **Langes Sonnenbaden meiden**: Wärme **erweitert die Gefässe** (v. a. die oberflächlichen; der Körper gibt so Wärme ab) → die Klappen schliessen noch schlechter.",
+      "merksaetze": [
+        "Venenklappen sind Taschen des Epithels und funktionieren wie die Taschenklappen im Herz: Sie lassen das Blut nur Richtung Herz fliessen.",
+        "Den Rücktransport in den Venen unterstützen die Muskelpumpe, die Pulswelle der benachbarten Arterie und die Sogwirkung des Herzens.",
+        "Muskelpumpe: Der angespannte Muskel wird dicker und drückt auf die Vene – obere Klappe offen, untere zu, das Blut fliesst zum Herzen.",
+        "Arterien brauchen keine Klappen, weil der hohe Druck des Herzens das Blut immer vom Herzen wegtreibt.",
+        "Krampfadern: Venenwandschwäche → Klappen schliessen nicht → Rückstau → Vene wird weiter (Teufelskreis); Bewegung hilft, Sonnenbaden schadet."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/venenklappen.svg",
+          "alt": "Eine Vene mit zwei Venenklappen zwischen zwei Skelettmuskeln. Links sind die Muskeln entspannt: obere Klappe geschlossen, untere offen, die Vene füllt sich von unten. Rechts sind die Muskeln angespannt und dicker, sie drücken die Vene zusammen: obere Klappe offen, untere geschlossen, das Blut wird zum Herzen gepresst.",
+          "legende": "Muskelpumpe und Venenklappen (vgl. Arbeitsblatt Aufgabe 7c und Lehrbuch Abb. 7-12)"
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-gef-01",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "zuordnen",
+      "frage": "Ordne den Nummern 1 bis 4 der Abbildung den richtigen Begriff zu.",
+      "bild": {
+        "src": "bilder/biologie/gefaesse-querschnitt-nummeriert.svg",
+        "alt": "Drei Blutgefässe im Querschnitt, mit A, B und C bezeichnet, dazu die Nummern 1 bis 4, ohne Beschriftung"
+      },
+      "paare": [
+        { "links": "Nummer 1", "rechts": "Bindegewebe" },
+        { "links": "Nummer 2", "rechts": "glatte Muskulatur und elastische Fasern" },
+        { "links": "Nummer 3", "rechts": "Endothel (einschichtiges Epithel)" },
+        { "links": "Nummer 4", "rechts": "Erythrocyt" }
+      ],
+      "erklaerung": "Arterie und Vene haben dieselben drei Schichten: **1 aussen Bindegewebe**, **2 in der Mitte glatte Muskulatur und elastische Fasern**, **3 innen das Endothel**. Die Kapillare (C) besteht **nur aus Schicht 3**, dem einschichtigen Endothel. **4** ist ein Erythrocyt, der fast den ganzen Hohlraum der Kapillare ausfüllt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-02",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "einfachwahl",
+      "frage": "Die Abbildung zeigt drei Blutgefässe im Querschnitt (A, B, C). Welche Zuordnung stimmt?",
+      "bild": {
+        "src": "bilder/biologie/gefaesse-querschnitt-nummeriert.svg",
+        "alt": "Drei Blutgefässe im Querschnitt, mit A, B und C bezeichnet, dazu die Nummern 1 bis 4, ohne Beschriftung"
+      },
+      "optionen": [
+        "A Vene, B Arterie, C Kapillare",
+        "A Arterie, B Vene, C Kapillare",
+        "A Arterie, B Kapillare, C Vene",
+        "A Kapillare, B Vene, C Arterie"
+      ],
+      "richtig": 1,
+      "erklaerung": "**A** hat eine **dicke Wand** mit kräftiger Mittelschicht und einen eher kleinen, runden Hohlraum → **Arterie**. **B** ist **grösser**, hat aber eine **dünne Wand** und einen unregelmässigen Hohlraum → **Vene**. **C** besteht nur aus **einer Zellschicht** und ist so eng, dass gerade ein Erythrocyt hindurchpasst → **Kapillare**. Wer A und B vertauscht, verwechselt «grösser» mit «dickwandiger».",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-03",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "zuordnen",
+      "frage": "Ordne jedes Merkmal dem passenden Blutgefäss zu.",
+      "paare": [
+        { "links": "Wand 1–2,5 mm dick, kräftige Muskelschicht", "rechts": "Arterie" },
+        { "links": "Wand nur aus einschichtigem Endothel (ca. 1 µm)", "rechts": "Kapillare" },
+        { "links": "besitzt Klappen gegen das Zurückfliessen", "rechts": "Vene" },
+        { "links": "Durchmesser 5–30 mm, Wand 0,5–1,5 mm", "rechts": "Vene" },
+        { "links": "Durchmesser ca. 10 µm, Erythrocyten verformen sich teils", "rechts": "Kapillare" },
+        { "links": "muss den höchsten Blutdruck aushalten", "rechts": "Arterie" }
+      ],
+      "erklaerung": "**Arterien** führen das Blut mit hohem Druck vom Herzen weg → dicke, muskulöse Wand (1–2,5 mm). **Venen** sind grösser (5–30 mm), aber dünnwandiger (0,5–1,5 mm) und haben **Klappen**, weil ihr Druck tief ist. **Kapillaren** sind die feinsten Gefässe (ca. 10 µm, feinste < 7 µm) mit einer Wand aus nur einer Zellschicht (1 µm) – ideal für den Stoffaustausch.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-04",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "wahrfalsch",
+      "frage": "Die Wand einer Kapillare besteht wie bei Arterien und Venen aus drei Schichten.",
+      "richtig": false,
+      "erklaerung": "Nur **Arterien und Venen** haben die dreischichtige Wand (Bindegewebe, glatte Muskulatur mit elastischen Fasern, Endothel). Die hauchdünne Wand der **Kapillaren** besteht **nur aus dem einschichtigen Endothel** (ca. 1 µm) – so können Stoffe leicht hindurch.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-05",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "einfachwahl",
+      "frage": "Welche Aussage zum Vergleich der Arterien mit den entsprechenden Venen stimmt?",
+      "optionen": [
+        "Arterien sind grösser und haben auch die dickere Wand.",
+        "Arterien sind grösser, Venen haben die dickere Wand.",
+        "Venen sind grösser, Arterien haben die dickere Wand.",
+        "Venen sind grösser und haben auch die dickere Wand."
+      ],
+      "richtig": 2,
+      "erklaerung": "Merke: **Venen sind grösser – Arterien dickwandiger.** Venen: Durchmesser 5–30 mm, Wand 0,5–1,5 mm. Arterien: Durchmesser 4–25 mm, Wand 1–2,5 mm. Die dickere Wand brauchen die Arterien, weil sie einen **höheren Druck** aushalten müssen. Die Verwechslung «Arterien sind grösser» ist ein häufiger Fehler.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-06",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "mehrfachwahl",
+      "frage": "Was findet man in der **mittleren Schicht** der Wand von Arterien und Venen?",
+      "optionen": [
+        "quergestreifte Skelettmuskulatur",
+        "glatte Muskulatur",
+        "Knorpelspangen",
+        "elastische Fasern",
+        "das einschichtige Endothel"
+      ],
+      "richtig": [1, 3],
+      "erklaerung": "Die Mittelschicht besteht aus **glatter Muskulatur** (verengt oder erweitert das Gefäss) und **elastischen Fasern** (machen die Wand dehnbar). Skelettmuskulatur liegt ausserhalb der Gefässe (Muskelpumpe), Knorpelspangen gibt es in der Luftröhre, und das Endothel bildet die **Innenschicht**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-07",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst die einschichtige Zellschicht, die alle Blutgefässe innen auskleidet und bei den Kapillaren die ganze Wand bildet?",
+      "akzeptiert": ["Endothel", "das Endothel", "Endothelschicht", "Endothelzellen", "Gefässendothel", "einschichtiges Endothel", "Epithel", "das Epithel", "einschichtiges Epithel"],
+      "erklaerung": "Das **Endothel** ist ein einschichtiges Epithel aus ganz flachen Zellen. Bei Arterien und Venen bildet es zusammen mit etwas Bindegewebe die **Innenschicht**, bei den Kapillaren ist es die **einzige** Schicht.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-08",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Gefässe nach ihrer **Wanddicke** – von der dicksten zur dünnsten Wand.",
+      "elemente": ["Arterie", "Vene", "Arteriole", "Venole", "Kapillare"],
+      "erklaerung": "Wanddicken laut Tabelle: **Arterie 1–2,5 mm** > **Vene 0,5–1,5 mm** > **Arteriole 20 µm** > **Venole 10 µm** > **Kapillare 1 µm**. Arterien sind jeweils dickwandiger als die entsprechenden Venen, weil der Druck dort höher ist. Achtung: 1 mm = 1000 µm.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-09",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "zahl",
+      "frage": "Welchen Durchmesser hat die **Aorta** beim erwachsenen Menschen etwa?",
+      "richtig": 3,
+      "toleranz": 0.5,
+      "einheit": "cm",
+      "erklaerung": "Die Aorta (Hauptschlagader) ist die grösste Arterie: Durchmesser etwa **2,5–3,5 cm**, Länge 30–40 cm. Sie hat die Form eines aufrechten Spazierstocks (Aortenbogen, dann gerade nach unten bis ins Becken).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-10",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "einfachwahl",
+      "frage": "Warum ist die Wand der Arterien dicker als die Wand der entsprechenden Venen?",
+      "optionen": [
+        "Arterien führen nur sauerstoffreiches Blut, und Sauerstoff greift die Wand an.",
+        "In den Arterien findet der Stoffaustausch statt, dafür braucht es viel Gewebe.",
+        "Arterien liegen näher an der Haut und müssen vor Stössen geschützt werden.",
+        "Arterien müssen einen höheren Blutdruck aushalten."
+      ],
+      "richtig": 3,
+      "erklaerung": "Das Blut kommt in den Arterien direkt vom Herzen und steht unter **hohem Druck** – die Wand muss ihm standhalten. Die anderen Begründungen stimmen nicht: Die Lungenarterien führen sauerstoff**armes** Blut, der Stoffaustausch geschieht in den **Kapillaren**, und gut sichtbar unter der Haut liegen eher Venen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-11",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "einfachwahl",
+      "frage": "Warum ist die innere Oberfläche der Blutgefässe absolut glatt?",
+      "optionen": [
+        "Unebenheiten würden den Blutstrom bremsen und zu Ablagerungen führen.",
+        "Nur durch eine glatte Wand kann Sauerstoff aus Arterien und Venen ins Gewebe diffundieren.",
+        "Die glatte Muskulatur der Mittelschicht reicht bis an die Innenseite und macht sie glatt.",
+        "Eine glatte Wand verhindert, dass Erythrocyten in die Gefässwand einwachsen und sich teilen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Lehrbuch würden **Unebenheiten den Blutstrom bremsen und zu Ablagerungen führen**. Der Stoffaustausch geschieht nicht durch die Wand von Arterien und Venen, sondern in den Kapillaren; die Innenschicht ist das Endothel, nicht die Muskulatur; und Erythrocyten haben keinen Zellkern und teilen sich nicht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-12",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen treffen auf **Venen** im Vergleich zu den entsprechenden Arterien zu?",
+      "optionen": [
+        "Ihre Muskelschicht ist schwächer.",
+        "In ihnen herrscht ein höherer Blutdruck.",
+        "Das Blut fliesst in ihnen langsamer.",
+        "Sie enthalten zusammen mit den Venolen 60–70 % des Bluts.",
+        "Ihre Wand ist dicker, weil sie das Blut gegen die Schwerkraft tragen.",
+        "Die grossen Venen des Körperkreislaufs besitzen Klappen."
+      ],
+      "richtig": [0, 2, 3, 5],
+      "erklaerung": "Venen haben eine **schwächere Muskelschicht**, weil der Druck in ihnen **kleiner** ist; das Blut fliesst **langsamer**; Venen und Venolen enthalten **60–70 % des Bluts**; die grossen Venen des Körperkreislaufs haben **Venenklappen**. Ihre Wand ist aber **dünner**, nicht dicker – dickwandiger sind die Arterien.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-13",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "einfachwahl",
+      "frage": "Bei Hitze wird die Haut stärker durchblutet. Welcher Teil der Gefässwand der zuführenden Arterien bzw. Arteriolen macht das möglich?",
+      "optionen": [
+        "das Bindegewebe der Aussenschicht, das sich zusammenzieht",
+        "die glatte Muskulatur der Mittelschicht, die sich entspannt",
+        "das Endothel der Innenschicht, das dünner wird",
+        "die Venenklappen, die sich öffnen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Mit der **glatten Muskulatur** ihrer Mittelschicht können Arterien und Arteriolen ihren Durchmesser verändern (gesteuert über Nerven): **entspannt** sich die Muskulatur, wird das Gefäss **weiter** und das Organ stärker durchblutet. Bindegewebe und Endothel verändern die Weite nicht, und Venenklappen gibt es nur in Venen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-14",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "einfachwahl",
+      "frage": "Bei einer Operation liegen zwei benachbarte Gefässe frei: Gefäss X ist etwas kleiner und hat eine dicke, muskulöse Wand. Gefäss Y ist etwas grösser und hat eine deutlich dünnere Wand. Welche Deutung stimmt?",
+      "optionen": [
+        "X ist eine Vene, Y eine Arterie – Venen brauchen eine dicke Wand, weil sie das Blut gegen die Schwerkraft heben.",
+        "X ist eine Arterie, Y eine Vene – Venen sind grösser, weil sie sauerstoffarmes Blut führen.",
+        "X ist eine Kapillare, Y eine Arterie – Kapillaren haben die dickste Wand für den Stoffaustausch.",
+        "X ist eine Arterie, Y eine Vene – die dicke Wand hält den hohen Druck aus."
+      ],
+      "richtig": 3,
+      "erklaerung": "**Venen sind grösser, Arterien dickwandiger.** X ist also die Arterie: Ihre dicke Wand hält den **hohen Druck** aus. Y ist die Vene: grösser, aber dünnwandig, weil der Druck tief ist. Der Sauerstoffgehalt bestimmt weder Grösse noch Namen (Lungenvenen führen sauerstoffreiches Blut), und Kapillaren sind mikroskopisch klein mit nur einer Zellschicht.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-15",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "offen",
+      "frage": "Erkläre den Zusammenhang zwischen Bau und Funktion: Weshalb ist die Wand der Arterien dick, die der Venen dünn und die der Kapillaren hauchdünn?",
+      "musterloesung": "**Arterien** führen das Blut direkt vom Herzen weg und stehen unter **hohem Druck**. Ihre dicke Wand (1–2,5 mm) mit kräftiger glatter Muskulatur und elastischen Fasern hält diesem Druck stand, kann die Gefässweite regulieren und sich dehnen (Windkessel). **Venen** führen das Blut zum Herzen zurück; der Druck ist **niedrig**, deshalb genügt eine dünnere Wand (0,5–1,5 mm) mit schwächerer Muskelschicht – dafür haben sie Klappen. **Kapillaren** sind der Ort des **Stoffaustauschs**: Ihre Wand besteht nur aus dem einschichtigen Endothel (ca. 1 µm), damit Stoffe wie O2, CO2 und Nährstoffe einen möglichst kurzen Weg haben.",
+      "stichworte": ["hoher Druck", "dicke Muskelschicht", "elastisch", "niedriger Druck", "Venenklappen", "Stoffaustausch", "nur Endothel", "kurzer Weg"],
+      "erklaerung": "Der Bau jedes Gefässes passt zu seiner Aufgabe: Druck aushalten (Arterie), Blut mit wenig Druck zurückführen (Vene), Stoffe austauschen (Kapillare).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-16",
+      "lernzielId": "lz-gefaesse-bau",
+      "typ": "offen",
+      "frage": "Eine Mitschülerin behauptet: «Arterien sind grösser als Venen, weil das Blut in ihnen mit hohem Druck fliesst.» Nimm Stellung und korrigiere die Aussage.",
+      "musterloesung": "Die Aussage verwechselt **Grösse** und **Wanddicke**. Venen sind **grösser** als die entsprechenden Arterien (Durchmesser 5–30 mm gegenüber 4–25 mm), Arterien sind dafür **dickwandiger** (1–2,5 mm gegenüber 0,5–1,5 mm). Der hohe Druck erklärt die **dicke Wand** der Arterien, nicht einen grösseren Durchmesser. Venen sind dünnwandig, weil der Druck dort tief ist; weil sie weit sind, enthalten sie zusammen mit den Venolen sogar 60–70 % des Bluts.",
+      "stichworte": ["Venen grösser", "Arterien dickwandiger", "Durchmesser", "Wanddicke", "hoher Druck", "60–70 %"],
+      "erklaerung": "Merksatz aus dem Unterricht: «Venen sind etwas grösser und **nicht** die Arterien!» – Arterien haben die dickere Wand.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-17",
+      "lernzielId": "lz-windkessel",
+      "typ": "einfachwahl",
+      "frage": "Welche Eigenschaft der grossen Arterien sorgt dafür, dass das Blut in ihnen kontinuierlich und nicht stossweise fliesst?",
+      "optionen": [
+        "die Schwerkraft, weil das Blut in den meisten Arterien nach unten fliesst",
+        "Klappen, die in regelmässigen Abständen in den Arterien sitzen",
+        "die Elastizität ihrer Wand",
+        "die besonders glatte Innenwand, die keine Reibung erzeugt"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die **elastische Wand** von Aorta und grossen Arterien dehnt sich in der Systole, speichert Blut und schiebt es in der Diastole weiter (**Windkesselfunktion**). Die Schwerkraft erklärt es nicht – das Blut fliesst auch kontinuierlich zum Kopf hinauf. Arterien haben keine Klappen, und eine glatte Wand verhindert keinen Stillstand in der Diastole.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-18",
+      "lernzielId": "lz-windkessel",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Vorgänge der Windkesselfunktion in die richtige Reihenfolge – beginnend mit der Kammer-Systole.",
+      "elemente": [
+        "Die linke Kammer presst Blut in die Aorta.",
+        "Die elastische Aortenwand wird gedehnt und nimmt einen Teil des Bluts auf.",
+        "Die Kammer erschlafft (Diastole), die Taschenklappe schliesst sich.",
+        "Die Aorta zieht sich zusammen und schiebt das gespeicherte Blut weiter.",
+        "Der nächste Arterienabschnitt dehnt sich – eine Pulswelle läuft Richtung Peripherie."
+      ],
+      "erklaerung": "In der **Systole** wird die Aorta gedehnt und speichert Blut. In der **Diastole** schliesst die Taschenklappe, die Aorta zieht sich zusammen und stösst das Blut weiter. Dadurch dehnt sich der nächste Abschnitt usw. – so entsteht die **Pulswelle**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-19",
+      "lernzielId": "lz-windkessel",
+      "typ": "zahl",
+      "frage": "Auf welchen Wert sinkt der Druck in den Arterien während der Diastole dank der Windkesselfunktion etwa?",
+      "richtig": 75,
+      "toleranz": 5,
+      "einheit": "mm Hg",
+      "erklaerung": "Der Druck sinkt in der Diastole **nicht auf null**, sondern nur auf etwa **70–80 mm Hg** – das ist der zweite (diastolische) Wert einer Blutdruckmessung wie 120/80 mm Hg.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-20",
+      "lernzielId": "lz-windkessel",
+      "typ": "einfachwahl",
+      "frage": "Im rechten Bild (Kammer-Diastole) ist die Taschenklappe geschlossen. Warum ist das für die Windkesselfunktion nötig?",
+      "bild": {
+        "src": "bilder/biologie/windkessel.svg",
+        "alt": "Linke Kammer, Taschenklappe und Aorta in Kammer-Systole (Aorta gedehnt, Klappe offen) und Kammer-Diastole (Aorta zieht sich zusammen, Klappe geschlossen)"
+      },
+      "optionen": [
+        "Damit die Kammer in der Diastole Blut aus der Aorta ansaugen kann.",
+        "Damit das weitergeschobene Blut nicht in die Kammer zurückfliesst.",
+        "Weil die Aorta in der Diastole kein Blut mehr enthält.",
+        "Damit der Druck in der Aorta in der Diastole auf null sinkt."
+      ],
+      "richtig": 1,
+      "erklaerung": "Wenn sich die gedehnte Aorta zusammenzieht, drückt sie auf das gespeicherte Blut. Ohne geschlossene **Taschenklappe** würde ein Teil davon in die erschlaffte Kammer zurückfliessen. So kann das Blut nur **vorwärts** in die Arterien. Die Kammer füllt sich in der Diastole aus dem Vorhof, nicht aus der Aorta, und der Druck bleibt bei 70–80 mm Hg.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-21",
+      "lernzielId": "lz-windkessel",
+      "typ": "kurzantwort",
+      "frage": "Die Windkesselfunktion erzeugt eine Welle, die vom Herzen über die Arterien Richtung Peripherie läuft und die man z. B. am Handgelenk tasten kann. Wie heisst sie?",
+      "akzeptiert": ["Pulswelle", "die Pulswelle", "Puls", "der Puls", "Pulsschlag", "Pulswellen"],
+      "erklaerung": "Die Aorta schiebt das gespeicherte Blut weiter, dadurch dehnt sich der nächste Gefässabschnitt usw. So läuft eine **Pulswelle** über die Arterien – als **Puls** tastbar.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-22",
+      "lernzielId": "lz-windkessel",
+      "typ": "einfachwahl",
+      "frage": "Woher hat die Windkesselfunktion ihren Namen?",
+      "optionen": [
+        "von Blasebälgen der Schmiede, die Luft stossweise ins Feuer blasen",
+        "von Windmühlen, deren Flügel sich gleichmässig im Wind drehen",
+        "vom Dampfkessel einer Lokomotive, der überschüssigen Druck ablässt",
+        "von einem Luft-Ausgleichsbehälter an Feuerwehr-Kolbenpumpen"
+      ],
+      "richtig": 3,
+      "erklaerung": "Der **Windkessel** ist ein teilweise mit Luft gefüllter Ausgleichsbehälter bei **Kolbenpumpen**, wie sie früher z. B. die **Feuerwehr** benutzte. Er sorgt dafür, dass die Pumpe das Wasser **nicht stossweise, sondern kontinuierlich** fördert – genau das leisten die elastischen Arterien für das Blut.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-23",
+      "lernzielId": "lz-windkessel",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Folgen hat die Windkesselfunktion der Arterien?",
+      "optionen": [
+        "Das Blut fliesst auch während der Diastole weiter.",
+        "In den Arterien gibt es überhaupt keine Druckschwankungen mehr.",
+        "Der Druck in den Arterien sinkt in der Diastole nicht auf null.",
+        "Das Herz muss nur noch in jeder zweiten Systole Blut auswerfen.",
+        "Eine Pulswelle läuft über die Arterien Richtung Peripherie."
+      ],
+      "richtig": [0, 2, 4],
+      "erklaerung": "Der Windkessel sorgt für einen **kontinuierlichen** Blutstrom, einen diastolischen Druck von **70–80 mm Hg** statt null und eine **Pulswelle**. Druckschwankungen gibt es aber weiterhin (z. B. 120/80 mm Hg) – sie werden nur gedämpft. Das Herz muss bei jedem Schlag pumpen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-24",
+      "lernzielId": "lz-windkessel",
+      "typ": "einfachwahl",
+      "frage": "Gedankenexperiment: Die Arterien wären starre Röhren ohne elastische Wand. Wie würde das Blut in ihnen fliessen?",
+      "optionen": [
+        "gleichmässiger als heute, weil eine starre Röhre keine Energie verschluckt",
+        "nur noch während der Diastole, wenn die Kammer sich füllt",
+        "stossweise – in jeder Diastole käme der Blutstrom kurz zum Stillstand",
+        "rückwärts in die Kammer, sobald sich die Taschenklappe schliesst"
+      ],
+      "richtig": 2,
+      "erklaerung": "Das Herz drückt nur in der **Systole** Blut in die Gefässe. Ohne elastische Wand, die Blut speichert und in der Diastole weiterschiebt, käme der Blutstrom bei **jeder Diastole zum Stillstand** («stop and go»). Rückwärts kann das Blut nicht fliessen, weil die Taschenklappe schliesst.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-25",
+      "lernzielId": "lz-windkessel",
+      "typ": "wahrfalsch",
+      "frage": "Die starken Druckschwankungen in Aorta und grossen Arterien entstehen durch das stossweise Pumpen des Herzens; in den Venen ist der Druck viel tiefer.",
+      "richtig": true,
+      "erklaerung": "In Herz, Aorta und Arterien schwankt der Druck im Takt des Herzschlags (bis ca. 120 mm Hg). In Arteriolen und Kapillaren fällt er stark ab, in den **Venen** ist er **niedrig** – deshalb brauchen sie Helfer wie Muskelpumpe und Klappen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-26",
+      "lernzielId": "lz-windkessel",
+      "typ": "zuordnen",
+      "frage": "Ordne jeden Vorgang der richtigen Phase zu.",
+      "paare": [
+        { "links": "Die Taschenklappe (Aortenklappe) ist offen.", "rechts": "Kammer-Systole" },
+        { "links": "Die Aortenwand wird gedehnt und speichert Blut.", "rechts": "Kammer-Systole" },
+        { "links": "Der arterielle Druck erreicht seinen Höchstwert (ca. 120 mm Hg).", "rechts": "Kammer-Systole" },
+        { "links": "Die geschlossene Taschenklappe verhindert, dass Blut aus der Aorta in die erschlaffte Kammer zurückfliesst.", "rechts": "Kammer-Diastole" },
+        { "links": "Die Aorta zieht sich zusammen und schiebt das Blut weiter.", "rechts": "Kammer-Diastole" },
+        { "links": "Der arterielle Druck sinkt auf seinen Tiefstwert (70–80 mm Hg).", "rechts": "Kammer-Diastole" }
+      ],
+      "erklaerung": "**Systole** (Austreibung): Klappe offen, Blut strömt aus, die Aorta wird gedehnt, der Druck ist am höchsten (systolischer Wert). **Diastole:** Klappe zu, die Aorta zieht sich zusammen und schiebt das Blut weiter, der Druck sinkt auf den diastolischen Wert von 70–80 mm Hg.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-27",
+      "lernzielId": "lz-windkessel",
+      "typ": "einfachwahl",
+      "frage": "Eine Blutdruckmessung ergibt 120/80 mm Hg. Was hat der **zweite** Wert mit der Windkesselfunktion zu tun?",
+      "optionen": [
+        "Er ist der Druck in den Venen, den die Venenklappen aufbauen.",
+        "Er zeigt, wie stark sich die Aorta in der Systole dehnt.",
+        "Er ist der Druck in der rechten Kammer während der Systole.",
+        "Er ist der Restdruck in der Diastole, den die Aorta aufrechterhält."
+      ],
+      "richtig": 3,
+      "erklaerung": "Der zweite Wert ist der **diastolische** Druck – der tiefste Druck in den Arterien, während das Herz erschlafft. Dass er bei etwa **70–80 mm Hg** liegt und nicht bei null, verdanken wir der **Windkesselfunktion**: Die gedehnte Aorta schiebt das gespeicherte Blut weiter. Der erste Wert (120) ist der systolische Höchstdruck. Gemessen wird am Oberarm, also in einer Arterie, nicht in einer Vene oder im Herzen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-28",
+      "lernzielId": "lz-windkessel",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Voraussetzungen braucht es, damit die Windkesselfunktion der Aorta funktioniert?",
+      "optionen": [
+        "Venenklappen im Anfangsteil der Aorta, die das Blut zurückhalten",
+        "elastische Fasern in der Wand von Aorta und grossen Arterien",
+        "Skelettmuskeln rund um die Aorta, die bei jeder Systole mitdrücken",
+        "eine Taschenklappe zwischen Kammer und Aorta, die in der Diastole schliesst"
+      ],
+      "richtig": [1, 3],
+      "erklaerung": "Die **elastischen Fasern** machen die Aortenwand dehnbar – nur so kann sie Blut speichern und wieder abgeben. Die **Taschenklappe** sorgt dafür, dass das Blut beim Zusammenziehen der Aorta nur vorwärts fliesst. Venenklappen gibt es nur in Venen, und die Muskelpumpe der Skelettmuskeln hilft den Venen, nicht der Aorta.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-29",
+      "lernzielId": "lz-windkessel",
+      "typ": "offen",
+      "frage": "Erkläre mithilfe der Windkesselfunktion, weshalb das Blut in den Arterien kontinuierlich fliesst, obwohl das Herz nur stossweise pumpt.",
+      "musterloesung": "Das Herz wirft nur in der **Systole** Blut aus. Die Wand von Aorta und grossen Arterien ist dank **elastischer Fasern** dehnbar: In der Systole wird die Aorta **gedehnt** und nimmt einen **Teil des Bluts auf**. In der **Diastole** schliesst die Taschenklappe, die Aorta **zieht sich zusammen** und **schiebt das gespeicherte Blut weiter**. Dadurch dehnt sich der nächste Abschnitt usw. – eine **Pulswelle** läuft Richtung Peripherie. So fliesst das Blut auch in der Diastole weiter, und der Druck sinkt nur auf etwa **70–80 mm Hg** statt auf null.",
+      "stichworte": ["elastische Wand", "Systole gedehnt", "speichert Blut", "Diastole zusammenziehen", "weiterschieben", "Taschenklappe", "Pulswelle", "70–80 mm Hg"],
+      "erklaerung": "Die elastische Arterienwand wirkt wie ein Zwischenspeicher: Sie nimmt in der Systole Energie und Blut auf und gibt beides in der Diastole wieder ab.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-30",
+      "lernzielId": "lz-windkessel",
+      "typ": "offen",
+      "frage": "Vergleiche die Windkesselfunktion der Aorta mit dem Windkessel einer Feuerwehr-Kolbenpumpe: Was entspricht der Pumpe, was dem Windkessel, und was ist das gemeinsame Ziel?",
+      "musterloesung": "Die **Kolbenpumpe** entspricht dem **Herzen** (linke Kammer): Beide fördern **stossweise**. Der **Windkessel** – ein Behälter mit Luftpolster – entspricht der **elastischen Wand von Aorta und grossen Arterien**: Bei jedem Stoss wird die Luft zusammengedrückt bzw. die Aortenwand gedehnt, in der Pause schieben Luftpolster bzw. Aortenwand das Wasser bzw. Blut weiter. **Gemeinsames Ziel:** ein **kontinuierlicher, gleichmässiger** Strom statt eines stossweisen.",
+      "stichworte": ["Pumpe = Herz", "stossweise", "Windkessel = elastische Aorta", "Luftpolster", "speichern und abgeben", "kontinuierlicher Strom"],
+      "erklaerung": "Der Vergleich stammt aus dem Lehrbuch: Der Windkessel macht aus einem stossweisen Pumpen einen gleichmässigen Strom.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-31",
+      "lernzielId": "lz-windkessel",
+      "typ": "offen",
+      "frage": "Bei **Arteriosklerose** (Arterienverkalkung) werden die Arterienwände steifer und verlieren an Elastizität. Was bedeutet das für die Windkesselfunktion und den Blutdruck? Stelle eine begründete Vermutung auf.",
+      "musterloesung": "Steife Arterien können sich in der Systole **weniger dehnen** und deshalb **weniger Blut speichern**. Das ausgeworfene Blut trifft auf ein starres Rohr: Der **systolische Druck steigt** stärker an. In der Diastole gibt die Wand weniger Blut ab – der Druck fällt **stärker** ab, der Abstand zwischen systolischem und diastolischem Wert wird **grösser**, der Blutstrom wird **stossweiser**. Das Herz muss gegen einen höheren Druck arbeiten und wird stärker belastet. Das passt dazu, dass im Alter vor allem der **systolische Wert** ansteigt (ca. 150/80 mm Hg statt 120/70).",
+      "stichworte": ["weniger dehnbar", "weniger Speicherung", "systolischer Druck steigt", "grösserer Abstand systolisch–diastolisch", "stossweiser Fluss", "Herz belastet"],
+      "erklaerung": "Transferaufgabe: Je starrer die Arterien, desto mehr verhalten sie sich wie die «starren Röhren» aus dem Lehrbuch – der Windkessel-Ausgleich geht verloren.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-gef-32",
+      "lernzielId": "lz-venenklappen",
+      "typ": "einfachwahl",
+      "frage": "Wie funktionieren Venenklappen?",
+      "optionen": [
+        "Sie ziehen sich aktiv zusammen und pumpen das Blut Richtung Herz.",
+        "Sie öffnen sich nur, wenn das Herz in der Systole Blut auswirft.",
+        "Wie Taschenklappen: Sie lassen Blut nur Richtung Herz durch.",
+        "Sie verengen die Vene, damit dort derselbe Druck wie in Arterien entsteht."
+      ],
+      "richtig": 2,
+      "erklaerung": "Venenklappen sind **feine Taschen des Epithels**, die **gleich funktionieren wie die Taschenklappen im Herz**: Fliesst das Blut Richtung Herz, legen sie sich an die Wand; will es zurückfliessen, füllen sich die Taschen und schliessen die Vene. Sie pumpen nicht selbst und hängen nicht vom Herzschlag ab.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-33",
+      "lernzielId": "lz-venenklappen",
+      "typ": "wahrfalsch",
+      "frage": "Venenklappen sind feine Taschen des Epithels der Venenwand.",
+      "richtig": true,
+      "erklaerung": "So beschreibt es das Lehrbuch: Venenklappen sind **feine Taschen des Epithels** (der Innenschicht). Sie kommen in den **grossen Venen des Körperkreislaufs** vor.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-34",
+      "lernzielId": "lz-venenklappen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Mechanismen unterstützen den Rücktransport des Bluts in den Venen zum Herzen?",
+      "optionen": [
+        "die Windkesselfunktion der Venenwand",
+        "die Muskelpumpe der Skelettmuskeln",
+        "der hohe Blutdruck, der aus den Kapillaren nachdrückt",
+        "die Pulswelle der benachbarten Arterie",
+        "die Sogwirkung des Herzens",
+        "das aktive Zusammenziehen der Venenklappen"
+      ],
+      "richtig": [1, 3, 4],
+      "erklaerung": "Der Rücktransport wird ermöglicht durch die **Muskelpumpe**, die **Pulswelle benachbarter Arterien** (gemeinsame Bindegewebshülle) und die **Sogwirkung des Herzens**. Die Klappen sorgen nur für die Richtung, sie ziehen sich nicht zusammen. Der Blutdruck sinkt in den Kapillaren **praktisch auf null**, und die Windkesselfunktion ist eine Eigenschaft der elastischen **Arterien**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-35",
+      "lernzielId": "lz-venenklappen",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Vorgänge der **Muskelpumpe** in die richtige Reihenfolge.",
+      "elemente": [
+        "Der Skelettmuskel kontrahiert: Er wird kürzer und dicker.",
+        "Der Muskel drückt auf die benachbarte Vene.",
+        "Die obere Venenklappe öffnet sich, die untere schliesst sich.",
+        "Das Blut wird Richtung Herz gepresst.",
+        "Der Muskel entspannt sich, der Venenabschnitt füllt sich von unten wieder."
+      ],
+      "erklaerung": "Ein kontrahierter Muskel wird **kürzer, aber dicker** und drückt die Vene zusammen. Weil die **untere Klappe schliesst**, kann das Blut nur nach oben durch die **offene obere Klappe** – Richtung Herz. Bei der Entspannung füllt sich der Abschnitt **von unten** (von der Peripherie) wieder; die obere Klappe verhindert das Zurückfliessen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-36",
+      "lernzielId": "lz-venenklappen",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der Mechanismus, bei dem angespannte Skelettmuskeln auf die Venen drücken und so das Blut Richtung Herz befördern?",
+      "akzeptiert": ["Muskelpumpe", "die Muskelpumpe", "Muskel-Pumpe", "Muskelvenenpumpe", "Skelettmuskelpumpe", "Wadenmuskelpumpe"],
+      "erklaerung": "Bei der **Muskelpumpe** wirken die Skelettmuskeln ähnlich wie eine pulsierende Arterie auf die Venen: Wenn sie auf die Vene drücken, wird diese Richtung Herz entleert.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gef-37",
+      "lernzielId": "lz-venenklappen",
+      "typ": "einfachwahl",
+      "frage": "Versuch am Handrücken: Du drückst ein gut sichtbares Blutgefäss mit dem Mittelfinger ab und streichst das Blut mit dem Zeigefinger Richtung Arm aus. Was beobachtest du, **solange der Mittelfinger noch drückt**?",
+      "optionen": [
+        "Das Stück füllt sich sofort vom Arm her wieder.",
+        "Das Gefäss beginnt im Takt des Herzens deutlich zu pulsieren.",
+        "Das Blut tritt seitlich ins Gewebe aus und bildet einen blauen Fleck.",
+        "Das ausgestrichene Stück bleibt leer."
+      ],
+      "richtig": 3,
+      "erklaerung": "Von oben (vom Arm her) kann kein Blut zurückfliessen, weil eine **Venenklappe** schliesst; von unten (von der Hand her) kommt kein Blut, weil der Mittelfinger das Gefäss abdrückt. Deshalb **bleibt das Stück leer**. Ein deutlicher Puls wäre typisch für eine Arterie.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-38",
+      "lernzielId": "lz-venenklappen",
+      "typ": "offen",
+      "frage": "Erkläre den Versuch am Handrücken: Warum bleibt das ausgestrichene Stück leer, was geschieht beim Loslassen des Mittelfingers, und weshalb zeigt das, dass es sich um eine Vene handelt?",
+      "musterloesung": "Beim Ausstreichen wird das Blut **Richtung Arm (Herz)** geschoben. Es kann nicht zurückfliessen, weil die **Venenklappen** schliessen; von der Hand her kommt kein Blut nach, weil der Mittelfinger das Gefäss abdrückt – das Stück **bleibt leer**. Lässt man den Mittelfinger los, füllt sich das Stück **sofort von der Hand her**. Das Blut fliesst also nur in eine Richtung: **von der Peripherie zum Herzen**. Gefässe, die zum Herzen führen und Klappen haben, sind **Venen**. Venen liegen am Handrücken zudem oberflächlich und sind gut sichtbar.",
+      "stichworte": ["Venenklappe schliesst", "kein Rückfluss", "Mittelfinger blockiert", "füllt sich von der Hand her", "Richtung Herz", "Vene"],
+      "erklaerung": "Der Versuch zeigt die Klappenfunktion direkt: Ein Venenabschnitt kann nur von unten gefüllt und nach oben entleert werden.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-39",
+      "lernzielId": "lz-venenklappen",
+      "typ": "einfachwahl",
+      "frage": "Warum haben Venen Klappen, Arterien aber nicht?",
+      "optionen": [
+        "Arterienwände sind so dick und muskulös, dass für Klappen kein Platz bleibt.",
+        "Der hohe Herzdruck treibt das Blut in Arterien stets vorwärts, in Venen fehlt er.",
+        "In den Arterien fliesst das Blut immer mit der Schwerkraft nach unten.",
+        "Sauerstoffreiches Blut in den Arterien ist dünnflüssiger und fliesst nicht zurück."
+      ],
+      "richtig": 1,
+      "erklaerung": "In den Arterien steht das Blut unter dem **hohen Druck des Herzens** und wird immer **vom Herzen weg** getrieben (der Windkessel hält den Strom auch in der Diastole aufrecht); am Ausgang des Herzens verhindert die **Taschenklappe** den Rückfluss. In den Venen ist der Druck so tief, dass das Blut ohne Klappen zurücksacken würde. Die Schwerkraft erklärt es nicht – Arterien führen auch zum Kopf hinauf –, und die Lungenarterien führen sauerstoffarmes Blut.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-40",
+      "lernzielId": "lz-venenklappen",
+      "typ": "wahrfalsch",
+      "frage": "Auch die Kapillaren besitzen Klappen, damit das Blut nicht in die Arteriolen zurückfliesst.",
+      "richtig": false,
+      "erklaerung": "Kapillaren bestehen nur aus dem einschichtigen Endothel und haben **keine Klappen**. Venenklappen haben die **grossen Venen des Körperkreislaufs**, weil dort der Druck praktisch null ist und das Blut, vor allem aus den Beinen, zurückfliessen könnte.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-41",
+      "lernzielId": "lz-venenklappen",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Mechanismus die passende Beschreibung zu.",
+      "paare": [
+        { "links": "Muskelpumpe", "rechts": "Angespannte Skelettmuskeln werden dicker und drücken die Vene zusammen." },
+        { "links": "Pulswelle der Arterie", "rechts": "Arterie und Vene stecken in einer gemeinsamen Bindegewebshülle; die Pulswelle drückt die Vene zusammen." },
+        { "links": "Sogwirkung des Herzens", "rechts": "Die Vorhöfe saugen Blut aus den grossen Venen an." },
+        { "links": "Venenklappen", "rechts": "Sie sorgen dafür, dass jeder Druck auf die Vene das Blut nur Richtung Herz befördert." }
+      ],
+      "erklaerung": "Drei Mechanismen liefern den Antrieb (**Muskelpumpe**, **Pulswelle der benachbarten Arterie**, **Sogwirkung des Herzens**), die **Venenklappen** geben die Richtung vor: Wird eine Vene zusammengedrückt, öffnet sich die obere Klappe, die untere schliesst sich.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-42",
+      "lernzielId": "lz-venenklappen",
+      "typ": "wahrfalsch",
+      "frage": "Weil der Blutdruck in den Kapillaren praktisch auf null sinkt, ist der Rücktransport des Bluts in den Venen – vor allem aus den Beinen – schwierig.",
+      "richtig": true,
+      "erklaerung": "Nach den Kapillaren bleibt kaum Druck übrig. Aus den Beinen muss das Blut zudem **gegen die Schwerkraft** nach oben. Deshalb braucht es **Venenklappen** und Helfer wie die **Muskelpumpe**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gef-43",
+      "lernzielId": "lz-venenklappen",
+      "typ": "einfachwahl",
+      "frage": "Im rechten Bild drücken die angespannten Muskeln die Vene zusammen. Was würde passieren, wenn die **untere** Venenklappe defekt wäre und nicht mehr schliessen würde – wie bei einer Krampfader?",
+      "bild": {
+        "src": "bilder/biologie/venenklappen.svg",
+        "alt": "Vene mit zwei Venenklappen zwischen zwei Skelettmuskeln, links bei entspannten, rechts bei angespannten Muskeln"
+      },
+      "optionen": [
+        "Ein Teil des Bluts würde nach unten zurückgepresst, die Pumpe wirkte schlechter.",
+        "Das Blut flösse schneller zum Herzen, weil ein Widerstand wegfällt.",
+        "Die obere Klappe würde sich ebenfalls schliessen, das Blut stünde still.",
+        "Nichts – die Muskeln drücken das Blut ohnehin immer nur nach oben."
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Muskel drückt **in beide Richtungen** auf das Blut. Nur weil die untere Klappe schliesst, kann es ausschliesslich nach oben ausweichen. Ist sie undicht, wird ein Teil nach **unten zurückgepresst** – das Blut staut sich, die Vene wird weiter gedehnt. Genau so verstärkt sich bei Krampfadern der Teufelskreis.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-44",
+      "lernzielId": "lz-venenklappen",
+      "typ": "offen",
+      "frage": "Erkläre, wie aus einer (ererbten) **Venenwandschwäche** Krampfadern (Varizen) entstehen. Weshalb spricht man von einem Teufelskreis?",
+      "musterloesung": "Bei einer Venenwandschwäche gibt die Venenwand nach, die Vene wird **weiter**. Dadurch berühren sich die Ränder der **Venenklappen** nicht mehr – die Klappen **schliessen nicht mehr vollständig**. Das Blut fliesst zurück und **staut sich** in der Vene. Der erhöhte Druck **dehnt die Vene noch mehr**, die Klappen schliessen noch schlechter, noch mehr Blut staut sich usw. Ursache und Folge verstärken sich gegenseitig – ein **Teufelskreis**. Die Venen werden sichtbar erweitert, geschlängelt und verlängert, meist in den Beinen.",
+      "stichworte": ["Venenwandschwäche", "Vene erweitert", "Klappen schliessen nicht", "Rückfluss", "Blutstau", "Druck dehnt weiter", "Teufelskreis"],
+      "erklaerung": "Entscheidend ist die Rückkopplung: Eine weitere Vene macht die Klappen undicht, undichte Klappen machen die Vene noch weiter.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-45",
+      "lernzielId": "lz-venenklappen",
+      "typ": "einfachwahl",
+      "frage": "Warum entstehen Krampfadern meist in den Beinen und kaum in den Armen?",
+      "optionen": [
+        "Nur die Beinvenen besitzen Klappen, die undicht werden können.",
+        "Die Beinmuskeln arbeiten weniger als die Armmuskeln und pumpen schlechter.",
+        "In den Beinvenen fliesst sauerstoffreiches Blut, das die Venenwand angreift.",
+        "Aus den Beinen muss das Blut weit gegen die Schwerkraft nach oben."
+      ],
+      "richtig": 3,
+      "erklaerung": "Aus den Beinen muss das Blut **gegen die Schwerkraft** zum Herzen. Die Venenklappen tragen dort die grösste Last; gibt eine schwache Venenwand nach, schliessen sie nicht mehr dicht, und der **Teufelskreis** aus Rückstau und Erweiterung beginnt. Klappen haben alle grossen Venen des Körperkreislaufs, auch die Armvenen; die Beinmuskeln sind kräftig (Muskelpumpe), und in den Körpervenen fliesst sauerstoff**armes** Blut.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-46",
+      "lernzielId": "lz-venenklappen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Empfehlungen sind für Menschen sinnvoll, die zu Krampfadern neigen?",
+      "optionen": [
+        "regelmässig Sport treiben und sich bewegen, weil die Muskelpumpe den Rückstrom fördert",
+        "möglichst ruhig stehen, damit die Venenklappen geschont werden",
+        "langes Sonnenbaden meiden, weil Wärme die Gefässe erweitert",
+        "die Beine oft in heissem Wasser baden, damit das Blut flüssiger wird"
+      ],
+      "richtig": [0, 2],
+      "erklaerung": "**Bewegung** aktiviert die **Muskelpumpe**: Das Blut wird zum Herzen befördert und staut sich weniger. **Wärme** (Sonnenbaden, heisses Wasser) **erweitert die Gefässe**, damit der Körper Wärme abgeben kann – in erweiterten Venen schliessen die Klappen noch schlechter. Ruhiges Stehen schont die Klappen nicht, es fehlt dann gerade die Muskelpumpe.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gef-47",
+      "lernzielId": "lz-venenklappen",
+      "typ": "offen",
+      "frage": "Bei einer Schulfeier müssen alle lange regungslos stillstehen. Einigen wird schwindlig, jemand fällt sogar in Ohnmacht. Erkläre mit dem Rücktransport des Bluts in den Venen, wie das kommt – und was dagegen hilft.",
+      "musterloesung": "Beim Stillstehen arbeiten die Beinmuskeln kaum – die **Muskelpumpe fehlt**. Der Druck in den Venen ist sehr tief, und aus den Beinen muss das Blut **gegen die Schwerkraft** nach oben. Die Venenklappen verhindern zwar das Zurückfliessen, treiben das Blut aber nicht an. Deshalb **sammelt sich Blut in den Beinvenen**, und **weniger Blut fliesst zum Herzen zurück**. Das Herz kann dann weniger Blut auswerfen, das **Gehirn** bekommt zu wenig Sauerstoff → Schwindel, im Extremfall Ohnmacht. Dagegen hilft, die Muskelpumpe in Gang zu halten: Wadenmuskeln anspannen, auf die Zehenspitzen gehen, ein paar Schritte machen.",
+      "stichworte": ["Muskelpumpe fehlt", "Schwerkraft", "Blut sammelt sich in den Beinvenen", "weniger Rückstrom zum Herzen", "Gehirn bekommt zu wenig Sauerstoff", "Waden bewegen"],
+      "erklaerung": "Transfer: Ohne Muskelpumpe reicht der tiefe Druck in den Venen nicht, um das Blut aus den Beinen zurückzuholen – die Klappen geben nur die Richtung vor. *Ergänzt:* Schwindel und Ohnmacht beim langen Stillstehen stehen nicht im Material.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    }
+  ]
+}

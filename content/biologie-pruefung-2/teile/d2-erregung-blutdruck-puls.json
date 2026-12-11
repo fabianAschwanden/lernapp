@@ -1,0 +1,802 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-sinusknoten",
+      "zusammenfassung": "### Autonom – was heisst das?\n\nDas Herz schlägt **von selbst**: Spezielle Zellen **im Herzen selbst** (das **Reizbildungssystem**) erzeugen elektrische Signale, die **Erregung**. Sie bringt den Herzmuskel dazu, sich zusammenzuziehen. Dafür braucht der Herzmuskel **keine Befehle von Gehirn oder Rückenmark** – anders als die **Skelettmuskeln** (z. B. Bizeps), die sich nur auf einen Nervenbefehl hin zusammenziehen. Der Herzrhythmus ist von unserem **Willen unabhängig**. Schon ab etwa der **10. Schwangerschaftswoche** schlägt das Herz des Ungeborenen von selbst.\n\n> **Autonom** = unabhängig: Das Herz erzeugt die Erregung für seine Kontraktion selbst.\n\n### Sinusknoten – der Schrittmacher\n\n| | |\n|---|---|\n| **Ort** | in der **Wand des rechten Vorhofs** |\n| **Aufgabe** | **Schrittmacher** des Herzens («Zündung des Herzmotors»): gibt vor, wie oft das Herz schlägt; bei jedem Schlag entsteht ein elektrischer Impuls |\n| **Takt in Ruhe** | etwa **60–70 Impulse pro Minute** |\n\n### Weg der Erregung\n\n1. **Sinusknoten** in der Wand des rechten Vorhofs\n2. über die **Vorhofmuskulatur** → die Vorhöfe ziehen sich zusammen\n3. **AV-Knoten** zwischen rechtem Vorhof und rechter Kammer (A = Atrium = Vorhof, V = Ventrikel = Kammer)\n4. **Leitungsbahnen** in der Herzscheidewand (Septum)\n5. **Kammermuskulatur** → die Kammern ziehen sich zusammen\n\n### Wenn etwas ausfällt\n\n| Situation | Folge |\n|---|---|\n| Sinusknoten springt nicht an | **Ersatzzünder** im Bereich des AV-Knotens übernimmt – aber nur etwa **30–50 Schläge/min** |\n| auch der Ersatzzünder fällt aus | Herzstillstand, wenn nicht ein noch langsamerer Ersatzzünder einspringt |\n| **totaler AV-Block**: Erregungsleitung ganz unterbrochen | möglichst schnell ein **künstlicher Herzschrittmacher** |\n\nDer künstliche Herzschrittmacher gibt die elektrischen Impulse ab, die das Herz nicht mehr selbst bildet oder weiterleitet.\n\n*Ergänzt (nicht im Material):* Das **vegetative Nervensystem** kann den Takt anpassen (schneller bei Anstrengung, langsamer in Ruhe). Es **verändert** das Tempo, **erzeugt** den Herzschlag aber nicht. Der Sinusknoten liegt oben im rechten Vorhof, nahe der Einmündung der oberen Hohlvene.",
+      "merksaetze": [
+        "Autonom: Das Herz erzeugt seine Erregung selbst und braucht – anders als die Skelettmuskeln – keine Befehle von Gehirn oder Rückenmark.",
+        "Der Sinusknoten in der Wand des rechten Vorhofs ist der Schrittmacher: in Ruhe etwa 60–70 Impulse pro Minute.",
+        "Erregung: Sinusknoten → Vorhofmuskulatur → AV-Knoten (zwischen rechtem Vorhof und rechter Kammer) → Leitungsbahnen → Kammermuskulatur.",
+        "Fällt der Sinusknoten aus, zündet der AV-Knoten als Ersatz mit nur etwa 30–50 Schlägen pro Minute; beim totalen AV-Block braucht es einen künstlichen Herzschrittmacher."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/erregungsleitung-beschriftet.svg",
+          "alt": "Herz im Längsschnitt von vorne, beschriftet: Sinusknoten oben in der Wand des rechten Vorhofs bei der oberen Hohlvene, gestrichelte Ausbreitung über die Vorhöfe, AV-Knoten zwischen rechtem Vorhof und rechter Kammer, Leitungsbahnen in der Herzscheidewand bis zur Herzspitze und in die Wände beider Kammern",
+          "legende": "Erregungsbildung und -leitung. Der rechte Vorhof liegt in der Ansicht von vorne links im Bild."
+        }
+      ]
+    },
+    {
+      "id": "lz-blutdruck",
+      "zusammenfassung": "### Normwerte\n\nDer Blutdruck wird in **mm Hg** (Millimeter Quecksilbersäule) angegeben, immer mit **zwei Werten**, z. B. **120/80 mm Hg** (gesprochen «120 zu 80»). Er schwankt mit jeder Herzaktion – man misst den höchsten und den tiefsten Wert.\n\n| | **systolischer** Wert (erste, obere Zahl) | **diastolischer** Wert (zweite, untere Zahl) |\n|---|---|---|\n| Was? | **höchster** Druck in der Arterie | **tiefster** Druck in der Arterie |\n| Wann? | **Systole**: Die Kammer zieht sich zusammen und wirft Blut aus | **Diastole**: Die Kammer entspannt sich und füllt sich |\n| Jugendliche, junge Erwachsene | ca. **120** mm Hg | ca. **70–80** mm Hg |\n| im Alter | ca. **150** mm Hg | ca. **80** mm Hg |\n\n> Normwert: **ca. 120/70–80 mm Hg**; im Alter steigt er auf etwa **150/80 mm Hg**.\n\nBei jeder Herzaktion schwankt der Druck also zwischen den beiden Werten (bei 120/80 um 40 mm Hg). Dass er in der Diastole nicht auf null fällt, bewirkt die elastische Aorta (**Windkesselfunktion**, siehe Blutgefässe).\n\n### Messung am Oberarm\n\nGeräte: aufblasbare **Manschette** mit **Manometer** (Druckmessgerät) und **Stethoskop**. Die Messung ist rasch und **unblutig**.\n\n1. Manschette **direkt über dem Ellbogen** um den locker gestreckten Arm legen.\n2. Aufpumpen, bis kein Blut mehr in den Unterarm fliesst: Am Handgelenk ist **kein Puls** mehr tastbar.\n3. Druck **langsam ablassen** und mit dem Stethoskop die Arterie in der **Ellbogenbeuge** abhören.\n4. **Erstes Geräusch** → **systolischer Wert**: In der Systole zwängt sich das Blut kurz durch die zusammengedrückte Arterie.\n5. Das Geräusch wird lauter, dann leiser und **verschwindet** → **diastolischer Wert**: Die Arterie bleibt offen, das Blut fliesst lautlos.\n\n| Manschettendruck | Arterie | Geräusch |\n|---|---|---|\n| über dem systolischen Wert | dauernd **zu** | keines |\n| zwischen systolischem und diastolischem Wert | in der Systole offen, in der Diastole zu | **Geräusche** |\n| unter dem diastolischen Wert | dauernd **offen** | keines |\n\n**Automatische Blutdruckmessgeräte** funktionieren im Prinzip gleich. Sie messen aber nicht die Geräusche, sondern die **Druckschwankungen in der Manschette**.\n\n*Ergänzt (nicht im Material):* Werte, die deutlich und dauerhaft über der Norm liegen, nennt man **Bluthochdruck**.",
+      "merksaetze": [
+        "Normwert ca. 120/70–80 mm Hg (Jugendliche 120/70), im Alter etwa 150/80 mm Hg.",
+        "Erste Zahl = systolischer Wert (höchster Druck, Kammer zieht sich zusammen), zweite Zahl = diastolischer Wert (tiefster Druck, Kammer entspannt sich).",
+        "Messung am Oberarm mit Manschette, Manometer und Stethoskop: erstes Geräusch = systolisch, Geräusch verschwindet = diastolisch.",
+        "Die Einheit des Blutdrucks ist mm Hg (Millimeter Quecksilbersäule)."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/blutdruckmessung.svg",
+          "alt": "Diagramm: Der Manschettendruck fällt von 150 auf 55 mm Hg. Die rote Druckkurve der Arterie schwankt mit jedem Herzschlag zwischen 80 und 120 mm Hg. Über 120 mm Hg Arterie zu, zwischen 120 und 80 mm Hg Geräusche, unter 80 mm Hg Arterie offen.",
+          "legende": "Blutdruckmessung: Geräusche hört man nur, solange der Manschettendruck zwischen systolischem (120) und diastolischem Wert (80) liegt."
+        }
+      ]
+    },
+    {
+      "id": "lz-herzfrequenz",
+      "zusammenfassung": "### Ruhe-Herzfrequenz\n\n**Herzfrequenz** = Anzahl Herzschläge pro Minute. Sie wird, wenn nichts anderes steht, für **Körperruhe** angegeben.\n\n| Person | Ruhe-Herzfrequenz |\n|---|---|\n| Neugeborenes | ca. 140/min |\n| 10-jähriges Kind | ca. 90/min |\n| **Untrainierte Erwachsene** | **etwa 60–80/min, typisch ca. 70/min** |\n| **Trainierte** (Ausdauersport) | **unter 50/min** (Marathonläufer bis etwa 35/min) |\n| bei starker Anstrengung (untrainiert) | bis etwa **190/min** |\n\nBei 60–70 Schlägen pro Minute dauert eine Herzaktion also knapp **1 Sekunde**.\n\n### Puls\n\nDas Auswerfen des Blutes bei der Kammerkontraktion löst eine **Druckwelle** aus, die durch Aorta und Arterien läuft. Wo eine grössere **Arterie nahe unter der Haut** liegt, spürt man sie als **Puls**.\n\n> **Pulsfrequenz = Herzfrequenz.**\n\n- **Pulsstellen:** Handgelenk (Daumenseite, oberhalb des Handgelenks – am häufigsten), Halsschlagader, Schläfe, Leiste, Fussrücken\n- **Messen:** die drei mittleren Finger leicht auf die Arterie drücken und die Schläge pro Minute zählen\n\n### Herzminutenvolumen\n\n**Herzminutenvolumen = Herzfrequenz × Schlagvolumen** (gilt für jede Herzhälfte; beide fördern gleich viel)\n\n| | Frequenz | Schlagvolumen | Herzminutenvolumen |\n|---|---|---|---|\n| untrainiert, Ruhe | 70/min | 70 ml | 4900 ml ≈ **5 l/min** |\n| untrainiert, Anstrengung | bis 190/min | 120 ml | ca. 23 l/min |\n| trainiert, Anstrengung | | bis 190 ml | über 35 l/min |\n\nPro Tag: 4,9 l × 60 × 24 ≈ **7000 l**.\n\n### Warum haben Trainierte einen tieferen Ruhepuls?\n\nIntensives Ausdauertraining **vergrössert das Herz**, das **Schlagvolumen** steigt. In Ruhe braucht der Körper aber weiterhin nur etwa 5 l/min – dafür genügen **weniger Schläge** (z. B. 5000 ml : 100 ml = 50 Schläge/min).\n\n### Was erhöht die Herzfrequenz?\n\n- **körperliche Anstrengung**: Die Muskeln brauchen mehr Sauerstoff und Nährstoffe\n- **Fieber**: pro **1 °C** höhere Körpertemperatur etwa **+10 Schläge/min**\n- **Aufstehen** vom Liegen zum Stehen: +15–20 Schläge/min\n\n*Ergänzt (nicht im Material):* Gesteuert wird die Anpassung über das **vegetative Nervensystem**.",
+      "merksaetze": [
+        "Ruhe-Herzfrequenz Untrainierter: etwa 60–80 Schläge pro Minute, typisch ca. 70.",
+        "Trainierte haben in Ruhe unter 50 Schläge pro Minute, weil ihr grösseres Herz pro Schlag mehr Blut auswirft (grösseres Schlagvolumen).",
+        "Der Puls ist die Druckwelle in den Arterien; die Pulsfrequenz entspricht der Herzfrequenz.",
+        "Herzminutenvolumen = Herzfrequenz × Schlagvolumen, in Ruhe 70 × 70 ml ≈ 5 l pro Minute.",
+        "Anstrengung und Fieber (pro °C etwa +10 Schläge/min) erhöhen die Herzfrequenz."
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-herzsteu-01",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "einfachwahl",
+      "frage": "Wo befindet sich der **Sinusknoten**?",
+      "optionen": [
+        "in der Wand des linken Vorhofs",
+        "in der Herzscheidewand zwischen den Kammern",
+        "in der Wand des rechten Vorhofs",
+        "an der Herzspitze in der linken Kammer"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der Sinusknoten ist eine Ansammlung spezieller Zellen in der **Wand des rechten Vorhofs**. Im linken Vorhof liegt kein Schrittmacher; in der Herzscheidewand verlaufen die Leitungsbahnen, die die Erregung erst weiterleiten; an der Herzspitze kommt die Erregung erst am Schluss an.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-02",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst die Zellansammlung, die als **Schrittmacher** des Herzens vorgibt, wie oft das Herz pro Minute schlägt?",
+      "akzeptiert": [
+        "Sinusknoten",
+        "der Sinusknoten",
+        "Sinus-Knoten"
+      ],
+      "erklaerung": "Der **Sinusknoten** in der Wand des rechten Vorhofs ist die «Zündung des Herzmotors». Bei jedem Schlag entsteht dort ein elektrischer Impuls – in Ruhe etwa 60- bis 70-mal pro Minute.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-03",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "wahrfalsch",
+      "frage": "Das Herz zieht sich nur zusammen, wenn das Gehirn über Nerven einen Befehl dazu schickt.",
+      "richtig": false,
+      "erklaerung": "Das Herz arbeitet **autonom**: Die Erregung entsteht im Herzen selbst, im Sinusknoten. Auf Befehle von Gehirn oder Rückenmark sind die **Skelettmuskeln** angewiesen, nicht der Herzmuskel.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-04",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "einfachwahl",
+      "frage": "Was ist mit der Aussage «Das Herz arbeitet **autonom**» gemeint?",
+      "optionen": [
+        "Wir können das Herz mit dem Willen schneller oder langsamer schlagen lassen.",
+        "Das Herz erzeugt die elektrische Erregung für seine Kontraktion selbst.",
+        "Das Herz braucht keinen Sauerstoff, weil es eigene Energiespeicher hat.",
+        "Das Herz pumpt das Blut, ohne dass es Herzklappen braucht."
+      ],
+      "richtig": 1,
+      "erklaerung": "**Autonom** heisst unabhängig: Der Herzmuskel ist für die Kontraktion nicht auf Befehle von Gehirn oder Rückenmark angewiesen, weil der Sinusknoten die Erregung selbst bildet. Der Herzrhythmus ist gerade **nicht** vom Willen steuerbar. Sauerstoff braucht das Herz sehr wohl (Coronargefässe), und ohne Klappen würde das Blut zurückfliessen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-05",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "zahl",
+      "frage": "Wie viele Impulse pro Minute gibt der Sinusknoten bei einem gesunden Menschen **in Ruhe** etwa ab?",
+      "richtig": 65,
+      "toleranz": 5,
+      "einheit": "pro Minute",
+      "erklaerung": "Der Sinusknoten gibt in Ruhe etwa **60–70 Impulse pro Minute** vor – so oft schlägt das Herz. Jeder Wert zwischen 60 und 70 zählt als richtig.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-06",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "reihenfolge",
+      "frage": "Bringe den Weg der elektrischen Erregung im Herzen in die richtige Reihenfolge.",
+      "elemente": [
+        "Sinusknoten in der Wand des rechten Vorhofs",
+        "Vorhofmuskulatur",
+        "AV-Knoten zwischen rechtem Vorhof und rechter Kammer",
+        "Leitungsbahnen in der Herzscheidewand",
+        "Muskulatur der Herzkammern"
+      ],
+      "erklaerung": "Die Erregung entsteht im **Sinusknoten**, breitet sich über die **Vorhofmuskulatur** aus (die Vorhöfe ziehen sich zusammen), gelangt zum **AV-Knoten** und über **Leitungsbahnen** in der Herzscheidewand zur **Kammermuskulatur** – erst dann ziehen sich die Kammern zusammen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-07",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "zuordnen",
+      "frage": "Ordne den Nummern in der Abbildung (Herz von vorne) den richtigen Begriff zu.",
+      "bild": {
+        "src": "bilder/biologie/erregungsleitung-nummeriert.svg",
+        "alt": "Herz im Längsschnitt von vorne mit den Nummern 1 bis 7, ohne Beschriftung"
+      },
+      "paare": [
+        {
+          "links": "Nummer 1",
+          "rechts": "Sinusknoten"
+        },
+        {
+          "links": "Nummer 2",
+          "rechts": "rechter Vorhof"
+        },
+        {
+          "links": "Nummer 3",
+          "rechts": "AV-Knoten"
+        },
+        {
+          "links": "Nummer 4",
+          "rechts": "rechte Kammer"
+        },
+        {
+          "links": "Nummer 5",
+          "rechts": "Leitungsbahnen in der Herzscheidewand"
+        },
+        {
+          "links": "Nummer 6",
+          "rechts": "linker Vorhof"
+        },
+        {
+          "links": "Nummer 7",
+          "rechts": "linke Kammer"
+        }
+      ],
+      "erklaerung": "In der Ansicht von vorne liegt die **rechte** Herzhälfte **links im Bild** (blau, sauerstoffarmes Blut). **1 Sinusknoten** oben in der Wand des rechten Vorhofs (**2**), **3 AV-Knoten** zwischen rechtem Vorhof und rechter Kammer (**4**), **5 Leitungsbahnen** in der Herzscheidewand. Rechts im Bild: **6 linker Vorhof** und **7 linke Kammer** mit der dickeren Wand.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-08",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "kurzantwort",
+      "frage": "Über welche Struktur gelangt die Erregung von den Vorhöfen zu den Kammern? Sie liegt zwischen rechtem Vorhof und rechter Kammer.",
+      "akzeptiert": [
+        "AV-Knoten",
+        "der AV-Knoten",
+        "AV Knoten",
+        "AVKnoten",
+        "Atrioventrikularknoten",
+        "Atrioventrikular-Knoten"
+      ],
+      "erklaerung": "Der **AV-Knoten** (A = Atrium = Vorhof, V = Ventrikel = Kammer) liegt zwischen rechtem Vorhof und rechter Kammer. Von dort läuft die Erregung über die Leitungsbahnen in die Kammermuskulatur.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-09",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen zum **AV-Knoten** stimmen? Wähle alle richtigen.",
+      "optionen": [
+        "Er liegt zwischen rechtem Vorhof und rechter Kammer.",
+        "Er gibt in Ruhe den normalen Takt von 60–70 Schlägen pro Minute vor.",
+        "«AV» steht für atrioventrikulär, also Vorhof–Kammer.",
+        "Er kann als Ersatzzünder einspringen, wenn der Sinusknoten ausfällt.",
+        "Er liegt in der Wand des linken Vorhofs."
+      ],
+      "richtig": [
+        0,
+        2,
+        3
+      ],
+      "erklaerung": "Der AV-Knoten liegt zwischen **rechtem Vorhof und rechter Kammer**; der Name kommt von Atrium (Vorhof) und Ventrikel (Kammer). Fällt der Sinusknoten aus, zünden Zellen im Bereich des AV-Knotens als **Ersatz**. Den normalen Takt von 60–70/min gibt aber der **Sinusknoten** vor, und dieser liegt im **rechten** Vorhof.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-10",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "zahl",
+      "frage": "Der Sinusknoten fällt aus, der Ersatzzünder im Bereich des AV-Knotens übernimmt. Wie viele Schläge pro Minute erzeugt er etwa?",
+      "richtig": 40,
+      "toleranz": 10,
+      "einheit": "pro Minute",
+      "erklaerung": "Der Ersatzzünder im AV-Knoten zündet nur etwa **30- bis 50-mal pro Minute** – deutlich seltener als der Sinusknoten mit 60–70/min. Jeder Wert zwischen 30 und 50 zählt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-11",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "einfachwahl",
+      "frage": "Bei einer Patientin ist die Erregungsleitung von den Vorhöfen zu den Kammern **vollständig unterbrochen** (totaler AV-Block). Welche Behandlung ist nötig?",
+      "optionen": [
+        "ein künstlicher Herzschrittmacher, der die Kammern anregt",
+        "ein Medikament, das die Blutgerinnung hemmt",
+        "eine Umleitung um ein verschlossenes Herzkranzgefäss",
+        "regelmässiges Ausdauertraining, um den Herzmuskel zu stärken"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim **totalen AV-Block** kommt die Erregung des Sinusknotens nicht mehr bei den Kammern an; ein noch langsamerer Ersatzzünder reicht nicht aus. Die Betroffenen brauchen möglichst schnell einen **künstlichen Herzschrittmacher**, der die Impulse liefert. Gerinnungshemmer helfen gegen Thrombosen, eine Umleitung um ein Herzkranzgefäss bei Durchblutungsstörungen (Herzinfarkt) – beides behebt keine Leitungsstörung. Training ersetzt die fehlende Erregungsleitung nicht.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-12",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "offen",
+      "frage": "Erkläre, was mit der Aussage «Das Herz arbeitet **autonom**» gemeint ist. Grenze den Herzmuskel dabei von einem Skelettmuskel wie dem Bizeps ab.",
+      "musterloesung": "Autonom heisst unabhängig: Das Herz erzeugt die elektrische Erregung für seine Kontraktion selbst. Bestimmte Zellen im Herzen – vor allem der Sinusknoten in der Wand des rechten Vorhofs – bilden regelmässig elektrische Impulse, die sich über die Vorhöfe, den AV-Knoten und die Leitungsbahnen auf die Kammermuskulatur ausbreiten, sodass sich der Herzmuskel zusammenzieht. Dafür braucht es keinen Befehl von Gehirn oder Rückenmark, und wir können den Herzschlag nicht mit dem Willen steuern. Der Bizeps dagegen zieht sich nur zusammen, wenn er über Nerven einen Befehl von Gehirn bzw. Rückenmark bekommt.",
+      "stichworte": [
+        "unabhängig",
+        "Erregung im Herzen selbst",
+        "Sinusknoten",
+        "kein Befehl von Gehirn/Rückenmark",
+        "Skelettmuskel braucht Nervenbefehl",
+        "nicht willentlich"
+      ],
+      "erklaerung": "Wichtig sind zwei Punkte: Die Erregung entsteht **im Herzen selbst** (Sinusknoten), und der Herzmuskel ist **nicht auf Befehle** von Gehirn oder Rückenmark angewiesen – im Gegensatz zu den Skelettmuskeln.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-13",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "offen",
+      "frage": "Bei einer **Herztransplantation** werden die Nerven, die vom Gehirn zum Herzen führen, durchtrennt. Trotzdem beginnt das Spenderherz im neuen Körper wieder zu schlagen – frisch transplantiert sogar etwa 100-mal pro Minute. Erkläre, warum das möglich ist.",
+      "musterloesung": "Das Herz arbeitet autonom: Der Sinusknoten in der Wand des rechten Vorhofs des Spenderherzens erzeugt die elektrischen Impulse selbst, und das Leitungssystem (Vorhofmuskulatur, AV-Knoten, Leitungsbahnen) leitet sie zur Kammermuskulatur. Für den Herzschlag braucht es deshalb keine Befehle aus dem Gehirn über Nerven. Die Nerven können den Takt nur anpassen (schneller oder langsamer machen); ohne sie schlägt das Herz im eigenen Takt des Sinusknotens weiter.",
+      "stichworte": [
+        "autonom",
+        "Sinusknoten im Spenderherz",
+        "Erregungsleitung im Herz selbst",
+        "Nerven nicht nötig für den Schlag",
+        "Nerven passen nur an"
+      ],
+      "erklaerung": "Das Beispiel zeigt die **Autonomie** des Herzens: Sinusknoten und Leitungssystem gehören zum Herzen und werden mit verpflanzt. Dass Nerven das Tempo nur anpassen, ist ergänzt (vegetatives Nervensystem); die autonome Frequenz eines frisch transplantierten Herzens von etwa 100/min steht in der Herzfrequenz-Tabelle.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-herzsteu-14",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "wahrfalsch",
+      "frage": "Springt der Sinusknoten nicht an, steht das Herz sofort still.",
+      "richtig": false,
+      "erklaerung": "Das Herz hat eine **Ersatzzündung**: Spezielle Zellen im Bereich des **AV-Knotens** springen ein – allerdings nur mit etwa 30–50 Schlägen pro Minute. Erst wenn auch dieser Ersatzzünder ausfällt (und kein noch langsamerer einspringt), kommt es zum Herzstillstand.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-15",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "offen",
+      "frage": "Bei einem Mann ist der Sinusknoten ausgefallen, der Ersatzzünder im AV-Knoten schlägt mit **40 Schlägen pro Minute**. Das Schlagvolumen bleibt bei 70 ml. Berechne das Herzminutenvolumen und erkläre, warum der Mann schon beim Treppensteigen Mühe hat.",
+      "musterloesung": "Herzminutenvolumen = Herzfrequenz × Schlagvolumen = 40 × 70 ml = 2800 ml ≈ 2,8 l pro Minute statt der üblichen etwa 4,9 l (70 × 70 ml). Die Organe, vor allem die Muskeln, bekommen weniger Blut und damit weniger Sauerstoff und Nährstoffe. Beim Treppensteigen brauchen die Beinmuskeln mehr Sauerstoff für die Zellatmung, das langsame Herz kann aber nicht genug Blut liefern. Der Mann wird schnell müde, ausser Atem oder schwindlig. Ein künstlicher Herzschrittmacher könnte wieder einen normalen Takt vorgeben.",
+      "stichworte": [
+        "40 × 70 ml = 2800 ml",
+        "weniger als 5 l/min",
+        "weniger Sauerstoff für die Muskeln",
+        "Zellatmung",
+        "Herzschrittmacher"
+      ],
+      "erklaerung": "Der Ersatzzünder (30–50/min) hält den Kreislauf zwar aufrecht, liefert aber zu wenig Blut: 40 × 70 ml = **2,8 l/min** statt etwa 5 l/min. Bei Belastung fehlt der Sauerstoff für die Zellatmung in den Muskeln.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-16",
+      "lernzielId": "lz-sinusknoten",
+      "typ": "zuordnen",
+      "frage": "Woher bekommt der Muskel das Signal, sich zusammenzuziehen? Ordne zu.",
+      "paare": [
+        {
+          "links": "Herzmuskel der linken Kammer",
+          "rechts": "Erregung aus dem Herzen selbst"
+        },
+        {
+          "links": "Vorhofmuskulatur",
+          "rechts": "Erregung aus dem Herzen selbst"
+        },
+        {
+          "links": "Bizeps beim Heben einer Tasche",
+          "rechts": "Befehl über Nerven von Gehirn bzw. Rückenmark"
+        },
+        {
+          "links": "Zwerchfell beim Einatmen",
+          "rechts": "Befehl über Nerven von Gehirn bzw. Rückenmark"
+        },
+        {
+          "links": "Oberschenkelmuskel beim Gehen",
+          "rechts": "Befehl über Nerven von Gehirn bzw. Rückenmark"
+        }
+      ],
+      "erklaerung": "Nur der **Herzmuskel** (Vorhöfe und Kammern) erhält seine Erregung vom Sinusknoten im Herzen selbst – er arbeitet **autonom**. Bizeps, Oberschenkelmuskel und auch das **Zwerchfell** sind Skelettmuskeln: Sie ziehen sich nur auf einen Nervenbefehl hin zusammen. Das Zwerchfell bekommt ihn vom Atemzentrum im Gehirn (vgl. Atmung, Prüfung 1).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-17",
+      "lernzielId": "lz-blutdruck",
+      "typ": "einfachwahl",
+      "frage": "Welcher Wert entspricht dem **Normwert** des Blutdrucks bei Jugendlichen?",
+      "optionen": [
+        "75/120 mm Hg",
+        "120/75 mm Hg",
+        "180/120 mm Hg",
+        "120/75 Schläge pro Minute"
+      ],
+      "richtig": 1,
+      "erklaerung": "Normal sind **ca. 120/70–80 mm Hg**: zuerst der höhere systolische, dann der tiefere diastolische Wert. «75/120» vertauscht die Werte, 180/120 wäre viel zu hoch, und «Schläge pro Minute» ist die Einheit der Herzfrequenz, nicht des Blutdrucks.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-18",
+      "lernzielId": "lz-blutdruck",
+      "typ": "kurzantwort",
+      "frage": "In welcher **Einheit** wird der Blutdruck üblicherweise angegeben?",
+      "akzeptiert": [
+        "mm Hg",
+        "mmHg",
+        "Millimeter Quecksilbersäule",
+        "Millimeter Quecksilber",
+        "Millimeter Hg",
+        "Millimeter-Quecksilbersäule"
+      ],
+      "erklaerung": "Der Blutdruck wird in **mm Hg** angegeben, Millimeter Quecksilbersäule (Hg ist das chemische Zeichen für Quecksilber). Beispiel: 120/80 mm Hg.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-19",
+      "lernzielId": "lz-blutdruck",
+      "typ": "zuordnen",
+      "frage": "Gehört die Aussage zum **systolischen** oder zum **diastolischen** Blutdruckwert? Ordne zu.",
+      "paare": [
+        {
+          "links": "höchster Druck in der Arterie",
+          "rechts": "systolischer Wert"
+        },
+        {
+          "links": "tiefster Druck in der Arterie",
+          "rechts": "diastolischer Wert"
+        },
+        {
+          "links": "Die Kammer zieht sich zusammen und wirft Blut aus.",
+          "rechts": "systolischer Wert"
+        },
+        {
+          "links": "Die Kammer entspannt sich und füllt sich.",
+          "rechts": "diastolischer Wert"
+        },
+        {
+          "links": "erste Zahl in «120/80»",
+          "rechts": "systolischer Wert"
+        },
+        {
+          "links": "zweite Zahl in «120/80»",
+          "rechts": "diastolischer Wert"
+        }
+      ],
+      "erklaerung": "**Systole** = Kontraktion der Kammer: Das Blut wird ausgeworfen, der Druck ist am **höchsten** – das ist der erste Wert (ca. 120). **Diastole** = Entspannung der Kammer: Der Druck ist am **tiefsten** – das ist der zweite Wert (ca. 70–80).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-20",
+      "lernzielId": "lz-blutdruck",
+      "typ": "zahl",
+      "frage": "Wie hoch ist der **systolische** Blutdruck bei Jugendlichen normalerweise etwa?",
+      "richtig": 120,
+      "toleranz": 5,
+      "einheit": "mm Hg",
+      "erklaerung": "Der Normwert liegt bei **ca. 120/70–80 mm Hg**; der systolische (erste, obere) Wert beträgt also etwa **120 mm Hg**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-21",
+      "lernzielId": "lz-blutdruck",
+      "typ": "zahl",
+      "frage": "Wie hoch ist der **diastolische** Blutdruck bei jungen Erwachsenen normalerweise etwa?",
+      "richtig": 75,
+      "toleranz": 5,
+      "einheit": "mm Hg",
+      "erklaerung": "Der diastolische (zweite, untere) Wert liegt normal bei **ca. 70–80 mm Hg** (Jugendliche 120/70). Jeder Wert zwischen 70 und 80 zählt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-22",
+      "lernzielId": "lz-blutdruck",
+      "typ": "wahrfalsch",
+      "frage": "Mit zunehmendem Alter steigen die Normwerte des Blutdrucks auf etwa 150/80 mm Hg.",
+      "richtig": true,
+      "erklaerung": "Die Normwerte steigen von **120/70 mm Hg** bei Jugendlichen auf etwa **150/80 mm Hg im Alter**. Vor allem der systolische Wert nimmt zu.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-23",
+      "lernzielId": "lz-blutdruck",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte der **manuellen Blutdruckmessung** am Oberarm in die richtige Reihenfolge.",
+      "elemente": [
+        "Manschette direkt über dem Ellbogen um den locker gestreckten Arm legen",
+        "Manschette aufpumpen, bis am Handgelenk kein Puls mehr tastbar ist",
+        "Druck langsam ablassen und die Arterie in der Ellbogenbeuge abhören",
+        "beim ersten Geräusch den systolischen Wert ablesen",
+        "wenn das Geräusch verschwindet, den diastolischen Wert ablesen"
+      ],
+      "erklaerung": "Zuerst wird die Arterie mit der Manschette ganz zugedrückt (kein Puls am Handgelenk). Beim langsamen Ablassen hört man mit dem Stethoskop das **erste Geräusch**, sobald der Manschettendruck knapp unter dem **systolischen** Druck liegt. Das Geräusch wird lauter, dann leiser und **verschwindet** beim **diastolischen** Druck.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-24",
+      "lernzielId": "lz-blutdruck",
+      "typ": "einfachwahl",
+      "frage": "Im mittleren Bereich der Abbildung hört man mit dem Stethoskop **Geräusche**. Wodurch entstehen sie?",
+      "bild": {
+        "src": "bilder/biologie/blutdruckmessung.svg",
+        "alt": "Diagramm Blutdruckmessung: fallender Manschettendruck, Druckkurve der Arterie zwischen 80 und 120 mm Hg, Zonen Arterie zu, Geräusche, Arterie offen"
+      },
+      "optionen": [
+        "Die Herzklappen schliessen sich, und das hört man bis in den Arm.",
+        "Die Arterie ist dauernd verschlossen, das gestaute Blut rauscht davor laut.",
+        "Nur in der Systole öffnet sich die Arterie kurz, das Blut zwängt sich durch.",
+        "Die Manschette verliert Luft, das Zischen ist im Stethoskop zu hören."
+      ],
+      "richtig": 2,
+      "erklaerung": "Liegt der Manschettendruck **zwischen** systolischem und diastolischem Wert, öffnet sich die zusammengedrückte Arterie nur in der **Systole** kurz, und das Blut **zwängt sich hindurch** – das erzeugt das Geräusch. Ist die Arterie dauernd zu (Manschettendruck über dem systolischen Wert), fliesst kein Blut und es ist still. Herzklappen und Luft in der Manschette hört man an der Ellbogenbeuge nicht.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-25",
+      "lernzielId": "lz-blutdruck",
+      "typ": "mehrfachwahl",
+      "frage": "Was brauchst du für eine **manuelle** Blutdruckmessung? Wähle alle richtigen.",
+      "optionen": [
+        "Stethoskop",
+        "Spritze für eine Blutentnahme",
+        "aufblasbare Manschette",
+        "Manometer (Druckmessgerät)",
+        "Fieberthermometer"
+      ],
+      "richtig": [
+        0,
+        2,
+        3
+      ],
+      "erklaerung": "Für die rasche und **unblutige** Messung braucht es eine aufblasbare **Manschette** mit **Manometer** und ein **Stethoskop**. Blut wird keines entnommen, und die Körpertemperatur spielt für die Messung keine Rolle.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-26",
+      "lernzielId": "lz-blutdruck",
+      "typ": "einfachwahl",
+      "frage": "Was messen **automatische** Blutdruckmessgeräte anstelle der Geräusche?",
+      "optionen": [
+        "die Geräusche in der Ellbogenbeuge, nur mit einem Mikrofon",
+        "den Sauerstoffgehalt des Blutes unter der Haut",
+        "die Temperatur der Haut unter der Manschette",
+        "die Druckschwankungen in der Manschette"
+      ],
+      "richtig": 3,
+      "erklaerung": "Automatische Geräte funktionieren im Prinzip gleich wie die manuelle Messung, werten aber die **Druckschwankungen in der Manschette** aus, die auftreten, solange der Manschettendruck zwischen systolischem und diastolischem Wert liegt. Sauerstoffgehalt und Hauttemperatur sagen nichts über den Blutdruck aus.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-27",
+      "lernzielId": "lz-blutdruck",
+      "typ": "offen",
+      "frage": "Ein Messgerät zeigt **120/80 mm Hg**. Erkläre, was die beiden Zahlen bedeuten und in welcher Phase der Herzaktion sie jeweils entstehen.",
+      "musterloesung": "Der Blutdruck in den Arterien schwankt bei jeder Herzaktion. 120 mm Hg ist der systolische Wert, der höchste Druck: Er entsteht in der Systole, wenn sich die Herzkammer zusammenzieht und Blut in die Aorta presst. 80 mm Hg ist der diastolische Wert, der tiefste Druck: Er herrscht in der Diastole, wenn sich die Kammer entspannt und kein Blut auswirft. Die Einheit mm Hg bedeutet Millimeter Quecksilbersäule. 120/80 liegt im Normbereich (ca. 120/70–80 mm Hg).",
+      "stichworte": [
+        "systolisch = höchster Druck",
+        "Systole: Kammer zieht sich zusammen",
+        "diastolisch = tiefster Druck",
+        "Diastole: Kammer entspannt sich",
+        "mm Hg",
+        "Normbereich"
+      ],
+      "erklaerung": "Merke die Reihenfolge: **zuerst systolisch** (hoch, Kammerkontraktion), **dann diastolisch** (tief, Kammerentspannung).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-28",
+      "lernzielId": "lz-blutdruck",
+      "typ": "zahl",
+      "frage": "Eine Jugendliche hat einen Blutdruck von **125/75 mm Hg**. Um wie viele mm Hg schwankt der Druck in ihren Arterien bei jeder Herzaktion?",
+      "richtig": 50,
+      "toleranz": 0,
+      "einheit": "mm Hg",
+      "erklaerung": "Der erste Wert ist der **höchste** Druck (systolisch, 125 mm Hg), der zweite der **tiefste** (diastolisch, 75 mm Hg). Bei jeder Herzaktion pendelt der Druck zwischen diesen Werten: 125 − 75 = **50 mm Hg**. Beide Werte liegen im Normbereich (ca. 120/70–80 mm Hg).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-29",
+      "lernzielId": "lz-blutdruck",
+      "typ": "offen",
+      "frage": "Ein 75-jähriger Grossvater und eine 16-jährige Schülerin haben beide einen Blutdruck von **150/80 mm Hg**. Beurteile die beiden Werte.",
+      "musterloesung": "Die Normwerte steigen mit dem Alter: bei Jugendlichen etwa 120/70 mm Hg, im Alter etwa 150/80 mm Hg. Für den Grossvater ist 150/80 deshalb ein für sein Alter üblicher Wert. Bei der Schülerin ist vor allem der systolische Wert mit 150 deutlich höher als die Norm von etwa 120 mm Hg. Man sollte den Blutdruck nochmals in Ruhe messen; bleibt er dauerhaft so hoch, spricht man von Bluthochdruck, den eine Ärztin abklären sollte.",
+      "stichworte": [
+        "Norm Jugendliche 120/70",
+        "Norm im Alter 150/80",
+        "Grossvater altersgemäss",
+        "Schülerin systolisch zu hoch",
+        "nochmals in Ruhe messen",
+        "Bluthochdruck"
+      ],
+      "erklaerung": "Derselbe Wert kann je nach Alter normal oder zu hoch sein. Der Begriff **Bluthochdruck** ist ergänzt (nicht im Material).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-herzsteu-30",
+      "lernzielId": "lz-blutdruck",
+      "typ": "wahrfalsch",
+      "frage": "Solange der Manschettendruck **höher** ist als der systolische Wert, hört man in der Ellbogenbeuge die lautesten Geräusche.",
+      "richtig": false,
+      "erklaerung": "Liegt der Manschettendruck über dem **systolischen** Wert, bleibt die Arterie **dauernd geschlossen**: Es fliesst kein Blut, man hört nichts und spürt am Handgelenk keinen Puls. Geräusche entstehen erst, wenn der Manschettendruck **zwischen** systolischem und diastolischem Wert liegt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-31",
+      "lernzielId": "lz-blutdruck",
+      "typ": "kurzantwort",
+      "frage": "Beim langsamen Ablassen der Manschette hörst du das erste Klopfgeräusch bei **118 mm Hg**, bei **76 mm Hg** verschwindet es. Wie notierst du den Blutdruck?",
+      "akzeptiert": [
+        "118/76",
+        "118/76 mm Hg",
+        "118/76mmHg",
+        "118 zu 76",
+        "118 / 76"
+      ],
+      "erklaerung": "Das **erste Geräusch** zeigt den **systolischen** Wert (118), das **Verschwinden** des Geräuschs den **diastolischen** Wert (76). Notiert wird zuerst der systolische Wert: **118/76 mm Hg** – ein Wert im Normbereich.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-32",
+      "lernzielId": "lz-blutdruck",
+      "typ": "einfachwahl",
+      "frage": "Die Manschette ist auf **160 mm Hg** aufgepumpt. Warum ist am Handgelenk kein Puls mehr zu spüren?",
+      "optionen": [
+        "Das Herz schlägt langsamer, wenn der Arm zusammengedrückt wird.",
+        "Der Manschettendruck liegt unter dem diastolischen Druck.",
+        "Die Arterie bleibt dauernd zu, weil der Manschettendruck über dem systolischen liegt.",
+        "Nur die Vene ist zugedrückt, deshalb staut sich das Blut im Unterarm und der Puls fehlt."
+      ],
+      "richtig": 2,
+      "erklaerung": "160 mm Hg ist höher als der **systolische** Druck (ca. 120 mm Hg): Selbst beim höchsten Druck in der Systole kann sich die Arterie nicht öffnen, sie bleibt **dauernd geschlossen** – kein Blut, keine Druckwelle, kein Puls. Unter dem diastolischen Druck wäre die Arterie dagegen offen. Der Puls ist eine Druckwelle in der **Arterie**, nicht in der Vene, und das Herz schlägt wegen der Manschette nicht langsamer.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-33",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "einfachwahl",
+      "frage": "In welchem Bereich liegt die **Ruhe-Herzfrequenz** bei Untrainierten etwa?",
+      "optionen": [
+        "60–80 Schläge pro Minute",
+        "30–50 Schläge pro Minute",
+        "100–140 Schläge pro Minute",
+        "150–190 Schläge pro Minute"
+      ],
+      "richtig": 0,
+      "erklaerung": "Untrainierte Erwachsene haben in Ruhe **etwa 60–80 Schläge pro Minute**, typisch sind ca. 70. Unter 50 kommen trainierte Ausdauersportler; 30–50 ist auch der Takt des Ersatzzünders im AV-Knoten. 140 ist die Frequenz eines Neugeborenen, bis 190 erreicht man bei starker Anstrengung.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-34",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "zahl",
+      "frage": "Wie oft schlägt das Herz einer **untrainierten** Person in Ruhe typischerweise pro Minute?",
+      "richtig": 70,
+      "toleranz": 10,
+      "einheit": "Schläge/min",
+      "erklaerung": "Typisch sind etwa **70 Schläge pro Minute**; der normale Bereich bei Untrainierten liegt bei etwa 60–80. Jeder Wert zwischen 60 und 80 zählt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-35",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "wahrfalsch",
+      "frage": "Die Pulsfrequenz entspricht der Herzfrequenz.",
+      "richtig": true,
+      "erklaerung": "Jeder Herzschlag wirft Blut aus und löst eine **Druckwelle** in den Arterien aus – diese spürt man als Puls. Darum gilt: **Pulsfrequenz = Herzfrequenz**. Wer den Puls zählt, kennt die Herzfrequenz.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-36",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "mehrfachwahl",
+      "frage": "An welchen Stellen lässt sich der Puls gut fühlen? Wähle alle richtigen.",
+      "optionen": [
+        "Handgelenk auf der Daumenseite",
+        "Ellbogenspitze",
+        "Halsschlagader",
+        "Schläfe",
+        "Fingernagel",
+        "Fussrücken"
+      ],
+      "richtig": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "erklaerung": "Den Puls fühlt man dort, wo eine grössere **Arterie nahe unter der Haut** liegt: am Handgelenk (Daumenseite, am häufigsten), an der Halsschlagader, an der Schläfe, in der Leiste und am Fussrücken. An der Ellbogenspitze liegt Knochen direkt unter der Haut, am Fingernagel nur feine Kapillaren.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-herzsteu-37",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "einfachwahl",
+      "frage": "Was spürst du eigentlich, wenn du am Handgelenk den **Puls** fühlst?",
+      "optionen": [
+        "das Schliessen der Venenklappen in einer oberflächlichen Vene",
+        "den Herzschlag, der über die Knochen bis zur Haut übertragen wird",
+        "das Zusammenziehen der Muskeln, die rund um die Vene liegen",
+        "die Druckwelle des ausgeworfenen Blutes in einer Arterie"
+      ],
+      "richtig": 3,
+      "erklaerung": "Das Auswerfen des Blutes bei der Kammerkontraktion löst eine **Druckwelle** aus, die durch die Aorta und die Arterien bis in die Peripherie läuft. An oberflächlichen **Arterien** kann man sie ertasten. In Venen gibt es keine spürbare Pulswelle, und der Herzschlag wird nicht über Knochen weitergeleitet.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-38",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "zahl",
+      "frage": "Ein untrainierter Jugendlicher hat in Ruhe eine Herzfrequenz von **70 Schlägen pro Minute** und ein Schlagvolumen von **70 ml**. Wie gross ist das Herzminutenvolumen einer Herzhälfte?",
+      "richtig": 4900,
+      "toleranz": 0,
+      "einheit": "ml pro Minute",
+      "erklaerung": "**Herzminutenvolumen = Herzfrequenz × Schlagvolumen** = 70 × 70 ml = **4900 ml**, also rund 5 l pro Minute. Beide Herzhälften pumpen gleich viel.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-39",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "zahl",
+      "frage": "Bei starker Anstrengung steigt der Puls einer untrainierten Person auf **190 pro Minute**, das Schlagvolumen auf **120 ml**. Wie viele Liter pumpt eine Herzhälfte nun pro Minute?",
+      "richtig": 22.8,
+      "toleranz": 0.5,
+      "einheit": "Liter pro Minute",
+      "erklaerung": "190 × 120 ml = 22 800 ml = **22,8 l** pro Minute (im Buch gerundet «etwa 23 Liter»). Das ist mehr als viermal so viel wie in Ruhe (ca. 5 l/min): Frequenz **und** Schlagvolumen steigen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-40",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "zahl",
+      "frage": "Das Herz pumpt in Ruhe pro Herzhälfte etwa **4,9 l pro Minute**. Wie viele Liter sind das ungefähr an einem ganzen Tag (24 Stunden)?",
+      "richtig": 7056,
+      "toleranz": 150,
+      "einheit": "Liter",
+      "erklaerung": "4,9 l × 60 = 294 l pro Stunde; 294 l × 24 ≈ **7056 l** pro Tag – also rund **7000 Liter**. Tipp für das Rechnen ohne Taschenrechner: 5 l × 60 × 24 = 7200 l, davon etwas abziehen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-41",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "offen",
+      "frage": "Ausdauertrainierte haben in Ruhe oft einen Puls **unter 50**. Erkläre, warum das so ist und weshalb ihr Körper trotzdem genug Blut bekommt.",
+      "musterloesung": "Durch intensives Ausdauertraining vergrössert sich das Herz, der Herzmuskel wird kräftiger. Dadurch steigt das Schlagvolumen – pro Schlag wird mehr Blut ausgeworfen (bis 190 ml statt etwa 70 ml). In Ruhe braucht der Körper aber weiterhin nur etwa 5 l Blut pro Minute. Weil Herzminutenvolumen = Herzfrequenz × Schlagvolumen gilt, genügen bei grösserem Schlagvolumen weniger Schläge, z. B. 50 × 100 ml = 5 l pro Minute. Das Herz arbeitet sparsamer.",
+      "stichworte": [
+        "Herz vergrössert",
+        "grösseres Schlagvolumen",
+        "Bedarf in Ruhe gleich (ca. 5 l/min)",
+        "Herzminutenvolumen = Frequenz × Schlagvolumen",
+        "weniger Schläge nötig"
+      ],
+      "erklaerung": "Der Schlüssel ist das **Schlagvolumen**: Gleiches Herzminutenvolumen bei grösserem Schlagvolumen bedeutet tiefere Frequenz.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-42",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "zahl",
+      "frage": "Eine Schülerin hat normalerweise einen Ruhepuls von 70. Nun hat sie **39 °C Fieber** statt 37 °C. Mit welchem Ruhepuls musst du etwa rechnen?",
+      "richtig": 90,
+      "toleranz": 2,
+      "einheit": "Schläge/min",
+      "erklaerung": "Pro **1 °C** Temperaturanstieg steigt die Herzfrequenz um etwa **10 Schläge pro Minute**. 2 °C mehr → etwa +20: 70 + 20 = **90 Schläge pro Minute**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-43",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "wahrfalsch",
+      "frage": "Ein Marathonläufer hat in Ruhe einen Puls von 42. Das ist für ihn kein Grund zur Sorge.",
+      "richtig": true,
+      "erklaerung": "Bei **Trainierten** sinkt der Ruhepuls **unter 50**, bei Marathonläufern sogar bis etwa 35 Schläge pro Minute. Ihr grösseres Herz wirft pro Schlag mehr Blut aus. Für eine untrainierte Person wäre ein so tiefer Puls hingegen auffällig.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-44",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Situation die passende Herzfrequenz zu.",
+      "paare": [
+        {
+          "links": "Neugeborenes in Ruhe",
+          "rechts": "ca. 140 pro Minute"
+        },
+        {
+          "links": "10-jähriges Kind in Ruhe",
+          "rechts": "ca. 90 pro Minute"
+        },
+        {
+          "links": "untrainierte erwachsene Person in Ruhe",
+          "rechts": "ca. 70 pro Minute"
+        },
+        {
+          "links": "Ausdauersportler in Ruhe",
+          "rechts": "unter 50 pro Minute"
+        },
+        {
+          "links": "untrainierte Person bei starker Anstrengung",
+          "rechts": "bis ca. 190 pro Minute"
+        }
+      ],
+      "erklaerung": "Die Ruhe-Herzfrequenz sinkt vom **Neugeborenen** (ca. 140) über das **Kind** (ca. 90) zum **Erwachsenen** (ca. 70, Bereich 60–80). **Trainierte** liegen unter 50. Bei starker Anstrengung steigt der Puls bei Untrainierten bis etwa **190**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-herzsteu-45",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "offen",
+      "frage": "Beim Sprint zum Bus steigt deine Herzfrequenz stark an. Erkläre, warum das für die Beinmuskeln nötig ist. Verwende dabei die Begriffe Zellatmung und Herzminutenvolumen.",
+      "musterloesung": "Die arbeitenden Beinmuskeln brauchen viel mehr Energie. Diese gewinnen die Muskelzellen durch Zellatmung in den Mitochondrien: Traubenzucker wird mit Sauerstoff zu CO2 und Wasser abgebaut, dabei entsteht ATP. Dafür muss das Blut mehr Sauerstoff und Nährstoffe zu den Muskeln bringen und mehr CO2 abtransportieren. Das Herzminutenvolumen (Herzfrequenz × Schlagvolumen) muss also steigen – von etwa 5 l/min in Ruhe auf über 20 l/min. Das geschieht vor allem über eine höhere Herzfrequenz (bis etwa 190/min) und ein etwas grösseres Schlagvolumen.",
+      "stichworte": [
+        "mehr Energie nötig",
+        "Zellatmung braucht O2",
+        "mehr Sauerstoff und Nährstoffe zu den Muskeln",
+        "CO2 abtransportieren",
+        "Herzminutenvolumen steigt",
+        "Frequenz × Schlagvolumen"
+      ],
+      "erklaerung": "Die Frage verknüpft Herz und Atmung: Mehr Muskelarbeit → mehr **Zellatmung** → mehr O2-Bedarf → höheres **Herzminutenvolumen** durch höhere Frequenz und grösseres Schlagvolumen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-46",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "offen",
+      "frage": "Du willst deine **Ruhe-Herzfrequenz** bestimmen. Wie gehst du vor, und welche Umstände würden den Wert verfälschen?",
+      "musterloesung": "Ich setze oder lege mich einige Minuten ruhig hin und fühle dann den Puls, z. B. am Handgelenk auf der Daumenseite, mit den drei mittleren Fingern. Ich zähle die Schläge während einer Minute (Pulsfrequenz = Herzfrequenz). Verfälscht wird der Wert durch vorherige Anstrengung (Puls steigt stark), durch Fieber (pro °C etwa +10 Schläge/min) und durch Aufstehen kurz vor der Messung (vom Liegen zum Stehen etwa +15–20 Schläge/min). Am besten misst man immer unter gleichen Bedingungen, z. B. morgens im Liegen.",
+      "stichworte": [
+        "einige Minuten Ruhe",
+        "Puls am Handgelenk",
+        "drei mittlere Finger",
+        "eine Minute zählen",
+        "Anstrengung",
+        "Fieber +10 pro °C",
+        "Liegen → Stehen +15–20"
+      ],
+      "erklaerung": "Die Ruhe-Herzfrequenz gilt nur für **Körperruhe**. Anstrengung, Fieber und der Wechsel vom Liegen zum Stehen erhöhen sie – darum immer unter gleichen Bedingungen messen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-47",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "einfachwahl",
+      "frage": "Zwei Personen pumpen in Ruhe gleich viel Blut, je 5 l pro Minute. Person A hat einen Puls von 70, Person B einen Puls von 50. Welche Aussage stimmt?",
+      "optionen": [
+        "B hat weniger Blut im Körper als A.",
+        "B hat ein kleineres Herz als A.",
+        "B hat ein grösseres Schlagvolumen (ca. 100 statt 70 ml).",
+        "Bei B pumpt die rechte Herzhälfte mehr Blut als die linke."
+      ],
+      "richtig": 2,
+      "erklaerung": "Herzminutenvolumen = Frequenz × Schlagvolumen. Bei gleichen 5 l/min und tieferer Frequenz muss B pro Schlag **mehr** auswerfen: 5000 ml : 50 = **100 ml** (A: 5000 ml : 70 ≈ 70 ml). Das ist typisch für ein **trainiertes, vergrössertes** Herz. Die Blutmenge im Körper bestimmt die Frequenz nicht, und beide Herzhälften fördern immer gleich viel Blut.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-herzsteu-48",
+      "lernzielId": "lz-herzfrequenz",
+      "typ": "wahrfalsch",
+      "frage": "Wenn man vom Liegen aufsteht, sinkt die Herzfrequenz um etwa 15–20 Schläge pro Minute.",
+      "richtig": false,
+      "erklaerung": "Beim Wechsel vom Liegen zum Stehen **steigt** die Herzfrequenz um etwa **15–20 Schläge pro Minute**. Darum misst man die Ruhe-Herzfrequenz am besten nach einigen Minuten Ruhe und immer in derselben Lage.",
+      "schwierigkeit": 3
+    }
+  ]
+}

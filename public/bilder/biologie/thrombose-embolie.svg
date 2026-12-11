@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" font-family="sans-serif">
+<defs><marker id="pf" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<rect width="600" height="760" fill="#fff"/>
+<path d="M240,60 C200,20 120,30 80,110 C50,180 50,260 70,300 C120,310 200,300 240,280 Z" fill="#f9dfe3" stroke="#c0607a" stroke-width="2.5"/>
+<path d="M360,60 C400,20 480,30 520,110 C550,180 550,260 530,300 C480,310 400,300 360,280 Z" fill="#f9dfe3" stroke="#c0607a" stroke-width="2.5"/>
+<text x="150" y="285" text-anchor="middle" font-size="18" fill="#7a2a3a">Lunge</text>
+<text x="450" y="285" text-anchor="middle" font-size="18" fill="#7a2a3a">Lunge</text>
+<path d="M270,300 C270,250 290,215 300,190" fill="none" stroke="#1d4e89" stroke-width="18" stroke-linecap="round"/>
+<path d="M300,190 C260,170 230,160 200,150" fill="none" stroke="#1d4e89" stroke-width="12" stroke-linecap="round"/>
+<path d="M300,190 C340,170 370,160 400,150" fill="none" stroke="#1d4e89" stroke-width="12" stroke-linecap="round"/>
+<path d="M200,150 C170,135 150,115 130,95" fill="none" stroke="#1d4e89" stroke-width="7" stroke-linecap="round"/>
+<path d="M200,150 C170,160 140,175 110,190" fill="none" stroke="#1d4e89" stroke-width="7" stroke-linecap="round"/>
+<path d="M200,150 C190,190 180,215 170,240" fill="none" stroke="#1d4e89" stroke-width="7" stroke-linecap="round"/>
+<path d="M400,150 C430,135 450,115 470,95" fill="none" stroke="#1d4e89" stroke-width="7" stroke-linecap="round"/>
+<path d="M400,150 C430,160 460,175 490,190" fill="none" stroke="#1d4e89" stroke-width="7" stroke-linecap="round"/>
+<path d="M400,150 C410,190 420,215 430,240" fill="none" stroke="#1d4e89" stroke-width="7" stroke-linecap="round"/>
+<path d="M130,95 L105,80 M130,95 L125,65 M110,190 L85,200 M110,190 L90,170 M470,95 L495,80 M470,95 L475,65 M490,190 L515,200 M490,190 L510,170 M170,240 L150,255 M430,240 L450,255" fill="none" stroke="#1d4e89" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="152" cy="171" rx="12" ry="7" transform="rotate(-25 152 171)" fill="#7a1010" stroke="#3d0808" stroke-width="1.5"/>
+<circle cx="115" cy="140" r="15" fill="#333"/><text x="115" y="146" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">4</text>
+<path d="M300,300 C260,270 215,300 225,345 C235,390 280,410 300,440 C320,410 365,390 375,345 C385,300 340,270 300,300 Z" fill="#fbe3e3" stroke="#8f1b1b" stroke-width="2.5"/>
+<path d="M300,300 C260,280 228,305 234,345 C242,385 280,405 300,430 Z" fill="#b9cbe3"/>
+<path d="M300,300 C340,280 372,305 366,345 C358,385 320,405 300,430 Z" fill="#f2b3b3"/>
+<path d="M300,300 L300,438" stroke="#8f1b1b" stroke-width="3"/>
+<text x="266" y="372" text-anchor="middle" font-size="15" fill="#123">rechtes</text><text x="266" y="390" text-anchor="middle" font-size="15" fill="#123">Herz</text>
+<text x="334" y="372" text-anchor="middle" font-size="15" fill="#5a1010">linkes</text><text x="334" y="390" text-anchor="middle" font-size="15" fill="#5a1010">Herz</text>
+<path d="M250,410 L250,500 C250,540 235,570 230,640" fill="none" stroke="#1d4e89" stroke-width="26" stroke-linecap="round"/><path d="M250,410 L250,500 C250,540 235,570 230,640" fill="none" stroke="#7d9cc6" stroke-width="18" stroke-linecap="round"/>
+<path d="M222,592 C216,606 218,624 226,634 C236,628 240,610 236,596 Z" fill="#7a1010" stroke="#3d0808" stroke-width="1.5"/>
+<ellipse cx="249" cy="530" rx="6" ry="9" fill="#7a1010" stroke="#3d0808" stroke-width="1.5"/>
+<path d="M272,535 L272,465" stroke="#333" stroke-width="3" marker-end="url(#pf)"/>
+<circle cx="198" cy="612" r="15" fill="#333"/><text x="198" y="618" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">1</text><circle cx="296" cy="530" r="15" fill="#333"/><text x="296" y="536" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">2</text><circle cx="212" cy="452" r="15" fill="#333"/><text x="212" y="458" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">3</text>
+<text x="318" y="490" font-size="17" fill="#123">untere Hohlvene</text>
+<text x="262" y="620" font-size="17" fill="#123">tiefe Beinvene</text>
+<path d="M386,318 L292,262" stroke="#555" stroke-width="1.5"/><text x="390" y="324" font-size="17" fill="#123">Lungenarterie</text>
+<circle cx="24" cy="666" r="10" fill="#333"/><text x="24" y="671" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">1</text><text x="42" y="672" font-size="18" fill="#222">Thrombose: Gerinnsel in der tiefen Beinvene</text>
+<circle cx="24" cy="690" r="10" fill="#333"/><text x="24" y="695" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">2</text><text x="42" y="696" font-size="18" fill="#222">Ein Teil löst sich und wird verschleppt</text>
+<circle cx="24" cy="714" r="10" fill="#333"/><text x="24" y="719" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">3</text><text x="42" y="720" font-size="18" fill="#222">über untere Hohlvene ins rechte Herz</text>
+<circle cx="24" cy="738" r="10" fill="#333"/><text x="24" y="743" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">4</text><text x="42" y="744" font-size="18" fill="#222">bleibt in der Lungenarterie stecken: Lungenembolie</text>
+</svg>

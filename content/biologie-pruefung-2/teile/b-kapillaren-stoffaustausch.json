@@ -1,0 +1,633 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-kapillaren",
+      "zusammenfassung": "**Kapillaren** (deutsch **Haargefässe**) sind die **feinsten Blutgefässe**. Sie verbinden die **Arteriolen** (kleinste Arterien) mit den **Venolen** (kleinste Venen) und durchziehen alle Organe mit einem dichten Netz – fast jede Körperzelle liegt nahe bei einer Kapillare.\n\n### Bau im Vergleich\n\n| | Arterie | Kapillare | Vene |\n|---|---|---|---|\n| Wand | dreischichtig, 1–2,5 mm | **nur Endothel** (eine Schicht ganz flacher Zellen), **ca. 1 µm** | dreischichtig, 0,5–1,5 mm |\n| Durchmesser | 4–25 mm | **ca. 10 µm**, feinste **unter 7 µm** | 5–30 mm |\n\n- Die feinsten Kapillaren sind so eng, dass sich sogar die **Erythrocyten** (ca. 7 µm) **verformen** müssen.\n- Die dünne Wand hat **Poren**: Kleine Teilchen wie **Wasser, Zucker, Aminosäuren**, Salze, O2 und CO2 gehen leicht hindurch. **Blutzellen** und **grosse Eiweissmoleküle** (Plasmaproteine) bleiben im Blut.\n- Bei **Entzündungen** rücken die Wandzellen auseinander: Dann treten auch grosse Moleküle und **weisse Blutkörperchen** ins Gewebe aus.\n\n### Zahlen\n\n- ca. **10 Milliarden** Kapillaren\n- Austauschfläche ca. **3000 m²** – sie entsteht, weil es extrem viele, extrem feine Röhrchen sind: viel Oberfläche bei wenig Volumen\n- im Gehirn ca. 400 000 Kapillaren in 1 cm² Gewebe\n- Fliessgeschwindigkeit nur ca. **0,2 mm pro Sekunde**\n\n### Gesamtquerschnitt und Fliessgeschwindigkeit\n\nEine einzelne Kapillare ist winzig, aber **alle zusammen** haben den **grössten Gesamtquerschnitt** im ganzen Kreislauf. Dieselbe Blutmenge pro Minute verteilt sich hier auf die grösste Fläche – deshalb fliesst das Blut in den Kapillaren **am langsamsten**.\n\n> **Je grösser der Gesamtquerschnitt, desto kleiner die Fliessgeschwindigkeit.** Wie ein Fluss: In der engen Schlucht schnell, im breiten See langsam.\n\nAorta und Arterien: kleiner Gesamtquerschnitt → schnell. Kapillaren: grösster Gesamtquerschnitt → am langsamsten. Venen und Hohlvenen: Gesamtquerschnitt wieder kleiner → wieder schneller.\n\n### Warum Stoffaustausch nur in den Kapillaren?\n\nNur hier sind alle drei Bedingungen erfüllt:\n\n1. **dünne Wand** (1 µm, eine Zellschicht) → kurzer Weg für die Stoffe\n2. **grosse Austauschfläche** (ca. 3000 m², Netz bis zu jeder Zelle)\n3. **langsamer Blutstrom** (0,2 mm/s) → genug Zeit für den Austausch\n\nArterien und Venen haben **dicke, dreischichtige Wände**, und das Blut fliesst darin rasch. Sie sind **Transportleitungen**, keine Austauschorte.",
+      "merksaetze": [
+        "Kapillaren = Haargefässe: Wand nur aus einer Schicht flacher Endothelzellen (ca. 1 µm), Durchmesser ca. 10 µm.",
+        "Stoffaustausch nur in den Kapillaren: dünne Wand, grosse Fläche (ca. 10 Milliarden Kapillaren, 3000 m²), langsamer Strom (ca. 0,2 mm/s).",
+        "Je grösser der Gesamtquerschnitt, desto langsamer fliesst das Blut – die Kapillaren haben zusammen den grössten Gesamtquerschnitt."
+      ]
+    },
+    {
+      "id": "lz-stoffaustausch",
+      "zusammenfassung": "### Was wird ausgetauscht?\n\n| vom Blut ins Gewebe | vom Gewebe ins Blut |\n|---|---|\n| **Sauerstoff (O2)** | **Kohlenstoffdioxid (CO2)** |\n| **Nährstoffe** (z. B. Traubenzucker, Aminosäuren) | **Abfallstoffe** aus dem Stoffwechsel der Zellen |\n| **Wasser** mit gelösten Salzen und Vitaminen | **Wasser** |\n\nAuch **Hormone** wechseln in den Kapillaren zwischen Blut und Gewebe. **Nicht** hinaus gelangen die Blutzellen und die grossen Plasmaproteine.\n\nDer Austausch läuft über die **Zwischenzellflüssigkeit** (Gewebeflüssigkeit), die alle Zellen umspült: vom Blut in diese Flüssigkeit und weiter in die Zellen – und umgekehrt.\n\n### Bedingungen für einen optimalen Stoffaustausch\n\n| Bedingung | warum | in den Kapillaren |\n|---|---|---|\n| **dünne Wand** | kurzer Weg | ca. 1 µm, eine Zellschicht |\n| **grosse Austauschfläche** | viel Stoff gleichzeitig | ca. 3000 m² |\n| **langsamer Blutstrom** | genug Zeit | ca. 0,2 mm/s |\n\nDasselbe Prinzip gilt überall, wo Stoffe ausgetauscht werden, z. B. in den **Lungenbläschen** (hauchdünne Wand, riesige Fläche; ergänzt).\n\n### Wasseraustausch\n\nTäglich verlassen rund **20 Liter** Flüssigkeit die Kapillaren.\n\n1. **Arterieller Teil** (Anfang der Kapillare): Der **Blutdruck** ist grösser als die Saugwirkung → **Wasser** wird mit **O2** und **Nährstoffen** ins Gewebe **hinausgedrückt**.\n2. **Venöser Teil** (Ende der Kapillare): Der Druck ist gesunken, jetzt überwiegt die **osmotische Saugwirkung** des Blutes → rund **90 %** (ca. 18 l) werden **zurückgesogen**, zusammen mit **CO2** und **Abfallstoffen**.\n3. Die restlichen **10 %** (ca. **2 l pro Tag**) nimmt das **Lymphsystem** auf. Die Lymphgefässe münden schliesslich (Brustlymphgang) in die linke Schlüsselbeinvene – so kommt das Wasser zurück ins Blut.\n\nDie Saugwirkung stammt vor allem von den **Plasmaproteinen**: Sie sind zu gross für die Kapillarwand und bleiben im Blut. Kleine Teilchen sind im Blut und im Gewebe fast gleich stark konzentriert, die Eiweisse machen den Unterschied.\n\n### Ödeme\n\nEin **Ödem** ist eine **Wasseransammlung im Gewebe**: Es wird **mehr Wasser hinausgepresst als zurückgeholt**, das Gewebe schwillt an. Beispiel: Bei **Krampfadern** staut sich das Blut in den Beinen, der Druck in den Kapillaren steigt, mehr Wasser wird ins Gewebe gedrückt → **Beinödeme**.\n\n> Arterieller Teil: Druck > Sog → Wasser hinaus. Venöser Teil: Sog > Druck → Wasser zurück. Rest (10 %) über die Lymphe.",
+      "merksaetze": [
+        "Blut → Gewebe: O2, Nährstoffe, Wasser; Gewebe → Blut: CO2, Abfallstoffe, Wasser. Auch Hormone werden ausgetauscht.",
+        "Bedingungen für optimalen Stoffaustausch: dünne Wand, grosse Austauschfläche, langsamer Blutstrom.",
+        "Täglich ca. 20 l Wasser hinaus (Blutdruck), ca. 90 % zurück (Sog der Plasmaproteine), ca. 10 % (2 l) über die Lymphe. Ödem = mehr hinaus als zurück."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/kapillare-austausch.svg",
+          "alt": "Kapillare zwischen Arteriole (rot) und Venole (blau) im Gewebe. Im arteriellen Teil zeigen Pfeile Wasser, O2 und Nährstoffe hinaus ins Gewebe, im venösen Teil Wasser, CO2 und Abfallstoffe zurück in die Kapillare (90 %). Ein Lymphgefäss nimmt 10 % auf. Kästen: arterieller Teil – Blutdruck grösser als Sog; venöser Teil – Sog grösser als Blutdruck.",
+          "legende": "Flüssigkeitsaustausch in einer Kapillare: täglich ca. 20 l hinaus, 18 l zurück, 2 l über die Lymphe."
+        }
+      ]
+    },
+    {
+      "id": "lz-durchblutung",
+      "zusammenfassung": "Je nach Situation brauchen die Organe unterschiedlich viel Blut. Gesteuert wird das über die **Weite der Arterien** bzw. **Arteriolen**.\n\n### So funktioniert die Regulation\n\n- In der Mittelschicht der Arterienwand liegt **glatte Muskulatur** (bei den Arteriolen eine einzige Lage Muskelzellen).\n- **Nerven** steuern diese Muskulatur.\n- Muskulatur **zieht sich zusammen** → Gefäss wird **eng** → **weniger Blut** fliesst ins Organ.\n- Muskulatur **entspannt sich** → Gefäss wird **weit** → **mehr Blut** fliesst ins Organ.\n- So werden die **Blutverteilung** auf die Organe und der **Blutdruck** reguliert.\n\nZusätzlich passt das Herz die gepumpte Menge an: Das **Herzminutenvolumen** steigt von ca. 5 l/min in Ruhe auf ca. 20 l/min bei sehr grosser Anstrengung.\n\n### Blutverteilung\n\n| | Ruhe | sehr grosse Anstrengung | grosse Hitze |\n|---|---|---|---|\n| Herzminutenvolumen | **5 l/min** | **20 l/min** | **8 l/min** |\n| Skelettmuskeln | **15 %** (0,75 l) | **75 %** (15 l) | 6 % (0,5 l) |\n| Haut | 7 % (0,35 l) | 7 % (1,4 l) | **50 %** (4 l) |\n| Verdauungsorgane | **30 %** (1,5 l) | 2,5 % (0,5 l) | 12,5 % (1 l) |\n| Gehirn | 15 % (0,75 l) | 3,5 % (0,7 l) | 9 % (0,7 l) |\n| Nieren | 20 % (1 l) | 5 % (1 l) | 12,5 % (1 l) |\n| Herz | 5 % (0,25 l) | 5 % (1 l) | 5 % (0,4 l) |\n\nLies **Prozent und Liter** zusammen: Das Gehirn erhält bei Anstrengung prozentual viel weniger, in Litern aber fast gleich viel (ca. 0,7 l/min) – es wird immer gleichmässig versorgt. Die Skelettmuskeln erhalten bei sehr grosser Anstrengung **20-mal mehr** Blut als in Ruhe.\n\n### Beispiele\n\n- **Sport:** Arterien in den arbeitenden Muskeln weit, in den Verdauungsorganen eng → die Muskeln bekommen viel O2 und Nährstoffe, CO2 und Wärme werden abtransportiert.\n- **Hitze:** Hautgefässe weit → viel warmes Blut fliesst an die Körperoberfläche und gibt **Wärme ab**, die Haut wird **rot**. Das Blut verteilt die Wärme im Körper und leitet überschüssige Wärme an die Oberfläche.\n- **Kälte** (ergänzt): Hautgefässe eng → Haut blass, die Wärme bleibt im Körperinnern.\n- **Nach dem Essen** (ergänzt): Die Verdauungsorgane werden stark durchblutet. Anstrengender Sport direkt danach «konkurriert» mit ihnen um das Blut.\n\n> Glatte Muskulatur der Arterienwand, gesteuert über Nerven → Gefässweite → Blutverteilung und Blutdruck.",
+      "merksaetze": [
+        "Die Durchblutung wird über die Gefässweite reguliert: glatte Muskulatur in der Wand der Arterien/Arteriolen, gesteuert über Nerven.",
+        "Muskulatur zieht sich zusammen → Gefäss eng → weniger Blut; Muskulatur entspannt → Gefäss weit → mehr Blut.",
+        "Ruhe 5 l/min (Muskeln 15 %), sehr grosse Anstrengung 20 l/min (Muskeln 75 %), Hitze 8 l/min (Haut 50 %)."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/blutverteilung.svg",
+          "alt": "Drei Balken, deren Länge dem Herzminutenvolumen entspricht: Ruhe 5 l/min mit Muskeln 15 % und Haut 7 %; sehr grosse Anstrengung 20 l/min mit Muskeln 75 % (15 l) und Haut 7 %; grosse Hitze 8 l/min mit Muskeln 6 % und Haut 50 % (4 l). Der Rest geht an die übrigen Organe.",
+          "legende": "Blutverteilung: Skelettmuskeln und Haut in Ruhe, bei sehr grosser Anstrengung und bei grosser Hitze."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-kap-01",
+      "lernzielId": "lz-kapillaren",
+      "typ": "einfachwahl",
+      "frage": "Was bezeichnet man als **Kapillaren**?",
+      "optionen": [
+        "die feinsten Blutgefässe zwischen Arteriolen und Venolen",
+        "die kleinsten Arterien, die direkt aus der Aorta abzweigen",
+        "die Klappen in den Venen, die den Rückfluss des Blutes verhindern",
+        "die Lymphgefässe, die Wasser aus dem Gewebe zurückbringen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kapillaren (Haargefässe) sind die **feinsten Blutgefässe**: Sie liegen zwischen den Arteriolen (kleinste Arterien) und den Venolen (kleinste Venen). Die kleinsten Arterien heissen Arteriolen, die Klappen in den Venen Venenklappen, und Lymphgefässe gehören zum Lymphsystem.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-02",
+      "lernzielId": "lz-kapillaren",
+      "typ": "kurzantwort",
+      "frage": "Wie heissen die Kapillaren mit deutschem Namen?",
+      "akzeptiert": ["Haargefässe", "Haargefäss", "Haargefaesse", "Haargefaess", "die Haargefässe", "Haargefässe (Kapillaren)"],
+      "erklaerung": "Kapillaren heissen auch **Haargefässe**, weil sie so fein sind (Durchmesser ca. 10 µm, feinste unter 7 µm) – noch viel feiner als ein Haar.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-03",
+      "lernzielId": "lz-kapillaren",
+      "typ": "einfachwahl",
+      "frage": "Woraus besteht die Wand einer Kapillare?",
+      "optionen": [
+        "aus drei Schichten: Bindegewebe, glatte Muskulatur und Epithel",
+        "aus einer einzigen Schicht ganz flacher Zellen (Endothel)",
+        "aus einer dicken Schicht elastischer Fasern ohne Zellen",
+        "aus glatter Muskulatur, die sich zusammenziehen kann"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die hauchdünne Kapillarwand (ca. 1 µm) besteht nur aus dem **einschichtigen Endothel**, also einer Lage ganz flacher Epithelzellen. Drei Schichten mit glatter Muskulatur und elastischen Fasern haben Arterien und Venen – die Kapillaren nicht.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-04",
+      "lernzielId": "lz-kapillaren",
+      "typ": "zahl",
+      "frage": "Wie dick ist die Wand einer Kapillare etwa? Gib den Wert in Mikrometern an.",
+      "richtig": 1,
+      "toleranz": 0.5,
+      "einheit": "µm",
+      "erklaerung": "Die Kapillarwand ist nur ca. **1 µm** dick (ein Tausendstel Millimeter). Zum Vergleich: Die Wand einer Arterie misst 1–2,5 mm, die einer Vene 0,5–1,5 mm.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-05",
+      "lernzielId": "lz-kapillaren",
+      "typ": "zuordnen",
+      "frage": "Ordne jeder Grösse den passenden Wert für die Kapillaren zu.",
+      "paare": [
+        { "links": "Anzahl Kapillaren im Körper", "rechts": "ca. 10 Milliarden" },
+        { "links": "Austauschfläche aller Kapillaren", "rechts": "ca. 3000 m²" },
+        { "links": "Fliessgeschwindigkeit des Blutes", "rechts": "ca. 0,2 mm pro Sekunde" },
+        { "links": "Dicke der Wand", "rechts": "ca. 1 µm" },
+        { "links": "Durchmesser einer Kapillare", "rechts": "ca. 10 µm" }
+      ],
+      "erklaerung": "Die ca. **10 Milliarden** Kapillaren bilden zusammen eine Austauschfläche von ca. **3000 m²**. Die Wand ist nur ca. **1 µm** dick, der Durchmesser beträgt ca. **10 µm** (feinste unter 7 µm), und das Blut fliesst nur ca. **0,2 mm pro Sekunde**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-06",
+      "lernzielId": "lz-kapillaren",
+      "typ": "wahrfalsch",
+      "frage": "In den feinsten Kapillaren müssen sich die roten Blutkörperchen verformen, um hindurchzukommen.",
+      "richtig": true,
+      "erklaerung": "Die feinsten Kapillaren haben einen Durchmesser von **weniger als 7 µm**, ein Erythrocyt misst etwa 7 µm. Deshalb werden die roten Blutkörperchen beim Durchfliessen verformt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-07",
+      "lernzielId": "lz-kapillaren",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen über die **Kapillaren** stimmen? Wähle alle richtigen.",
+      "optionen": [
+        "Sie verbinden die Arteriolen mit den Venolen.",
+        "Kleine Teilchen wie Wasser, Traubenzucker und O2 gelangen durch ihre Wand.",
+        "Rote Blutzellen und Plasmaproteine bleiben im Blut.",
+        "In ihrer Wand liegt eine Schicht glatter Muskulatur.",
+        "Sie besitzen Klappen, die einen Rückfluss verhindern."
+      ],
+      "richtig": [0, 1, 2],
+      "erklaerung": "Kapillaren liegen **zwischen Arteriolen und Venolen**. Ihre Wand besteht nur aus dem einschichtigen **Endothel** mit Poren: **Kleine Teilchen** (Wasser, Zucker, Aminosäuren, Salze, O2, CO2) gehen hindurch, **rote Blutzellen** und grosse **Plasmaproteine** bleiben im Blut (nur Leukocyten zwängen sich aktiv hindurch). Glatte Muskulatur gibt es erst in Arteriolen, Arterien und Venen, Klappen nur in den Venen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-08",
+      "lernzielId": "lz-kapillaren",
+      "typ": "einfachwahl",
+      "frage": "Welche Blutgefässe haben zusammen den **grössten Gesamtquerschnitt**?",
+      "optionen": [
+        "die Aorta",
+        "die grossen Venen",
+        "die Kapillaren",
+        "die Arterien"
+      ],
+      "richtig": 2,
+      "erklaerung": "Gefragt ist der **Gesamtquerschnitt**, also die Summe aller Gefässe eines Abschnitts. Eine einzelne Kapillare ist winzig, aber es gibt rund 10 Milliarden davon – zusammen ergeben sie den grössten Querschnitt im Kreislauf. Die Aorta ist zwar das dickste einzelne Gefäss, aber es gibt nur eine.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-09",
+      "lernzielId": "lz-kapillaren",
+      "typ": "wahrfalsch",
+      "frage": "Weil eine einzelne Kapillare so eng ist, fliesst das Blut in den Kapillaren am schnellsten.",
+      "richtig": false,
+      "erklaerung": "In den Kapillaren fliesst das Blut **am langsamsten** (ca. 0,2 mm/s). Entscheidend ist nicht die einzelne Kapillare, sondern der **Gesamtquerschnitt** aller Kapillaren – und der ist der grösste im Kreislauf. Je grösser der Gesamtquerschnitt, desto kleiner die Fliessgeschwindigkeit.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-10",
+      "lernzielId": "lz-kapillaren",
+      "typ": "einfachwahl",
+      "frage": "Durch die Aorta und durch alle Kapillaren zusammen fliesst pro Minute gleich viel Blut. Warum fliesst es in den Kapillaren trotzdem viel langsamer?",
+      "optionen": [
+        "Das Herz treibt das Blut nur bis in die Arterien an, danach strömt es ganz ohne Antrieb weiter.",
+        "Die Innenseite der Kapillarwand ist rau und bremst das Blut wie Schmirgelpapier.",
+        "Das Blut wird in den Kapillaren dickflüssig, weil es dort fast sein ganzes Wasser verliert.",
+        "Ihr Gesamtquerschnitt ist viel grösser, das Blut verteilt sich auf mehr Fläche."
+      ],
+      "richtig": 3,
+      "erklaerung": "Dieselbe Blutmenge pro Minute verteilt sich in den Kapillaren auf den **grössten Gesamtquerschnitt** – wie ein Fluss, der in einen breiten See mündet und dort langsam wird. Die Gefässe sind innen glatt, der Antrieb kommt weiterhin vom Herzen, und das meiste Wasser kehrt im venösen Teil in die Kapillare zurück.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kap-11",
+      "lernzielId": "lz-kapillaren",
+      "typ": "reihenfolge",
+      "frage": "Ordne nach der **Fliessgeschwindigkeit** des Blutes – vom schnellsten zum langsamsten Abschnitt.",
+      "elemente": ["Aorta", "Arterien", "Arteriolen", "Kapillaren"],
+      "erklaerung": "Von der Aorta über die Arterien und Arteriolen bis zu den Kapillaren nimmt der Gesamtquerschnitt zu – und die Geschwindigkeit ab. In den Kapillaren ist das Blut mit ca. 0,2 mm/s am langsamsten. In den Venen wird es wieder schneller, weil der Gesamtquerschnitt wieder kleiner wird.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-12",
+      "lernzielId": "lz-kapillaren",
+      "typ": "offen",
+      "frage": "Weshalb findet der Stoffaustausch zwischen Blut und Gewebe ausschliesslich in den Kapillaren statt – und nicht in den Arterien oder Venen?",
+      "musterloesung": "Für einen guten Stoffaustausch braucht es eine **dünne Wand**, eine **grosse Austauschfläche** und einen **langsamen Blutstrom**. Nur die Kapillaren erfüllen alle drei Bedingungen: Ihre Wand besteht aus einer einzigen Schicht flacher Endothelzellen (ca. 1 µm), die rund 10 Milliarden Kapillaren haben zusammen etwa 3000 m² Fläche und reichen bis zu jeder Zelle, und das Blut fliesst darin nur ca. 0,2 mm/s – es bleibt genug Zeit. Arterien und Venen haben dagegen eine dicke, dreischichtige Wand (Bindegewebe, Muskulatur, Epithel), das Blut fliesst rasch, und sie liegen nicht nahe genug an den Zellen. Sie dienen dem Transport.",
+      "stichworte": ["dünne Wand", "grosse Fläche", "langsamer Blutstrom", "dreischichtige Wand", "Transport"],
+      "erklaerung": "Die Kapillaren sind der einzige Abschnitt, in dem dünne Wand, grosse Fläche und langsamer Strom zusammenkommen. Die Wände der Arterien (1–2,5 mm) und Venen (0,5–1,5 mm) sind rund tausendmal dicker als die Kapillarwand (1 µm).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-13",
+      "lernzielId": "lz-kapillaren",
+      "typ": "offen",
+      "frage": "Alle Kapillaren zusammen haben eine Oberfläche von etwa 3000 m². Wie kommt diese riesige Fläche zustande, und wozu braucht der Körper sie?",
+      "musterloesung": "Die Fläche entsteht, weil es **extrem viele** (ca. 10 Milliarden), **extrem feine** und stark verzweigte Kapillaren sind. Viele dünne Röhrchen haben im Verhältnis zu ihrem kleinen Volumen eine sehr grosse Oberfläche (Prinzip der Oberflächenvergrösserung, wie bei den Lungenbläschen). Das Netz ist so dicht (im Gehirn ca. 400 000 Kapillaren pro cm² Gewebe), dass fast jede Zelle nahe an einer Kapillare liegt. Die grosse Fläche ist nötig, damit in kurzer Zeit genug Sauerstoff, Nährstoffe und Wasser ins Gewebe und CO2 und Abfallstoffe zurück ins Blut gelangen.",
+      "stichworte": ["10 Milliarden", "fein", "verzweigt", "Oberfläche im Verhältnis zum Volumen", "Stoffaustausch"],
+      "erklaerung": "Grosse Austauschfläche ist eine der drei Bedingungen für den Stoffaustausch. Sie entsteht durch die riesige Zahl feiner Kapillaren – dasselbe Prinzip wie bei den Lungenbläschen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kap-14",
+      "lernzielId": "lz-kapillaren",
+      "typ": "einfachwahl",
+      "frage": "Nach einem Insektenstich entzündet sich die Haut: Die Stelle schwillt an, und weisse Blutkörperchen sammeln sich im Gewebe. Was geschieht dabei an den Kapillaren?",
+      "optionen": [
+        "Die Kapillaren platzen, sodass das ganze Blut ins Gewebe ausläuft.",
+        "Die Kapillarwand wird dicker und lässt nur noch Wasser durch.",
+        "Die Wandzellen rücken auseinander; grosse Moleküle und weisse Blutkörperchen treten aus.",
+        "Der Blutstrom wird viel schneller und spült die Erreger aus dem Gewebe."
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei Entzündungen rücken die Zellen der Kapillarwand **auseinander**. Dann gelangen auch **Makromoleküle** (grosse Moleküle) und **weisse Blutkörperchen** ins Gewebe – die Leukocyten bekämpfen dort die Erreger. Dass die Schwellung auch daher kommt, dass mit den ausgetretenen Eiweissen mehr Wasser im Gewebe bleibt, ist ergänzt. Geplatzte Kapillaren gäben einen Bluterguss, keine Entzündung.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-kap-15",
+      "lernzielId": "lz-kapillaren",
+      "typ": "zahl",
+      "frage": "In den Kapillaren fliesst das Blut ca. 0,2 mm pro Sekunde. Wie viele Sekunden braucht es für eine Strecke von 1 mm?",
+      "richtig": 5,
+      "toleranz": 0,
+      "einheit": "s",
+      "erklaerung": "1 mm : 0,2 mm/s = **5 s**. Für so eine kurze Strecke braucht das Blut mehrere Sekunden – genau diese Zeit nutzt der Körper für den Stoffaustausch. In der Aorta legt es in derselben Zeit eine viel längere Strecke zurück.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kap-16",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "mehrfachwahl",
+      "frage": "Was kann in den Kapillaren zwischen Blut und Gewebe ausgetauscht werden (in die eine oder andere Richtung)? Wähle alle richtigen.",
+      "optionen": [
+        "Sauerstoff (O2)",
+        "Kohlenstoffdioxid (CO2)",
+        "Nährstoffe",
+        "Abfallstoffe",
+        "Hormone",
+        "rote Blutkörperchen",
+        "Plasmaproteine (grosse Eiweissmoleküle)"
+      ],
+      "richtig": [0, 1, 2, 3, 4],
+      "erklaerung": "Ausgetauscht werden **O2, CO2, Nährstoffe, Abfallstoffe, Hormone** und **Wasser**. Die Kapillarwand hält die festen Bestandteile zurück: rote Blutzellen, Blutplättchen und grosse Eiweissmoleküle wie die Plasmaproteine bleiben im Blut.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-17",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "zuordnen",
+      "frage": "In welche Richtung gelangen diese Stoffe in den Kapillaren eines arbeitenden Muskels?",
+      "paare": [
+        { "links": "Sauerstoff (O2)", "rechts": "vom Blut ins Gewebe" },
+        { "links": "Traubenzucker", "rechts": "vom Blut ins Gewebe" },
+        { "links": "Aminosäuren", "rechts": "vom Blut ins Gewebe" },
+        { "links": "Kohlenstoffdioxid (CO2)", "rechts": "vom Gewebe ins Blut" },
+        { "links": "Abfallstoffe aus dem Zellstoffwechsel", "rechts": "vom Gewebe ins Blut" }
+      ],
+      "erklaerung": "Die Zellen brauchen **O2** und **Nährstoffe** (Traubenzucker, Aminosäuren) – diese kommen mit dem Blut und gelangen ins Gewebe. Bei der Zellatmung und im übrigen Stoffwechsel entstehen **CO2** und **Abfallstoffe**; sie gehen ins Blut und werden zur Lunge bzw. zu Leber und Nieren gebracht.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-18",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "einfachwahl",
+      "frage": "Welche drei Bedingungen sind für einen optimalen Stoffaustausch wichtig?",
+      "optionen": [
+        "dünne Wand, kleine Austauschfläche, hoher Blutdruck",
+        "dünne Wand, grosse Austauschfläche, langsamer Blutstrom",
+        "dicke Wand, grosse Austauschfläche, schneller Blutstrom",
+        "Muskulatur in der Wand, grosse Austauschfläche, hoher Blutdruck"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Stoffaustausch setzt eine **dünne Wand** (kurzer Weg), eine **grosse Austauschfläche** (viel Stoff gleichzeitig) und einen **langsamen Blutstrom** (genug Zeit) voraus. Ein schneller Strom liesse zu wenig Zeit, eine dicke oder muskulöse Wand verlängert den Weg, und ein hoher Blutdruck gehört nicht zu den drei Bedingungen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-19",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "zuordnen",
+      "frage": "Warum ist jede Bedingung für den Stoffaustausch wichtig? Ordne zu.",
+      "paare": [
+        { "links": "dünne Wand", "rechts": "kurzer Weg für die Stoffe" },
+        { "links": "grosse Austauschfläche", "rechts": "viel Stoff kann gleichzeitig wechseln" },
+        { "links": "langsamer Blutstrom", "rechts": "genug Zeit für den Austausch" }
+      ],
+      "erklaerung": "Je **dünner** die Wand, desto kürzer der Weg. Je **grösser** die Fläche, desto mehr Stoff wechselt gleichzeitig. Je **langsamer** das Blut, desto länger bleibt es an der Austauschfläche. In den Kapillaren: 1 µm, 3000 m², 0,2 mm/s.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-20",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "einfachwahl",
+      "frage": "Was geschieht im **arteriellen Teil** einer Kapillare?",
+      "optionen": [
+        "Der Blutdruck drückt Wasser mit O2 und Nährstoffen ins Gewebe.",
+        "Die Plasmaproteine saugen Wasser aus dem Gewebe zurück.",
+        "Rote Blutkörperchen verlassen die Kapillare und bringen den O2 direkt zu den Zellen.",
+        "Das Lymphsystem nimmt das überschüssige Wasser auf."
+      ],
+      "richtig": 0,
+      "erklaerung": "Im arteriellen Teil ist der **Blutdruck grösser als die Saugwirkung**: Wasser wird mit gelöstem O2 und Nährstoffen ins Gewebe gedrückt. Das Zurücksaugen durch die Plasmaproteine geschieht im venösen Teil. Rote Blutkörperchen bleiben in der Kapillare, und das Lymphsystem nimmt den Rest im Gewebe auf.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-21",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "zahl",
+      "frage": "Wie viele Liter Flüssigkeit verlassen täglich etwa die Kapillaren?",
+      "richtig": 20,
+      "toleranz": 2,
+      "einheit": "Liter",
+      "erklaerung": "Rund **20 Liter** Flüssigkeit werden täglich im arteriellen Teil aus den Kapillaren gedrückt. Etwa 90 % (18 l) kehren im venösen Teil zurück, ca. 10 % (2 l) über das Lymphsystem.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-22",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "zahl",
+      "frage": "Wie viel Prozent des hinausgedrückten Wassers gelangt **nicht** direkt in die Kapillaren zurück, sondern über das Lymphsystem ins Blut?",
+      "richtig": 10,
+      "toleranz": 0,
+      "einheit": "%",
+      "erklaerung": "Etwa **90 %** saugt das Blut im venösen Teil zurück, die restlichen **10 %** (ca. 2 l pro Tag) bringt das **Lymphsystem** über die Lymphgefässe in den Blutkreislauf zurück.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-23",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst die Wasseransammlung im Gewebe, bei der das Gewebe anschwillt?",
+      "akzeptiert": ["Ödem", "Ödeme", "das Ödem", "Oedem", "Oedeme"],
+      "erklaerung": "Eine Wasseransammlung im Gewebe heisst **Ödem**. Sie entsteht, wenn mehr Wasser aus den Kapillaren gepresst als zurückgeholt wird.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-24",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "einfachwahl",
+      "frage": "Was verursacht vor allem die **osmotische Saugwirkung**, mit der das Blut im venösen Teil Wasser zurückholt?",
+      "optionen": [
+        "der gelöste Traubenzucker im Blutplasma",
+        "die roten Blutkörperchen (Erythrocyten)",
+        "der Blutdruck am Ende der Kapillare",
+        "die Plasmaproteine"
+      ],
+      "richtig": 3,
+      "erklaerung": "Kleine Teilchen wie Traubenzucker und Salze sind im Blut und im Gewebe fast gleich konzentriert. Die **Plasmaproteine** dagegen sind zu gross für die Kapillarwand und bleiben im Blut – sie bewirken die höhere osmotische Wirkung des Blutes. Die roten Blutkörperchen bleiben zwar auch im Blut, sind aber Zellen und keine gelösten Teilchen. Der Blutdruck drückt Wasser hinaus, nicht hinein.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kap-25",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "wahrfalsch",
+      "frage": "Im venösen Teil der Kapillare ist der Blutdruck grösser als die osmotische Saugwirkung.",
+      "richtig": false,
+      "erklaerung": "Umgekehrt: Im **venösen** Teil ist der Druck gesunken, die **osmotische Saugwirkung** ist grösser – deshalb strömt Wasser zurück in die Kapillare. Im **arteriellen** Teil überwiegt der Blutdruck.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-26",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "wahrfalsch",
+      "frage": "Enthält das Blut viel zu wenig Plasmaproteine, holt es im venösen Teil der Kapillaren weniger Wasser zurück.",
+      "richtig": true,
+      "erklaerung": "Die Saugwirkung kommt vor allem von den **Plasmaproteinen**. Fehlen sie, ist der Sog schwächer: Es wird gleich viel Wasser hinausgedrückt, aber weniger zurückgeholt – im Gewebe sammelt sich Wasser an (Ödem).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kap-27",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "reihenfolge",
+      "frage": "Bringe den Weg des Wassers beim Austausch in den Kapillaren in die richtige Reihenfolge.",
+      "elemente": [
+        "Der Blutdruck drückt im arteriellen Teil Wasser aus der Kapillare.",
+        "Das Wasser umspült als Zwischenzellflüssigkeit die Gewebezellen.",
+        "Die osmotische Saugwirkung holt im venösen Teil rund 90 % zurück.",
+        "Der Rest (ca. 10 %) fliesst in Lymphgefässe ab.",
+        "Die Lymphe gelangt über eine Vene beim Schlüsselbein zurück ins Blut."
+      ],
+      "erklaerung": "Hinaus (arterieller Teil, Blutdruck) → Zwischenzellflüssigkeit um die Zellen → zurück (venöser Teil, Sog der Plasmaproteine, 90 %) → Rest über die Lymphgefässe; der Brustlymphgang mündet in die linke Schlüsselbeinvene.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-28",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "einfachwahl",
+      "frage": "Die Abbildung zeigt den Flüssigkeitsaustausch in einer Kapillare. In welchem Teil gelangen CO2 und Abfallstoffe aus dem Gewebe ins Blut, und was treibt sie an?",
+      "bild": {
+        "src": "bilder/biologie/kapillare-austausch.svg",
+        "alt": "Kapillare zwischen Arteriole und Venole im Gewebe; im arteriellen Teil Pfeile hinaus (Wasser, O2, Nährstoffe), im venösen Teil Pfeile zurück (Wasser, CO2, Abfallstoffe, 90 %), ein Lymphgefäss nimmt 10 % auf."
+      },
+      "optionen": [
+        "im arteriellen Teil, wo der Blutdruck sie hineinpresst",
+        "im venösen Teil, mit dem Wasser, das der Sog zurückholt",
+        "erst im Lymphgefäss, das sie zur Lunge bringt",
+        "schon in der Arteriole, bevor das Blut die Kapillare erreicht"
+      ],
+      "richtig": 1,
+      "erklaerung": "Im **venösen Teil** ist der Blutdruck gesunken, die **osmotische Saugwirkung** der Plasmaproteine überwiegt: Wasser strömt zurück in die Kapillare und nimmt **CO2 und Abfallstoffe** mit. Im arteriellen Teil drückt der Blutdruck dagegen Wasser **hinaus** (mit O2 und Nährstoffen). Die Lymphe nimmt nur den Wasserrest auf, und die Arteriole hat eine Wand mit Muskulatur – dort findet kein Austausch statt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-29",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "offen",
+      "frage": "Erkläre mit dem Wasseraustausch in den Kapillaren, wie ein Ödem entsteht. Nenne zwei mögliche Ursachen.",
+      "musterloesung": "Normalerweise drückt der **Blutdruck** im arteriellen Teil der Kapillaren Wasser ins Gewebe (ca. 20 l pro Tag). Im venösen Teil holt die **osmotische Saugwirkung** der Plasmaproteine rund 90 % zurück, den Rest (10 %) bringt das **Lymphsystem** zurück. Ein **Ödem** entsteht, wenn **mehr Wasser hinausgepresst als zurückgeholt** wird: Das Wasser sammelt sich im Gewebe, das Gewebe schwillt an. Mögliche Ursachen: (1) **erhöhter Druck in den Kapillaren**, z. B. durch einen Blutrückstau bei Krampfadern → Beinödeme; (2) **zu wenig Plasmaproteine** im Blut → schwächerer Sog; (3) der **Lymphabfluss** ist gestört; (4) bei einer **Entzündung** wird die Kapillarwand durchlässiger, Eiweisse treten aus.",
+      "stichworte": ["Blutdruck", "osmotische Saugwirkung", "Plasmaproteine", "Lymphe", "mehr hinaus als zurück", "Krampfadern"],
+      "erklaerung": "Ödem = Ungleichgewicht zwischen Hinausdrücken (Blutdruck) und Zurückholen (Sog, Lymphe). Im Material steht der Rückstau bei Krampfadern; die Ursachen 2–4 sind ergänzt, lassen sich aber aus dem Mechanismus ableiten.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-kap-30",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "offen",
+      "frage": "Beschreibe den Weg eines Sauerstoffteilchens und eines CO2-Teilchens beim Stoffaustausch in einer Muskelkapillare. Verwende die Begriffe **arterieller Teil**, **venöser Teil** und **Zwischenzellflüssigkeit**.",
+      "musterloesung": "Das **O2** kommt im sauerstoffreichen Blut über die Arteriole in die Kapillare. Im **arteriellen Teil** gelangt es mit dem hinausgedrückten Wasser durch die dünne Kapillarwand in die **Zwischenzellflüssigkeit** und von dort in die Muskelzelle, wo es für die Zellatmung gebraucht wird. Das **CO2** entsteht in der Muskelzelle, gelangt in die Zwischenzellflüssigkeit und im **venösen Teil** mit dem zurückströmenden Wasser in die Kapillare. Mit dem sauerstoffarmen Blut fliesst es über die Venole und die Venen zum Herzen und weiter zur Lunge.",
+      "stichworte": ["arterieller Teil", "venöser Teil", "Zwischenzellflüssigkeit", "dünne Wand", "Zellatmung"],
+      "erklaerung": "Der Stoffaustausch läuft immer über die Zwischenzellflüssigkeit, die alle Zellen umspült: O2 und Nährstoffe vom Blut zu den Zellen, CO2 und Abfallstoffe von den Zellen ins Blut.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-31",
+      "lernzielId": "lz-stoffaustausch",
+      "typ": "offen",
+      "frage": "Die Lungenbläschen und die Kapillaren im Körper sind nach demselben Prinzip gebaut. Erkläre diese Aussage.",
+      "musterloesung": "An beiden Orten werden Stoffe ausgetauscht – in der Lunge O2 und CO2 zwischen Luft und Blut, im Körper O2, CO2, Nährstoffe und Abfallstoffe zwischen Blut und Gewebe. Beide erfüllen die **Bedingungen für einen optimalen Stoffaustausch**: eine **hauchdünne Wand** (jeweils ca. 1 µm, kurzer Weg), eine **riesige Austauschfläche** (viele kleine Bläschen bzw. Milliarden feiner Kapillaren; Oberflächenvergrösserung) und genug **Zeit**, weil das Blut in den Kapillaren nur langsam fliesst. Die Lungenbläschen sind ja selbst von Kapillaren umsponnen.",
+      "stichworte": ["dünne Wand", "grosse Fläche", "Oberflächenvergrösserung", "langsamer Blutstrom"],
+      "erklaerung": "Das Prinzip «dünne Wand, grosse Fläche, genug Zeit» gilt überall, wo Stoffe ausgetauscht werden – in der Lunge wie im Gewebe. (Die Lungenbläschen stehen nicht im Material dieser Prüfung, sie sind ergänzt.)",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-kap-32",
+      "lernzielId": "lz-durchblutung",
+      "typ": "einfachwahl",
+      "frage": "Womit können Arterien ihren Durchmesser verändern?",
+      "optionen": [
+        "mit der glatten Muskulatur in ihrer Wand",
+        "mit Klappen in ihrem Inneren",
+        "mit dem Bindegewebe der Innenschicht",
+        "mit den Skelettmuskeln, die sie von aussen umgeben"
+      ],
+      "richtig": 0,
+      "erklaerung": "In der Mittelschicht der Arterienwand liegt **glatte Muskulatur** (bei den Arteriolen eine Lage Muskelzellen). Zieht sie sich zusammen, wird das Gefäss eng; entspannt sie sich, wird es weit. Klappen haben die Venen, und die Skelettmuskeln helfen beim Rücktransport in den Venen (Muskelpumpe), steuern aber nicht die Arterienweite.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-33",
+      "lernzielId": "lz-durchblutung",
+      "typ": "wahrfalsch",
+      "frage": "Die Weite der Arterien wird über Nerven gesteuert.",
+      "richtig": true,
+      "erklaerung": "**Nerven** steuern die glatte Muskulatur in der Arterienwand. So kann der Körper je nach Situation einzelne Organe stärker oder schwächer durchbluten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-34",
+      "lernzielId": "lz-durchblutung",
+      "typ": "zuordnen",
+      "frage": "Wird das Gefäss **eng** oder **weit**? Ordne zu.",
+      "paare": [
+        { "links": "glatte Muskulatur der Arterie zieht sich zusammen", "rechts": "eng – weniger Blut fliesst ins Organ" },
+        { "links": "glatte Muskulatur der Arterie entspannt sich", "rechts": "weit – mehr Blut fliesst ins Organ" },
+        { "links": "Arterien der Haut an einem heissen Tag", "rechts": "weit – mehr Blut fliesst ins Organ" },
+        { "links": "Arterien der Beinmuskeln beim Velofahren", "rechts": "weit – mehr Blut fliesst ins Organ" },
+        { "links": "Arterien des Darms bei sehr grosser Anstrengung", "rechts": "eng – weniger Blut fliesst ins Organ" }
+      ],
+      "erklaerung": "Kontraktion der glatten Muskulatur → enges Gefäss → weniger Blut. Entspannung → weites Gefäss → mehr Blut. Bei Hitze ist die Haut stark durchblutet (50 %), beim Sport die Skelettmuskeln (75 %), die Verdauungsorgane erhalten bei sehr grosser Anstrengung nur noch 2,5 %.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-35",
+      "lernzielId": "lz-durchblutung",
+      "typ": "mehrfachwahl",
+      "frage": "Was wird über die Weite der Arterien reguliert? Wähle alle richtigen.",
+      "optionen": [
+        "die Blutverteilung auf die Organe",
+        "der Blutdruck",
+        "die Zahl der roten Blutkörperchen",
+        "die Fliessrichtung des Blutes in den Venen"
+      ],
+      "richtig": [0, 1],
+      "erklaerung": "Mit der Gefässweite steuert der Körper die **Blutverteilung** zu den Organen und reguliert den **Blutdruck**. Die Zahl der Erythrocyten hängt von der Bildung im Knochenmark ab, die Fliessrichtung in den Venen sichern die Venenklappen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-36",
+      "lernzielId": "lz-durchblutung",
+      "typ": "zahl",
+      "frage": "Bei sehr grosser Anstrengung pumpt das Herz ca. 20 l Blut pro Minute, davon gehen 75 % in die Skelettmuskeln. Wie viele Liter pro Minute sind das?",
+      "richtig": 15,
+      "toleranz": 0,
+      "einheit": "l/min",
+      "erklaerung": "75 % von 20 l = ¾ · 20 l = **15 l/min**. In Ruhe sind es nur ca. 0,75 l/min (15 % von 5 l).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-37",
+      "lernzielId": "lz-durchblutung",
+      "typ": "zahl",
+      "frage": "Die Skelettmuskeln erhalten in Ruhe ca. 0,75 l Blut pro Minute, bei sehr grosser Anstrengung ca. 15 l pro Minute. Wie viel Mal mehr ist das?",
+      "richtig": 20,
+      "toleranz": 0,
+      "einheit": "mal",
+      "erklaerung": "15 : 0,75 = **20**. Die Muskeln erhalten 20-mal mehr Blut. Das gelingt, weil das Herz viermal mehr pumpt (5 → 20 l/min) **und** die Gefässe so umgestellt werden, dass der Anteil der Muskeln von 15 % auf 75 % steigt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-38",
+      "lernzielId": "lz-durchblutung",
+      "typ": "einfachwahl",
+      "frage": "In welcher Situation erhält die **Haut** den grössten Anteil des Blutes?",
+      "optionen": [
+        "in Ruhe",
+        "bei sehr grosser Anstrengung",
+        "bei grosser Hitze",
+        "nach einer grossen Mahlzeit"
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei grosser Hitze fliesst rund **50 %** des Blutes (ca. 4 l/min) durch die Haut, in Ruhe und bei Anstrengung sind es nur ca. 7 %. Das warme Blut gibt an der Körperoberfläche Wärme ab.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kap-39",
+      "lernzielId": "lz-durchblutung",
+      "typ": "kurzantwort",
+      "frage": "Welche Organgruppe erhält **in Ruhe** den grössten Anteil des Blutes (ca. 30 %)?",
+      "akzeptiert": ["Verdauungsorgane", "die Verdauungsorgane", "Verdauungsorgan", "Verdauung", "Verdauungstrakt", "Magen und Darm", "Magen-Darm-Trakt"],
+      "erklaerung": "In Ruhe gehen rund **30 %** (1,5 l/min) an die **Verdauungsorgane**, 20 % an die Nieren, je 15 % an Gehirn und Skelettmuskeln. Bei sehr grosser Anstrengung sinkt der Anteil der Verdauungsorgane auf 2,5 %.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-40",
+      "lernzielId": "lz-durchblutung",
+      "typ": "wahrfalsch",
+      "frage": "Bei sehr grosser Anstrengung erhält das Gehirn nur noch 3,5 % statt 15 % des Blutes – es wird also viel schlechter versorgt.",
+      "richtig": false,
+      "erklaerung": "Der Anteil sinkt, aber das Herz pumpt dann 20 statt 5 l/min. 3,5 % von 20 l sind ca. **0,7 l/min** – fast gleich viel wie in Ruhe (15 % von 5 l = 0,75 l/min). Das Gehirn wird immer gleichmässig versorgt. Prozentwerte immer zusammen mit der Gesamtmenge lesen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kap-41",
+      "lernzielId": "lz-durchblutung",
+      "typ": "einfachwahl",
+      "frage": "An einem heissen Sommertag hat jemand einen knallroten Kopf. Wie lässt sich die Rötung erklären?",
+      "optionen": [
+        "Die Hautgefässe sind eng gestellt, damit die Wärme im Körperinnern gespeichert bleibt.",
+        "Durch die Hitze bildet die Haut zusätzliche rote Blutkörperchen.",
+        "Die Sonne färbt das Hämoglobin in den Hautkapillaren dunkler rot.",
+        "Die Hautarterien sind weit; viel warmes Blut fliesst nahe der Oberfläche und gibt Wärme ab."
+      ],
+      "richtig": 3,
+      "erklaerung": "Bei Hitze entspannt sich die glatte Muskulatur der Hautarterien, die Gefässe werden **weit**. Viel Blut (bis 50 %) fliesst durch die Haut – sie wird rot. Das Blut leitet überschüssige Wärme aus dem Körperinnern an die Oberfläche, wo sie abgegeben wird. Enge Hautgefässe gibt es bei Kälte (blasse Haut), rote Blutkörperchen entstehen im Knochenmark.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kap-42",
+      "lernzielId": "lz-durchblutung",
+      "typ": "einfachwahl",
+      "frage": "Warum ist ein Lauf bei grosser Hitze für den Kreislauf besonders belastend?",
+      "optionen": [
+        "Muskeln und Haut brauchen gleichzeitig viel Blut – das Herz kann nicht beide voll versorgen.",
+        "Bei Hitze ziehen sich alle Arterien zusammen, sodass kaum Blut in die Muskeln gelangt.",
+        "Bei Hitze bilden sich in den Muskeln laufend neue Kapillaren, die das Blut abzweigen.",
+        "Bei Hitze stellt das Herz zwischendurch das Pumpen ein, um weniger Wärme zu erzeugen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei Anstrengung brauchen die **Skelettmuskeln** viel Blut (bis 75 %), bei Hitze die **Haut** (bis 50 %) für die Wärmeabgabe. Beim Laufen in der Hitze konkurrieren beide um dasselbe begrenzte Herzminutenvolumen – der Kreislauf kommt an seine Grenze. Bei Hitze werden die Hautgefässe weit, nicht eng.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kap-43",
+      "lernzielId": "lz-durchblutung",
+      "typ": "mehrfachwahl",
+      "frage": "Ruhe (5 l/min): Muskeln 0,75 l, Verdauungsorgane 1,5 l, Nieren 1 l, Haut 0,35 l. Sehr grosse Anstrengung (20 l/min): Muskeln 15 l, Verdauungsorgane 0,5 l, Nieren 1 l, Haut 1,4 l. Welche Aussagen stimmen? Wähle alle richtigen.",
+      "optionen": [
+        "Die Skelettmuskeln erhalten 20-mal mehr Blut.",
+        "Die Verdauungsorgane erhalten weniger Blut.",
+        "Die Nieren erhalten etwa gleich viel Blut.",
+        "Das Herz pumpt viermal so viel Blut pro Minute.",
+        "Die Haut erhält weniger Blut als in Ruhe."
+      ],
+      "richtig": [0, 1, 2, 3],
+      "erklaerung": "Muskeln 0,75 → 15 l (×20), Verdauungsorgane 1,5 → 0,5 l (weniger, ihre Arterien werden eng), Nieren 1 → 1 l (gleich), Herzminutenvolumen 5 → 20 l (×4). Die Haut erhält mit 1,4 l sogar **mehr** als in Ruhe (0,35 l), obwohl ihr Anteil gleich bleibt (7 %).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-44",
+      "lernzielId": "lz-durchblutung",
+      "typ": "einfachwahl",
+      "frage": "Die Abbildung zeigt die Blutverteilung in drei Situationen. Welche Aussage passt dazu?",
+      "bild": {
+        "src": "bilder/biologie/blutverteilung.svg",
+        "alt": "Drei Balken für Ruhe (5 l/min), sehr grosse Anstrengung (20 l/min) und grosse Hitze (8 l/min), aufgeteilt in Skelettmuskeln, Haut und übrige Organe."
+      },
+      "optionen": [
+        "Bei Hitze pumpt das Herz mehr Blut als bei sehr grosser Anstrengung.",
+        "In Ruhe erhalten die Skelettmuskeln mehr als die Hälfte des Blutes.",
+        "Bei Hitze erhalten die Skelettmuskeln weniger Blut als in Ruhe.",
+        "Bei sehr grosser Anstrengung erhält die Haut die Hälfte des Blutes."
+      ],
+      "richtig": 2,
+      "erklaerung": "Rechne mit Prozent **und** Gesamtmenge: Bei Hitze erhalten die Muskeln 6 % von 8 l ≈ **0,5 l/min**, in Ruhe 15 % von 5 l = **0,75 l/min** – also weniger. Das Blut wird zur Haut umgeleitet (50 %). Das Herzminutenvolumen ist bei Hitze (8 l/min) kleiner als bei sehr grosser Anstrengung (20 l/min), in Ruhe erhalten die Muskeln nur 15 %, und bei Anstrengung erhält die Haut 7 %.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kap-45",
+      "lernzielId": "lz-durchblutung",
+      "typ": "offen",
+      "frage": "Beim Sport erhalten die Skelettmuskeln bis zu 75 % des Blutes. Erkläre, wie der Körper das erreicht, und wozu die Muskeln so viel Blut brauchen.",
+      "musterloesung": "Zwei Dinge wirken zusammen: (1) Das **Herz pumpt mehr** – das Herzminutenvolumen steigt von ca. 5 auf ca. 20 l/min. (2) Die Blutverteilung wird über die **Gefässweite** umgestellt: **Nerven** steuern die **glatte Muskulatur** in der Wand der Arterien bzw. Arteriolen. In den arbeitenden Muskeln entspannt sie sich, die Gefässe werden **weit**; in den Verdauungsorganen zieht sie sich zusammen, die Gefässe werden **eng**. So erhalten die Muskeln statt 0,75 l etwa 15 l pro Minute. Die Muskeln brauchen das Blut, weil sie viel **Sauerstoff** und **Nährstoffe** für die Zellatmung (Energie) verbrauchen und weil **CO2**, Abfallstoffe und **Wärme** abtransportiert werden müssen.",
+      "stichworte": ["Herzminutenvolumen", "glatte Muskulatur", "Nerven", "Gefässe weit/eng", "Sauerstoff", "Zellatmung"],
+      "erklaerung": "Mehr Blut insgesamt (Herz) und eine andere Verteilung (Gefässweite) – beides zusammen ergibt für die Muskeln das Zwanzigfache der Ruhedurchblutung.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kap-46",
+      "lernzielId": "lz-durchblutung",
+      "typ": "offen",
+      "frage": "Nach einem grossen Mittagessen fühlen sich viele träge, und direkt danach anstrengenden Sport zu treiben, ist ungünstig. Erkläre das mit der Blutverteilung.",
+      "musterloesung": "Für die Verdauung werden die **Verdauungsorgane** stark durchblutet (schon in Ruhe ca. 30 % des Blutes, nach dem Essen noch mehr): Ihre Arterien sind weit gestellt, damit das Blut die aufgenommenen Nährstoffe abtransportieren kann. Der Körper ist auf «Verdauen und Ausruhen» eingestellt, das fühlt sich träge an. Beim Sport brauchen dagegen die **Skelettmuskeln** viel Blut (bis 75 %), und die Gefässe der Verdauungsorgane werden eng gestellt (bei sehr grosser Anstrengung nur noch 2,5 %). Beides gleichzeitig geht nicht gut: Die Muskeln und die Verdauungsorgane **konkurrieren** um das Blut – die Verdauung wird gebremst, und die Leistung leidet (Seitenstechen, Übelkeit möglich).",
+      "stichworte": ["Verdauungsorgane", "30 %", "Gefässe weit/eng", "Konkurrenz um das Blut", "Skelettmuskeln"],
+      "erklaerung": "Das Herzminutenvolumen ist begrenzt; die Gefässweite bestimmt, wohin das Blut fliesst. Die erhöhte Darmdurchblutung nach dem Essen und die Erklärung der Trägheit sind ergänzt (nicht im Material).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 0 830 650" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"><rect x="-40" y="0" width="830" height="650" fill="#fff"/>
+<path d="M425 95L425 8" fill="none" stroke="#8a1414" stroke-width="19"/><path d="M425 95L425 8" fill="none" stroke="#d62828" stroke-width="15"/>
+<path d="M462 95L462 8" fill="none" stroke="#8a1414" stroke-width="19"/><path d="M462 95L462 8" fill="none" stroke="#d62828" stroke-width="15"/>
+<path d="M498 95L498 8" fill="none" stroke="#8a1414" stroke-width="19"/><path d="M498 95L498 8" fill="none" stroke="#d62828" stroke-width="15"/>
+<path d="M405 186C360 166 300 156 150 156" fill="none" stroke="#0f2f57" stroke-width="32"/><path d="M405 186C360 166 300 156 150 156" fill="none" stroke="#1d4e89" stroke-width="28"/>
+<path d="M158 236C156 180 300 172 310 222L318 300L420 300L426 240C432 196 540 194 546 232L550 300C574 335 576 420 548 475C522 532 476 578 448 596C428 604 412 590 398 574C342 566 282 536 246 494C216 458 206 405 206 352C186 348 158 322 158 236Z" fill="#e7b7ae" stroke="#8c4a45" stroke-width="2.4"/>
+<path d="M400 326C400 262 345 238 345 168C345 52 545 48 545 150L545 228" fill="none" stroke="#8a1414" stroke-width="48"/><path d="M400 326C400 262 345 238 345 168C345 52 545 48 545 150L545 228" fill="none" stroke="#d62828" stroke-width="44"/>
+<path d="M235 10L235 222" fill="none" stroke="#0f2f57" stroke-width="44"/><path d="M235 10L235 222" fill="none" stroke="#1d4e89" stroke-width="40"/>
+<path d="M176 296L176 640" fill="none" stroke="#0f2f57" stroke-width="38"/><path d="M176 296L176 640" fill="none" stroke="#1d4e89" stroke-width="34"/>
+<path d="M380 300C370 302 360 305 350 309" fill="none" stroke="#8a1414" stroke-width="11"/><path d="M380 300C370 302 360 305 350 309" fill="none" stroke="#d62828" stroke-width="7"/>
+<path d="M402 190C450 174 520 170 590 170" fill="none" stroke="#0f2f57" stroke-width="34"/><path d="M402 190C450 174 520 170 590 170" fill="none" stroke="#1d4e89" stroke-width="30"/>
+<path d="M330 352C330 290 372 236 408 190" fill="none" stroke="#0f2f57" stroke-width="50"/><path d="M330 352C330 290 372 236 408 190" fill="none" stroke="#1d4e89" stroke-width="46"/>
+<circle cx="406" cy="190" r="21" fill="#1d4e89"/>
+<path d="M520 238L590 222" fill="none" stroke="#8a1414" stroke-width="28"/><path d="M520 238L590 222" fill="none" stroke="#d62828" stroke-width="24"/>
+<path d="M520 280L590 292" fill="none" stroke="#8a1414" stroke-width="28"/><path d="M520 280L590 292" fill="none" stroke="#d62828" stroke-width="24"/>
+<g fill="#1d4e89"><path d="M190 204C222 184 288 190 297 228L299 300C299 312 296 318 292 322L160 322L160 292L170 282L170 240C170 222 178 210 190 204Z"/><rect x="214" y="318" width="72" height="34"/><rect x="309" y="318" width="42" height="34"/><rect x="216" y="10" width="38" height="230"/><path d="M220 345L356 345L398 527C360 540 300 526 266 494C236 462 222 405 220 345Z"/></g>
+<g fill="#d62828"><ellipse cx="482" cy="262" rx="50" ry="46"/><rect x="448" y="292" width="60" height="34"/><rect x="380" y="300" width="40" height="32"/><rect x="512" y="226" width="20" height="16"/><rect x="512" y="276" width="20" height="16"/><path d="M386 318L512 318C522 380 506 452 472 510C458 534 448 552 441 562C437 552 435 544 433 536L390 332Z"/></g>
+<path d="M380 292C368 300 372 322 380 342C393 400 406 466 420 524C426 552 432 572 444 588" fill="none" stroke="#8a1414" stroke-width="11"/><path d="M380 292C368 300 372 322 380 342C393 400 406 466 420 524C426 552 432 572 444 588" fill="none" stroke="#d62828" stroke-width="7"/>
+<path d="M212 330Q220 362 238 390L246 384Q232 358 226 330Z" fill="#fbf7ee" stroke="#5a4a3c" stroke-width="1.6"/>
+<path d="M288 330Q282 362 264 392L256 386Q270 358 274 330Z" fill="#fbf7ee" stroke="#5a4a3c" stroke-width="1.6"/>
+<path d="M448 322Q452 352 464 380L472 376Q464 350 462 322Z" fill="#fbf7ee" stroke="#5a4a3c" stroke-width="1.6"/>
+<path d="M508 322Q506 354 494 382L486 378Q494 352 494 322Z" fill="#fbf7ee" stroke="#5a4a3c" stroke-width="1.6"/>
+<path d="M272 506C280 486 288 468 294 452C302 466 312 488 324 520Z" fill="#e7b7ae" stroke="#8c4a45" stroke-width="1.8"/>
+<path d="M444 548C448 520 454 488 462 446C470 480 474 500 478 504Z" fill="#e7b7ae" stroke="#8c4a45" stroke-width="1.8"/>
+<path d="M240 388L292 454M246 384L294 452M258 390L296 452M264 392L298 454" fill="none" stroke="#fbf7ee" stroke-width="1.8"/>
+<path d="M466 378L460 448M470 376L462 446M490 380L464 446M494 382L466 448" fill="none" stroke="#fbf7ee" stroke-width="1.8"/>
+<path d="M308 314Q318 338 330 318Q342 338 352 314" fill="#fbf7ee" stroke="#5a4a3c" stroke-width="1.6"/>
+<path d="M378 298Q389 322 400 302Q411 322 422 298" fill="#fbf7ee" stroke="#5a4a3c" stroke-width="1.6"/>
+<path d="M156 40L232 80" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M156 40L232 80" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="232" cy="80" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="150" y="47" font-size="20" font-weight="600" text-anchor="end" fill="#2b2f36">obere Hohlvene</text>
+<path d="M156 232L220 260" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M156 232L220 260" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="220" cy="260" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="150" y="239" font-size="20" font-weight="600" text-anchor="end" fill="#2b2f36">rechter Vorhof</text>
+<path d="M156 296L318 324" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M156 296L318 324" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="318" cy="324" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="150" y="303" font-size="20" font-weight="600" text-anchor="end" fill="#2b2f36">Taschenklappe</text><text x="150" y="324" font-size="16" text-anchor="end" fill="#2b2f36">(Pulmonalklappe)</text>
+<path d="M156 362L226 360" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M156 362L226 360" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="226" cy="360" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="150" y="369" font-size="20" font-weight="600" text-anchor="end" fill="#2b2f36">Segelklappe</text><text x="150" y="390" font-size="16" text-anchor="end" fill="#2b2f36">(Trikuspidalklappe)</text>
+<path d="M156 428L270 424" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M156 428L270 424" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="270" cy="424" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="150" y="435" font-size="20" font-weight="600" text-anchor="end" fill="#2b2f36">Sehnenfäden</text>
+<path d="M156 486L296 488" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M156 486L296 488" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="296" cy="488" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="150" y="493" font-size="20" font-weight="600" text-anchor="end" fill="#2b2f36">Papillarmuskel</text>
+<path d="M156 548L340 480" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M156 548L340 480" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="340" cy="480" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="150" y="555" font-size="20" font-weight="600" text-anchor="end" fill="#2b2f36">rechte Herzkammer</text>
+<path d="M156 612L176 600" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M156 612L176 600" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="176" cy="600" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="150" y="619" font-size="20" font-weight="600" text-anchor="end" fill="#2b2f36">untere Hohlvene</text>
+<path d="M594 40L530 92" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 40L530 92" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="530" cy="92" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="47" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">Aorta</text>
+<path d="M594 122L565 170" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 122L565 170" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="565" cy="170" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="129" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">Lungenarterie</text>
+<path d="M594 222L578 224" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 222L578 224" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="578" cy="224" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<path d="M594 222L578 290" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 222L578 290" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="578" cy="290" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="229" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">Lungenvenen</text>
+<path d="M594 262L500 258" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 262L500 258" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="500" cy="258" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="269" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">linker Vorhof</text>
+<path d="M594 316L414 308" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 316L414 308" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="414" cy="308" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="323" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">Taschenklappe</text><text x="600" y="344" font-size="16" text-anchor="start" fill="#2b2f36">(Aortenklappe)</text>
+<path d="M594 380L500 352" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 380L500 352" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="500" cy="352" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="387" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">Segelklappe</text><text x="600" y="408" font-size="16" text-anchor="start" fill="#2b2f36">(Mitralklappe)</text>
+<path d="M594 444L496 430" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 444L496 430" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="496" cy="430" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="451" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">linke Herzkammer</text>
+<path d="M594 500L540 462" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 500L540 462" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="540" cy="462" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="507" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">Herzmuskelwand</text>
+<path d="M594 558L446 586" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 558L446 586" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="446" cy="586" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="565" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">Herzkranzgefäss</text>
+<path d="M594 614L391 470" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M594 614L391 470" stroke="#2b2f36" stroke-width="1.6" fill="none"/><circle cx="391" cy="470" r="3.4" fill="#2b2f36" stroke="#fff" stroke-width="1.2"/>
+<text x="600" y="621" font-size="20" font-weight="600" text-anchor="start" fill="#2b2f36">Herzscheidewand</text><text x="600" y="642" font-size="16" text-anchor="start" fill="#2b2f36">(Septum)</text>
+</svg>

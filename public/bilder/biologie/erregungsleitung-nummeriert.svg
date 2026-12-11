@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460"><g font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"><rect width="600" height="460" fill="#fff"/>
+<path d="M195 20h40v80h-40z" fill="#c9d8ec" stroke="#1d4e89" stroke-width="2"/>
+<path d="M300 92V40c0-22 20-30 40-30h40v32h-34c-8 0-10 4-10 10v40z" fill="#f5c6c6" stroke="#d62828" stroke-width="2"/>
+<path d="M160 150C160 95 210 80 250 85L300 90L350 85C400 80 440 95 440 150L445 230C455 320 400 400 330 445C250 410 150 330 155 230Z" fill="#ecc3b8" stroke="#8a3b2e" stroke-width="2.5"/>
+<rect x="180" y="110" width="102" height="95" rx="35" fill="#c9d8ec" stroke="#1d4e89" stroke-width="1.5"/>
+<rect x="318" y="110" width="102" height="95" rx="35" fill="#f5c6c6" stroke="#d62828" stroke-width="1.5"/>
+<path d="M182 234L286 234C290 300 298 350 310 392C250 372 192 318 182 234Z" fill="#c9d8ec" stroke="#1d4e89" stroke-width="1.5"/>
+<path d="M332 242L400 242C402 305 380 355 346 392C338 340 330 290 332 242Z" fill="#f5c6c6" stroke="#d62828" stroke-width="1.5"/>
+<g fill="none" stroke="#e9a800" stroke-width="3" stroke-dasharray="6 5">
+<path d="M232 104C270 120 285 160 287 200"/><path d="M234 100C280 96 320 100 350 112"/><path d="M216 108C200 140 200 170 210 198"/>
+</g>
+<g fill="none" stroke="#e9a800" stroke-width="6" stroke-linecap="round">
+<path d="M290 218L306 238C302 300 306 350 316 404C250 392 182 330 174 252"/>
+<path d="M306 238C318 300 326 350 324 404C378 384 412 330 418 252"/>
+</g>
+<ellipse cx="222" cy="97" rx="15" ry="9" fill="#e9a800" stroke="#7a5500" stroke-width="2"/>
+<ellipse cx="289" cy="217" rx="13" ry="8" fill="#e9a800" stroke="#7a5500" stroke-width="2"/>
+<path d="M210 95L134 65" stroke="#55625e" stroke-width="1.5"/><circle cx="210" cy="95" r="3" fill="#55625e"/><circle cx="114" cy="65" r="14" fill="#fff" stroke="#55625e" stroke-width="2"/><text x="114" y="71" font-size="17" font-weight="600" text-anchor="middle" fill="#3b4a45">1</text><path d="M200 160L134 160" stroke="#55625e" stroke-width="1.5"/><circle cx="200" cy="160" r="3" fill="#55625e"/><circle cx="114" cy="160" r="14" fill="#fff" stroke="#55625e" stroke-width="2"/><text x="114" y="166" font-size="17" font-weight="600" text-anchor="middle" fill="#3b4a45">2</text><path d="M281 222L134 227" stroke="#55625e" stroke-width="1.5"/><circle cx="281" cy="222" r="3" fill="#55625e"/><circle cx="114" cy="227" r="14" fill="#fff" stroke="#55625e" stroke-width="2"/><text x="114" y="233" font-size="17" font-weight="600" text-anchor="middle" fill="#3b4a45">3</text><path d="M215 300L134 325" stroke="#55625e" stroke-width="1.5"/><circle cx="215" cy="300" r="3" fill="#55625e"/><circle cx="114" cy="325" r="14" fill="#fff" stroke="#55625e" stroke-width="2"/><text x="114" y="331" font-size="17" font-weight="600" text-anchor="middle" fill="#3b4a45">4</text><path d="M312 330L464 380" stroke="#55625e" stroke-width="1.5"/><circle cx="312" cy="330" r="3" fill="#55625e"/><circle cx="484" cy="380" r="14" fill="#fff" stroke="#55625e" stroke-width="2"/><text x="484" y="386" font-size="17" font-weight="600" text-anchor="middle" fill="#3b4a45">5</text><path d="M395 160L464 160" stroke="#55625e" stroke-width="1.5"/><circle cx="395" cy="160" r="3" fill="#55625e"/><circle cx="484" cy="160" r="14" fill="#fff" stroke="#55625e" stroke-width="2"/><text x="484" y="166" font-size="17" font-weight="600" text-anchor="middle" fill="#3b4a45">6</text><path d="M380 300L464 295" stroke="#55625e" stroke-width="1.5"/><circle cx="380" cy="300" r="3" fill="#55625e"/><circle cx="484" cy="295" r="14" fill="#fff" stroke="#55625e" stroke-width="2"/><text x="484" y="301" font-size="17" font-weight="600" text-anchor="middle" fill="#3b4a45">7</text></g></svg>

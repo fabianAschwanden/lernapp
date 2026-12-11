@@ -1,0 +1,563 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-blutgerinnung",
+      "zusammenfassung": "Bei einer Verletzung setzt der Körper sofort einen Reparaturvorgang in Gang. Der **Wundverschluss** läuft in **drei Phasen** ab:\n\n| Phase | Was passiert | Ergebnis |\n|---|---|---|\n| 1. **Gefässverengung** (Vasokonstriktion) | Das verletzte Gefäss zieht sich sofort zusammen. | weniger Blutverlust |\n| 2. **Vorläufiger Verschluss** | **Thrombocyten** (Blutplättchen) haften an der verletzten Gefässwand und verklumpen. | weicher Pfropf: **weisser Thrombus** |\n| 3. **Blutgerinnung** und Verfestigung | **Fibrinogen** wird zu **Fibrin**-Fäden, das **Fibrinnetz** zieht sich zusammen und schliesst Blutplättchen und Blutzellen ein. | stabiler Pfropf: **roter Thrombus** |\n\nDanach wird der Pfropf nach und nach durch **Bindegewebe** ersetzt; aussen bildet sich eine **Kruste**.\n\n### Fibrinogen → Fibrin\n- **Fibrinogen** ist ein **lösliches Plasmaeiweiss**: Es ist ständig im Blutplasma gelöst, das Blut fliesst normal.\n- Bei einer Verletzung werden **Stoffe freigesetzt**, die eine **Kette von Reaktionen** auslösen.\n- Daraus entstehen die **unlöslichen Fibrinfäden**. Sie bilden ein Netz, in dem sich rote Blutzellen und Blutplättchen verfangen.\n\n### Weisser und roter Thrombus\n| | weisser Thrombus | roter Thrombus |\n|---|---|---|\n| Phase | 2 | 3 |\n| besteht aus | verklumpten **Blutplättchen** | **Fibrinnetz** mit Blutplättchen und **roten Blutzellen** |\n| Festigkeit | weich, vorläufig | stabil |\n\nDie **roten Blutzellen** im Fibrinnetz geben dem zweiten Pfropf seine Farbe.\n\n### Ohne Gerinnung im Röhrchen\n- **Blutserum** (Plasma ohne Fibrinogen, siehe Bestandteile) gerinnt nicht mehr – ohne Fibrinogen kein Fibrinnetz.\n- Für Blutproben (z. B. Hämatokrit) gibt man einen **Gerinnungshemmer** zu, sonst würde das Blut auch im Röhrchen gerinnen.\n\n> Merke die Reihenfolge: **verengen – verkleben – vernetzen** (Gefäss – Blutplättchen – Fibrin).\n\n**Schreibweise:** Thrombocyten oder Thrombozyten, der Thrombus (Mehrzahl Thromben), Fibrinogen, Fibrin, Vasokonstriktion.",
+      "merksaetze": [
+        "Wundverschluss in drei Phasen: 1. Gefässverengung, 2. Blutplättchen bilden den weissen Thrombus, 3. Blutgerinnung mit Fibrinnetz ergibt den roten Thrombus.",
+        "Das lösliche Plasmaeiweiss Fibrinogen wird bei einer Verletzung in einer Kette von Reaktionen zu unlöslichen Fibrinfäden.",
+        "Im Fibrinnetz verfangen sich rote Blutzellen: Darum ist der stabile Pfropf rot. Serum ist Plasma ohne Fibrinogen."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/wundverschluss.svg",
+          "alt": "Vier Längsschnitte durch ein verletztes Blutgefäss: 1 Gefäss verengt sich, Blut tritt aus; 2 Pfropf aus Blutplättchen in der Wunde; 3 Fibrinnetz mit eingeschlossenen roten Blutzellen; 4 Kruste aussen, Bindegewebe in der Gefässwand",
+          "legende": "Wundverschluss: Gefässverengung → weisser Thrombus → roter Thrombus → Kruste und Bindegewebe"
+        }
+      ]
+    },
+    {
+      "id": "lz-thrombose-embolie",
+      "zusammenfassung": "### Thrombose\n- Ein Gerinnsel (**Thrombus**) bildet sich **innerhalb eines Gefässes**, obwohl das Blut Stoffe enthält, die die Gerinnung hemmen und Gerinnsel auflösen.\n- Der Thrombus **bleibt, wo er entstanden ist**, und verstopft das Gefäss teilweise oder ganz: Der Blutfluss wird behindert.\n- Häufig in den **tiefen Beinvenen**.\n- **Symptome** (Beinvene): **einseitige Schwellung**, ziehende oder muskelkaterartige **Schmerzen**, **rötlich-bläuliche Verfärbung**, **Überwärmung**.\n- Eine Thrombose ist **immer ein Notfall** und muss sofort ärztlich abgeklärt werden.\n\n### Embolie\n- Ein Gerinnsel (oder anderes Material wie **Fett** oder **Luft**) **löst sich**, wird mit dem Blutstrom **verschleppt** und bleibt in einem **anderen, engeren Gefäss** stecken.\n- Gefährlich: die **Lungenembolie**, bei der ein Blutgefäss in der Lunge verschlossen wird.\n- Weg eines Gerinnsels aus dem Bein: **tiefe Beinvene → untere Hohlvene → rechter Vorhof → rechte Kammer → Lungenarterie**. Bis zum Herzen werden die Venen immer weiter; erst in der Lunge verzweigt sich die Lungenarterie in immer engere Gefässe, dort bleibt das Gerinnsel stecken.\n\n| | Thrombose | Embolie |\n|---|---|---|\n| Was passiert? | Gerinnsel entsteht im Gefäss | Gerinnsel (Fett, Luft) wird verschleppt |\n| Wo ist der Verschluss? | dort, wo es entstanden ist (z. B. Beinvene) | weiter weg, in einem engeren Gefäss (z. B. Lunge) |\n\n### Wer ist gefährdet?\n- **Alter:** Ablagerungen machen die Gefässe enger und die Wände uneben (**Arteriosklerose**), das begünstigt Gerinnsel.\n- **Übergewicht**\n- **Rauchen**, aus vier Gründen:\n  1. Giftstoffe schädigen das **Endothel** (innerste Zellschicht) → an den rauen Stellen bleiben **Blutplättchen hängen**.\n  2. Nikotin und Kohlenmonoxid erhöhen **Fibrinogen** und andere Gerinnungsfaktoren; Blutplättchen verklumpen leichter.\n  3. Kohlenmonoxid → leichter O2-Mangel → **mehr rote Blutzellen** → Blut **dickflüssiger**, fliesst langsamer.\n  4. Nikotin **verengt die Gefässe**.\n- **Bewegungsmangel**, z. B. langes Liegen nach einer Operation.\n\n### Thrombose-Spritzen nach Operationen\nSie enthalten **gerinnungshemmende** Medikamente. Bei der Operation werden **Gefässe verletzt** (die Gerinnung startet), und wer **im Bett liegt**, bewegt die Beine kaum: Ohne Muskelpumpe fliesst das Blut in den Beinvenen langsam, die Zirkulation läuft «auf Sparflamme».\n\n### Verknüpfungen\n- **Herzinfarkt:** Verschluss eines **Coronargefässes** (Herzkranzarterie); der Herzmuskel dahinter bekommt keinen Sauerstoff.\n- **Raucherbein** (Schaufensterkrankheit): schwere Durchblutungsstörung der Beine; Betroffene müssen beim Gehen wegen Schmerzen immer wieder stehen bleiben.\n\n> **Thrombose** = Gerinnsel **bleibt**, wo es entsteht. **Embolie** = Gerinnsel **wandert** und verstopft anderswo ein engeres Gefäss.",
+      "merksaetze": [
+        "Thrombose: Ein Gerinnsel bildet sich im Gefäss und verstopft es dort, häufig in den tiefen Beinvenen.",
+        "Embolie: Ein losgelöstes Gerinnsel (oder Fett, Luft) wird verschleppt und bleibt in einem engeren Gefäss stecken, z. B. Lungenembolie (Beinvene → untere Hohlvene → rechtes Herz → Lungenarterie).",
+        "Risiko: Alter (Arteriosklerose), Übergewicht, Rauchen, Bewegungsmangel. Nach Operationen verhindern Thrombose-Spritzen Gerinnsel."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/biologie/thrombose-embolie.svg",
+          "alt": "Schema: Gerinnsel in einer tiefen Beinvene, ein Teil löst sich, wandert über die untere Hohlvene ins rechte Herz und bleibt in einer Verzweigung der Lungenarterie stecken",
+          "legende": "Von der Thrombose zur Lungenembolie: Beinvene → untere Hohlvene → rechtes Herz → Lungenarterie"
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-gerinn-01",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "reihenfolge",
+      "frage": "Bringe die **drei Phasen des Wundverschlusses** und den Abschluss in die richtige Reihenfolge.",
+      "elemente": [
+        "Gefässverengung (Vasokonstriktion)",
+        "vorläufiger Verschluss durch Blutplättchen",
+        "Blutgerinnung: Fibrinnetz festigt den Pfropf",
+        "Bindegewebe ersetzt den Pfropf"
+      ],
+      "erklaerung": "Zuerst zieht sich das verletzte Gefäss zusammen (Vasokonstriktion), damit weniger Blut austritt. Dann verkleben die Blutplättchen zum weichen weissen Thrombus. Erst danach festigt die Blutgerinnung mit dem Fibrinnetz den Pfropf (roter Thrombus). Ganz am Schluss ersetzt Bindegewebe den Pfropf.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gerinn-02",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Schritte nach einer Schnittverletzung so, wie sie in den drei Phasen des Wundverschlusses (Arbeitsblatt) aufeinander folgen.",
+      "elemente": [
+        "Das verletzte Gefäss zieht sich zusammen.",
+        "Blutplättchen haften an der verletzten Gefässwand.",
+        "Die Blutplättchen verklumpen zum weissen Thrombus.",
+        "Freigesetzte Stoffe lösen eine Kette von Reaktionen aus.",
+        "Aus Fibrinogen entstehen unlösliche Fibrinfäden.",
+        "Das Fibrinnetz zieht sich zusammen und schliesst Blutzellen ein."
+      ],
+      "erklaerung": "Gefässverengung → Blutplättchen haften an der Wand → sie verklumpen zum weissen Thrombus → freigesetzte Stoffe starten die Kette von Reaktionen → Fibrinogen wird zu Fibrinfäden → das Netz zieht sich zusammen und schliesst Blutzellen ein (roter Thrombus). Die Fibrinfäden können erst entstehen, nachdem die Kettenreaktion ausgelöst wurde. In Wirklichkeit laufen Phase 2 und 3 teilweise gleichzeitig ab; die Kette von Reaktionen gehört nach dem Arbeitsblatt zur Phase 3.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-03",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "einfachwahl",
+      "frage": "Was geschieht in der **ersten Phase** des Wundverschlusses?",
+      "optionen": [
+        "Die Blutplättchen verklumpen zu einem weichen Pfropf.",
+        "Das verletzte Blutgefäss zieht sich zusammen.",
+        "Aus Fibrinogen bilden sich lange Fäden.",
+        "Bindegewebe wächst in die Wunde ein."
+      ],
+      "richtig": 1,
+      "erklaerung": "Die erste Reaktion ist die **Gefässverengung** (Vasokonstriktion): Das Gefäss zieht sich sofort zusammen und begrenzt so den Blutverlust. Das Verklumpen der Blutplättchen ist Phase 2, die Bildung der Fibrinfäden Phase 3. Bindegewebe entsteht erst ganz am Schluss.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gerinn-04",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der **Fachbegriff** für das sofortige Zusammenziehen des verletzten Blutgefässes?",
+      "akzeptiert": [
+        "Vasokonstriktion",
+        "Gefässverengung",
+        "Gefaessverengung",
+        "Vasokonstriktion (Gefässverengung)",
+        "Gefässreaktion"
+      ],
+      "erklaerung": "Die Gefässverengung heisst **Vasokonstriktion** (lateinisch vas = Gefäss, constringere = zusammenschnüren). Sie ist die erste Phase des Wundverschlusses.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gerinn-05",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Begriff die passende Beschreibung zu.",
+      "paare": [
+        {
+          "links": "Fibrinogen",
+          "rechts": "lösliches Plasmaeiweiss im Blutplasma"
+        },
+        {
+          "links": "Fibrin",
+          "rechts": "unlösliche Fäden, die ein Netz bilden"
+        },
+        {
+          "links": "weisser Thrombus",
+          "rechts": "weicher Pfropf aus verklumpten Blutplättchen"
+        },
+        {
+          "links": "roter Thrombus",
+          "rechts": "stabiler Pfropf: Fibrinnetz mit roten Blutzellen"
+        },
+        {
+          "links": "Vasokonstriktion",
+          "rechts": "Zusammenziehen des verletzten Gefässes"
+        }
+      ],
+      "erklaerung": "**Fibrinogen** ist das lösliche Plasmaeiweiss, **Fibrin** sind die daraus entstehenden unlöslichen Fäden. Der **weisse Thrombus** besteht aus verklumpten Blutplättchen, der **rote Thrombus** aus dem Fibrinnetz mit eingeschlossenen roten Blutzellen. **Vasokonstriktion** ist die Gefässverengung in Phase 1.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-06",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "wahrfalsch",
+      "frage": "Wahr oder falsch? «Im Blutplasma sind ständig unlösliche Fibrinfäden vorhanden. Bei einer Verletzung werden sie zu Fibrinogen umgebaut.»",
+      "richtig": false,
+      "erklaerung": "Die Aussage ist **genau umgekehrt**. Im Plasma ist das **lösliche Fibrinogen** gelöst. Erst bei einer Verletzung entstehen daraus in einer Kette von Reaktionen die **unlöslichen Fibrinfäden**. Wären ständig Fäden im Blut, würden die Gefässe verstopfen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-07",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "einfachwahl",
+      "frage": "Weshalb heisst der stabile Pfropf der dritten Phase **roter** Thrombus?",
+      "optionen": [
+        "Weil die Fibrinfäden durch Sauerstoff rot gefärbt werden.",
+        "Weil die Blutplättchen beim Verklumpen rot werden.",
+        "Weil rote Blutzellen im Fibrinnetz eingeschlossen sind.",
+        "Weil Hämoglobin aus den Blutzellen ausläuft und den Pfropf färbt."
+      ],
+      "richtig": 2,
+      "erklaerung": "Das Fibrinnetz zieht sich zusammen und schliesst neben Blutplättchen auch **rote Blutzellen** ein; sie geben dem Pfropf die Farbe. Fibrin selbst ist nicht rot, Hämoglobin wird nicht freigesetzt, und Blutplättchen sind hell (darum heisst der Pfropf der Phase 2 «weiss»).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-08",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "mehrfachwahl",
+      "frage": "Woraus besteht der **rote Thrombus**? Wähle alle richtigen.",
+      "optionen": [
+        "Fibrinfäden",
+        "Blutplättchen (Thrombocyten)",
+        "rote Blutzellen (Erythrocyten)",
+        "gelöstes Fibrinogen",
+        "Bindegewebe der späteren Narbe"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Der rote Thrombus ist ein **Fibrinnetz**, in dem **Blutplättchen** und **rote Blutzellen** eingeschlossen sind. Gelöstes Fibrinogen ist zu diesem Zeitpunkt bereits zu Fibrin umgewandelt. Bindegewebe ersetzt den Pfropf erst später.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-09",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst das **lösliche Plasmaeiweiss**, aus dem bei der Blutgerinnung die Fibrinfäden entstehen?",
+      "akzeptiert": [
+        "Fibrinogen",
+        "das Fibrinogen"
+      ],
+      "erklaerung": "**Fibrinogen** ist im Blutplasma gelöst. Bei einer Verletzung wird es in einer Kette von Reaktionen zu unlöslichem **Fibrin** umgewandelt. Achte auf die Endung: Fibrin**ogen** = Vorstufe, Fibrin = Fäden.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gerinn-10",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "wahrfalsch",
+      "frage": "Wahr oder falsch? «Der rote Thrombus bleibt dauerhaft als Verschluss in der Wunde.»",
+      "richtig": false,
+      "erklaerung": "Der rote Thrombus ist stabil, aber nicht endgültig: **Nach und nach wird er durch Bindegewebe ersetzt**; aussen bildet sich eine **Kruste**. Der Wundverschluss in drei Phasen sorgt also nur dafür, dass die Blutung schnell steht, bis das Gewebe repariert ist.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-11",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "offen",
+      "frage": "Erläutere den Ablauf des **Wundverschlusses** in seinen drei Phasen. Verwende die Fachbegriffe.",
+      "musterloesung": "1. **Gefässverengung (Vasokonstriktion):** Das verletzte Gefäss zieht sich sofort zusammen, so tritt weniger Blut aus.\n2. **Vorläufiger Verschluss:** **Thrombocyten** (Blutplättchen) haften an der verletzten Gefässwand und verklumpen zu einem weichen Pfropf, dem **weissen Thrombus**.\n3. **Blutgerinnung:** Stoffe, die bei der Verletzung freigesetzt werden, lösen eine Kette von Reaktionen aus. Dabei wird das lösliche Plasmaeiweiss **Fibrinogen** zu unlöslichen **Fibrinfäden**. Das Fibrinnetz zieht sich zusammen und schliesst Blutplättchen und rote Blutzellen ein: Es entsteht ein stabiler **roter Thrombus**.\n\nSpäter wird der Pfropf durch **Bindegewebe** ersetzt.",
+      "stichworte": [
+        "Gefässverengung / Vasokonstriktion",
+        "Blutplättchen haften und verklumpen → weisser Thrombus",
+        "Fibrinogen (löslich) → Fibrin (unlöslich)",
+        "Fibrinnetz schliesst rote Blutzellen ein → roter Thrombus",
+        "später Bindegewebe"
+      ],
+      "erklaerung": "Zu jeder Phase gehören **was passiert** und das **Ergebnis**. Die Begriffe Thrombocyten, Fibrinogen, Fibrin, weisser und roter Thrombus müssen vorkommen und an der richtigen Stelle stehen. Fibrinogen und Fibrin nicht verwechseln.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-12",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "offen",
+      "frage": "Fibrinogen ist **löslich** und wird erst bei einer Verletzung zu unlöslichem Fibrin. Erkläre, weshalb das für den Körper sinnvoll ist. Was würde passieren, wenn ständig Fibrin im Blut wäre?",
+      "musterloesung": "Solange Fibrinogen **gelöst** ist, fliesst es mit dem Blutplasma durch alle Gefässe, ohne etwas zu verstopfen. Erst wenn bei einer Verletzung Stoffe freigesetzt werden, entsteht in einer Kette von Reaktionen das **unlösliche Fibrin**, und zwar **genau dort, wo die Wunde ist**. So wird nur die verletzte Stelle verschlossen.\n\nWäre ständig unlösliches Fibrin im Blut, würden sich überall Fibrinnetze bilden, rote Blutzellen und Blutplättchen einschliessen und **Gerinnsel in den Gefässen** entstehen. Diese würden Gefässe verstopfen (wie bei einer **Thrombose**) oder sich lösen und anderswo stecken bleiben (**Embolie**).",
+      "stichworte": [
+        "gelöstes Fibrinogen fliesst ungehindert",
+        "Fibrin nur an der Wunde, ausgelöst durch freigesetzte Stoffe",
+        "sonst Gerinnsel in intakten Gefässen",
+        "Verstopfung: Thrombose / Embolie"
+      ],
+      "erklaerung": "Hier verknüpfst du die Blutgerinnung mit der Thrombose: Die Gerinnung soll nur **an der Wunde** ablaufen. Läuft sie im intakten Gefäss ab, entsteht genau das, was bei einer Thrombose passiert. *Das Gedankenexperiment ist eine Transferaufgabe.*",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gerinn-13",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "offen",
+      "frage": "Bei einer Person ist die Zahl der **Thrombocyten** stark vermindert. Was erwartest du, wenn sie sich in den Finger schneidet? Begründe mit den Phasen des Wundverschlusses.",
+      "ergaenzt": true,
+      "musterloesung": "Die Wunde **blutet länger und stärker**.\n\n- Phase 1, die **Gefässverengung**, läuft normal ab und bremst den Blutverlust etwas.\n- Phase 2 ist gestört: Es haften zu wenige **Blutplättchen** an der Wand, der **weisse Thrombus** bildet sich nur langsam oder unvollständig.\n- Auch der **rote Thrombus** wird schwächer, weil die Blutplättchen ein Teil des Pfropfs sind und zusammen mit Fibrinogen die Gerinnung auslösen.\n\nDie Wunde wird also später und weniger stabil verschlossen.",
+      "stichworte": [
+        "blutet länger",
+        "Gefässverengung funktioniert noch",
+        "weisser Thrombus aus Blutplättchen fehlt/kleiner",
+        "roter Thrombus weniger stabil"
+      ],
+      "erklaerung": "Der Schlüssel ist die **Rolle der Blutplättchen**: Sie bilden den ersten Pfropf und sind auch im roten Thrombus eingeschlossen. Die Gefässverengung funktioniert weiter, sie allein reicht aber nicht. *Der Fall mit zu wenig Blutplättchen steht nicht im Material (Transferaufgabe, ergänzt).*",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gerinn-14",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "einfachwahl",
+      "frage": "Für die Bestimmung des Hämatokrits gibt man der Blutprobe einen **Gerinnungshemmer** zu. Was würde ohne ihn im Röhrchen passieren?",
+      "optionen": [
+        "Ein Fibrinnetz würde die Blutzellen festhalten, sie setzten sich nicht sauber ab.",
+        "Die Erythrocyten würden sich auflösen, und das ganze Röhrchen färbte sich rot.",
+        "Das Fibrinogen würde zu Wasser, und der Hämatokrit stiege stark an.",
+        "Die Blutplättchen würden sich vermehren und das Plasma verdrängen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Auch im Röhrchen gerinnt Blut: Aus **Fibrinogen** entstehen unlösliche **Fibrinfäden**, das Netz schliesst Blutplättchen und rote Blutzellen ein. Dann könnten sich die Erythrocyten beim Zentrifugieren nicht sauber vom Plasma trennen, und der Hämatokrit liesse sich nicht ablesen. Erythrocyten lösen sich nicht auf, Fibrinogen wird nicht zu Wasser, und Blutplättchen sind Zellbruchstücke, die sich nicht vermehren.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gerinn-15",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "zahl",
+      "frage": "In wie vielen **Phasen** läuft der Wundverschluss laut Arbeitsblatt ab?",
+      "richtig": 3,
+      "toleranz": 0,
+      "erklaerung": "Es sind **drei Phasen**: Gefässverengung, vorläufiger Verschluss durch Blutplättchen (weisser Thrombus) und Blutgerinnung mit Fibrinnetz (roter Thrombus). Das spätere Ersetzen durch Bindegewebe zählt nicht als eigene Phase.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gerinn-16",
+      "lernzielId": "lz-blutgerinnung",
+      "typ": "einfachwahl",
+      "frage": "Ein Medikament verhindert, dass aus Fibrinogen Fibrin entsteht. Welche Auswirkung hat das auf den Wundverschluss?",
+      "optionen": [
+        "Das verletzte Gefäss kann sich nicht mehr zusammenziehen.",
+        "Die Blutplättchen können nicht mehr an der Wand haften.",
+        "Es entstehen mehr rote Blutzellen im Knochenmark.",
+        "Es bleibt beim weichen weissen Thrombus, die Wunde blutet länger."
+      ],
+      "richtig": 3,
+      "erklaerung": "Betroffen ist **Phase 3**: Ohne Fibrin entsteht kein Netz und damit kein stabiler roter Thrombus. Gefässverengung (Phase 1) und das Verklumpen der Blutplättchen (Phase 2) laufen weiter, der weiche weisse Thrombus hält aber schlecht. So wirken auch gerinnungshemmende Medikamente wie Thrombose-Spritzen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gerinn-21",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "einfachwahl",
+      "frage": "Was ist eine **Thrombose**?",
+      "optionen": [
+        "der normale Pfropf, der eine Hautwunde von aussen verschliesst",
+        "ein Gerinnsel, das mit dem Blut weggeschwemmt wird",
+        "ein Gerinnsel, das sich in einem Gefäss bildet und es verstopft",
+        "der Verschluss eines Herzkranzgefässes"
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei einer **Thrombose** bildet sich ein Gerinnsel (Thrombus) **innerhalb eines Gefässes** und verstopft es dort ganz oder teilweise. Ein Gerinnsel, das verschleppt wird, ist eine Embolie. Der Verschluss eines Herzkranzgefässes ist ein Herzinfarkt. Der Pfropf an einer Wunde ist der normale Wundverschluss.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gerinn-22",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "einfachwahl",
+      "frage": "Was ist eine **Embolie**?",
+      "optionen": [
+        "ein Gerinnsel, das an seinem Entstehungsort eine Beinvene verstopft",
+        "verschlepptes Material, das in einem engeren Gefäss stecken bleibt",
+        "ein Riss in der Gefässwand, durch den Blut ins Gewebe austritt",
+        "eine Schwellung durch Wasser, das aus den Kapillaren austritt"
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei einer **Embolie** löst sich ein Gerinnsel (oder Fett, Luft), wird mit dem Blutstrom **weitertransportiert** und bleibt in einem **anderen, engeren Gefäss** stecken. Die Entstehung des Gerinnsels an Ort und Stelle ist die Thrombose. Eine Embolie ist nicht auf die Venen beschränkt und hat nichts mit einem Riss in der Gefässwand zu tun.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gerinn-23",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "zuordnen",
+      "frage": "Thrombose oder Embolie? Ordne jede Beschreibung zu.",
+      "paare": [
+        {
+          "links": "Ein Gerinnsel bildet sich in einer tiefen Beinvene und bleibt dort.",
+          "rechts": "Thrombose"
+        },
+        {
+          "links": "Ein Bein ist einseitig geschwollen, überwärmt und rötlich-bläulich.",
+          "rechts": "Thrombose"
+        },
+        {
+          "links": "Ein verschlepptes Gerinnsel verschliesst ein Gefäss in der Lunge.",
+          "rechts": "Embolie"
+        },
+        {
+          "links": "Ein Fetttröpfchen bleibt in einem engen Gefäss stecken.",
+          "rechts": "Embolie"
+        },
+        {
+          "links": "Eine Luftblase wird mit dem Blut fortgetragen und verstopft ein Gefäss.",
+          "rechts": "Embolie"
+        }
+      ],
+      "erklaerung": "**Thrombose:** Das Gerinnsel entsteht und verstopft das Gefäss **am selben Ort**; typisch ist das einseitig geschwollene, warme Bein. **Embolie:** Etwas wird **verschleppt** und verschliesst ein entferntes, engeres Gefäss. Das kann ein Gerinnsel sein, aber auch Fett oder Luft.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-24",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "reihenfolge",
+      "frage": "Ein Gerinnsel löst sich aus einer tiefen Beinvene. Bringe die Stationen seines Weges bis zur **Lungenembolie** in die richtige Reihenfolge.",
+      "bild": {
+        "src": "bilder/biologie/thrombose-embolie.svg",
+        "alt": "Schema von der Beinvene über das Herz zur Lunge",
+        "legende": "Von der Thrombose zur Lungenembolie"
+      },
+      "elemente": [
+        "tiefe Beinvene",
+        "untere Hohlvene",
+        "rechter Vorhof",
+        "rechte Herzkammer",
+        "Lungenarterie",
+        "engeres Gefäss in der Lunge"
+      ],
+      "erklaerung": "Venenblut aus dem Bein fliesst über die **untere Hohlvene** in den **rechten Vorhof**, durch die Segelklappe in die **rechte Kammer** und von dort über die Taschenklappe in die **Lungenarterie**. In der Lunge verzweigt sie sich in immer engere Gefässe: Dort bleibt das Gerinnsel stecken. Das ist der Weg des Lungenkreislaufs.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-25",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "offen",
+      "frage": "Was ist der **Unterschied** zwischen einer Thrombose und einer Embolie? Nenne für beide ein Beispiel.",
+      "musterloesung": "- **Thrombose:** Ein Gerinnsel (Thrombus) bildet sich **innerhalb eines Gefässes** und verstopft es **an Ort und Stelle** ganz oder teilweise. Beispiel: Thrombose in einer **tiefen Beinvene**.\n- **Embolie:** Ein Gerinnsel (oder Fett, Luft) **löst sich**, wird mit dem Blutstrom **verschleppt** und bleibt in einem **anderen, engeren Gefäss** stecken. Beispiel: **Lungenembolie**.\n\nZusammenhang: Löst sich ein Teil eines Beinvenen-Thrombus, kann daraus eine Lungenembolie werden.",
+      "stichworte": [
+        "Thrombose: Gerinnsel entsteht im Gefäss, Verschluss am Entstehungsort",
+        "Embolie: Gerinnsel/Fett/Luft wird verschleppt",
+        "bleibt in engerem Gefäss stecken",
+        "Beispiele: Beinvenenthrombose, Lungenembolie",
+        "Thrombose kann zur Embolie führen"
+      ],
+      "erklaerung": "Entscheidend ist der **Ort**: Bei der Thrombose verstopft das Gerinnsel das Gefäss, in dem es **entstanden** ist; bei der Embolie wird es **verschleppt** und verstopft ein Gefäss **anderswo**. Eine Thrombose kann zur Ursache einer Embolie werden.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-26",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Anzeichen sind **typisch für eine Thrombose** in einer Beinvene? Wähle alle richtigen.",
+      "optionen": [
+        "einseitige Schwellung",
+        "ziehende, muskelkaterartige Schmerzen",
+        "rötlich-bläuliche Verfärbung",
+        "Überwärmung der betroffenen Stelle",
+        "beide Beine gleichmässig geschwollen nach langem Stehen",
+        "kaltes, blasses Bein"
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Typisch sind **einseitige Schwellung**, **ziehende oder muskelkaterartige Schmerzen**, **rötlich-bläuliche Verfärbung** und **Überwärmung**. Beide Beine gleichmässig geschwollen nach langem Stehen passt eher zu Ödemen; ein kaltes, blasses Bein zeigt, dass zu wenig Blut **hinein**fliesst (Arterie verschlossen), bei der Venenthrombose staut sich das Blut dagegen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gerinn-27",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "offen",
+      "frage": "Weshalb bekommen Patientinnen und Patienten nach Operationen **«Thrombose-Spritzen»** (gerinnungshemmende Medikamente)? Nenne zwei Gründe für das erhöhte Risiko.",
+      "musterloesung": "1. Bei der Operation werden **Blutgefässe verletzt**. Dabei werden Stoffe freigesetzt, die die **Blutgerinnung auslösen**; es bilden sich leichter Gerinnsel.\n2. Nach der Operation **liegen** die Patientinnen und Patienten viel und bewegen die Beine kaum. Ohne **Muskelpumpe** fliesst das Blut in den Beinvenen **langsam** zum Herzen zurück, die Zirkulation läuft «auf Sparflamme». In stehendem oder langsamem Blut bilden sich leichter Gerinnsel (**Thrombose**, v. a. in den tiefen Beinvenen).\n\nDie Spritze enthält ein **gerinnungshemmendes** Medikament. Sie senkt die Gerinnungsfähigkeit des Blutes und verhindert so Thrombosen und eine gefährliche **Lungenembolie**.",
+      "stichworte": [
+        "Gefässe bei der Operation verletzt → Gerinnung startet",
+        "Liegen / Bewegungsmangel → keine Muskelpumpe",
+        "Blut fliesst langsam in den Beinvenen",
+        "Spritze hemmt die Gerinnung",
+        "verhindert Thrombose und Lungenembolie"
+      ],
+      "erklaerung": "Zwei Gründe gehören dazu: **verletzte Gefässe** (Gerinnung wird ausgelöst) und **Bewegungsmangel** (langsamer Blutfluss in den Venen, keine Muskelpumpe). Dazu die Wirkung der Spritze: Sie **hemmt die Gerinnung** und beugt so auch einer Lungenembolie vor.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gerinn-28",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Faktoren **erhöhen** das Risiko für eine Thrombose? Wähle alle richtigen.",
+      "optionen": [
+        "höheres Alter mit Ablagerungen in den Gefässen",
+        "Übergewicht",
+        "Rauchen",
+        "tagelanges Liegen nach einer Operation",
+        "regelmässiges Velofahren",
+        "glatte, unverengte Gefässwände"
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Laut Arbeitsblatt erhöhen **höheres Alter** (Ablagerungen, Arteriosklerose), **Übergewicht**, **Rauchen** und **Bewegungsmangel** (z. B. langes Liegen nach einer Operation) das Risiko. Regelmässige Bewegung senkt es dagegen, weil die Muskelpumpe das Venenblut antreibt; glatte, unverengte Gefässwände bieten Blutplättchen keinen Halt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-29",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "offen",
+      "frage": "Eine 60-jährige Person raucht, ist übergewichtig und sitzt auf einem 12-stündigen Flug fast nur. Beurteile ihr **Thrombose-Risiko**, nenne die Risikofaktoren und begründe jeden. Was könnte sie tun?",
+      "ergaenzt": true,
+      "musterloesung": "Das Risiko ist **deutlich erhöht**, weil mehrere Faktoren zusammenkommen:\n\n- **Alter:** Ablagerungen machen die Gefässe enger und die Wände uneben (**Arteriosklerose**); an unebenen Stellen bilden sich leichter Gerinnsel.\n- **Rauchen:** Das Endothel wird geschädigt, Blutplättchen bleiben hängen; mehr Fibrinogen, Plättchen verklumpen leichter; mehr rote Blutzellen machen das Blut dickflüssiger; Nikotin verengt die Gefässe.\n- **Übergewicht** erhöht das Risiko zusätzlich.\n- **Langes Sitzen (Bewegungsmangel):** Die Muskelpumpe der Beine arbeitet kaum, das Blut fliesst in den Beinvenen langsam, es kann sich in den **tiefen Beinvenen** ein Gerinnsel bilden.\n\nVorbeugen: regelmässig aufstehen, herumgehen, Füsse und Waden bewegen (Muskelpumpe), langfristig mit dem Rauchen aufhören.",
+      "stichworte": [
+        "Alter: Arteriosklerose, unebene Gefässwände",
+        "Rauchen mit Begründung",
+        "Übergewicht",
+        "Sitzen: Bewegungsmangel, Muskelpumpe fehlt, langsamer Blutfluss",
+        "tiefe Beinvenen",
+        "Vorbeugen: Bewegung"
+      ],
+      "erklaerung": "Gefragt ist das **Verknüpfen**: Jeden Faktor nennen **und** begründen. Wer nur «sie raucht und ist dick» schreibt, beantwortet das «weshalb» nicht. Langes Sitzen im Flugzeug und die Vorbeugung durch Bewegung sind *ergänzt* (Transfer aus Bewegungsmangel und Muskelpumpe).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gerinn-30",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "zuordnen",
+      "frage": "Weshalb erhöht **Rauchen** das Thrombose-Risiko? Ordne jeder Wirkung des Rauchens die Folge zu.",
+      "paare": [
+        {
+          "links": "Giftstoffe greifen das Endothel an",
+          "rechts": "Blutplättchen bleiben an rauen Stellen hängen"
+        },
+        {
+          "links": "Nikotin und Kohlenmonoxid erhöhen die Gerinnungsfaktoren",
+          "rechts": "mehr Fibrinogen, das Blut gerinnt leichter"
+        },
+        {
+          "links": "Kohlenmonoxid verursacht leichten O2-Mangel",
+          "rechts": "mehr rote Blutzellen, das Blut wird dickflüssiger"
+        },
+        {
+          "links": "Nikotin wirkt auf die Gefässmuskulatur",
+          "rechts": "die Blutgefässe ziehen sich zusammen"
+        }
+      ],
+      "erklaerung": "Die vier Gründe vom Arbeitsblatt: Giftstoffe greifen das **Endothel** an (Blutplättchen haften an den rauen Stellen); Nikotin und CO erhöhen **Fibrinogen** und andere Gerinnungsfaktoren; CO verursacht einen leichten **O2-Mangel**, darum bildet der Körper mehr rote Blutzellen und das Blut wird **dickflüssiger**; Nikotin lässt die **Gefässe sich zusammenziehen**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-31",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "einfachwahl",
+      "frage": "Thrombosen entstehen besonders häufig in den **tiefen Beinvenen**. Welche Erklärung passt am besten?",
+      "ergaenzt": true,
+      "optionen": [
+        "Venen enthalten mehr Blutplättchen als Arterien.",
+        "Sauerstoffarmes Blut gerinnt grundsätzlich schneller.",
+        "In den Beinvenen fliesst das Blut schneller als in den Arterien.",
+        "Das Blut fliesst dort langsam und hängt von der Muskelpumpe ab."
+      ],
+      "richtig": 3,
+      "erklaerung": "In den Beinvenen fliesst das Blut **langsam und gegen die Schwerkraft** zum Herzen. Es ist auf die **Muskelpumpe** angewiesen; fehlt die Bewegung (Liegen, langes Sitzen), staut es sich, und Gerinnsel bilden sich leichter. Venenblut fliesst langsamer (nicht schneller) als Arterienblut, Venen enthalten keine besonderen Blutplättchen, und O2-armes Blut gerinnt nicht deshalb schneller. *Die Begründung verknüpft den Stoff zu den Venen mit der Thrombose (ergänzt).*",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gerinn-32",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "einfachwahl",
+      "frage": "Wo liegt bei einem **Herzinfarkt** die Verstopfung?",
+      "optionen": [
+        "in einem Coronargefäss",
+        "in der linken Herzkammer",
+        "in der Lungenarterie",
+        "in der unteren Hohlvene"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim Herzinfarkt ist ein **Coronargefäss** (Herzkranzarterie) verschlossen, oft durch ein Gerinnsel. Der Herzmuskel dahinter bekommt keinen Sauerstoff mehr. Die Herzkammer selbst wird nicht verstopft, und ein Verschluss in der Lungenarterie ist eine Lungenembolie. Eine verstopfte Hohlvene ist kein Herzinfarkt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-gerinn-33",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "wahrfalsch",
+      "frage": "Wahr oder falsch? «Ein Gerinnsel, das sich aus einer tiefen Beinvene löst, gelangt normalerweise zuerst in die Blutgefässe des Gehirns.»",
+      "richtig": false,
+      "erklaerung": "Ein Gerinnsel aus einer Beinvene folgt dem **venösen Blut**: untere Hohlvene → rechter Vorhof → rechte Kammer → **Lungenarterie**. Das erste enge Gefässnetz auf diesem Weg liegt in der **Lunge**, dort bleibt es stecken (Lungenembolie). Ins Gehirn gelangt Blut erst nach der Lunge über das linke Herz und die Aorta.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gerinn-34",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "kurzantwort",
+      "frage": "Wie nennt man die schwere **Durchblutungsstörung der Beine** bei Raucherinnen und Rauchern umgangssprachlich?",
+      "akzeptiert": [
+        "Raucherbein",
+        "Raucherbeine",
+        "das Raucherbein",
+        "Schaufensterkrankheit",
+        "die Schaufensterkrankheit"
+      ],
+      "erklaerung": "Das **Raucherbein** heisst auch **Schaufensterkrankheit**: Betroffene müssen beim Gehen wegen Schmerzen immer wieder stehen bleiben, als würden sie Schaufenster anschauen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-gerinn-35",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "offen",
+      "frage": "Ein Gerinnsel aus einer Beinvene passiert die untere Hohlvene und das Herz problemlos, bleibt aber in der **Lunge** stecken. Erkläre, weshalb.",
+      "ergaenzt": true,
+      "musterloesung": "Auf dem Weg vom Bein zum Herzen fliessen immer mehr Venen zusammen, die Gefässe werden **immer weiter**: Beinvene → untere Hohlvene (sehr weit) → rechter Vorhof → rechte Kammer. Hier hat das Gerinnsel genug Platz.\n\nVon der rechten Kammer wird das Blut in die **Lungenarterie** gepumpt. Diese verzweigt sich in der Lunge in **immer engere** Äste bis zu den Kapillaren. Eine **Embolie** entsteht dort, wo das verschleppte Gerinnsel in einem engeren Gefäss stecken bleibt: Das erste enge Gefässnetz auf diesem Weg ist die Lunge, also kommt es zur **Lungenembolie**.",
+      "stichworte": [
+        "Venen werden zum Herzen hin weiter",
+        "untere Hohlvene, rechter Vorhof, rechte Kammer",
+        "Lungenarterie verzweigt sich in engere Gefässe",
+        "Gerinnsel bleibt im ersten engeren Gefäss stecken",
+        "Lungenembolie"
+      ],
+      "erklaerung": "Der Kern ist der **Gefässdurchmesser** entlang des Weges: Bis zum Herzen werden die Venen weiter, nach der rechten Kammer verzweigt sich die Lungenarterie in immer engere Äste. Ein Embolus bleibt im **ersten engeren Gefäss** stecken. *Die Begründung mit den Durchmessern verknüpft Kreislauf und Embolie (ergänzt).*",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-gerinn-36",
+      "lernzielId": "lz-thrombose-embolie",
+      "typ": "zahl",
+      "frage": "Durch wie viele **Herzräume** (Vorhöfe und Kammern) wandert ein Gerinnsel aus einer Beinvene, bevor es in der Lungenarterie stecken bleibt?",
+      "richtig": 2,
+      "toleranz": 0,
+      "erklaerung": "Es passiert **zwei** Herzräume: den **rechten Vorhof** und die **rechte Kammer**. Die linke Herzhälfte erreicht es nicht, weil es vorher in der Lunge stecken bleibt.",
+      "schwierigkeit": 2
+    }
+  ]
+}
