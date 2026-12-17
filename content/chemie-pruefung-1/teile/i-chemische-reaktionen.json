@@ -1,0 +1,1812 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-chemisch-physikalisch",
+      "zusammenfassung": "Frage dich bei jedem Vorgang: **Entsteht ein neuer Stoff?**\n\n### Physikalischer Vorgang\nDer Stoff bleibt derselbe. Es ändern sich nur Form, Verteilung oder Aggregatzustand. Beispiele: Eis schmilzt, Glas wird in der Hitze weich, Wein wird destilliert, Salz löst sich in Wasser.\n\n**Grenzfall Lösen:** Salz ist in Wasser nicht mehr zu sehen, aber noch da. Nach dem Eindampfen liegt wieder dasselbe Salz vor, darum gilt das Lösen hier als physikalisch. Sprudelt es beim «Auflösen» wie bei der Brausetablette, entsteht ein neuer Stoff.\n\n### Chemischer Vorgang\nEs entstehen **neue Stoffe mit anderen Eigenschaften**, die Ausgangsstoffe «verschwinden» gleichzeitig.\n\n| Vorgang | Was entsteht neu? |\n| --- | --- |\n| Holz verbrennt | gasförmige Stoffe, Asche bleibt zurück |\n| Brausetablette in Wasser | das Gas Kohlenstoffdioxid |\n| Eisen rostet | Rost (Eisen + Sauerstoff an feuchter Luft) |\n| Zucker verkohlt | dunkle Stoffe mit neuem Geruch |\n\n### Hinweise sind keine Beweise\n- **Farbe, Geruch, Gas** können auf einen neuen Stoff hinweisen. Aber: Auch siedendes Wasser bildet Blasen, und glühendes Glas wird nach dem Abkühlen wieder wie vorher.\n- **Energie** wird bei jeder chemischen Reaktion umgesetzt, aber auch beim Schmelzen oder Verdampfen. Der Energieumsatz ist deshalb **kein klares Kriterium**.\n\n> Neuer Stoff → chemisch. Gleicher Stoff → physikalisch.",
+      "merksaetze": [
+        "Chemischer Vorgang: Es entstehen neue Stoffe mit anderen Eigenschaften. Physikalischer Vorgang: Der Stoff bleibt derselbe.",
+        "Energieumsatz allein beweist keine chemische Reaktion, auch Schmelzen und Verdampfen setzen Energie um.",
+        "Chemisch: verbrennen, rosten, verkohlen, Brausetablette. Physikalisch: schmelzen, Glas erweichen, destillieren, lösen."
+      ]
+    },
+    {
+      "id": "lz-chemische-reaktion",
+      "zusammenfassung": "Eine **chemische Reaktion** ist eine **Stoffumwandlung**:\n\n- Die **Ausgangsstoffe** (Edukte) «verschwinden».\n- Gleichzeitig entstehen **Endstoffe** (Produkte) mit **anderen Eigenschaften**.\n- Dabei wird **Energie** umgesetzt.\n\n### Achtung, irreführender Satz\n«Bei einer Reaktion ändern die Stoffe ihre Eigenschaften» ist **irreführend**. Eigenschaften sind für einen Stoff charakteristisch, er kann sie nicht ändern. Richtig ist: Es bilden sich **neue Stoffe**, und diese haben andere Eigenschaften.\n\n### Fair vergleichen\nVergleiche Ausgangs- und Endstoffe immer unter **gleichen Bedingungen**, sonst täuschst du dich:\n\n- **Zerteilungsgrad:** beeinflusst Farbe und Glanz (Eisenblech glänzt, Eisenpulver ist matt)\n- **Temperatur:** beeinflusst Aggregatzustand, Löslichkeit und Dichte\n- **Druck:** beeinflusst Aggregatzustand und Dichte\n\n### Mischen oder reagieren?\n| | Mischen | chemische Reaktion |\n| --- | --- | --- |\n| Stoffe | bleiben unverändert | werden umgewandelt |\n| Rückgängig | physikalisch trennen | nur durch chemische Prozesse |\n\n*Ergänzt:* Im **Teilchenmodell** werden die kleinsten Teilchen (**Atome**) bei einer Reaktion neu angeordnet und verbunden. Kein Atom verschwindet. Beim Mischen verteilen sich die Teilchen nur, sie verbinden sich nicht neu.\n\n> Chemische Reaktion = Stoffumwandlung: Aus Ausgangsstoffen werden Endstoffe mit anderen Eigenschaften, und Energie wird umgesetzt.",
+      "merksaetze": [
+        "Chemische Reaktion = Stoffumwandlung: Ausgangsstoffe verschwinden, neue Stoffe mit anderen Eigenschaften entstehen, Energie wird umgesetzt.",
+        "Ein Stoff ändert seine Eigenschaften nicht. Es entsteht ein anderer Stoff.",
+        "Eigenschaften nur bei gleicher Temperatur, gleichem Druck und gleichem Zerteilungsgrad vergleichen."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/chemie/reaktion-teilchen.svg",
+          "alt": "Links ein Gemisch mit getrennten Bereichen aus Eisen- und Schwefelteilchen, rechts Eisensulfid, in dem sich beide Teilchensorten regelmässig abwechseln.",
+          "legende": "Vereinfachtes Teilchenmodell: Im Gemisch bleiben Eisen und Schwefel getrennte Bereiche, im Eisensulfid sind ihre Teilchen neu angeordnet und verbunden."
+        }
+      ]
+    },
+    {
+      "id": "lz-sulfide",
+      "zusammenfassung": "Viele Metalle reagieren mit **Schwefel**. Der Endstoff heisst **Metallsulfid**.\n\n### Reaktionsschema\n**Ausgangsstoffe → Endstoffe**\n\n- Eisen + Schwefel → Eisensulfid\n- Zink + Schwefel → Zinksulfid\n- Magnesium + Schwefel → Magnesiumsulfid\n- Silber + Schwefel → Silbersulfid\n\nDas Pluszeichen liest du als «und», den Pfeil als «**reagieren zu**».\n\n### Beispiel Eisen und Schwefel\n*Ergänzt:* Man mischt Eisen- und Schwefelpulver und berührt das Gemisch mit einem glühenden Draht. Danach glüht es von selbst ganz durch.\n\n| Stoff | Farbe | Magnet |\n| --- | --- | --- |\n| Eisen | grau | wird angezogen |\n| Schwefel | gelb | nicht magnetisch |\n| Eisensulfid | grauschwarz | kaum angezogen |\n\nEisensulfid hat andere Eigenschaften als beide Ausgangsstoffe. Es ist also ein **neuer Stoff** und kein Gemisch.\n\n### Dunkles Silber\nLiegt Schwefelpulver auf Silber, wird die Stelle dunkel: Es bildet sich **Silbersulfid**. Im Alltag läuft Silber aber durch Spuren von **Schwefelwasserstoff** und durch **Sauerstoff** aus der Luft an, nicht durch festen Schwefel.\n\n> Metall + Schwefel → Metallsulfid. Links die Ausgangsstoffe, rechts der Endstoff.",
+      "merksaetze": [
+        "Metall + Schwefel → Metallsulfid, z. B. Eisen + Schwefel → Eisensulfid.",
+        "Im Reaktionsschema stehen links die Ausgangsstoffe, rechts die Endstoffe. Der Pfeil heisst «reagieren zu».",
+        "Eisensulfid ist grauschwarz und kaum magnetisch, also ein neuer Stoff."
+      ]
+    },
+    {
+      "id": "lz-exotherm-endotherm",
+      "zusammenfassung": "Bei jeder chemischen Reaktion wird Energie umgesetzt. Es gibt zwei Richtungen.\n\n### Exotherm\nEnergie wird **abgegeben** (Wärme, Licht). Die Endstoffe enthalten **weniger** Energie als die Ausgangsstoffe. **Beispiel:** Eisen + Schwefel → Eisensulfid.\n\n### Endotherm\n*Ergänzt:* Energie wird **dauernd aufgenommen**. Die Endstoffe enthalten **mehr** Energie als die Ausgangsstoffe. **Beispiel:** Silbersulfid → Silber + Schwefel, nur solange man stark erhitzt. Das ist die Umkehrung der exothermen Bildung.\n\nManche endothermen Reaktionen holen die Energie aus der **Umgebung**. Dann wird es dort kälter.\n\n### Energiediagramm lesen\n- Die Achse zeigt den **Energieinhalt**.\n- Pfeil nach **unten**: exotherm. Pfeil nach **oben**: endotherm.\n- Je **länger** der Pfeil, desto mehr Energie wird umgesetzt.\n\nAlle drei Sulfidbildungen sind exotherm, aber verschieden stark: **Eisen < Zink < Magnesium**.\n\n### Achtung\nEis nimmt beim Schmelzen Energie auf. Trotzdem ist das keine endotherme *Reaktion*, denn es entsteht kein neuer Stoff.\n\n> **Exo**therm: Energie geht **hinaus**. **Endo**therm: Energie geht **hinein**.",
+      "merksaetze": [
+        "Exotherm: Energie wird abgegeben, die Endstoffe liegen im Energiediagramm tiefer (z. B. Eisen + Schwefel → Eisensulfid).",
+        "Endotherm: Energie wird dauernd aufgenommen, die Endstoffe liegen höher (z. B. Silbersulfid → Silber + Schwefel).",
+        "Stärke der exothermen Reaktion mit Schwefel: Eisen < Zink < Magnesium."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/chemie/energiediagramm-sulfide.svg",
+          "alt": "Energiediagramm mit drei Pfeilen nach unten: Eisen und Schwefel zu Eisensulfid (kurz), Zink und Schwefel zu Zinksulfid (mittel), Magnesium und Schwefel zu Magnesiumsulfid (lang).",
+          "legende": "Je länger der Pfeil nach unten, desto stärker exotherm ist die Reaktion."
+        }
+      ]
+    },
+    {
+      "id": "lz-aktivierungsenergie",
+      "zusammenfassung": "*Ergänzt (Elemente 3.3):*\n\nEin Gemisch aus Eisen und Schwefel reagiert bei Raumtemperatur nicht. Erst ein **glühender Draht** löst die Reaktion aus. Die Energie, die es zum **Auslösen** einer Reaktion braucht, heisst **Aktivierungsenergie**.\n\n### Im Alltag\n- Zündholz: Reibung an der Zündfläche\n- Gasherd: Zündfunke\n- Kerze: Flamme des Zündholzes\n\nBei manchen Reaktionen reicht schon die Wärme der Umgebung, z. B. beim Rosten oder bei der Brausetablette. Dann muss man nicht zünden.\n\n### Im Teilchenmodell\n1. Durch die Energiezufuhr bewegen sich die Teilchen schneller und **stossen heftiger zusammen**.\n2. Der **Zusammenhalt** der Teilchen lockert sich.\n3. Die Teilchen **ordnen sich neu** und verbinden sich anders.\n\nBei **exothermen** Reaktionen wird dabei Energie frei. Sie aktiviert die nächsten Teilchen, darum läuft die Reaktion **von selbst weiter**. Bei **endothermen** Reaktionen muss man dauernd Energie zuführen.\n\n### Im Energiediagramm\nDie Aktivierungsenergie ist der «Berg»: von den **Ausgangsstoffen bis zum Gipfel**. Ob eine Reaktion exotherm oder endotherm ist, siehst du dagegen am Vergleich von **Anfang und Ende**.\n\n> Auch exotherme Reaktionen brauchen Aktivierungsenergie. Das Zünden macht sie nicht endotherm.",
+      "merksaetze": [
+        "Aktivierungsenergie = Energie, die es zum Auslösen einer Reaktion braucht.",
+        "Teilchenmodell: Heftigere Zusammenstösse lockern den Zusammenhalt, die Teilchen ordnen sich neu.",
+        "Auch exotherme Reaktionen brauchen Aktivierungsenergie. Danach aktiviert die frei werdende Energie die nächsten Teilchen."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/chemie/energiediagramm-exo-endo.svg",
+          "alt": "Zwei Energiediagramme. Exotherm: Die Kurve steigt von den Ausgangsstoffen über den Gipfel und endet tiefer bei den Endstoffen. Endotherm: Die Kurve endet höher als die Ausgangsstoffe. In beiden führt ein Pfeil für die Aktivierungsenergie von den Ausgangsstoffen zum Gipfel.",
+          "legende": "Beide Reaktionen brauchen Aktivierungsenergie. Der Unterschied liegt in der Höhe der Endstoffe."
+        }
+      ]
+    },
+    {
+      "id": "lz-element-verbindung",
+      "zusammenfassung": "*Ergänzt (Elemente 3.2):*\n\n### Reinstoff\nEin **Reinstoff** ist ein einziger Stoff mit festen, charakteristischen Eigenschaften. «Reinstoff» ist der **Oberbegriff** für Elemente und Verbindungen.\n\n### Element\nEin **Element** ist ein Reinstoff, der sich **chemisch nicht weiter zerlegen** lässt. Im Teilchenmodell: nur **eine Atomart**. Beispiele: Eisen, Schwefel, Silber, Sauerstoff.\n\n### Verbindung\nEine **Verbindung** ist ein Reinstoff, in dem **mindestens zwei Elemente** chemisch verbunden sind. Sie lässt sich **chemisch zerlegen**. Beispiele: Eisensulfid, Wasser (aus Wasserstoff und Sauerstoff), Kohlenstoffdioxid.\n\n- Sie hat **eigene Eigenschaften**, nicht die ihrer Elemente: Wasserstoff und Sauerstoff sind Gase, Wasser ist bei Raumtemperatur flüssig.\n- Sie hat eine **feste Zusammensetzung**.\n\n### Verbindung oder Gemisch?\n| | Gemisch Eisen/Schwefel | Verbindung Eisensulfid |\n| --- | --- | --- |\n| Anzahl Stoffe | zwei | einer |\n| Eigenschaften | von Eisen und Schwefel | eigene |\n| Anteile | beliebig | immer gleich |\n\n> Reinstoffe sind entweder Elemente (nicht zerlegbar) oder Verbindungen (chemisch zerlegbar).",
+      "merksaetze": [
+        "Reinstoff = Oberbegriff für Elemente und Verbindungen.",
+        "Element: chemisch nicht weiter zerlegbar, nur eine Atomart (z. B. Schwefel).",
+        "Verbindung: aus mindestens zwei Elementen, chemisch zerlegbar, mit eigenen Eigenschaften (z. B. Eisensulfid)."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/chemie/reinstoff-uebersicht.svg",
+          "alt": "Baumdiagramm: Stoffe teilen sich in Gemische und Reinstoffe, Reinstoffe in Verbindungen und Elemente. Ein Pfeil «physikalisch trennen» führt von den Gemischen zu den Reinstoffen, ein Pfeil «chemisch zerlegen» von den Verbindungen zu den Elementen.",
+          "legende": "Stoffe im Überblick: Gemische trennt man physikalisch, Verbindungen zerlegt man chemisch."
+        }
+      ]
+    },
+    {
+      "id": "lz-trennen-zerlegen",
+      "zusammenfassung": "Aus einer Portion werden zwei Stoffe: Das kann eine **Trennung** oder eine **Zerlegung** sein.\n\n| | Gemisch trennen | Verbindung zerlegen |\n| --- | --- | --- |\n| Vorgang | physikalisch | chemische Reaktion |\n| Vorher | mehrere Stoffe | ein Reinstoff |\n| Stoffe nachher | waren schon da | sind neu entstanden |\n| Beispiel | Salzwasser eindampfen | Silbersulfid stark erhitzen |\n\n### Gemisch trennen\nTrennverfahren nutzen **unterschiedliche Eigenschaften**, z. B. Siedetemperatur, Dichte oder Magnetisierbarkeit. Die Stoffe bleiben unverändert.\n\n### Verbindung zerlegen\n**Silbersulfid → Silber + Schwefel**\n\nAus **einem** Stoff mit bestimmten Eigenschaften entstehen **zwei neue** Stoffe mit anderen Eigenschaften. Darum ist das eine chemische Reaktion und keine Gemischtrennung.\n\n### Wo ist Schluss?\n*Ergänzt:* **Elemente** lassen sich chemisch nicht weiter zerlegen. Wasser ist eine Verbindung: Destillieren verändert es nicht, erst eine chemische Reaktion (z. B. mit elektrischem Strom) zerlegt es in Wasserstoff und Sauerstoff.\n\n### Eisen zurückgewinnen\nAus dem **Gemisch** mit Schwefel holst du Eisen mit dem Magneten. Aus **Eisensulfid** geht das nicht, denn dort ist es chemisch gebunden.\n\n> Trennen: Die Stoffe waren schon da. Zerlegen: Neue Stoffe entstehen.",
+      "merksaetze": [
+        "Gemische trennt man physikalisch, die Stoffe bleiben dabei unverändert.",
+        "Verbindungen zerlegt man mit einer chemischen Reaktion, dabei entstehen neue Stoffe.",
+        "Silbersulfid → Silber + Schwefel ist eine chemische Reaktion, keine Gemischtrennung."
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-cr-cp-01",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "zuordnen",
+      "frage": "Chemisch oder physikalisch? Ordne jeden Vorgang zu.",
+      "paare": [
+        {
+          "links": "Ein Eiswürfel schmilzt im Glas.",
+          "rechts": "physikalischer Vorgang"
+        },
+        {
+          "links": "Eine Velokette rostet im Regen.",
+          "rechts": "chemischer Vorgang"
+        },
+        {
+          "links": "Wein wird destilliert.",
+          "rechts": "physikalischer Vorgang"
+        },
+        {
+          "links": "Zucker wird in der heissen Pfanne schwarz und verkohlt.",
+          "rechts": "chemischer Vorgang"
+        },
+        {
+          "links": "Eine Brausetablette sprudelt im Wasser.",
+          "rechts": "chemischer Vorgang"
+        },
+        {
+          "links": "Salz löst sich in der Suppe auf.",
+          "rechts": "physikalischer Vorgang"
+        }
+      ],
+      "erklaerung": "Beim Rosten, Verkohlen und Sprudeln der Brausetablette entstehen **neue Stoffe** (Rost, Kohle, Kohlenstoffdioxid). Beim Schmelzen, Destillieren und Auflösen von Salz bleiben die Stoffe dieselben: Wasser bleibt Wasser, Alkohol bleibt Alkohol, Salz bleibt Salz.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-cp-02",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "einfachwahl",
+      "frage": "Vier Personen begründen, warum der Vorgang in ihrem Versuch **chemisch** war. Wer hat den besten Grund?",
+      "optionen": [
+        "«Es ist dabei deutlich wärmer geworden.»",
+        "«Der Gegenstand hat jetzt eine andere Form.»",
+        "«Der Stoff danach hat eine andere Schmelztemperatur als der Stoff vorher.»",
+        "«Aus einem Feststoff ist eine Flüssigkeit geworden, die klar ist.»"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Schmelztemperatur ist für einen Stoff charakteristisch. Ist sie anders, liegt ein **neuer Stoff** vor, und der Vorgang war chemisch. Warm werden kann es auch bei physikalischen Vorgängen. Eine andere Form oder ein anderer Aggregatzustand bedeutet nicht, dass ein neuer Stoff entstanden ist.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-cp-03",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "wahrfalsch",
+      "frage": "«Zum Schmelzen von Blei muss man Energie zuführen. Also ist das Schmelzen von Blei eine chemische Reaktion.»",
+      "richtig": false,
+      "erklaerung": "Auch physikalische Vorgänge wie Schmelzen oder Verdampfen setzen Energie um. Das Blei bleibt Blei, es ist nur flüssig. Weil kein neuer Stoff entsteht, ist der Vorgang physikalisch.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-cp-04",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "mehrfachwahl",
+      "frage": "Bei welchen Vorgängen im Alltag entsteht ein **neuer Stoff**? Kreuze alle richtigen an (mindestens einer ist richtig).",
+      "optionen": [
+        "Butter wird in der Pfanne flüssig.",
+        "Milch wird nach Tagen sauer.",
+        "Ein Blatt Papier wird zerschnitten.",
+        "Wäsche trocknet an der Leine.",
+        "Ein Silberlöffel läuft dunkel an."
+      ],
+      "richtig": [
+        1,
+        4
+      ],
+      "erklaerung": "In saurer Milch ist **Milchsäure** entstanden (neuer Geschmack und Geruch), auf dem Löffel dunkles **Silbersulfid**. Flüssige Butter bleibt Butter, zerschnittenes Papier bleibt Papier, und beim Trocknen verdunstet das Wasser nur.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-cp-05",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "einfachwahl",
+      "frage": "In einer Glashütte wird Glas erhitzt. Es glüht, wird weich und lässt sich formen. Warum ist das **keine** chemische Reaktion?",
+      "optionen": [
+        "Nach dem Abkühlen liegt wieder unverändertes Glas vor.",
+        "Beim Erhitzen von Glas wird keine Energie umgesetzt.",
+        "Glas ist ein Feststoff, und Feststoffe reagieren nicht.",
+        "Das Glas verändert seine Form nur langsam."
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Glas ist nach dem Abkühlen **derselbe Stoff** wie vorher, nur anders geformt. Energie wird beim Erhitzen sehr wohl umgesetzt. Auch Feststoffe können reagieren (z. B. Eisen mit Schwefel), und das Tempo spielt keine Rolle: Rosten ist langsam und trotzdem chemisch.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-cp-06",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "offen",
+      "frage": "Du gibst in ein Glas Wasser einen Löffel **Kochsalz** und in ein zweites eine **Brausetablette**. Beide Feststoffe sind nach einer Weile nicht mehr zu sehen. Erkläre, welcher Vorgang chemisch und welcher physikalisch ist.",
+      "musterloesung": "Das Auflösen von Kochsalz ist ein physikalischer Vorgang. Das Salz ist nur fein im Wasser verteilt, es entsteht kein neuer Stoff, und durch Eindampfen bekommt man das Salz zurück. Bei der Brausetablette reagieren die Inhaltsstoffe miteinander. Dabei entsteht ein neuer Stoff, das Gas Kohlenstoffdioxid, das man als Bläschen sieht. Das ist ein chemischer Vorgang.",
+      "stichworte": [
+        "Salz: nur verteilt, kein neuer Stoff",
+        "durch Eindampfen zurückgewinnen",
+        "Brausetablette: Gas Kohlenstoffdioxid entsteht neu",
+        "chemischer Vorgang = neuer Stoff"
+      ],
+      "erklaerung": "«Nicht mehr zu sehen» reicht als Begründung nicht. Es kommt darauf an, ob ein **neuer Stoff** entstanden ist: beim Salz nein, bei der Brausetablette ja (Kohlenstoffdioxid).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-cp-07",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "offen",
+      "frage": "Jemand behauptet: «Sobald Energie umgesetzt wird, ist es ein chemischer Vorgang.» Nimm Stellung und begründe mit einem Gegenbeispiel.",
+      "musterloesung": "Die Behauptung stimmt nicht. Zwar wird bei jeder chemischen Reaktion Energie umgesetzt, aber das geschieht auch bei physikalischen Vorgängen. Zum Beispiel muss man Wasser dauernd Energie zuführen, damit es siedet. Trotzdem bleibt es Wasser, es wird nur gasförmig. Ein klares Merkmal ist deshalb erst, dass neue Stoffe mit anderen Eigenschaften entstehen.",
+      "stichworte": [
+        "Behauptung falsch",
+        "Energieumsatz auch bei Änderungen des Aggregatzustands",
+        "Gegenbeispiel, z. B. Wasser siedet oder Eis schmilzt",
+        "klares Merkmal: neue Stoffe"
+      ],
+      "erklaerung": "Der Energieumsatz ist **kein klares Kriterium**. Er kommt bei chemischen Reaktionen immer vor, aber auch beim Schmelzen oder Verdampfen. Den Ausschlag gibt die Stoffumwandlung.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-cp-08",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "wahrfalsch",
+      "frage": "«Beim Destillieren von Wein entsteht der Alkohol neu. Deshalb ist die Destillation ein chemischer Vorgang.»",
+      "richtig": false,
+      "erklaerung": "Der Alkohol war schon vorher im Wein. Beim Destillieren verdampft er nur und kondensiert wieder. Es entsteht kein neuer Stoff, die Destillation ist ein **physikalisches** Trennverfahren.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-cp-09",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "einfachwahl",
+      "frage": "Du erhitzt weissen Zucker langsam in einer Pfanne. Welche Beobachtung zeigt dir, dass nun eine **chemische Reaktion** abläuft?",
+      "optionen": [
+        "Die Pfanne und der Zucker darin werden immer heisser.",
+        "Die Zuckerkristalle kleben aneinander.",
+        "Ein Teil der Kristalle wird flüssig.",
+        "Es riecht verbrannt, und der Zucker wird dunkel."
+      ],
+      "richtig": 3,
+      "erklaerung": "Neue Farbe **und** neuer Geruch, die auch nach dem Abkühlen bleiben, weisen auf **neue Stoffe** hin. Heiss werden, zusammenkleben und flüssig werden kann auch ein Stoff, der sich nicht umwandelt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-cp-10",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "zuordnen",
+      "frage": "Ähnliche Beobachtung, andere Ursache: Ordne zu, ob ein chemischer oder ein physikalischer Vorgang dahintersteckt.",
+      "paare": [
+        {
+          "links": "Wasser siedet, Gasblasen steigen auf.",
+          "rechts": "physikalischer Vorgang"
+        },
+        {
+          "links": "In einer Lösung aus Brausepulver steigen Gasblasen auf.",
+          "rechts": "chemischer Vorgang"
+        },
+        {
+          "links": "Ein Eisenstab glüht rot und ist nach dem Abkühlen wieder wie vorher.",
+          "rechts": "physikalischer Vorgang"
+        },
+        {
+          "links": "Ein Eisenstab wird an feuchter Luft rotbraun und bröckelig.",
+          "rechts": "chemischer Vorgang"
+        }
+      ],
+      "erklaerung": "Gasblasen können **Wasserdampf** sein (nur der Aggregatzustand ändert sich) oder **Kohlenstoffdioxid**, das neu entsteht. Auch eine Farbänderung allein genügt nicht: Das Glühen verschwindet beim Abkühlen, der Rost dagegen bleibt, er ist ein neuer Stoff.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-cp-11",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "reihenfolge",
+      "frage": "Du willst prüfen, ob ein Stoff beim Erhitzen chemisch reagiert. Bringe die Schritte in eine sinnvolle Reihenfolge.",
+      "elemente": [
+        "Eigenschaften des Stoffs bei Raumtemperatur notieren",
+        "Stoff erhitzen und beobachten",
+        "Alles wieder auf Raumtemperatur abkühlen lassen",
+        "Eigenschaften erneut bestimmen",
+        "Vergleichen: Ist ein neuer Stoff entstanden?"
+      ],
+      "erklaerung": "Zuerst brauchst du den Ausgangszustand. Nach dem Erhitzen lässt du abkühlen, damit du **bei gleicher Temperatur** vergleichst. Erst der Vergleich der Eigenschaften zeigt, ob ein neuer Stoff vorliegt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-cp-12",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "kurzantwort",
+      "frage": "Ergänze: Beim Schmelzen, Verdampfen oder Zerkleinern bleibt der Stoff derselbe. Solche Vorgänge nennt man nicht chemisch, sondern … (ein Wort)",
+      "akzeptiert": [
+        "physikalisch",
+        "physikalische",
+        "physikalische Vorgänge",
+        "physikalischer Vorgang",
+        "physikalischen"
+      ],
+      "erklaerung": "Bei **physikalischen** Vorgängen ändern sich nur Zustand, Form oder Verteilung eines Stoffs. Bei chemischen Vorgängen entstehen neue Stoffe.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-cp-13",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "zahl",
+      "frage": "Wie viele dieser Vorgänge sind **chemische** Vorgänge?\n\n- Holz verbrennt im Ofen\n- Kerzenwachs wird weich\n- Eisen rostet\n- Wasser gefriert\n- Zucker verkohlt\n- Parfüm verdunstet\n- Ein Teller zerbricht",
+      "richtig": 3,
+      "erklaerung": "Chemisch sind **drei** Vorgänge: Holz verbrennt, Eisen rostet, Zucker verkohlt. Dabei entstehen neue Stoffe. Weich werden, gefrieren, verdunsten und zerbrechen sind physikalisch, der Stoff bleibt derselbe.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-cp-14",
+      "lernzielId": "lz-chemisch-physikalisch",
+      "typ": "mehrfachwahl",
+      "frage": "Woran erkennt man chemische Vorgänge? Kreuze alle richtigen Aussagen an (mindestens eine ist richtig).",
+      "optionen": [
+        "Eine Farbänderung kann ein Hinweis auf einen neuen Stoff sein.",
+        "Ein Vorgang, bei dem ein Gas aufsteigt, ist immer chemisch.",
+        "Auch bei physikalischen Vorgängen kann Energie umgesetzt werden.",
+        "Langsame Vorgänge wie das Rosten sind physikalisch."
+      ],
+      "richtig": [
+        0,
+        2
+      ],
+      "erklaerung": "Farbe, Geruch oder Gasentwicklung sind **Hinweise**, aber keine Beweise. Aufsteigendes Gas kann auch Dampf beim Sieden sein. Energie wird auch beim Schmelzen umgesetzt. Rosten ist langsam und trotzdem chemisch, denn es entsteht Rost.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-re-01",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "einfachwahl",
+      "frage": "Was ist eine **chemische Reaktion**?",
+      "optionen": [
+        "Ein Vorgang, bei dem sich Stoffe gleichmässig vermischen",
+        "Ein Vorgang, bei dem aus Stoffen neue Stoffe entstehen",
+        "Ein Vorgang, bei dem Stoffe schmelzen oder verdampfen",
+        "Ein Vorgang, bei dem man ein Gemisch in Reinstoffe trennt"
+      ],
+      "richtig": 1,
+      "erklaerung": "Eine chemische Reaktion ist eine **Stoffumwandlung**: Aus Ausgangsstoffen entstehen Endstoffe mit anderen Eigenschaften. Beim Mischen, Schmelzen, Verdampfen und Trennen bleiben die Stoffe dieselben.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-re-02",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "einfachwahl",
+      "frage": "In einem Heft steht: «Bei einer chemischen Reaktion ändern die Stoffe ihre Eigenschaften.» Was ist daran **irreführend**?",
+      "optionen": [
+        "Es ändern sich nur Farbe und Geruch, aber nie die anderen Eigenschaften.",
+        "Die Eigenschaften ändern sich erst lange nach der Reaktion.",
+        "Bei einer Reaktion bleiben alle Eigenschaften gleich.",
+        "Ein Stoff behält seine Eigenschaften; es entstehen neue Stoffe."
+      ],
+      "richtig": 3,
+      "erklaerung": "Eigenschaften sind für einen Stoff **charakteristisch**, er kann sie nicht einfach ablegen. Bei der Reaktion verschwindet der alte Stoff, und ein **anderer Stoff** mit anderen Eigenschaften entsteht. Das betrifft nicht nur Farbe und Geruch und passiert während der Reaktion.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-re-03",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "offen",
+      "frage": "Erkläre in eigenen Worten den Begriff **chemische Reaktion**. Verwende die Wörter «Ausgangsstoffe», «Endstoffe», «Eigenschaften» und «Energie» und nenne ein Beispiel.",
+      "musterloesung": "Eine chemische Reaktion ist eine Stoffumwandlung. Die Ausgangsstoffe verschwinden, und gleichzeitig entstehen Endstoffe. Diese neuen Stoffe haben andere Eigenschaften als die Ausgangsstoffe. Bei jeder chemischen Reaktion wird ausserdem Energie umgesetzt. Ein Beispiel ist das Rosten: Eisen reagiert an feuchter Luft mit Sauerstoff zu Rost.",
+      "stichworte": [
+        "Stoffumwandlung",
+        "Ausgangsstoffe verschwinden",
+        "Endstoffe mit anderen Eigenschaften",
+        "Energie wird umgesetzt",
+        "Beispiel"
+      ],
+      "erklaerung": "Der Kern ist die **Stoffumwandlung**. Der Energieumsatz gehört dazu, reicht allein aber nicht als Erkennungsmerkmal.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-re-04",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "kurzantwort",
+      "frage": "Eine chemische Reaktion nennt man auch Stoff… Ergänze das ganze Wort.",
+      "akzeptiert": [
+        "Stoffumwandlung",
+        "Stoffumwandlungen",
+        "Umwandlung"
+      ],
+      "erklaerung": "Chemische Reaktionen sind **Stoffumwandlungen**: Stoffe werden in andere Stoffe umgewandelt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-re-05",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "mehrfachwahl",
+      "frage": "Du vergleichst die Eigenschaften eines Ausgangsstoffs mit denen eines Endstoffs. Welche Bedingungen müssen dabei **gleich** sein? Kreuze alle richtigen an (mindestens eine ist richtig).",
+      "optionen": [
+        "Temperatur",
+        "Farbe der beiden Stoffe",
+        "Zerteilungsgrad (z. B. beide als Pulver)",
+        "Druck",
+        "Geruch der beiden Stoffe"
+      ],
+      "richtig": [
+        0,
+        2,
+        3
+      ],
+      "erklaerung": "Aggregatzustand, Löslichkeit und Dichte hängen von **Temperatur** oder **Druck** ab, Farbe und Glanz vom **Zerteilungsgrad**. Farbe und Geruch sind keine Bedingungen, sondern Eigenschaften, die du gerade vergleichen willst.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-re-06",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "einfachwahl",
+      "frage": "Ein Eisenblech glänzt silbrig, Eisenpulver ist dunkelgrau und matt. Was folgt daraus?",
+      "optionen": [
+        "Es ist derselbe Stoff, nur verschieden fein zerteilt.",
+        "Beim Zerkleinern hat das Eisen chemisch reagiert, denn die Farbe ist neu.",
+        "Eisenpulver ist ein Gemisch, Eisenblech ein Reinstoff.",
+        "Das Eisenblech ist wärmer als das Eisenpulver."
+      ],
+      "richtig": 0,
+      "erklaerung": "Farbe und Glanz hängen vom **Zerteilungsgrad** ab. Deshalb darf man nur Pulver mit Pulver oder Blech mit Blech vergleichen. Ein neuer Stoff ist nicht entstanden, beides ist reines Eisen. Über die Temperatur sagt der Glanz hier nichts aus.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-re-07",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "offen",
+      "frage": "Warum muss man Ausgangs- und Endstoffe immer **unter gleichen Bedingungen** vergleichen? Erkläre es an einem Beispiel, bei dem man sich sonst täuschen würde.",
+      "musterloesung": "Viele Eigenschaften hängen von äusseren Bedingungen ab, zum Beispiel von der Temperatur, vom Druck oder davon, wie fein ein Stoff zerteilt ist. Vergleiche ich Wachs bei 20 °C mit Wachs bei 90 °C, ist es einmal fest und einmal flüssig. Ich könnte meinen, es sei ein neuer Stoff entstanden. Bei gleicher Temperatur sehe ich aber, dass es derselbe Stoff ist. Nur wenn sich die Eigenschaften unter gleichen Bedingungen unterscheiden, sind es wirklich verschiedene Stoffe.",
+      "stichworte": [
+        "Eigenschaften hängen von Bedingungen ab",
+        "Temperatur, Druck, Zerteilungsgrad",
+        "passendes Beispiel",
+        "sonst Fehlschluss auf einen neuen Stoff"
+      ],
+      "erklaerung": "Andere passende Beispiele: Zucker als Würfel und als Puderzucker (Zerteilungsgrad) oder Wasser und Wasserdampf (Temperatur). Ohne gleiche Bedingungen hält man **denselben** Stoff leicht für zwei verschiedene.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-re-08",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "zuordnen",
+      "frage": "**Mischen** oder **chemische Reaktion**? Ordne die Aussagen zu.",
+      "paare": [
+        {
+          "links": "Die Stoffe liegen danach unverändert nebeneinander vor.",
+          "rechts": "Mischen"
+        },
+        {
+          "links": "Es bilden sich Stoffe, die vorher nicht da waren.",
+          "rechts": "chemische Reaktion"
+        },
+        {
+          "links": "Rückgängig machen geht nur durch chemische Prozesse.",
+          "rechts": "chemische Reaktion"
+        },
+        {
+          "links": "Ein physikalisches Trennverfahren genügt, um die Stoffe zurückzubekommen.",
+          "rechts": "Mischen"
+        }
+      ],
+      "erklaerung": "Beim **Mischen** findet keine Stoffumwandlung statt, die Stoffe bleiben erhalten. Bei einer **chemischen Reaktion** entstehen neue Stoffe, die sich nur chemisch wieder in die Ausgangsstoffe zurückführen lassen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-re-09",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "mehrfachwahl",
+      "frage": "Das Bild zeigt Eisen und Schwefel vor und nach einer Reaktion im vereinfachten Teilchenmodell. Kreuze alle richtigen Aussagen an (mindestens eine ist richtig).",
+      "bild": {
+        "src": "bilder/chemie/reaktion-teilchen.svg",
+        "alt": "Zwei Kästen mit grauen und gelben Kugeln für Eisen und Schwefel, dazwischen ein Pfeil mit der Aufschrift «chemische Reaktion»."
+      },
+      "optionen": [
+        "Nach der Reaktion sind weniger Teilchen da als vorher.",
+        "Die Teilchen sind nach der Reaktion neu angeordnet.",
+        "Die Eisenteilchen haben sich in Schwefelteilchen verwandelt.",
+        "Im Gemisch bilden Eisen und Schwefel noch getrennte Bereiche."
+      ],
+      "richtig": [
+        1,
+        3
+      ],
+      "erklaerung": "Bei der Reaktion werden die Teilchen **neu angeordnet und verbunden**, keines verschwindet, und keines verwandelt sich in eine andere Sorte. Im Gemisch liegen die Körner aus Eisen und aus Schwefel noch unverändert nebeneinander.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-re-10",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "einfachwahl",
+      "frage": "Wie unterscheiden sich **Mischen** und **Reagieren** im Teilchenmodell?",
+      "optionen": [
+        "Beim Mischen werden die Teilchen grösser, beim Reagieren werden sie kleiner.",
+        "Beim Mischen verschwinden Teilchen, beim Reagieren kommen neue dazu.",
+        "Nur beim Reagieren verbinden sich die Teilchen neu miteinander.",
+        "Nur beim Mischen bewegen sich die Teilchen, beim Reagieren ruhen sie."
+      ],
+      "richtig": 2,
+      "erklaerung": "Beim **Mischen** verteilen sich die Teilchen nur. Bei einer **Reaktion** ordnen sie sich neu und verbinden sich anders, darum liegt danach ein neuer Stoff vor. Teilchen werden dabei weder grösser noch kleiner, es verschwinden keine, und in Bewegung sind sie immer.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-re-11",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "wahrfalsch",
+      "frage": "Bei einer chemischen Reaktion «verschwinden» die Ausgangsstoffe, ihre kleinsten Teilchen (Atome) sind danach aber noch alle da.",
+      "richtig": true,
+      "erklaerung": "Es verschwindet der **Stoff** mit seinen Eigenschaften, nicht die Atome. Sie sind noch alle da, aber neu angeordnet und verbunden. Darum ist es ein anderer Stoff.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-re-12",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "einfachwahl",
+      "frage": "Eisen rostet an feuchter Luft. Was sind die **Ausgangsstoffe**, die sich zu Rost verbinden?",
+      "optionen": [
+        "Rost und Sauerstoff",
+        "Eisen und Sauerstoff",
+        "Eisen und Stickstoff",
+        "Rost und Eisen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Eisen reagiert an feuchter Luft mit **Sauerstoff** zu Rost. Rost ist der Endstoff, also kann er kein Ausgangsstoff sein. Stickstoff ist zwar in der Luft, bildet aber keinen Rost.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-re-13",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "mehrfachwahl",
+      "frage": "Was trifft auf **jede** chemische Reaktion zu? Kreuze alle richtigen Aussagen an (mindestens eine ist richtig).",
+      "optionen": [
+        "Es wird Energie umgesetzt.",
+        "Es entsteht eine Flamme.",
+        "Es entsteht mindestens ein neuer Stoff.",
+        "Es steigt ein Gas auf.",
+        "Sie läuft sehr schnell ab."
+      ],
+      "richtig": [
+        0,
+        2
+      ],
+      "erklaerung": "Neue Stoffe und ein Energieumsatz gehören zu jeder chemischen Reaktion. Flamme und Gas gibt es nur bei manchen Reaktionen, und Rosten zeigt, dass Reaktionen auch langsam sein können.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-re-14",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "wahrfalsch",
+      "frage": "Will man aus den Endstoffen einer Reaktion wieder die Ausgangsstoffe gewinnen, braucht es dafür eine weitere chemische Reaktion.",
+      "richtig": true,
+      "erklaerung": "Filtrieren und Eindampfen sind **physikalische** Verfahren und trennen nur Gemische. Um aus Endstoffen wieder die Ausgangsstoffe zu machen, braucht es einen **chemischen** Prozess, also eine weitere Reaktion.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-re-15",
+      "lernzielId": "lz-chemische-reaktion",
+      "typ": "offen",
+      "frage": "Jemand schreibt ins Protokoll: «Zucker ist weiss und süss. Durch starkes Erhitzen bekommt der Zucker die Eigenschaften schwarz und bitter.» Verbessere den Text fachlich und begründe die Korrektur.",
+      "musterloesung": "Besser wäre: «Zucker ist weiss und süss. Durch starkes Erhitzen reagiert er, und es entstehen neue Stoffe, die schwarz sind und bitter schmecken.» Zucker kann seine Eigenschaften nicht ändern, denn sie sind für ihn charakteristisch. Was schwarz und bitter ist, ist kein Zucker mehr, sondern ein anderer Stoff.",
+      "stichworte": [
+        "es entstehen neue Stoffe",
+        "Eigenschaften sind für einen Stoff charakteristisch",
+        "das Schwarze ist kein Zucker mehr"
+      ],
+      "erklaerung": "Nicht der Zucker hat neue Eigenschaften, sondern es liegt ein **neuer Stoff** vor. So beschreibt man jede Stoffumwandlung richtig. (Im Labor wird nie probiert, der Geschmack stammt hier aus der Küche.)",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-su-01",
+      "lernzielId": "lz-sulfide",
+      "typ": "einfachwahl",
+      "frage": "Zink reagiert mit Schwefel. Welches **Reaktionsschema** ist richtig?",
+      "optionen": [
+        "Zinksulfid → Zink + Schwefel",
+        "Zink → Schwefel + Zinksulfid",
+        "Zink + Zinksulfid → Schwefel",
+        "Zink + Schwefel → Zinksulfid"
+      ],
+      "richtig": 3,
+      "erklaerung": "Links vom Pfeil stehen die **Ausgangsstoffe** Zink und Schwefel, rechts der **Endstoff** Zinksulfid. Das erste Schema zeigt die umgekehrte Reaktion, in den anderen beiden steht ein Stoff auf der falschen Seite.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-su-02",
+      "lernzielId": "lz-sulfide",
+      "typ": "zuordnen",
+      "frage": "Welcher Stoff entsteht, wenn das Metall mit **Schwefel** reagiert? Ordne zu.",
+      "paare": [
+        {
+          "links": "Eisen",
+          "rechts": "Eisensulfid"
+        },
+        {
+          "links": "Silber",
+          "rechts": "Silbersulfid"
+        },
+        {
+          "links": "Magnesium",
+          "rechts": "Magnesiumsulfid"
+        },
+        {
+          "links": "Zink",
+          "rechts": "Zinksulfid"
+        }
+      ],
+      "erklaerung": "Der Name setzt sich aus dem **Metall** und der Endung **-sulfid** zusammen. «Sulfid» zeigt an, dass Schwefel mit dem Metall verbunden ist.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-su-03",
+      "lernzielId": "lz-sulfide",
+      "typ": "kurzantwort",
+      "frage": "Auch Kupfer reagiert mit Schwefel. Wie heisst der Endstoff? Bilde den Namen nach demselben Muster wie bei Eisen.",
+      "akzeptiert": [
+        "Kupfersulfid",
+        "Kupfer-Sulfid",
+        "Kupfer(I)-sulfid",
+        "Kupfer(II)-sulfid"
+      ],
+      "erklaerung": "Name des Metalls + «sulfid» ergibt **Kupfersulfid**. Das Schema lautet: Kupfer + Schwefel → Kupfersulfid.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-su-04",
+      "lernzielId": "lz-sulfide",
+      "typ": "zuordnen",
+      "frage": "Magnesium + Schwefel → Magnesiumsulfid. Was bedeuten die Teile dieses Reaktionsschemas?",
+      "paare": [
+        {
+          "links": "Stoffe links vom Pfeil",
+          "rechts": "Ausgangsstoffe (Edukte)"
+        },
+        {
+          "links": "Stoff rechts vom Pfeil",
+          "rechts": "Endstoff (Produkt)"
+        },
+        {
+          "links": "Pfeil",
+          "rechts": "reagieren zu"
+        },
+        {
+          "links": "Pluszeichen",
+          "rechts": "und"
+        }
+      ],
+      "erklaerung": "Gelesen wird das Schema so: «Magnesium **und** Schwefel **reagieren zu** Magnesiumsulfid.» Links stehen die Ausgangsstoffe, rechts die Endstoffe.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-su-05",
+      "lernzielId": "lz-sulfide",
+      "typ": "einfachwahl",
+      "frage": "Warum steht im Reaktionsschema ein **Pfeil** und kein Gleichheitszeichen?",
+      "optionen": [
+        "Weil die Stoffe rechts immer schwerer sind als die Stoffe links",
+        "Weil Ausgangsstoffe in andere Stoffe umgewandelt werden",
+        "Weil der Pfeil anzeigt, dass man erhitzen muss",
+        "Weil links und rechts genau die gleichen Stoffe stehen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Pfeil zeigt die **Richtung der Umwandlung**: Aus den Ausgangsstoffen werden Endstoffe. Ein Gleichheitszeichen würde behaupten, beides sei dasselbe. Über das Gewicht oder das Erhitzen sagt der Pfeil nichts aus.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-su-06",
+      "lernzielId": "lz-sulfide",
+      "typ": "offen",
+      "frage": "Beschreibe die Reaktion von **Eisen mit Schwefel**: Nenne die Ausgangsstoffe mit je einer Eigenschaft, den Endstoff mit einer Eigenschaft und das Reaktionsschema in Worten.",
+      "musterloesung": "Die Ausgangsstoffe sind Eisen und Schwefel. Eisen ist grau und magnetisch, Schwefel ist gelb. Wenn man das Gemisch an einer Stelle stark erhitzt, glüht es durch, und es entsteht ein neuer Stoff, das Eisensulfid. Es ist grauschwarz und wird von einem Magneten kaum angezogen. Das Reaktionsschema lautet: Eisen + Schwefel → Eisensulfid.",
+      "stichworte": [
+        "Eisen: grau, magnetisch",
+        "Schwefel: gelb",
+        "Eisensulfid: grauschwarz, kaum magnetisch",
+        "Eisen + Schwefel → Eisensulfid"
+      ],
+      "erklaerung": "Weil der Endstoff **andere Eigenschaften** hat als beide Ausgangsstoffe, ist es ein neuer Stoff. Im Schema stehen die Ausgangsstoffe links, der Endstoff rechts vom Pfeil.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-su-07",
+      "lernzielId": "lz-sulfide",
+      "typ": "offen",
+      "frage": "Auf einem versilberten Löffel bleibt **Schwefelpulver** liegen. Nach einiger Zeit ist die Stelle dunkel. Erkläre die Beobachtung und schreibe das Reaktionsschema in Worten auf.",
+      "musterloesung": "Das Silber hat mit dem Schwefel reagiert. Dabei ist ein neuer Stoff entstanden, das dunkle Silbersulfid. Das Reaktionsschema lautet: Silber + Schwefel → Silbersulfid. Die dunkle Schicht ist also kein Schmutz und kein verfärbtes Silber, sondern ein anderer Stoff.",
+      "stichworte": [
+        "Silber reagiert mit Schwefel",
+        "neuer Stoff Silbersulfid",
+        "Silbersulfid ist dunkel",
+        "Silber + Schwefel → Silbersulfid"
+      ],
+      "erklaerung": "Die dunkle Farbe gehört zum **Silbersulfid**. Wichtig ist, dass du von einem neuen Stoff schreibst und nicht davon, dass das Silber seine Farbe ändert.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-su-08",
+      "lernzielId": "lz-sulfide",
+      "typ": "einfachwahl",
+      "frage": "Nach der Reaktion von Eisen und Schwefel hältst du einen Magneten an den abgekühlten Endstoff. Er wird **kaum angezogen**. Was schliesst du daraus?",
+      "optionen": [
+        "Der Magnet ist durch die Hitze des Versuchs schwächer geworden.",
+        "Das Eisen ist beim Glühen vollständig verdampft.",
+        "Es liegt kein Eisen mehr vor, sondern ein neuer Stoff.",
+        "Der Schwefel deckt das Eisen nur ab."
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Eigenschaft «magnetisch» gehört zum Stoff **Eisen**. Fehlt sie, liegt ein anderer Stoff vor: Eisensulfid. Geprüft wird nach dem Abkühlen, der Magnet leidet also nicht. Eisen verdampft beim Durchglühen nicht, und wäre es nur vom Schwefel verdeckt, würde der Magnet trotzdem wirken.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-su-09",
+      "lernzielId": "lz-sulfide",
+      "typ": "zuordnen",
+      "frage": "Welcher Stoff ist beschrieben? Ordne zu.",
+      "paare": [
+        {
+          "links": "grau, wird vom Magneten stark angezogen",
+          "rechts": "Eisen"
+        },
+        {
+          "links": "gelb, nicht magnetisch",
+          "rechts": "Schwefel"
+        },
+        {
+          "links": "grauschwarz, wird vom Magneten kaum angezogen",
+          "rechts": "Eisensulfid"
+        }
+      ],
+      "erklaerung": "Eisensulfid hat weder die gelbe Farbe des Schwefels noch die starke Anziehung des Eisens. Es ist ein **eigener Stoff** mit eigenen Eigenschaften.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-su-10",
+      "lernzielId": "lz-sulfide",
+      "typ": "mehrfachwahl",
+      "frage": "Eisen + Schwefel → Eisensulfid. Kreuze alle richtigen Aussagen an (mindestens eine ist richtig).",
+      "optionen": [
+        "Eisensulfid ist der Endstoff.",
+        "Eisensulfid ist ein Gemisch aus Eisen und Schwefel.",
+        "Schwefel ist einer der Ausgangsstoffe.",
+        "Das Schema zeigt, dass Eisen und Schwefel neu entstehen."
+      ],
+      "richtig": [
+        0,
+        2
+      ],
+      "erklaerung": "Links stehen die Ausgangsstoffe Eisen und **Schwefel**, rechts der Endstoff **Eisensulfid**. Eisensulfid ist kein Gemisch, sondern ein einheitlicher neuer Stoff. Neu entsteht, was rechts steht, nicht was links steht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-su-11",
+      "lernzielId": "lz-sulfide",
+      "typ": "reihenfolge",
+      "frage": "Eisen und Schwefel sollen zu Eisensulfid reagieren. Bringe den Versuch in die richtige Reihenfolge.",
+      "elemente": [
+        "Eisenpulver und Schwefelpulver gut mischen",
+        "Gemisch an einer Stelle mit einem glühenden Draht berühren",
+        "Das Gemisch glüht von selbst ganz durch",
+        "Den Endstoff abkühlen lassen",
+        "Eigenschaften des Endstoffs prüfen, z. B. mit einem Magneten"
+      ],
+      "erklaerung": "Zuerst wird gemischt, noch ohne Reaktion. Der glühende Draht löst die Reaktion aus, danach glüht das Gemisch **von selbst** weiter. Erst der abgekühlte Endstoff lässt sich sinnvoll mit den Ausgangsstoffen vergleichen. (Der Versuch gehört in die Hand der Lehrperson.)",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-su-12",
+      "lernzielId": "lz-sulfide",
+      "typ": "wahrfalsch",
+      "frage": "Silberbesteck kann in der Küche dunkel anlaufen, auch wenn es nie mit festem Schwefel in Berührung kommt.",
+      "richtig": true,
+      "erklaerung": "Fester Schwefel liegt in der Küche kaum herum. Im Alltag reagiert Silber mit Spuren des Gases **Schwefelwasserstoff** und mit **Sauerstoff** aus der Luft. Es entsteht aber auch so dunkles **Silbersulfid**.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-su-13",
+      "lernzielId": "lz-sulfide",
+      "typ": "kurzantwort",
+      "frage": "Welcher Stoff fehlt im Reaktionsschema?\n\nEisen + … → Eisensulfid",
+      "akzeptiert": [
+        "Schwefel",
+        "Schwefelpulver"
+      ],
+      "erklaerung": "«Sulfid» weist auf **Schwefel** hin. Eisen und Schwefel sind die Ausgangsstoffe, Eisensulfid ist der Endstoff.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-su-14",
+      "lernzielId": "lz-sulfide",
+      "typ": "einfachwahl",
+      "frage": "Was beschreibt dieses Schema?\n\nSilbersulfid → Silber + Schwefel",
+      "optionen": [
+        "Die Bildung von Silbersulfid aus seinen Ausgangsstoffen",
+        "Das Anlaufen eines Silberlöffels",
+        "Das Mischen von Silber und Schwefel",
+        "Die Umkehrung der Sulfidbildung"
+      ],
+      "richtig": 3,
+      "erklaerung": "Hier steht Silbersulfid **links**, es ist also der Ausgangsstoff. Silber und Schwefel entstehen daraus. Das ist die Umkehrung der Bildung. Beim Anlaufen und bei der Bildung stünde Silbersulfid rechts, und für blosses Mischen gibt es kein Reaktionsschema.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-su-15",
+      "lernzielId": "lz-sulfide",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Reaktionsschemata sind **fachlich richtig**? Kreuze alle richtigen an (mindestens eines ist richtig).",
+      "optionen": [
+        "Zink + Eisen → Zinksulfid",
+        "Magnesium + Schwefel → Magnesiumsulfid",
+        "Silber + Sulfid → Silberschwefel",
+        "Silber + Schwefel → Silbersulfid"
+      ],
+      "richtig": [
+        1,
+        3
+      ],
+      "erklaerung": "Ein Sulfid entsteht aus einem **Metall und Schwefel**. Aus Zink und Eisen kann kein Sulfid werden, weil der Schwefel fehlt. «Sulfid» allein ist kein Ausgangsstoff, und «Silberschwefel» ist nicht der Name des Endstoffs.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-ee-01",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "einfachwahl",
+      "frage": "Was bedeutet **exotherm**?",
+      "optionen": [
+        "Bei der Reaktion wird Energie abgegeben.",
+        "Die Reaktion braucht dauernd Energie von aussen.",
+        "Bei der Reaktion wird keine Energie umgesetzt.",
+        "Die Reaktion läuft nur in der Kälte ab."
+      ],
+      "richtig": 0,
+      "erklaerung": "**Exotherm** heisst: Die Reaktion gibt Energie ab, meist als Wärme, manchmal auch als Licht. Braucht sie dauernd Energie, ist sie endotherm. Reaktionen ganz ohne Energieumsatz gibt es nicht.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ee-02",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "zuordnen",
+      "frage": "**Exotherm** oder **endotherm**? Ordne die Merkmale zu.",
+      "paare": [
+        {
+          "links": "Die Endstoffe haben weniger Energie als die Ausgangsstoffe.",
+          "rechts": "exotherm"
+        },
+        {
+          "links": "Es muss während der ganzen Reaktion Energie zugeführt werden.",
+          "rechts": "endotherm"
+        },
+        {
+          "links": "Die Umgebung wird erwärmt.",
+          "rechts": "exotherm"
+        },
+        {
+          "links": "Im Energiediagramm liegen die Endstoffe höher als die Ausgangsstoffe.",
+          "rechts": "endotherm"
+        }
+      ],
+      "erklaerung": "Bei **exothermen** Reaktionen geht Energie an die Umgebung, die Endstoffe liegen tiefer. Bei **endothermen** Reaktionen nehmen die Stoffe Energie auf, die Endstoffe liegen höher.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ee-03",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "reihenfolge",
+      "frage": "Drei Metalle reagieren mit Schwefel. Ordne die Reaktionen von der **am schwächsten** zur **am stärksten** exothermen.",
+      "elemente": [
+        "Eisen + Schwefel",
+        "Zink + Schwefel",
+        "Magnesium + Schwefel"
+      ],
+      "erklaerung": "Alle drei Reaktionen sind exotherm. Zink reagiert stärker exotherm als Eisen, Magnesium noch stärker als Zink: **Eisen < Zink < Magnesium**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-ee-04",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "mehrfachwahl",
+      "frage": "Schau dir das Energiediagramm an. Kreuze alle richtigen Aussagen an (mindestens eine ist richtig).",
+      "bild": {
+        "src": "bilder/chemie/energiediagramm-sulfide.svg",
+        "alt": "Energiediagramm mit der Achse «Energieinhalt» und drei senkrechten Pfeilen für die Reaktionen von Eisen, Zink und Magnesium mit Schwefel."
+      },
+      "optionen": [
+        "Magnesiumsulfid hat mehr Energie als Magnesium und Schwefel zusammen.",
+        "Bei allen drei Reaktionen wird Energie abgegeben.",
+        "Nur die Reaktion mit Magnesium ist exotherm.",
+        "Je länger der Pfeil, desto mehr Energie wird frei."
+      ],
+      "richtig": [
+        1,
+        3
+      ],
+      "erklaerung": "Alle drei Pfeile zeigen nach **unten**: Die Endstoffe liegen tiefer, also wird bei jeder Reaktion Energie abgegeben. Der längste Pfeil (Magnesium) steht für die grösste frei werdende Energie. Magnesiumsulfid liegt tiefer als seine Ausgangsstoffe, hat also weniger Energie.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-ee-05",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "offen",
+      "frage": "Erkläre den Unterschied zwischen einer **exothermen** und einer **endothermen** Reaktion an je einem Beispiel mit einem Sulfid.",
+      "musterloesung": "Bei einer exothermen Reaktion wird Energie an die Umgebung abgegeben. Ein Beispiel ist die Reaktion von Eisen mit Schwefel zu Eisensulfid: Das Gemisch glüht von selbst weiter und gibt Wärme und Licht ab. Bei einer endothermen Reaktion muss man dauernd Energie zuführen, damit sie weiterläuft. Ein Beispiel ist die Zerlegung von Silbersulfid in Silber und Schwefel: Sie läuft nur ab, solange man stark erhitzt.",
+      "stichworte": [
+        "exotherm: gibt Energie ab",
+        "Beispiel Eisen + Schwefel → Eisensulfid",
+        "endotherm: nimmt dauernd Energie auf",
+        "Beispiel Silbersulfid → Silber + Schwefel"
+      ],
+      "erklaerung": "Entscheidend ist die Richtung der Energie: **exotherm = hinaus**, **endotherm = hinein**, und zwar während der ganzen Reaktion.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ee-06",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "offen",
+      "frage": "Du sollst ein Energiediagramm für die Reaktionen von **Eisen** und von **Magnesium** mit Schwefel zeichnen. Beschreibe genau, was auf der Achse steht, wohin die Pfeile zeigen und worin sie sich unterscheiden. Begründe.",
+      "musterloesung": "Auf der senkrechten Achse steht der Energieinhalt. Oben stehen die Ausgangsstoffe, also Eisen + Schwefel und Magnesium + Schwefel. Von dort zeigt je ein Pfeil nach unten zum Endstoff, also zu Eisensulfid und zu Magnesiumsulfid. Die Pfeile zeigen nach unten, weil beide Reaktionen exotherm sind und die Endstoffe weniger Energie enthalten. Der Pfeil bei Magnesium ist länger, weil diese Reaktion stärker exotherm ist und mehr Energie frei wird.",
+      "stichworte": [
+        "Achse: Energieinhalt",
+        "Ausgangsstoffe oben, Endstoffe unten",
+        "Pfeile nach unten = exotherm",
+        "Magnesium: längerer Pfeil, stärker exotherm"
+      ],
+      "erklaerung": "Pfeilrichtung und Pfeillänge haben verschiedene Bedeutungen: Die **Richtung** zeigt exotherm oder endotherm, die **Länge** zeigt, wie viel Energie umgesetzt wird.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-ee-07",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "wahrfalsch",
+      "frage": "Das abgebildete Energiediagramm gehört zu einer **endothermen** Reaktion.",
+      "bild": {
+        "src": "bilder/chemie/energiediagramm-nummeriert.svg",
+        "alt": "Energiediagramm einer Reaktion: Eine Kurve verläuft zwischen zwei waagrechten Linien über einen Berg, dazu zwei Pfeile; vier Stellen sind mit den Ziffern 1 bis 4 markiert."
+      },
+      "richtig": false,
+      "erklaerung": "Vergleiche Anfang und Ende der Kurve: Die Endstoffe (4) liegen **tiefer** als die Ausgangsstoffe (1). Es wurde also Energie abgegeben, die Reaktion ist exotherm. Der Berg dazwischen ändert daran nichts.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ee-08",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "kurzantwort",
+      "frage": "Wie nennt man eine Reaktion, die während des ganzen Ablaufs Energie **aufnimmt**? (ein Wort)",
+      "akzeptiert": [
+        "endotherm",
+        "endotherme",
+        "endotherme Reaktion",
+        "eine endotherme Reaktion"
+      ],
+      "erklaerung": "**Endotherm** heisst: Energie wird aufgenommen. Das Gegenteil ist exotherm, dort wird Energie abgegeben.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ee-09",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "einfachwahl",
+      "frage": "Die Bildung von Silbersulfid aus Silber und Schwefel ist exotherm. Was gilt für die **umgekehrte** Reaktion, die Zerlegung von Silbersulfid?",
+      "optionen": [
+        "Sie ist ebenfalls exotherm, denn es sind dieselben Stoffe.",
+        "Sie ist endotherm, es muss Energie hineingesteckt werden.",
+        "Sie setzt keine Energie um, denn alles ist wie am Anfang.",
+        "Sie ist ein physikalischer Vorgang ohne neue Stoffe."
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei der Bildung liegt der Endstoff **tiefer** als die Ausgangsstoffe. Für den Rückweg muss die Energie wieder zugeführt werden, er ist also **endotherm**. Es entstehen zudem neue Stoffe (Silber und Schwefel), der Vorgang ist chemisch.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ee-10",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "einfachwahl",
+      "frage": "Wie erkennst du im Energiediagramm eine **endotherme** Reaktion?",
+      "optionen": [
+        "Die Kurve hat zwischen Anfang und Ende einen hohen Berg.",
+        "Die Ausgangsstoffe stehen links.",
+        "Anfang und Ende liegen auf gleicher Höhe.",
+        "Die Endstoffe liegen höher als die Ausgangsstoffe."
+      ],
+      "richtig": 3,
+      "erklaerung": "Bei einer endothermen Reaktion nehmen die Stoffe Energie auf, darum liegen die **Endstoffe höher**. Ein Berg kommt auch bei exothermen Reaktionen vor, und die Ausgangsstoffe stehen immer links.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ee-11",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "wahrfalsch",
+      "frage": "«Während einer chemischen Reaktion wird es in der Umgebung kälter. Also ist die Reaktion **exotherm**.»",
+      "richtig": false,
+      "erklaerung": "Wird es kälter, nimmt die Reaktion Wärme aus der Umgebung **auf**. Sie ist also **endotherm**. Eine exotherme Reaktion gibt Energie ab, die Umgebung würde wärmer.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ee-12",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "einfachwahl",
+      "frage": "Ein Gemisch aus Zink und Schwefel wird kurz gezündet. Danach leuchtet es hell auf und wird sehr heiss, ohne dass man weiter erhitzt. Was zeigt das?",
+      "optionen": [
+        "Die Reaktion ist endotherm, denn man musste sie zuerst zünden.",
+        "Es ist nur ein Gemisch, das geschmolzen ist.",
+        "Die Reaktion ist exotherm, denn sie gibt Wärme und Licht ab.",
+        "Die Reaktion nimmt Wärme aus der Luft auf."
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Reaktion liefert selbst Wärme und Licht, sie ist **exotherm**. Das kurze Zünden dient nur dem Start. Dass ein Stoff geschmolzen ist, würde weder das helle Licht noch die grosse Hitze erklären.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-ee-13",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "einfachwahl",
+      "frage": "Ein unbekannter Stoff zerfällt beim Erhitzen in zwei neue Stoffe. Sobald man den Brenner wegnimmt, **hört die Reaktion auf**. Welche Deutung passt am besten?",
+      "optionen": [
+        "endotherme Reaktion",
+        "exotherme Reaktion",
+        "Änderung des Aggregatzustands",
+        "Trennung eines Gemischs"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Reaktion läuft nur, solange **dauernd Energie** zugeführt wird. Das ist typisch für eine endotherme Reaktion. Eine exotherme Reaktion läuft nach dem Start meist von selbst weiter. Weil neue Stoffe entstehen, ist es weder eine Änderung des Aggregatzustands noch eine Gemischtrennung.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ee-14",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "einfachwahl",
+      "frage": "Ein Metall reagiert mit Schwefel **stärker** exotherm als Eisen, aber **schwächer** als Magnesium. Wie sieht sein Pfeil im Energiediagramm aus?",
+      "optionen": [
+        "Er zeigt nach oben und ist kürzer als der von Eisen.",
+        "Er zeigt nach unten und ist länger als der von Magnesium.",
+        "Er zeigt nach oben und ist so lang wie der von Eisen.",
+        "Er zeigt nach unten, die Länge liegt dazwischen."
+      ],
+      "richtig": 3,
+      "erklaerung": "Exotherm heisst: Der Pfeil zeigt nach **unten**. Die Länge steht für die frei werdende Energie, also liegt sie **zwischen** Eisen und Magnesium. Genau so ist es bei Zink.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-cr-ee-15",
+      "lernzielId": "lz-exotherm-endotherm",
+      "typ": "zuordnen",
+      "frage": "Ordne die Beispiele zu: **exotherm** oder **endotherm**?",
+      "paare": [
+        {
+          "links": "Holz verbrennt im Cheminée.",
+          "rechts": "exotherm"
+        },
+        {
+          "links": "Silbersulfid wird durch starkes Erhitzen in Silber und Schwefel zerlegt.",
+          "rechts": "endotherm"
+        },
+        {
+          "links": "Magnesium reagiert mit Schwefel.",
+          "rechts": "exotherm"
+        }
+      ],
+      "erklaerung": "Beim Verbrennen von Holz und bei der Bildung von Magnesiumsulfid wird Energie frei (Wärme, Licht). Für die Zerlegung von Silbersulfid muss man dauernd stark erhitzen, sie ist endotherm.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-01",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "einfachwahl",
+      "frage": "Was ist die **Aktivierungsenergie**?",
+      "optionen": [
+        "Die Energie, die am Schluss einer Reaktion frei wird",
+        "Die Energie, die eine Reaktion auslöst",
+        "Die Energie, die in den Endstoffen gespeichert bleibt",
+        "Die Energie, die ein Stoff zum Schmelzen braucht"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Aktivierungsenergie ist die **Startenergie** einer Reaktion. Die frei werdende Energie und der Energieinhalt der Endstoffe sind etwas anderes. Zum Schmelzen braucht es zwar auch Energie, aber dabei läuft keine Reaktion ab.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-02",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "wahrfalsch",
+      "frage": "«Exotherme Reaktionen geben Energie ab. Deshalb brauchen sie keine Aktivierungsenergie.»",
+      "richtig": false,
+      "erklaerung": "Auch exotherme Reaktionen brauchen Energie zum **Auslösen**. Ein Gemisch aus Eisen und Schwefel liegt bei Raumtemperatur unverändert da, bis man es an einer Stelle stark erhitzt. Erst danach gibt es selbst Energie ab.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-03",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "zuordnen",
+      "frage": "Was bedeuten die Ziffern im Energiediagramm? Ordne zu.",
+      "bild": {
+        "src": "bilder/chemie/energiediagramm-nummeriert.svg",
+        "alt": "Energiediagramm einer Reaktion: Eine Kurve verläuft zwischen zwei waagrechten Linien über einen Berg, dazu zwei Pfeile; vier Stellen sind mit den Ziffern 1 bis 4 markiert."
+      },
+      "paare": [
+        {
+          "links": "1",
+          "rechts": "Ausgangsstoffe"
+        },
+        {
+          "links": "2",
+          "rechts": "Aktivierungsenergie"
+        },
+        {
+          "links": "3",
+          "rechts": "frei werdende Energie"
+        },
+        {
+          "links": "4",
+          "rechts": "Endstoffe"
+        }
+      ],
+      "erklaerung": "Die Kurve beginnt bei den **Ausgangsstoffen** (1). Der Pfeil hinauf zum Gipfel ist die **Aktivierungsenergie** (2). Die Kurve endet bei den **Endstoffen** (4), und der Unterschied zwischen Anfang und Ende ist die **frei werdende Energie** (3).",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-04",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "einfachwahl",
+      "frage": "Ein Gasherd ist aufgedreht, das Gas strömt in die Luft, brennt aber erst nach dem **Zündfunken**. Welche Aufgabe hat der Funke?",
+      "optionen": [
+        "Er liefert den Sauerstoff für die Verbrennung.",
+        "Er macht die Reaktion endotherm.",
+        "Er liefert die Aktivierungsenergie.",
+        "Er kühlt das Gas ab, damit es reagiert."
+      ],
+      "richtig": 2,
+      "erklaerung": "Gas und Sauerstoff sind schon gemischt, es fehlt nur der **Anstoss**. Der Funke liefert die Aktivierungsenergie. Der Sauerstoff kommt aus der Luft, und die Reaktion bleibt exotherm, auch wenn man sie zünden muss.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-05",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "offen",
+      "frage": "Erkläre mit dem **Teilchenmodell**, warum Eisen und Schwefel bei Raumtemperatur nicht reagieren, nach dem Erhitzen aber schon.",
+      "musterloesung": "Bei Raumtemperatur bewegen sich die Teilchen zu wenig heftig. Der Zusammenhalt zwischen den Eisenteilchen und zwischen den Schwefelteilchen bleibt bestehen. Durch das Erhitzen bewegen sich die Teilchen viel schneller und stossen heftiger zusammen. Dadurch lockert sich ihr Zusammenhalt, und sie können sich neu ordnen und zu Eisensulfid verbinden. Die Energie, die es dafür braucht, heisst Aktivierungsenergie.",
+      "stichworte": [
+        "Raumtemperatur: Stösse zu schwach",
+        "Erhitzen: schnellere Teilchen, heftigere Stösse",
+        "Zusammenhalt lockert sich",
+        "Teilchen ordnen sich neu",
+        "Aktivierungsenergie"
+      ],
+      "erklaerung": "Die Aktivierungsenergie macht die Teilchen schnell genug, damit der **alte Zusammenhalt** gelockert wird. Erst dann kann eine **neue Anordnung** entstehen.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-06",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "offen",
+      "frage": "Ein Gemisch aus Eisen und Schwefel muss man nur **an einer Stelle kurz** erhitzen, Silbersulfid muss man zum Zerlegen **dauernd** erhitzen. Erkläre den Unterschied.",
+      "musterloesung": "Die Reaktion von Eisen mit Schwefel ist exotherm. Das kurze Erhitzen liefert die Aktivierungsenergie für die ersten Teilchen. Wenn sie reagieren, wird Energie frei, und diese aktiviert die benachbarten Teilchen. So läuft die Reaktion von selbst durch das ganze Gemisch. Die Zerlegung von Silbersulfid ist endotherm. Sie liefert keine Energie, die weitere Teilchen aktivieren könnte, sondern nimmt ständig Energie auf. Darum hört sie auf, wenn man nicht weiter erhitzt.",
+      "stichworte": [
+        "Eisen + Schwefel: exotherm",
+        "frei werdende Energie aktiviert die nächsten Teilchen",
+        "Silbersulfid zerlegen: endotherm",
+        "nimmt dauernd Energie auf"
+      ],
+      "erklaerung": "Beide Reaktionen brauchen Aktivierungsenergie. Der Unterschied liegt darin, ob die Reaktion danach **selbst Energie liefert** oder nicht.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-07",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "mehrfachwahl",
+      "frage": "Kreuze alle richtigen Aussagen zur Aktivierungsenergie an (mindestens eine ist richtig).",
+      "optionen": [
+        "Die Aktivierungsenergie bringt eine Reaktion in Gang.",
+        "Wer ein Zündholz anreibt, führt Aktivierungsenergie zu.",
+        "Jede Reaktion, die man starten muss, ist endotherm.",
+        "Aktivierungsenergie wird erst am Schluss einer Reaktion gebraucht."
+      ],
+      "richtig": [
+        0,
+        1
+      ],
+      "erklaerung": "Aktivierungsenergie ist die Energie zum **Auslösen**, beim Zündholz liefert sie die Reibung. Auch exotherme Reaktionen muss man meist starten. Gebraucht wird sie am Anfang, nicht am Schluss.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-08",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "einfachwahl",
+      "frage": "Was braucht es nach dem Teilchenmodell, damit zwei Stoffe miteinander reagieren?",
+      "optionen": [
+        "Ihre Teilchen müssen heftig genug zusammenstossen.",
+        "Ihre Teilchen müssen gleich gross sein.",
+        "Ihre Teilchen müssen ganz stillstehen und sich berühren.",
+        "Ihre Teilchen müssen zuerst verdampfen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Nur **heftige Zusammenstösse** lockern den Zusammenhalt, sodass sich die Teilchen neu verbinden können. Die Grösse ist nicht entscheidend, stillstehende Teilchen stossen gar nicht zusammen, und auch feste Stoffe können reagieren.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-09",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "reihenfolge",
+      "frage": "Ein Gemisch aus Eisen und Schwefel wird mit einem glühenden Draht berührt. Bringe die Vorgänge bei den Teilchen in die richtige Reihenfolge.",
+      "elemente": [
+        "Der Draht führt den Teilchen an einer Stelle Energie zu.",
+        "Diese Teilchen stossen heftiger zusammen, ihr Zusammenhalt lockert sich.",
+        "Die Teilchen ordnen sich neu, Eisensulfid entsteht.",
+        "Dabei wird Energie frei.",
+        "Die frei gewordene Energie aktiviert die benachbarten Teilchen."
+      ],
+      "erklaerung": "Am Anfang steht die **Aktivierung** von aussen. Danach ordnen sich die Teilchen neu, Energie wird frei und aktiviert die nächsten Teilchen. So wandert die Glut durch das ganze Gemisch.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-10",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der Fachbegriff für die Energie, die es zum **Auslösen** einer chemischen Reaktion braucht?",
+      "akzeptiert": [
+        "Aktivierungsenergie",
+        "die Aktivierungsenergie",
+        "Aktivierungs-Energie"
+      ],
+      "erklaerung": "Die **Aktivierungsenergie** aktiviert die Teilchen, damit die Reaktion starten kann. Im Energiediagramm ist sie der Anstieg bis zum Gipfel.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-11",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "einfachwahl",
+      "frage": "Jemand sagt: «Die Reaktion von Eisen mit Schwefel ist endotherm, man muss ja zuerst mit einem glühenden Draht Energie zuführen.» Was ist die beste Antwort?",
+      "optionen": [
+        "Stimmt, jede Energiezufuhr macht eine Reaktion endotherm.",
+        "Stimmt, aber nur bis das Eisensulfid abgekühlt ist.",
+        "Falsch, denn der Draht führt gar keine Energie zu.",
+        "Falsch, denn insgesamt wird Energie frei."
+      ],
+      "richtig": 3,
+      "erklaerung": "Der Draht liefert nur die **Aktivierungsenergie**. Danach läuft die Reaktion von selbst und gibt viel mehr Energie ab: Sie ist **exotherm**. Ob eine Reaktion exo- oder endotherm ist, entscheidet der Vergleich von Anfang und Ende, nicht der Start.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-12",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "zuordnen",
+      "frage": "Woher kommt die Aktivierungsenergie? Ordne zu.",
+      "paare": [
+        {
+          "links": "Ein Zündholz wird angerieben.",
+          "rechts": "Reibung an der Zündfläche"
+        },
+        {
+          "links": "Eine Kerze wird angezündet.",
+          "rechts": "Flamme eines Zündholzes"
+        },
+        {
+          "links": "Eisen und Schwefel beginnen zu reagieren.",
+          "rechts": "glühender Draht"
+        },
+        {
+          "links": "Das Gas im Feuerzeug entzündet sich.",
+          "rechts": "Zündfunke"
+        }
+      ],
+      "erklaerung": "Die Aktivierungsenergie kann ganz verschieden zugeführt werden: durch Reibung, eine Flamme, einen heissen Draht oder einen Funken. Immer dient sie nur dazu, die Reaktion **zu starten**.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-13",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "einfachwahl",
+      "frage": "Zwei Reaktionen haben im Energiediagramm gleich hohe Anfangs- und gleich hohe Endpunkte. Bei Reaktion B ist der **Berg höher** als bei Reaktion A. Was folgt daraus?",
+      "optionen": [
+        "Bei B wird insgesamt mehr Energie frei.",
+        "B ist endotherm, A ist exotherm.",
+        "B ist schwieriger auszulösen als A.",
+        "Bei B entstehen mehr Endstoffe."
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Höhe des Bergs über den Ausgangsstoffen ist die **Aktivierungsenergie**. Ist sie grösser, braucht es mehr Energie zum Start. Die insgesamt umgesetzte Energie hängt nur von Anfang und Ende ab und ist bei beiden gleich.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-14",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "wahrfalsch",
+      "frage": "Bei einer endothermen Reaktion wie der Zerlegung von Silbersulfid müssen die Teilchen ebenfalls zuerst aktiviert werden.",
+      "richtig": true,
+      "erklaerung": "Auch hier muss sich zuerst der Zusammenhalt der Teilchen lockern, dafür braucht es **Aktivierungsenergie**. Zusätzlich muss man dauernd weiter Energie zuführen, weil die Reaktion endotherm ist.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ak-15",
+      "lernzielId": "lz-aktivierungsenergie",
+      "typ": "einfachwahl",
+      "frage": "Von wo bis wo reicht die Aktivierungsenergie im Energiediagramm?",
+      "optionen": [
+        "Von den Ausgangsstoffen bis zum Gipfel",
+        "Vom Gipfel bis zu den Endstoffen",
+        "Von den Ausgangsstoffen bis zu den Endstoffen",
+        "Vom unteren Rand des Diagramms bis zu den Ausgangsstoffen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Teilchen müssen vom Energieinhalt der Ausgangsstoffe **auf den Gipfel** gebracht werden. Der Unterschied zwischen Ausgangs- und Endstoffen ist dagegen die insgesamt umgesetzte Energie.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-01",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "zuordnen",
+      "frage": "**Element**, **Verbindung** oder **Gemisch**? Ordne zu.",
+      "paare": [
+        {
+          "links": "Schwefel",
+          "rechts": "Element"
+        },
+        {
+          "links": "Eisensulfid",
+          "rechts": "Verbindung"
+        },
+        {
+          "links": "Salzwasser",
+          "rechts": "Gemisch"
+        },
+        {
+          "links": "Silber",
+          "rechts": "Element"
+        },
+        {
+          "links": "Wasser",
+          "rechts": "Verbindung"
+        },
+        {
+          "links": "Luft",
+          "rechts": "Gemisch"
+        }
+      ],
+      "erklaerung": "Schwefel und Silber sind **Elemente**, sie lassen sich chemisch nicht weiter zerlegen. Eisensulfid (Eisen, Schwefel) und Wasser (Wasserstoff, Sauerstoff) sind **Verbindungen**. Salzwasser und Luft bestehen aus mehreren Stoffen, sie sind **Gemische**.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-02",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "einfachwahl",
+      "frage": "Was ist ein **Element**?",
+      "optionen": [
+        "Ein Stoff, der aus zwei oder mehr Reinstoffen zusammengemischt ist",
+        "Ein Stoff, der nur im Labor hergestellt wird",
+        "Ein Stoff, der bei jeder Temperatur fest bleibt",
+        "Ein Reinstoff, der sich chemisch nicht weiter zerlegen lässt"
+      ],
+      "richtig": 3,
+      "erklaerung": "Elemente sind die **einfachsten Reinstoffe**: Chemisch lassen sie sich nicht in andere Stoffe zerlegen. Sie kommen auch in der Natur vor, und viele sind gasförmig (z. B. Sauerstoff). Aus mehreren Stoffen gemischt ist ein Gemisch.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-03",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "einfachwahl",
+      "frage": "Welche Beschreibung passt zu einer **Verbindung**?",
+      "optionen": [
+        "Mehrere Stoffe, die unverändert und lose nebeneinander vorliegen",
+        "Ein Reinstoff, in dem mindestens zwei Elemente verbunden sind",
+        "Ein Reinstoff, der nur eine Atomart enthält",
+        "Ein Metall, in dem ein anderes Metall gelöst ist"
+      ],
+      "richtig": 1,
+      "erklaerung": "In einer **Verbindung** sind mindestens zwei Elemente chemisch verbunden, trotzdem ist sie ein einziger Reinstoff. Lose nebeneinander liegen Stoffe in einem Gemisch. Nur eine Atomart hat ein Element. Metall in Metall ist eine Legierung, also ein Gemisch.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-04",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "wahrfalsch",
+      "frage": "Zinksulfid besteht aus zwei Elementen und ist trotzdem ein Reinstoff.",
+      "richtig": true,
+      "erklaerung": "Im Zinksulfid sind die beiden Elemente **chemisch verbunden**. Es ist ein einziger Stoff mit eigenen Eigenschaften, also ein **Reinstoff** und eine Verbindung. Ein Gemisch wäre es nur, wenn Zink und Schwefel unverändert nebeneinander vorlägen.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-05",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "mehrfachwahl",
+      "frage": "Kreuze alle richtigen Aussagen zu Reinstoffen an (mindestens eine ist richtig).",
+      "optionen": [
+        "Jede Verbindung ist ein Reinstoff.",
+        "Jeder Reinstoff ist ein Element.",
+        "Elemente und Verbindungen haben charakteristische Eigenschaften.",
+        "Eine Verbindung hat dieselben Eigenschaften wie ihre Elemente."
+      ],
+      "richtig": [
+        0,
+        2
+      ],
+      "erklaerung": "Reinstoffe sind **Elemente oder Verbindungen**, beide haben charakteristische Eigenschaften. Nicht jeder Reinstoff ist ein Element, Wasser ist z. B. eine Verbindung. Eine Verbindung hat **eigene** Eigenschaften: Eisensulfid ist weder gelb wie Schwefel noch stark magnetisch wie Eisen.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-06",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "offen",
+      "frage": "Grenze die Begriffe **Reinstoff**, **Element** und **Verbindung** voneinander ab. Nenne zu Element und Verbindung je ein Beispiel.",
+      "musterloesung": "Ein Reinstoff besteht aus einem einzigen Stoff und hat feste, charakteristische Eigenschaften. Reinstoffe werden in Elemente und Verbindungen eingeteilt. Ein Element lässt sich chemisch nicht weiter zerlegen, zum Beispiel Schwefel. Eine Verbindung besteht aus mindestens zwei Elementen und lässt sich chemisch in diese zerlegen, zum Beispiel Silbersulfid in Silber und Schwefel.",
+      "stichworte": [
+        "Reinstoff = Oberbegriff",
+        "Element: chemisch nicht zerlegbar",
+        "Verbindung: aus mindestens zwei Elementen, chemisch zerlegbar",
+        "je ein Beispiel"
+      ],
+      "erklaerung": "«Reinstoff» ist der **Oberbegriff**. Das Unterscheidungsmerkmal zwischen Element und Verbindung ist die **chemische Zerlegbarkeit**.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-07",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "offen",
+      "frage": "In Glas A liegt ein Gemisch aus **Eisen- und Schwefelpulver**, in Glas B **Eisensulfid**. In beiden Gläsern stecken die Elemente Eisen und Schwefel. Erkläre, warum trotzdem nur B einen Reinstoff enthält.",
+      "musterloesung": "In Glas A liegen zwei Stoffe nebeneinander vor. Das Eisen ist immer noch magnetisch und der Schwefel immer noch gelb, es ist also ein Gemisch aus zwei Elementen. In Glas B sind die Teilchen von Eisen und Schwefel chemisch miteinander verbunden. Es liegt nur noch ein einziger Stoff vor, der eigene Eigenschaften hat: Eisensulfid ist grauschwarz und kaum magnetisch. Darum ist es ein Reinstoff, nämlich eine Verbindung.",
+      "stichworte": [
+        "A: zwei Stoffe, Eigenschaften bleiben erhalten",
+        "A = Gemisch",
+        "B: chemisch verbunden, ein einziger Stoff",
+        "eigene Eigenschaften",
+        "B = Verbindung = Reinstoff"
+      ],
+      "erklaerung": "Es kommt nicht darauf an, **welche** Elemente enthalten sind, sondern ob sie lose gemischt oder **chemisch verbunden** sind.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-08",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "zahl",
+      "frage": "Wie viele **Elemente** stehen in dieser Liste?\n\n- Kupfer\n- Kohlenstoffdioxid\n- Sauerstoff\n- Messing\n- Zinksulfid\n- Magnesium\n- Wasser\n- Gold",
+      "richtig": 4,
+      "erklaerung": "Elemente sind **Kupfer, Sauerstoff, Magnesium und Gold**, also vier. Kohlenstoffdioxid, Zinksulfid und Wasser sind Verbindungen. Messing ist eine Legierung aus Kupfer und Zink, also ein Gemisch.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-09",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "einfachwahl",
+      "frage": "Ein reines rotes Pulver wird stark erhitzt. Dabei entstehen ein silbriges Metall und ein Gas. Was war das rote Pulver?",
+      "optionen": [
+        "ein Element",
+        "eine Legierung",
+        "eine Verbindung",
+        "ein Gasgemisch"
+      ],
+      "richtig": 2,
+      "erklaerung": "Das Pulver war ein Reinstoff und liess sich **chemisch in andere Stoffe zerlegen**. Also ist es eine Verbindung. Ein Element wäre nicht zerlegbar. Legierung und Gasgemisch sind Gemische, das Pulver war aber rein.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-10",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "kurzantwort",
+      "frage": "Elemente und Verbindungen haben einen gemeinsamen **Oberbegriff**. Wie heisst er?",
+      "akzeptiert": [
+        "Reinstoff",
+        "Reinstoffe",
+        "reine Stoffe",
+        "reiner Stoff"
+      ],
+      "erklaerung": "Elemente und Verbindungen sind beide **Reinstoffe**. Das Gegenstück dazu sind die Gemische.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-11",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "zuordnen",
+      "frage": "Was zeigt das Teilchenbild? Ordne zu.",
+      "paare": [
+        {
+          "links": "Alle Teilchen gehören zu einer einzigen Atomart.",
+          "rechts": "Element"
+        },
+        {
+          "links": "Zwei Atomarten sind überall im gleichen Verhältnis miteinander verbunden.",
+          "rechts": "Verbindung"
+        },
+        {
+          "links": "Körner aus zwei verschiedenen Stoffen liegen nebeneinander.",
+          "rechts": "Gemisch"
+        }
+      ],
+      "erklaerung": "Eine einzige Atomart bedeutet **Element**. Zwei verbundene Atomarten in festem Verhältnis bedeuten **Verbindung**. Liegen verschiedene Stoffe unverbunden nebeneinander, ist es ein **Gemisch**.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-12",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "wahrfalsch",
+      "frage": "Wasser ist eine Verbindung aus Wasserstoff und Sauerstoff. Darum ist Wasser bei Raumtemperatur ein Gas wie diese beiden Elemente.",
+      "richtig": false,
+      "erklaerung": "Eine Verbindung hat **eigene Eigenschaften**, die sich nicht aus denen der Elemente ablesen lassen. Wasserstoff und Sauerstoff sind Gase, Wasser ist bei Raumtemperatur flüssig.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-13",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "einfachwahl",
+      "frage": "Welcher Satz ist richtig?",
+      "optionen": [
+        "Alle Elemente sind Reinstoffe, aber nicht alle Reinstoffe sind Elemente.",
+        "Alle Reinstoffe sind Elemente, aber nicht alle Elemente sind Reinstoffe.",
+        "Alle Verbindungen sind Gemische, aber nicht alle Gemische sind Verbindungen.",
+        "Alle Elemente sind Verbindungen, aber nicht alle Verbindungen sind Elemente."
+      ],
+      "richtig": 0,
+      "erklaerung": "«Reinstoff» umfasst **Elemente und Verbindungen**. Darum ist jedes Element ein Reinstoff, aber ein Reinstoff kann auch eine Verbindung sein. Eine Verbindung ist nie ein Gemisch und nie ein Element.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-14",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "mehrfachwahl",
+      "frage": "Welche dieser Stoffe sind **Verbindungen**? Kreuze alle richtigen an (mindestens eine ist richtig).",
+      "optionen": [
+        "Magnesiumsulfid",
+        "Stickstoff",
+        "Bronze",
+        "Kohlenstoffdioxid",
+        "Silber"
+      ],
+      "richtig": [
+        0,
+        3
+      ],
+      "erklaerung": "Magnesiumsulfid besteht aus Magnesium und Schwefel, Kohlenstoffdioxid aus Kohlenstoff und Sauerstoff, beide sind **Verbindungen**. Stickstoff und Silber sind Elemente. Bronze ist eine Legierung, also ein Gemisch.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-ev-15",
+      "lernzielId": "lz-element-verbindung",
+      "typ": "einfachwahl",
+      "frage": "In Salzwasser kann viel oder wenig Salz sein. In Eisensulfid stehen Eisen und Schwefel dagegen **immer im gleichen Verhältnis**. Was zeigt dieser Unterschied?",
+      "optionen": [
+        "Salzwasser ist ein Element, Eisensulfid eine Verbindung.",
+        "Salzwasser ist eine Verbindung, Eisensulfid ein Gemisch.",
+        "Beide sind Gemische, aber mit verschiedenen Anteilen.",
+        "Salzwasser ist ein Gemisch, Eisensulfid eine Verbindung."
+      ],
+      "richtig": 3,
+      "erklaerung": "Ein **Gemisch** kann man in beliebigen Anteilen herstellen. Eine **Verbindung** hat eine feste Zusammensetzung. Deshalb ist Salzwasser ein Gemisch und Eisensulfid eine Verbindung.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-tz-01",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "zuordnen",
+      "frage": "Wird hier ein Gemisch **getrennt** oder eine Verbindung **zerlegt**?",
+      "paare": [
+        {
+          "links": "Eisenspäne werden mit dem Magneten aus Sand geholt.",
+          "rechts": "Gemisch physikalisch trennen"
+        },
+        {
+          "links": "Aus Silbersulfid werden Silber und Schwefel.",
+          "rechts": "Verbindung chemisch zerlegen"
+        },
+        {
+          "links": "Salzwasser wird eingedampft, Salz bleibt zurück.",
+          "rechts": "Gemisch physikalisch trennen"
+        },
+        {
+          "links": "Aus Wasser werden mit elektrischem Strom Wasserstoff und Sauerstoff.",
+          "rechts": "Verbindung chemisch zerlegen"
+        }
+      ],
+      "erklaerung": "Eisen, Sand und Salz waren schon **vorher** als Stoffe da, sie werden nur getrennt. Silber und Schwefel sowie Wasserstoff und Sauerstoff entstehen dagegen **neu**, dafür braucht es eine chemische Reaktion.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-tz-02",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "einfachwahl",
+      "frage": "Worin liegt der wichtigste Unterschied zwischen dem **Trennen** eines Gemischs und dem **Zerlegen** einer Verbindung?",
+      "optionen": [
+        "Trennen dauert immer deutlich länger als das Zerlegen.",
+        "Trennen geht nur mit festen Stoffen.",
+        "Beim Zerlegen entstehen neue Stoffe, beim Trennen nicht.",
+        "Beim Trennen braucht es immer Wärme, beim Zerlegen nie."
+      ],
+      "richtig": 2,
+      "erklaerung": "Beim **Trennen** liegen die Stoffe schon vor und bleiben unverändert. Beim **Zerlegen** läuft eine chemische Reaktion ab, neue Stoffe entstehen. Dauer und Aggregatzustand sind nicht entscheidend, und gerade zum Zerlegen von Silbersulfid braucht es viel Wärme.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-tz-03",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "offen",
+      "frage": "Silbersulfid lässt sich durch starkes Erhitzen in Silber und Schwefel überführen. Woran erkennst du, dass dabei eine **chemische Reaktion** abläuft und nicht ein Gemisch getrennt wird?",
+      "musterloesung": "Silbersulfid ist ein einziger Stoff mit ganz bestimmten Eigenschaften, es ist dunkel. Beim Erhitzen entstehen daraus zwei neue Stoffe, das glänzende Metall Silber und der gelbe Schwefel. Beide haben andere Eigenschaften als das Silbersulfid. Bei einer Gemischtrennung wären Silber und Schwefel schon vorher mit ihren Eigenschaften vorhanden gewesen.",
+      "stichworte": [
+        "Silbersulfid = ein Stoff mit eigenen Eigenschaften",
+        "zwei neue Stoffe entstehen",
+        "andere Eigenschaften als der Ausgangsstoff",
+        "bei einem Gemisch wären sie schon vorher da"
+      ],
+      "erklaerung": "Entscheidend ist der Vergleich der **Eigenschaften vorher und nachher**. Dass aus einer Portion zwei Stoffe werden, kommt auch beim Trennen vor und reicht als Begründung nicht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-tz-04",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "offen",
+      "frage": "Du möchtest **reines Eisen** gewinnen, einmal aus einem Gemisch von Eisen- und Schwefelpulver, einmal aus Eisensulfid. Vergleiche die beiden Wege und erkläre, warum derselbe Weg nicht bei beiden funktioniert.",
+      "musterloesung": "Im Gemisch liegt das Eisen unverändert vor und ist magnetisch. Ich kann es mit einem Magneten herausziehen, das ist ein physikalisches Trennverfahren. Im Eisensulfid ist das Eisen mit dem Schwefel chemisch verbunden. Es ist ein neuer Stoff, der vom Magneten kaum angezogen wird. Deshalb hilft der Magnet hier nicht. Man muss das Eisensulfid mit einer chemischen Reaktion zerlegen, damit wieder Eisen entsteht.",
+      "stichworte": [
+        "Gemisch: Eisen noch magnetisch",
+        "Magnettrennung = physikalisch",
+        "Eisensulfid: Verbindung, kaum magnetisch",
+        "nur mit einer chemischen Reaktion zerlegbar"
+      ],
+      "erklaerung": "Physikalische Verfahren nutzen Eigenschaften von Stoffen, die **bereits vorliegen**. In einer Verbindung gibt es den Stoff Eisen nicht mehr, nur das Element ist darin gebunden.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-tz-05",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "wahrfalsch",
+      "frage": "«Wenn man Eisensulfid ganz fein zerreibt, kann man danach das Eisen mit einem Magneten vom Schwefel trennen.»",
+      "richtig": false,
+      "erklaerung": "Zerreiben ist ein **physikalischer** Vorgang: Auch das feinste Pulver ist immer noch Eisensulfid. Eisen und Schwefel sind darin chemisch verbunden, da hilft nur eine **chemische Reaktion**. Der Magnet trennt nur Gemische, in denen Eisen als eigener Stoff vorliegt.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-tz-06",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "einfachwahl",
+      "frage": "Welcher dieser Stoffe lässt sich **weder** physikalisch trennen **noch** chemisch zerlegen?",
+      "optionen": [
+        "Silber",
+        "Silbersulfid",
+        "Meerwasser",
+        "Kohlenstoffdioxid"
+      ],
+      "richtig": 0,
+      "erklaerung": "**Silber** ist ein Element, weiter geht es chemisch nicht. Silbersulfid und Kohlenstoffdioxid sind Verbindungen und lassen sich chemisch zerlegen. Meerwasser ist ein Gemisch und lässt sich physikalisch trennen.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-tz-07",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "mehrfachwahl",
+      "frage": "Kreuze alle richtigen Aussagen zum Trennen und Zerlegen an (mindestens eine ist richtig).",
+      "optionen": [
+        "Filtrieren ist eine chemische Reaktion, weil danach zwei Stoffe vorliegen.",
+        "Physikalische Trennverfahren nutzen unterschiedliche Stoffeigenschaften.",
+        "Verbindungen lassen sich durch Destillieren in ihre Elemente zerlegen.",
+        "Nach dem Trennen haben die Stoffe dieselben Eigenschaften wie vorher."
+      ],
+      "richtig": [
+        1,
+        3
+      ],
+      "erklaerung": "Trennverfahren nutzen Unterschiede, z. B. in Siedetemperatur oder Partikelgrösse, und lassen die Stoffe **unverändert**. Beim Filtrieren waren beide Stoffe schon vorher da. Beim Destillieren verdampft eine Verbindung nur, in ihre Elemente zerfällt sie dabei nicht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-tz-08",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "reihenfolge",
+      "frage": "Du hast ein Gemisch, in dem auch eine Verbindung steckt, und möchtest die Elemente der Verbindung erhalten. Ordne den Weg.",
+      "elemente": [
+        "Gemisch aus mehreren Stoffen",
+        "Physikalisches Trennverfahren anwenden",
+        "Verbindung liegt als Reinstoff vor",
+        "Verbindung mit einer chemischen Reaktion zerlegen",
+        "Elemente der Verbindung liegen vor"
+      ],
+      "erklaerung": "Zuerst macht man aus dem Gemisch **Reinstoffe** (physikalisch), dann zerlegt man die Verbindung in ihre **Elemente** (chemisch). Bei den Elementen ist Schluss, sie lassen sich chemisch nicht weiter zerlegen.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-tz-09",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "kurzantwort",
+      "frage": "Ein dunkler Reinstoff wird stark erhitzt. Es entstehen das Metall Silber und gelber Schwefel. Wie heisst der Reinstoff, der zerlegt wurde?",
+      "akzeptiert": [
+        "Silbersulfid",
+        "Silber-Sulfid",
+        "das Silbersulfid"
+      ],
+      "erklaerung": "**Silbersulfid** besteht aus Silber und Schwefel und lässt sich durch starkes Erhitzen in diese Elemente zerlegen. Das ist eine chemische Reaktion.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-tz-10",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "einfachwahl",
+      "frage": "Jemand sagt: «Wenn ich Meerwasser destilliere, bekomme ich Wasser. Wenn ich das Wasser **noch einmal** destilliere, bekomme ich Wasserstoff und Sauerstoff.» Was ist falsch?",
+      "optionen": [
+        "Meerwasser lässt sich gar nicht destillieren.",
+        "Wasser ist eine Verbindung und zerfällt beim Destillieren nicht.",
+        "Wasser ist ein Element und enthält keinen Sauerstoff.",
+        "Beim zweiten Destillieren entsteht aus dem Wasser wieder Meerwasser."
+      ],
+      "richtig": 1,
+      "erklaerung": "Destillieren trennt **Gemische**. Reines Wasser verdampft dabei und kondensiert wieder zu Wasser. Um die Verbindung Wasser in Wasserstoff und Sauerstoff zu zerlegen, braucht es eine **chemische Reaktion**, z. B. mit elektrischem Strom.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-tz-11",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "zuordnen",
+      "frage": "**Trennen** oder **Zerlegen**? Ordne die Aussagen zu.",
+      "paare": [
+        {
+          "links": "Die Stoffe waren schon vorher nebeneinander da.",
+          "rechts": "Trennen eines Gemischs"
+        },
+        {
+          "links": "Der Ausgangsstoff ist ein Reinstoff.",
+          "rechts": "Zerlegen einer Verbindung"
+        },
+        {
+          "links": "Unterschiede in der Siedetemperatur oder Dichte werden genutzt.",
+          "rechts": "Trennen eines Gemischs"
+        },
+        {
+          "links": "Danach liegen Stoffe mit ganz anderen Eigenschaften vor.",
+          "rechts": "Zerlegen einer Verbindung"
+        }
+      ],
+      "erklaerung": "Beim **Trennen** nutzt man Unterschiede zwischen Stoffen, die schon da sind. **Zerlegen** kann man nur einen Reinstoff, der eine Verbindung ist. Dabei entstehen neue Stoffe.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-cr-tz-12",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "wahrfalsch",
+      "frage": "Beim Eindampfen von Salzwasser bleibt Salz zurück, das schon vorher im Wasser war.",
+      "richtig": true,
+      "erklaerung": "Das Salz war schon im Wasser **gelöst**. Beim Eindampfen verdampft das Wasser, und das Salz bleibt zurück. Salzwasser ist ein Gemisch, das Eindampfen ist ein physikalisches Trennverfahren.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-cr-tz-13",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "einfachwahl",
+      "frage": "Eine klare Flüssigkeit siedet vollständig bei einer **festen Temperatur**, ohne Rückstand. Mit elektrischem Strom entstehen daraus **zwei neue Gase**. Was ist die Flüssigkeit?",
+      "optionen": [
+        "ein homogenes Gemisch",
+        "ein Element",
+        "ein heterogenes Gemisch",
+        "eine Verbindung"
+      ],
+      "richtig": 3,
+      "erklaerung": "Eine feste Siedetemperatur ohne Rückstand spricht für einen **Reinstoff**. Weil er sich chemisch in zwei neue Stoffe zerlegen lässt, ist er kein Element, sondern eine **Verbindung** (z. B. Wasser).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-cr-tz-14",
+      "lernzielId": "lz-trennen-zerlegen",
+      "typ": "einfachwahl",
+      "frage": "Zucker wird stark erhitzt. Es bleibt schwarzer **Kohlenstoff** zurück, und Wasserdampf steigt auf. Wie deutest du das?",
+      "optionen": [
+        "Der Zucker war mit Kohle verunreinigt und wurde beim Erhitzen gereinigt.",
+        "Der Zucker wurde chemisch zerlegt, neue Stoffe sind entstanden.",
+        "Der Zucker war ein Gemisch aus Kohle und Wasser.",
+        "Der Zucker ist geschmolzen und danach wieder erstarrt."
+      ],
+      "richtig": 1,
+      "erklaerung": "Zucker ist ein **Reinstoff**, eine Verbindung. Kohlenstoff und Wasser lagen nicht als Stoffe darin vor, sonst wäre er nicht weiss und süss. Sie sind bei einer chemischen Reaktion entstanden. Geschmolzener und wieder erstarrter Zucker wäre immer noch Zucker.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    }
+  ]
+}
