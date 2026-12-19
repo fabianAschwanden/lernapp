@@ -1,0 +1,1278 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-ozon-cfk",
+      "zusammenfassung": "### Woher kommen die «Ozonkiller»?\n\n**CFK** heisst **Chlorfluorkohlenstoffe**. Der Mensch hat sie produziert und verwendet als:\n\n- **Kühlmittel** in Kühlschränken und Klimaanlagen\n- **Treibgas** in Spraydosen\n- **Aufschäummittel** für Kunststoffe\n\n### Wie gelangen die CFK in die Stratosphäre?\n\nCFK werden am Boden, also in der **Troposphäre**, freigesetzt. Sie werden dort nicht abgebaut, sondern **steigen** langsam **in die Stratosphäre auf** – dorthin, wo die Ozonschicht liegt.\n\n### Wie werden dort Chloratome frei?\n\nIn der Stratosphäre werden die CFK **aufgespalten**. Dabei entstehen u. a. **Chloratome (Cl)**. Der Wandtafelanschrieb nennt zwei Wege:\n\n- **UV-Strahlung** der Sonne (im Sommer) spaltet die CFK auf.\n- **Im Winter:** Über den Polargebieten bilden sich **polare Stratosphärenwolken (PSC)** aus **Eiskristallen** – nur bei extremer Kälte (unter etwa −80 °C). Auch sie helfen mit, dass Chloratome frei werden.\n\n> Ablauf: Produktion von CFK → Aufstieg in die Stratosphäre → Aufspaltung durch UV-Strahlung bzw. mit Hilfe der PSC im Winter → freie Chloratome (Cl) zerstören das Ozon.",
+      "merksaetze": [
+        "CFK = Chlorfluorkohlenstoffe: Kühlmittel (Kühlschrank, Klimaanlage), Treibgas (Spraydose), Aufschäummittel (Kunststoffe).",
+        "CFK werden am Boden freigesetzt und steigen in die Stratosphäre auf.",
+        "In der Stratosphäre spaltet UV-Strahlung die CFK auf → Chloratome (Cl).",
+        "Im Winter helfen polare Stratosphärenwolken (PSC) aus Eiskristallen über den Polen mit."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/ozon-kreislauf.svg",
+          "alt": "Schema: Unten in der Troposphäre die Produktion von CFK (Kühlmittel, Treibgas in Spraydosen, Aufschäummittel). Ein Pfeil führt hinauf in die Stratosphäre. Dort spalten UV-Strahlung (im Sommer) und polare Stratosphärenwolken (PSC, im Winter) die CFK auf, es entstehen Chloratome. Rechts der Chlor-Kreislauf: Cl reagiert mit O₃ zu ClO und O₂ (Schritt 1), ClO reagiert mit O zu Cl und O₂ (Schritt 2), das Cl ist wieder frei (Schritt 3).",
+          "legende": "Entstehung des Ozonlochs: von der Spraydose bis zum Chlor-Kreislauf in der Stratosphäre."
+        }
+      ]
+    },
+    {
+      "id": "lz-ozon-abbau",
+      "zusammenfassung": "### Der Chlor-Kreislauf\n\nEin freies Chloratom zerstört Ozon (O₃) in drei Schritten:\n\n1. **Cl + O₃ → ClO + O₂** – das Chloratom reisst ein Sauerstoffatom aus dem Ozon. Es entstehen **Chloroxid (ClO, ein Chloroxidradikal)** und gewöhnlicher Sauerstoff (O₂).\n2. **ClO + O → Cl + O₂** – das Chloroxid trifft auf ein einzelnes Sauerstoffatom. Es entsteht wieder O₂.\n3. **Das Chloratom ist wieder frei** und greift das nächste Ozonmolekül an.\n\n> Das Chloratom wird nicht verbraucht. Deshalb kann **ein einziges Chloratom sehr viele Ozonmoleküle zerstören** (laut Wandtafel bis zu 100 000). Ozon kann sich nur langsam neu bilden.\n\n### Warum über den Polargebieten?\n\nNur über den Polargebieten wird die Stratosphäre im Winter so kalt (unter etwa −80 °C), dass sich **polare Stratosphärenwolken (PSC)** aus Eiskristallen bilden. Sie setzen zusätzlich Chloratome frei – deshalb ist der Ozonabbau dort besonders stark: Es entsteht das «Ozonloch». Am stärksten zeigt es sich im **Frühling**, wenn nach der Polarnacht die Sonne zurückkehrt (ergänzt).\n\n### Warum schliesst sich das Ozonloch nur langsam?\n\n- **Montrealer Protokoll (1987):** Die Industrienationen produzieren keine CFK mehr, die Entwicklungsländer mussten später ebenfalls darauf verzichten. Deshalb nehmen die «Ozonkiller» in der Stratosphäre ab – aber **langsam**: Die bereits freigesetzten CFK bleiben sehr lange in der Atmosphäre (ergänzt), und jedes Chloratom zerstört im Kreislauf immer wieder Ozon.\n- **Treibhausgase:** Sie halten die Wärmestrahlung in der Troposphäre zurück. Die Troposphäre wird wärmer, die **Stratosphäre** aber **kühler**. Dadurch bilden sich über den Polen **mehr PSC** – das verstärkt den Ozonabbau indirekt.\n- **Illegale Produktion:** Trotz Verbot wurden in Asien wieder CFK hergestellt.\n\n> Treibhausgase: unten wärmer, oben kälter → mehr PSC → mehr Ozonabbau.",
+      "merksaetze": [
+        "Schritt 1: Cl + O₃ → ClO + O₂. Schritt 2: ClO + O → Cl + O₂. Schritt 3: Cl ist wieder frei.",
+        "Das Chloratom wird nicht verbraucht → ein Cl zerstört sehr viele O₃-Moleküle.",
+        "Das Ozonloch entsteht über den Polen, weil nur dort im Winter PSC entstehen.",
+        "Montrealer Protokoll: CFK-Verbot → Ozonkiller nehmen langsam ab.",
+        "Treibhausgase kühlen die Stratosphäre → mehr PSC → Erholung der Ozonschicht verzögert."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/ozon-kreislauf.svg",
+          "alt": "Schema des Chlor-Kreislaufs in der Stratosphäre: Cl reagiert mit O₃ zu ClO und O₂ (Schritt 1), ClO reagiert mit O zu Cl und O₂ (Schritt 2), das Chloratom ist wieder frei (Schritt 3). In der Mitte steht: Kreislauf – ein Cl zerstört sehr viele O₃.",
+          "legende": "Der Chlor-Kreislauf: Das Chloratom kommt immer wieder frei."
+        }
+      ]
+    },
+    {
+      "id": "lz-smog-inversion",
+      "zusammenfassung": "### Normale Temperaturverhältnisse\n\n- Die bodennahe Luft wird durch die **Insolation** (Sonneneinstrahlung) erwärmt.\n- **Wärmere Luft liegt unten, kältere Luft oben.** Die warme Luft steigt auf, die kältere sinkt ab.\n- So entstehen **Turbulenzen** = **vertikale** Verwirbelungen der Luft → **Luft- und Wärmeaustausch**.\n- Abgase und Rauch steigen mit der warmen Luft auf und werden verteilt.\n\n### Inversion (Umkehrung)\n\n- Bei einer **Inversion** sind die Temperaturverhältnisse **umgekehrt**: **Wärmere Luft liegt über kälterer Luft.**\n- Das geschieht **vor allem im Winter**.\n- An der Kontaktfläche der beiden Luftschichten bildet sich eine **Dunstschicht**. Sie verhindert teilweise die **Erwärmung** der bodennahen Luft.\n- Die kalte bodennahe Luft kann deshalb nicht aufsteigen: Es gibt **keinen Austausch** zwischen den Luftschichten.\n- Schadstoffe können nicht entweichen und bleiben in der kalten Luft am Boden.\n\n> Normal: unten warm, oben kalt → vertikale Turbulenzen → Austausch. Inversion: oben warm, unten kalt → Dunstschicht wie ein Deckel → kein Austausch.",
+      "merksaetze": [
+        "Insolation = Sonneneinstrahlung; sie erwärmt normalerweise die bodennahe Luft.",
+        "Turbulenzen = vertikale Verwirbelungen der Luft → Luft- und Wärmeaustausch.",
+        "Inversion = Umkehrung: wärmere Luft liegt über kälterer Luft, vor allem im Winter.",
+        "Die Dunstschicht verhindert die Erwärmung der bodennahen Luft → kein Austausch zwischen den Luftschichten."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/smog-inversion.svg",
+          "alt": "Zwei Bilder mit Fabriken. Links «Normale Temperaturverhältnisse»: unten wärmere Luft, oben kältere Luft, ein Pfeil nach oben und einer nach unten, der Rauch steigt senkrecht hoch hinauf. Rechts «Umkehrung der normalen Temperaturverhältnisse»: oben wärmere Luft, in mittlerer Höhe eine Dunstschicht, darunter kältere Luft; der Rauch staut sich unter der Dunstschicht zu einer Wolke mit der Aufschrift SMOG.",
+          "legende": "Links normale Temperaturverhältnisse mit Austausch, rechts Inversion mit Dunstschicht und Smog."
+        }
+      ]
+    },
+    {
+      "id": "lz-smog-entstehung",
+      "zusammenfassung": "### Woher kommen die Schadstoffe?\n\nAbgase und Rauch stammen aus **Industrie, Verkehr und Heizungen**. Rauch ist eine Mischung aus **Kohlenstoff**, Dämpfen und **öligen** Bestandteilen.\n\n### Wie entsteht Smog?\n\n1. Bei einer **Inversion** gibt es **keinen Austausch** zwischen den Luftschichten – die Schadstoffe können nicht entweichen.\n2. Die Schadstoffe wirken als **Kondensationskerne**: An ihnen kondensiert Wasserdampf zu Wassertröpfchen → es bildet sich **Nebel**.\n3. **«smoke» (Rauch) + «fog» (Nebel) = «smog»**.\n4. Bei **Windstille (Flaute)** bleibt der Smog lange am gleichen Ort «kleben».\n\n> Smog braucht: viele Schadstoffe + Inversion (kein Austausch) + Nebel (Schadstoffe als Kondensationskerne) + Windstille.\n\n### Beispiel: London 1952\n\nAnfang Dezember 1952 lag tagelang dichter Smog über London («Erbsensuppe»). Ursachen laut Zeitungsartikel:\n\n- **Wetter:** Hochdrucklage ohne Wind, feuchte, kalte Luft, Nebel.\n- **Schadstoffe:** Fabrikschlote, Kraftwerke und Millionen von Haushalten, die mit billiger, **schwefelhaltiger Kohle** heizten.\n\nFolgen: Man sah kaum die Hand vor den Augen, der Verkehr brach zusammen, viele Menschen erkrankten an Lunge und Atemwegen, Tausende starben. Erst ein **starker Wind** blies den Smog weg. Später verbot ein Luftreinhaltegesetz die stinkenden Fabrikschornsteine und privaten Kaminfeuer.",
+      "merksaetze": [
+        "Schadstoffe aus Industrie, Verkehr und Heizungen; Rauch = Kohlenstoff, Dämpfe, ölige Bestandteile.",
+        "Schadstoffe sind Kondensationskerne → Nebel.",
+        "smoke (Rauch) + fog (Nebel) = smog.",
+        "Windstille (Flaute) → der Smog bleibt lange am gleichen Ort.",
+        "London 1952: Hochdruck ohne Wind + Kohlerauch → tödlicher Smog; erst starker Wind beendete ihn."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/smog-inversion.svg",
+          "alt": "Zwei Bilder mit Fabriken. Links normale Temperaturverhältnisse: der Rauch steigt mit der warmen Luft hoch hinauf. Rechts Umkehrung der Temperaturverhältnisse: unter einer Dunstschicht staut sich der Rauch zu einer dichten Wolke mit der Aufschrift SMOG.",
+          "legende": "Bei einer Inversion staut sich der Rauch unter der Dunstschicht – es entsteht Smog."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-oz-01",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "mehrfachwahl",
+      "frage": "Wofür wurden **CFK** verwendet? Wähle alle richtigen Antworten.",
+      "optionen": [
+        "Kühlmittel in Kühlschränken und Klimaanlagen",
+        "Treibgas in Spraydosen",
+        "Aufschäummittel für Kunststoffe",
+        "Treibstoff für Flugzeuge",
+        "Brennstoff für Kohleheizungen",
+        "Dünger in der Landwirtschaft"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Der Wandtafelanschrieb nennt drei Verwendungen: Kühlmittel (Kühlschränke, Klimaanlagen), Treibgas in Spraydosen und Aufschäummittel für Kunststoffe. Treibstoff, Kohle und Dünger haben mit CFK nichts zu tun.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-02",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "kurzantwort",
+      "frage": "Wofür steht die Abkürzung **CFK**? (ein Wort)",
+      "akzeptiert": [
+        "Chlorfluorkohlenstoffe",
+        "Chlorfluorkohlenstoff",
+        "die Chlorfluorkohlenstoffe"
+      ],
+      "erklaerung": "CFK = **C**hlor**f**luor**k**ohlenstoffe – Stoffe aus Chlor, Fluor und Kohlenstoff. Das Chlor darin wird in der Stratosphäre zum «Ozonkiller».",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-03",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "kurzantwort",
+      "frage": "In welche Schicht der Atmosphäre steigen die CFK auf, bevor sie dort das Ozon zerstören?",
+      "akzeptiert": [
+        "Stratosphäre",
+        "Stratosphaere",
+        "die Stratosphäre"
+      ],
+      "erklaerung": "Die CFK werden am Boden (Troposphäre) freigesetzt und steigen in die **Stratosphäre** auf. Dort liegt die Ozonschicht, und dort werden die CFK aufgespalten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-04",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "einfachwahl",
+      "frage": "Was spaltet die CFK in der Stratosphäre (im Sommer) auf?",
+      "optionen": [
+        "Wärmestrahlung der Erdoberfläche",
+        "Blitze bei Gewittern",
+        "UV-Strahlung der Sonne",
+        "Regentropfen"
+      ],
+      "richtig": 2,
+      "erklaerung": "Laut Wandtafelanschrieb spaltet die **UV-Strahlung** der Sonne die CFK auf; dabei werden u. a. Chloratome frei. Gewitter und Regen gibt es in der Troposphäre, nicht in der Stratosphäre.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-05",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "reihenfolge",
+      "frage": "Bringe den Ablauf vom Wandtafelanschrieb in die richtige Reihenfolge.",
+      "elemente": [
+        "CFK werden produziert und verwendet (Kühlmittel, Treibgas, Aufschäummittel).",
+        "Die CFK steigen in die Stratosphäre auf.",
+        "UV-Strahlung (bzw. im Winter PSC) spalten die CFK auf.",
+        "Es werden u. a. Chloratome (Cl) frei.",
+        "Die Chloratome zerstören im Kreislauf Ozonmoleküle."
+      ],
+      "erklaerung": "Produktion am Boden → Aufstieg in die Stratosphäre → Aufspaltung durch UV-Strahlung bzw. mit Hilfe der polaren Stratosphärenwolken → freie Chloratome → Zerstörung von Ozon im Chlor-Kreislauf.",
+      "schwierigkeit": 1,
+      "bild": {
+        "src": "bilder/geografie/ozon-kreislauf.svg",
+        "alt": "Schema vom CFK bis zum Chlor-Kreislauf: Cl + O₃ → ClO + O₂ (1), ClO + O → Cl + O₂ (2), Cl wieder frei (3)."
+      }
+    },
+    {
+      "id": "f-oz-06",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "wahrfalsch",
+      "frage": "«Die Chloratome, die in der Stratosphäre das Ozon zerstören, stammen aus den CFK.»",
+      "richtig": true,
+      "erklaerung": "Beim Aufspalten der CFK (Chlor**fluor**kohlenstoffe) werden u. a. Chloratome frei – sie sind die eigentlichen «Ozonkiller».",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-07",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "wahrfalsch",
+      "frage": "«Die CFK werden schon am Boden vom Sonnenlicht zerlegt und gelangen deshalb gar nicht bis in die Stratosphäre.»",
+      "richtig": false,
+      "erklaerung": "Die CFK steigen unzerlegt in die Stratosphäre auf. Erst dort werden sie durch die UV-Strahlung (bzw. im Winter mit Hilfe der PSC) aufgespalten.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-08",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "kurzantwort",
+      "frage": "Wie lautet die Abkürzung für die **polaren Stratosphärenwolken**?",
+      "akzeptiert": [
+        "PSC",
+        "PSCs"
+      ],
+      "erklaerung": "PSC = polare Stratosphärenwolken (englisch «Polar Stratospheric Clouds»). Sie bestehen aus Eiskristallen und bilden sich im Winter über den Polargebieten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-09",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen über die **polaren Stratosphärenwolken (PSC)** stimmen?",
+      "optionen": [
+        "Sie bilden sich im Winter.",
+        "Sie bestehen aus Eiskristallen.",
+        "Sie entstehen nur bei extremer Kälte.",
+        "Sie bilden sich in der Troposphäre wie gewöhnliche Regenwolken.",
+        "Sie bestehen aus Russ und Abgasen.",
+        "Sie entstehen vor allem im Sommer, wenn die UV-Strahlung am stärksten ist."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "PSC bilden sich im **Winter** in der **Stratosphäre** über den Polargebieten, und zwar aus **Eiskristallen** bei Temperaturen unter etwa −80 °C. Mit Russ (Smog) oder Regenwolken der Troposphäre haben sie nichts zu tun.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-10",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Begriff die passende Erklärung zu.",
+      "paare": [
+        {
+          "links": "CFK",
+          "rechts": "Chlorfluorkohlenstoffe, z. B. Treibgas in Spraydosen"
+        },
+        {
+          "links": "PSC",
+          "rechts": "Wolken aus Eiskristallen in der Stratosphäre über den Polen"
+        },
+        {
+          "links": "UV-Strahlung",
+          "rechts": "spaltet die CFK in der Stratosphäre auf"
+        },
+        {
+          "links": "Cl",
+          "rechts": "Chloratom, das Ozon zerstört"
+        },
+        {
+          "links": "O₃",
+          "rechts": "Ozon"
+        }
+      ],
+      "erklaerung": "CFK sind die Ausgangsstoffe, UV-Strahlung und PSC spalten sie in der Stratosphäre auf, dabei wird Chlor (Cl) frei, und dieses zerstört Ozon (O₃).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-11",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "zuordnen",
+      "frage": "Wo geschieht was? Ordne Troposphäre (unterste Schicht, am Boden) oder Stratosphäre zu.",
+      "paare": [
+        {
+          "links": "Eine Spraydose mit CFK-Treibgas wird benutzt.",
+          "rechts": "Troposphäre"
+        },
+        {
+          "links": "Ein alter Kühlschrank verliert sein Kühlmittel.",
+          "rechts": "Troposphäre"
+        },
+        {
+          "links": "UV-Strahlung spaltet CFK auf.",
+          "rechts": "Stratosphäre"
+        },
+        {
+          "links": "Polare Stratosphärenwolken bilden sich.",
+          "rechts": "Stratosphäre"
+        },
+        {
+          "links": "Chloratome zerstören Ozonmoleküle.",
+          "rechts": "Stratosphäre"
+        }
+      ],
+      "erklaerung": "Freigesetzt werden die CFK am Boden, also in der Troposphäre. Aufspaltung, PSC und Ozonzerstörung finden in der Stratosphäre statt – dort liegt die Ozonschicht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-12",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "wahrfalsch",
+      "frage": "«Die Zerstörung des Ozons durch CFK findet in derselben Schicht statt, in der sich das Wetter abspielt.»",
+      "richtig": false,
+      "erklaerung": "Das Wetter spielt sich in der unteren Atmosphäre, der Troposphäre, ab. Die CFK steigen aber in die darüberliegende **Stratosphäre** auf; dort wird das Ozon zerstört.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-13",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "einfachwahl",
+      "frage": "In den 1980er-Jahren wird ein alter Kühlschrank auf einer wilden Deponie zerdrückt. Warum ist das ein Problem für die Ozonschicht?",
+      "optionen": [
+        "Der Kühlschrank kühlt die Luft am Boden ab und löst so eine Inversion aus.",
+        "Das CFK-Kühlmittel entweicht und gelangt in die Stratosphäre.",
+        "Das Metall des Kühlschranks reflektiert UV-Strahlung in die Stratosphäre.",
+        "Das Kühlmittel kühlt die Stratosphäre direkt so stark ab, dass Ozon gefriert."
+      ],
+      "richtig": 1,
+      "erklaerung": "Kühlschränke enthielten CFK als Kühlmittel. Das Gas entweicht, steigt in die Stratosphäre auf und wird dort durch UV-Strahlung aufgespalten – die freien Chloratome zerstören Ozon.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-oz-14",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Gegenstände konnten früher (vor dem CFK-Verbot) zur Zerstörung der Ozonschicht beitragen?",
+      "optionen": [
+        "eine Haarspray-Dose mit Treibgas",
+        "ein Kühlschrank",
+        "die Klimaanlage eines Autos",
+        "eine Isolierplatte aus aufgeschäumtem Kunststoff",
+        "der Benzinmotor eines Autos",
+        "ein Holzofen im Wohnzimmer"
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Überall, wo CFK drin waren: Treibgas (Spraydose), Kühlmittel (Kühlschrank, Klimaanlage – auch im Auto) und Aufschäummittel (Schaumkunststoff). Motor und Holzofen erzeugen Abgase und Rauch – das ist ein Smog- bzw. Klimaproblem, aber kein CFK.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-oz-15",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "einfachwahl",
+      "frage": "Was haben die **UV-Strahlung** und die **polaren Stratosphärenwolken** beim Ozonloch gemeinsam?",
+      "optionen": [
+        "Beide schützen die Ozonschicht, indem sie die CFK unschädlich machen.",
+        "Beide treten nur im Winter auf, wenn über den Polen die Polarnacht herrscht.",
+        "Beide entstehen am Boden und steigen dann in die Stratosphäre auf.",
+        "Beide helfen mit, dass aus den CFK Chloratome frei werden."
+      ],
+      "richtig": 3,
+      "erklaerung": "Laut Wandtafelanschrieb führen beide Wege zu freien Chloratomen: Die UV-Strahlung (im Sommer) spaltet die CFK auf, im Winter tragen die PSC aus Eiskristallen dazu bei. Sie schützen das Ozon also nicht, sondern helfen beim Abbau. Die UV-Strahlung kommt von der Sonne, die PSC bilden sich direkt in der Stratosphäre – am Boden entsteht keines von beiden.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-16",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "offen",
+      "frage": "Erkläre, wie das Treibgas aus einer alten Spraydose schliesslich zu freien Chloratomen in der Stratosphäre wird.",
+      "musterloesung": "Das Treibgas besteht aus CFK (Chlorfluorkohlenstoffen). Beim Sprühen gelangen die CFK in die Luft am Boden (Troposphäre). Sie werden dort nicht abgebaut, sondern steigen langsam in die Stratosphäre auf. Dort spaltet die UV-Strahlung der Sonne die CFK auf; im Winter tragen über den Polen auch die polaren Stratosphärenwolken (PSC) aus Eiskristallen dazu bei. Dabei werden u. a. Chloratome (Cl) frei, die dann Ozon zerstören.",
+      "stichworte": [
+        "CFK",
+        "Aufstieg",
+        "Stratosphäre",
+        "UV-Strahlung",
+        "PSC",
+        "Chloratome"
+      ],
+      "erklaerung": "Wichtig ist die ganze Kette: Produktion/Verwendung → Aufstieg in die Stratosphäre → Aufspaltung (UV bzw. PSC) → freie Chloratome.",
+      "schwierigkeit": 2,
+      "bild": {
+        "src": "bilder/geografie/ozon-kreislauf.svg",
+        "alt": "Schema vom CFK bis zum Chlor-Kreislauf: Cl + O₃ → ClO + O₂ (1), ClO + O → Cl + O₂ (2), Cl wieder frei (3)."
+      }
+    },
+    {
+      "id": "f-oz-17",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "offen",
+      "frage": "Erkläre, welche Rolle die **UV-Strahlung** und die **polaren Stratosphärenwolken (PSC)** bei der Freisetzung von Chloratomen spielen. Beschreibe dabei auch, woraus PSC bestehen und wann sie entstehen.",
+      "musterloesung": "Die UV-Strahlung der Sonne spaltet in der Stratosphäre die CFK auf (im Sommer); dabei werden u. a. Chloratome frei. Im Winter bilden sich über den Polargebieten bei extremer Kälte (unter etwa −80 °C) polare Stratosphärenwolken aus Eiskristallen. Auch sie führen dazu, dass aus den CFK Chloratome frei werden. Beide Wege liefern also die Chloratome, die das Ozon zerstören.",
+      "stichworte": [
+        "UV-Strahlung spaltet CFK",
+        "PSC im Winter",
+        "Eiskristalle",
+        "sehr kalt",
+        "Polargebiete",
+        "Chloratome"
+      ],
+      "erklaerung": "Zwei Wege, ein Ergebnis: freie Chloratome. UV-Strahlung (Sommer), PSC aus Eiskristallen (Winter, nur bei extremer Kälte über den Polen).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-18",
+      "lernzielId": "lz-ozon-cfk",
+      "typ": "offen",
+      "frage": "Jemand sagt: «CFK sind im Alltag ungiftig und reagieren kaum mit anderen Stoffen – also sind sie harmlos.» Nimm Stellung.",
+      "musterloesung": "Am Boden mögen CFK unauffällig sein. Gerade weil sie dort nicht abgebaut werden, steigen sie aber unverändert bis in die Stratosphäre auf. Dort spaltet die UV-Strahlung (bzw. im Winter mit Hilfe der PSC) sie auf, und es werden Chloratome frei. Diese zerstören in einem Kreislauf sehr viele Ozonmoleküle. CFK sind also für die Ozonschicht gefährlich, auch wenn sie am Boden harmlos wirken.",
+      "stichworte": [
+        "nicht abgebaut",
+        "Aufstieg in die Stratosphäre",
+        "Aufspaltung durch UV",
+        "Chloratome",
+        "zerstören Ozon"
+      ],
+      "erklaerung": "Die Gefahr der CFK zeigt sich nicht am Boden, sondern erst in der Stratosphäre. Dass CFK im Alltag ungiftig und reaktionsträge sind, steht nicht im Material (ergänzt).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-oz-19",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte des **Chlor-Kreislaufs** in die richtige Reihenfolge.",
+      "elemente": [
+        "Ein freies Chloratom (Cl) trifft auf ein Ozonmolekül (O₃).",
+        "Es entstehen Chloroxid (ClO) und Sauerstoff (O₂).",
+        "Das Chloroxid trifft auf ein einzelnes Sauerstoffatom (O).",
+        "Es entstehen wieder ein Chloratom (Cl) und Sauerstoff (O₂).",
+        "Das Chloratom ist frei und greift das nächste Ozonmolekül an."
+      ],
+      "erklaerung": "Schritt 1: Cl + O₃ → ClO + O₂. Schritt 2: ClO + O → Cl + O₂. Schritt 3: Das Chloratom ist wieder frei – der Kreislauf beginnt von vorn.",
+      "schwierigkeit": 2,
+      "bild": {
+        "src": "bilder/geografie/ozon-kreislauf.svg",
+        "alt": "Schema vom CFK bis zum Chlor-Kreislauf: Cl + O₃ → ClO + O₂ (1), ClO + O → Cl + O₂ (2), Cl wieder frei (3)."
+      }
+    },
+    {
+      "id": "f-oz-20",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "zuordnen",
+      "frage": "Ordne jeden Vorgang dem richtigen Schritt des Chlor-Kreislaufs zu.",
+      "paare": [
+        {
+          "links": "Cl + O₃ → ClO + O₂",
+          "rechts": "Schritt 1"
+        },
+        {
+          "links": "ClO + O → Cl + O₂",
+          "rechts": "Schritt 2"
+        },
+        {
+          "links": "Das Chloratom ist wieder frei.",
+          "rechts": "Schritt 3"
+        }
+      ],
+      "erklaerung": "Zuerst reagiert Chlor mit Ozon (1), dann das Chloroxid mit einem Sauerstoffatom (2); am Ende ist das Chloratom wieder frei (3).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-21",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "einfachwahl",
+      "frage": "Was entsteht in **Schritt 1**, wenn ein Chloratom auf ein Ozonmolekül trifft (Cl + O₃ → ?)",
+      "optionen": [
+        "ClO + O₂",
+        "Cl + O₃",
+        "Cl₂ + O",
+        "ClO₃"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Chloratom reisst ein Sauerstoffatom aus dem Ozon: Es entstehen Chloroxid (ClO) und gewöhnlicher Sauerstoff (O₂). Das Ozon ist damit zerstört.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-22",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst das Teilchen **ClO**, das in Schritt 1 entsteht? (ein Wort)",
+      "akzeptiert": [
+        "Chloroxidradikal",
+        "Chloroxid",
+        "Chlormonoxid",
+        "Chloroxid-Radikal",
+        "Chloroxidradikale",
+        "das Chloroxidradikal"
+      ],
+      "erklaerung": "ClO heisst **Chloroxid** – auf dem Wandtafelanschrieb «Chloroxidradikal». In Schritt 2 gibt es sein Sauerstoffatom wieder ab, und das Chloratom ist frei.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-23",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "einfachwahl",
+      "frage": "Warum kann ein einziges Chloratom **sehr viele** Ozonmoleküle zerstören?",
+      "optionen": [
+        "Es teilt sich bei jeder Reaktion in zwei neue Chloratome.",
+        "Es zieht die Ozonmoleküle wie ein Magnet an und lässt sie nie mehr los.",
+        "Es wird nicht verbraucht, sondern ist am Ende jedes Kreislaufs wieder frei.",
+        "Es erwärmt die Stratosphäre, sodass das Ozon verdampft."
+      ],
+      "richtig": 2,
+      "erklaerung": "Im Chlor-Kreislauf kommt das Chloratom nach Schritt 2 wieder frei (Schritt 3) und kann das nächste Ozon angreifen – immer wieder. Laut Wandtafel bis zu 100 000 Ozonmoleküle pro Chloratom.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-24",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "wahrfalsch",
+      "frage": "«Nachdem ein Chloratom ein Ozonmolekül zerstört hat, ist es verbraucht.»",
+      "richtig": false,
+      "erklaerung": "Das Chlor steckt nach Schritt 1 nur vorübergehend im ClO. In Schritt 2 wird es wieder frei und zerstört weiteres Ozon. Genau das macht es so gefährlich.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-25",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen über den Chlor-Kreislauf stimmen?",
+      "optionen": [
+        "Ozon (O₃) wird zu gewöhnlichem Sauerstoff (O₂) abgebaut.",
+        "Das Chloratom ist am Ende wieder frei.",
+        "Chloroxid (ClO) ist ein Zwischenprodukt.",
+        "Pro Chloratom wird genau ein Ozonmolekül zerstört.",
+        "Der Kreislauf läuft in der Troposphäre ab, wo sich das Wetter abspielt.",
+        "Aus dem Chlor wird im Kreislauf neues Ozon gebildet."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "In beiden Schritten entsteht O₂; ClO tritt nur kurz als Zwischenprodukt auf, und das Chloratom wird wieder frei. Deshalb zerstört ein Cl sehr viele O₃ – in der Stratosphäre, nicht in der Troposphäre.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-26",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "einfachwahl",
+      "frage": "Warum entsteht das Ozonloch gerade über den **Polargebieten**?",
+      "optionen": [
+        "Dort stehen die meisten Kühlschränke und Klimaanlagen, die CFK verlieren.",
+        "Nur dort wird die Stratosphäre im Winter kalt genug für PSC.",
+        "Dort gibt es besonders viel Industrie und Verkehr mit giftigen Abgasen.",
+        "Dort fehlt die Ozonschicht von Natur aus, weil die Sonne kaum scheint."
+      ],
+      "richtig": 1,
+      "erklaerung": "PSC aus Eiskristallen bilden sich nur bei extremer Kälte (unter etwa −80 °C) – das gibt es im Winter in der Stratosphäre über den Polen. Sie setzen zusätzlich Chloratome frei, deshalb ist der Ozonabbau dort am stärksten. Die CFK selbst werden vor allem in den Industrieländern freigesetzt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-27",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "wahrfalsch",
+      "frage": "«Ozon kann sich in der Stratosphäre wieder neu bilden – allerdings nur langsam.»",
+      "richtig": true,
+      "erklaerung": "Der Wandtafelanschrieb vermerkt: langsame Rückbildung zu O₃ möglich. Weil die Chloratome das Ozon viel schneller zerstören, entsteht trotzdem ein Loch.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-28",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst das internationale Abkommen von 1987, mit dem die Produktion von CFK verboten wurde? (Stadt, nach der es benannt ist)",
+      "akzeptiert": [
+        "Montreal",
+        "Montrealer Protokoll",
+        "Montreal-Protokoll",
+        "das Montrealer Protokoll",
+        "Protokoll von Montreal"
+      ],
+      "erklaerung": "Das **Montrealer Protokoll** (1987): Die Industrienationen stellten die CFK-Produktion ein, die Entwicklungsländer mussten später ebenfalls darauf verzichten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-29",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "einfachwahl",
+      "frage": "Weshalb nimmt die Menge der «Ozonkiller» in der Stratosphäre ab?",
+      "optionen": [
+        "Das Ozon baut die CFK in der Stratosphäre rasch ab.",
+        "Die Treibhausgase erwärmen die Stratosphäre, sodass keine PSC mehr entstehen.",
+        "Die CFK werden heute schon am Boden durch UV-Strahlung zerstört.",
+        "Gemäss Montrealer Protokoll dürfen die Staaten keine CFK mehr produzieren."
+      ],
+      "richtig": 3,
+      "erklaerung": "Seit dem Montrealer Protokoll wird (offiziell) kaum mehr CFK produziert – zuerst in den Industrienationen, später auch in den Entwicklungsländern. Die Treibhausgase kühlen die Stratosphäre dagegen ab und wirken in die falsche Richtung.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-oz-30",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "mehrfachwahl",
+      "frage": "Wodurch könnte die Gesundung der Ozonschicht **verzögert** werden?",
+      "optionen": [
+        "Treibhausgase kühlen die Stratosphäre ab, sodass sich über den Polen mehr PSC bilden.",
+        "Trotz Verbot werden illegal wieder CFK hergestellt.",
+        "Treibhausgase erwärmen die Stratosphäre und lösen die PSC auf.",
+        "Das Montrealer Protokoll erlaubt seit Kurzem wieder alle CFK.",
+        "Smog in den Städten steigt in die Stratosphäre auf und frisst das Ozon."
+      ],
+      "richtig": [
+        0,
+        1
+      ],
+      "erklaerung": "Laut Blatt: Die Treibhausgase halten Wärmestrahlung in der Troposphäre zurück → die Stratosphäre wird kühler → mehr PSC → mehr Ozonabbau. Zudem wurde entdeckt, dass in Asien wieder illegal CFK hergestellt werden. Die anderen Aussagen sind falsch.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-31",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "reihenfolge",
+      "frage": "Wie können **Treibhausgase** den Ozonabbau verstärken? Bringe die Wirkungskette in die richtige Reihenfolge.",
+      "elemente": [
+        "Mehr Treibhausgase in der Troposphäre",
+        "Weniger Wärmestrahlung gelangt in die Stratosphäre.",
+        "Die Stratosphäre kühlt ab.",
+        "Über den Polargebieten bilden sich mehr PSC.",
+        "Der Ozonabbau wird verstärkt."
+      ],
+      "erklaerung": "Die Treibhausgase lassen Wärmestrahlung nicht aus der Troposphäre hinaus: unten wird es wärmer, die Stratosphäre wird kühler. Mehr Kälte → mehr polare Stratosphärenwolken → mehr freie Chloratome → mehr Ozonabbau.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-32",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "wahrfalsch",
+      "frage": "«Die Treibhausgase erwärmen auch die Stratosphäre und helfen so mit, das Ozonloch zu schliessen.»",
+      "richtig": false,
+      "erklaerung": "Die Treibhausgase erwärmen die Troposphäre, die **Stratosphäre wird dagegen kühler**. Dadurch entstehen mehr PSC – der Ozonabbau wird verstärkt, die Erholung verzögert.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-oz-33",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "einfachwahl",
+      "frage": "In einem Land werden trotz Verbot heimlich CFK produziert. Warum betrifft das auch die Ozonschicht über der Antarktis, weit weg von diesem Land?",
+      "optionen": [
+        "Die CFK verteilen sich mit den Luftströmungen weltweit in der Atmosphäre.",
+        "Die CFK werden mit Schiffen in die Antarktis gebracht.",
+        "Die CFK gefrieren sofort und fallen als Schnee auf die Antarktis.",
+        "Die Antarktis ist nicht betroffen, CFK wirken nur über dem Herstellerland."
+      ],
+      "richtig": 0,
+      "erklaerung": "Gase bleiben nicht über ihrem Ursprungsland, sondern werden in der Atmosphäre weltweit verteilt. In der kalten Stratosphäre über den Polen werden die Chloratome dann besonders wirksam (PSC). Die weltweite Verteilung steht nicht im Material (ergänzt).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-oz-34",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "offen",
+      "frage": "Beschreibe den **Chlor-Kreislauf** in drei Schritten und erkläre, warum ein Chloratom sehr viele Ozonmoleküle zerstören kann.",
+      "musterloesung": "Schritt 1: Ein Chloratom reagiert mit einem Ozonmolekül: Cl + O₃ → ClO + O₂. Schritt 2: Das Chloroxid reagiert mit einem einzelnen Sauerstoffatom: ClO + O → Cl + O₂. Schritt 3: Das Chloratom ist wieder frei und kann das nächste Ozonmolekül angreifen. Weil das Chloratom nicht verbraucht wird, läuft der Kreislauf immer wieder ab – ein Chloratom kann so sehr viele (bis zu 100 000) Ozonmoleküle zerstören.",
+      "stichworte": [
+        "Cl + O₃ → ClO + O₂",
+        "ClO + O → Cl + O₂",
+        "Cl wieder frei",
+        "nicht verbraucht",
+        "Kreislauf"
+      ],
+      "erklaerung": "Entscheidend ist, dass das Chloratom am Ende wieder frei ist – daher «Kreislauf».",
+      "schwierigkeit": 2,
+      "bild": {
+        "src": "bilder/geografie/ozon-kreislauf.svg",
+        "alt": "Schema vom CFK bis zum Chlor-Kreislauf: Cl + O₃ → ClO + O₂ (1), ClO + O → Cl + O₂ (2), Cl wieder frei (3)."
+      }
+    },
+    {
+      "id": "f-oz-35",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "offen",
+      "frage": "Die CFK-Produktion ist seit Jahren verboten. Erkläre, warum sich das Ozonloch trotzdem nur **langsam** schliesst. Nenne mindestens zwei Gründe.",
+      "musterloesung": "Erstens nimmt die Menge der Ozonkiller nur langsam ab: Die bereits freigesetzten CFK bleiben sehr lange in der Atmosphäre, jedes Chloratom wird im Kreislauf immer wieder frei und zerstört weiter Ozon, und Ozon bildet sich nur langsam neu. Zweitens kühlen die Treibhausgase die Stratosphäre ab, weil sie die Wärmestrahlung in der Troposphäre zurückhalten. In der kälteren Stratosphäre bilden sich über den Polen mehr PSC, was den Ozonabbau verstärkt. Drittens werden trotz Montrealer Protokoll illegal wieder CFK hergestellt (Asien).",
+      "stichworte": [
+        "Chloratom wird wieder frei",
+        "langsame Neubildung von Ozon",
+        "Treibhausgase",
+        "Stratosphäre kühler",
+        "mehr PSC",
+        "illegale CFK-Produktion"
+      ],
+      "erklaerung": "Das Blatt nennt die Treibhausgase (kältere Stratosphäre → mehr PSC) und die illegale Produktion; dazu kommt, dass die Ozonkiller nur langsam abnehmen (dass CFK sehr lange in der Atmosphäre bleiben, ist ergänzt).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-oz-36",
+      "lernzielId": "lz-ozon-abbau",
+      "typ": "offen",
+      "frage": "Eine Karikatur zeigt die Erdkugel als Auto, dessen Auspuff eine Spraydose ist. Vor dem Auto steht ein Stoppschild «Ozonloch». Darunter steht: «Na schön, gehen wir halt ein bisschen runter vom Treibgaspedal.» Was will der Zeichner damit kritisieren?",
+      "musterloesung": "Das Auto steht für die Menschheit, die Spraydose für die CFK (Treibgas). Das Stoppschild zeigt: Wegen des Ozonlochs müsste man eigentlich anhalten, also ganz auf CFK verzichten. Die Menschheit will aber nur «ein bisschen» vom Gas gehen, also die CFK nur etwas reduzieren. Der Zeichner kritisiert, dass halbherzige Massnahmen nicht genügen – zumal jedes Chloratom sehr viel Ozon zerstört und die Ozonschicht sich nur langsam erholt.",
+      "stichworte": [
+        "Erde = Menschheit",
+        "Spraydose = CFK/Treibgas",
+        "Stoppschild",
+        "nur ein bisschen reduzieren",
+        "halbherzig"
+      ],
+      "erklaerung": "Eine Karikatur deuten: Bildelemente benennen (Erde, Spraydose, Stoppschild), Aussage erklären und die Kritik formulieren.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-sm-01",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Bei normalen Temperaturbedingungen wird die bodennahe Luft durch die … erwärmt.»",
+      "optionen": [
+        "Ausstrahlung",
+        "Insolation",
+        "Verdunstung"
+      ],
+      "richtig": 1,
+      "erklaerung": "**Insolation** = Sonneneinstrahlung: Die Sonne erwärmt den Boden und damit die bodennahe Luft. Ausstrahlung (Wärmeabgabe) und Verdunstung kühlen eher ab.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-02",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Aus diesem Grund entstehen Turbulenzen (= … Verwirbelungen der Luft), wodurch ein Luft- und Wärmeaustausch stattfindet.»",
+      "optionen": [
+        "diagonale",
+        "horizontale",
+        "vertikale"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die warme Luft steigt auf, die kalte sinkt ab – die Luft bewegt sich also auf und ab: **vertikale** Verwirbelungen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-03",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Bei einer … (Umkehrung) der normalen Temperaturverhältnisse … liegt wärmere Luft über der kälteren Luft.»",
+      "optionen": [
+        "Invasion",
+        "Inversion",
+        "Involvierung"
+      ],
+      "richtig": 1,
+      "erklaerung": "**Inversion** heisst Umkehrung: Normalerweise ist es unten wärmer als oben, bei einer Inversion ist es umgekehrt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-04",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Eine Inversion geschieht vor allem im …»",
+      "optionen": [
+        "Frühling",
+        "Sommer",
+        "Winter"
+      ],
+      "richtig": 2,
+      "erklaerung": "Inversionen treten **vor allem im Winter** auf. Dann erwärmt die schwache Sonne die bodennahe Luft kaum.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-05",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«An der Kontaktfläche dieser Luftschichten bildet sich eine …schicht.»",
+      "optionen": [
+        "Dunst",
+        "Ozon",
+        "Stickstoff"
+      ],
+      "richtig": 0,
+      "erklaerung": "Es bildet sich eine **Dunstschicht**. Eine Ozonschicht gibt es in der Stratosphäre, nicht an der Grenze zweier bodennaher Luftschichten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-06",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Die Dunstschicht verhindert teilweise die … der bodennahen Luft.»",
+      "optionen": [
+        "Abkühlung",
+        "Erwärmung",
+        "Verschmutzung"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Dunstschicht verhindert die **Erwärmung** der bodennahen Luft (sie hält Sonnenstrahlung ab). Deshalb bleibt die Luft am Boden kalt und kann nicht aufsteigen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-07",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Deshalb kann die bodennahe Luft nicht aufsteigen, und es geschieht … zwischen den Luftschichten.»",
+      "optionen": [
+        "keine Abgrenzung",
+        "keine Akzentuierung",
+        "kein Austausch"
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei einer Inversion gibt es **keinen Austausch** zwischen den Luftschichten – darum können die Schadstoffe nicht entweichen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-08",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "wahrfalsch",
+      "frage": "«Bei einer Inversion liegt kältere Luft über wärmerer Luft.»",
+      "richtig": false,
+      "erklaerung": "Genau umgekehrt: So ist es bei **normalen** Temperaturverhältnissen. Bei einer Inversion liegt **wärmere Luft über kälterer Luft**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-09",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "wahrfalsch",
+      "frage": "«Die Dunstschicht liegt an der Kontaktfläche zwischen der wärmeren und der kälteren Luftschicht.»",
+      "richtig": true,
+      "erklaerung": "Dort, wo die warme Luftschicht oben auf die kalte Luftschicht unten trifft, bildet sich die Dunstschicht.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-10",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "zuordnen",
+      "frage": "Gehört das Merkmal zu **normalen Temperaturverhältnissen** oder zu einer **Inversion**?",
+      "paare": [
+        {
+          "links": "Wärmere Luft liegt am Boden, kältere Luft oben.",
+          "rechts": "normale Temperaturverhältnisse"
+        },
+        {
+          "links": "Wärmere Luft liegt über kälterer Luft.",
+          "rechts": "Inversion"
+        },
+        {
+          "links": "Vertikale Turbulenzen sorgen für Luftaustausch.",
+          "rechts": "normale Temperaturverhältnisse"
+        },
+        {
+          "links": "Der Rauch steigt mit der warmen Luft hoch hinauf.",
+          "rechts": "normale Temperaturverhältnisse"
+        },
+        {
+          "links": "Eine Dunstschicht trennt die Luftschichten.",
+          "rechts": "Inversion"
+        },
+        {
+          "links": "Die Schadstoffe bleiben in Bodennähe gefangen.",
+          "rechts": "Inversion"
+        }
+      ],
+      "erklaerung": "Normal: unten warm, oben kalt → Turbulenzen → Austausch, Rauch steigt auf. Inversion: oben warm, unten kalt → Dunstschicht → kein Austausch, Schadstoffe bleiben unten.",
+      "schwierigkeit": 1,
+      "bild": {
+        "src": "bilder/geografie/smog-inversion.svg",
+        "alt": "Links normale Temperaturverhältnisse, rechts Inversion mit Dunstschicht und Smog."
+      }
+    },
+    {
+      "id": "f-sm-11",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "zuordnen",
+      "frage": "Beschrifte die Abbildung: Ordne jeder Nummer den richtigen Begriff zu.",
+      "paare": [
+        {
+          "links": "1",
+          "rechts": "Kältere Luft"
+        },
+        {
+          "links": "2",
+          "rechts": "Wärmere Luft"
+        },
+        {
+          "links": "3",
+          "rechts": "Wärmere Luft"
+        },
+        {
+          "links": "4",
+          "rechts": "Dunstschicht"
+        },
+        {
+          "links": "5",
+          "rechts": "Kältere Luft"
+        },
+        {
+          "links": "6",
+          "rechts": "Smog"
+        }
+      ],
+      "erklaerung": "Links (normal): oben (1) kältere, unten (2) wärmere Luft. Rechts (Inversion): oben (3) wärmere Luft, dazwischen (4) die Dunstschicht, darunter staut sich der Rauch zu (6) Smog in der (5) kälteren Luft am Boden.",
+      "schwierigkeit": 2,
+      "bild": {
+        "src": "bilder/geografie/smog-inversion-nummeriert.svg",
+        "alt": "Zwei Bilder mit Fabriken, ohne Beschriftung. Links normale Temperaturverhältnisse mit Nummer 1 oben und Nummer 2 unten. Rechts Umkehrung der Temperaturverhältnisse mit Nummer 3 oben, Nummer 4 auf der waagrechten Schicht, Nummer 6 auf der Rauchwolke darunter und Nummer 5 unten."
+      }
+    },
+    {
+      "id": "f-sm-12",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "reihenfolge",
+      "frage": "Was geschieht bei **normalen Temperaturverhältnissen**? Bringe die Vorgänge in die richtige Reihenfolge.",
+      "elemente": [
+        "Die Insolation erwärmt die bodennahe Luft.",
+        "Die wärmere Luft steigt auf, die kältere Luft sinkt aus der Höhe ab.",
+        "Es entstehen vertikale Verwirbelungen (Turbulenzen).",
+        "Luft und Wärme werden ausgetauscht; Abgase und Rauch steigen mit der warmen Luft auf."
+      ],
+      "erklaerung": "Sonneneinstrahlung → warme Luft steigt, kalte sinkt → Turbulenzen → Austausch. So werden die Schadstoffe verteilt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-13",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen gelten für **normale** Temperaturverhältnisse?",
+      "optionen": [
+        "Die bodennahe Luft wird durch die Insolation erwärmt.",
+        "Warme Luft steigt auf, kalte Luft sinkt ab.",
+        "Abgase und Rauch steigen mit der warmen Luft auf.",
+        "Eine Dunstschicht wirkt wie ein Deckel über der kalten Luft.",
+        "Zwischen den Luftschichten findet kein Austausch statt.",
+        "Die Luft am Boden ist kälter als die Luft weiter oben."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Bei normalen Verhältnissen ist es unten wärmer, die Luft steigt auf und sinkt ab, und die Abgase werden verteilt. Dunstschicht, «kein Austausch» und kalte Luft am Boden kennzeichnen die Inversion.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-14",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Warum kann die bodennahe Luft bei einer Inversion **nicht aufsteigen**?",
+      "optionen": [
+        "Sie ist wärmer als die Luft darüber und wird deshalb nach unten gedrückt.",
+        "Ein starker Wind drückt sie gegen den Boden.",
+        "Sie bleibt kalt, weil die Dunstschicht ihre Erwärmung verhindert.",
+        "Die Dunstschicht ist aus Eis und versperrt den Weg wie eine Mauer."
+      ],
+      "richtig": 2,
+      "erklaerung": "Laut Text verhindert die Dunstschicht die Erwärmung der bodennahen Luft. Kalte Luft ist schwerer als warme und bleibt deshalb unten liegen – es gibt keinen Austausch.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-15",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Warum treten Inversionen **vor allem im Winter** auf?",
+      "optionen": [
+        "Im Winter ist die Sonneneinstrahlung am stärksten und erwärmt die bodennahe Luft besonders.",
+        "Die Sonne steht tief, und in den langen Nächten kühlt der Boden stark ab.",
+        "Im Winter gibt es besonders viele Gewitter mit starken Turbulenzen.",
+        "Im Winter liegt die Ozonschicht tiefer und bildet die Dunstschicht."
+      ],
+      "richtig": 1,
+      "erklaerung": "Im Winter ist die Insolation schwach und die Nächte sind lang: Der Boden kühlt aus, die kalte Luft sammelt sich unten, oft liegt wärmere Luft darüber. Diese Begründung steht nicht im Blatt (ergänzt); dort steht nur «vor allem im Winter».",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-sm-16",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "einfachwahl",
+      "frage": "Ein Wetterballon misst in einer Winternacht: am Boden −5 °C, einige hundert Meter höher +3 °C. Was liegt vor?",
+      "optionen": [
+        "normale Temperaturverhältnisse",
+        "ein Ozonloch",
+        "starke vertikale Turbulenzen",
+        "eine Inversion"
+      ],
+      "richtig": 3,
+      "erklaerung": "Oben ist es wärmer als unten – die normalen Temperaturverhältnisse sind umgekehrt: eine **Inversion**. Turbulenzen gibt es dann kaum, weil die kalte Luft unten liegen bleibt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-sm-17",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "offen",
+      "frage": "Vergleiche **normale Temperaturverhältnisse** und eine **Inversion**: Wo liegt die warme, wo die kalte Luft? Wie bewegt sich die Luft? Was geschieht mit den Abgasen?",
+      "musterloesung": "Normal: Die Insolation erwärmt die bodennahe Luft; wärmere Luft liegt unten, kältere oben. Die warme Luft steigt auf, die kalte sinkt ab – es entstehen vertikale Turbulenzen, die Luft und Wärme austauschen. Abgase und Rauch steigen mit der warmen Luft auf und werden verteilt. Inversion (vor allem im Winter): Wärmere Luft liegt über kälterer Luft. An der Grenze bildet sich eine Dunstschicht, die die Erwärmung der bodennahen Luft verhindert. Die kalte Luft kann nicht aufsteigen, es gibt keinen Austausch, und die Abgase bleiben in Bodennähe gefangen.",
+      "stichworte": [
+        "normal: unten warm, oben kalt",
+        "vertikale Turbulenzen",
+        "Austausch",
+        "Inversion: warme über kalter Luft",
+        "Dunstschicht",
+        "kein Austausch",
+        "Abgase bleiben unten"
+      ],
+      "erklaerung": "Ein guter Vergleich behandelt beide Situationen nach denselben Punkten: Temperaturschichtung, Luftbewegung, Folgen für die Abgase.",
+      "schwierigkeit": 2,
+      "bild": {
+        "src": "bilder/geografie/smog-inversion.svg",
+        "alt": "Links normale Temperaturverhältnisse, rechts Inversion mit Dunstschicht und Smog."
+      }
+    },
+    {
+      "id": "f-sm-18",
+      "lernzielId": "lz-smog-inversion",
+      "typ": "offen",
+      "frage": "An einem Wintertag ist es im Mittelland grau, neblig und kalt. Auf einem Berg in den Voralpen scheint die Sonne, und es ist deutlich wärmer; man blickt auf ein «Nebelmeer». Erkläre diese Wetterlage mit dem Begriff **Inversion**.",
+      "musterloesung": "Es herrscht eine Inversion: Die Temperaturverhältnisse sind umgekehrt, die wärmere Luft liegt oben (auf dem Berg), die kalte Luft unten im Mittelland. An der Grenze der beiden Luftschichten liegt die Dunst- bzw. Nebelschicht. Sie verhindert, dass die Sonne die Luft im Mittelland erwärmt; die kalte Luft kann nicht aufsteigen, es gibt keinen Austausch. Deshalb bleibt es unten kalt und grau, oben sonnig und mild.",
+      "stichworte": [
+        "Inversion",
+        "warme Luft oben",
+        "kalte Luft unten",
+        "Dunst-/Nebelschicht",
+        "keine Erwärmung",
+        "kein Austausch",
+        "Winter"
+      ],
+      "erklaerung": "Das Nebelmeer ist eine typische Inversionslage im Winter. Das Beispiel aus der Schweiz steht nicht im Material (ergänzt).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-sm-19",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Auch steigen Abgase und Rauch (eine Mischung aus … , Dämpfen und öligen Bestandteilen) mit der warmen Luft auf.»",
+      "optionen": [
+        "Eisen",
+        "Kohlenstoff",
+        "Silicium"
+      ],
+      "richtig": 1,
+      "erklaerung": "Rauch besteht vor allem aus **Kohlenstoff** (Russ), dazu Dämpfe und ölige Bestandteile.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-20",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Rauch ist eine Mischung aus Kohlenstoff, Dämpfen und … Bestandteilen.»",
+      "optionen": [
+        "öligen",
+        "plastischen",
+        "salzigen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Text enthält Rauch **ölige** Bestandteile (z. B. aus unvollständiger Verbrennung von Öl und Kohle).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-21",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Abgase und Rauch stammen von Industrie, Verkehr und …»",
+      "optionen": [
+        "Heizungen",
+        "Insekten",
+        "Wäldern"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Schadstoffquellen sind Industrie, Verkehr und **Heizungen** – im Winter wird besonders viel geheizt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-22",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«So können die Schadstoffe nicht entweichen und fördern als …kerne die Entstehung von Wassertröpfchen und damit die Bildung von Nebel.»",
+      "optionen": [
+        "Ionisations",
+        "Kondensations",
+        "Sublimations"
+      ],
+      "richtig": 1,
+      "erklaerung": "An den Schadstoffteilchen kondensiert Wasserdampf zu Tröpfchen – sie sind **Kondensationskerne**. So entsteht Nebel.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-23",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort wie im Text «Entstehung von Smog»:\n\n«Wenn Windstille (…) herrscht, bleibt der «smog» entsprechend lange am gleichen Ort «kleben».»",
+      "optionen": [
+        "Flaute",
+        "Flössung",
+        "Fluenz"
+      ],
+      "richtig": 0,
+      "erklaerung": "**Flaute** bedeutet Windstille. Ohne Wind wird der Smog nicht weggeblasen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-24",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "mehrfachwahl",
+      "frage": "Woraus besteht Rauch laut dem Text «Entstehung von Smog»? Wähle alle richtigen Bestandteile.",
+      "optionen": [
+        "Kohlenstoff",
+        "Dämpfe",
+        "ölige Bestandteile",
+        "Eisen",
+        "Silicium",
+        "salzige Bestandteile"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Rauch ist eine Mischung aus Kohlenstoff, Dämpfen und öligen Bestandteilen. Eisen, Silicium und salzige Bestandteile sind die falschen Auswahlwörter des Blatts.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-25",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "kurzantwort",
+      "frage": "«smoke» (Rauch) + «fog» (Nebel) = ?",
+      "akzeptiert": [
+        "Smog",
+        "der Smog"
+      ],
+      "erklaerung": "**Smog** ist ein Kunstwort aus «smoke» und «fog»: eine Mischung aus Rauch und Nebel.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-26",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem englischen Wort die richtige Bedeutung zu.",
+      "paare": [
+        {
+          "links": "smoke",
+          "rechts": "Rauch"
+        },
+        {
+          "links": "fog",
+          "rechts": "Nebel"
+        },
+        {
+          "links": "smog",
+          "rechts": "Mischung aus Rauch und Nebel"
+        }
+      ],
+      "erklaerung": "smoke = Rauch, fog = Nebel, smog = smoke + fog.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-27",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Entstehung von Smog in die richtige Reihenfolge.",
+      "elemente": [
+        "Industrie, Verkehr und Heizungen stossen Abgase und Rauch aus.",
+        "Bei einer Inversion verhindert die Dunstschicht den Austausch zwischen den Luftschichten.",
+        "Die Schadstoffe können nicht entweichen und sammeln sich in der bodennahen Luft.",
+        "Die Schadstoffe wirken als Kondensationskerne: Es bildet sich Nebel.",
+        "Rauch und Nebel ergeben Smog; bei Windstille bleibt er lange liegen."
+      ],
+      "erklaerung": "Schadstoffe + Inversion (kein Austausch) → Schadstoffe bleiben unten → Kondensationskerne → Nebel → smoke + fog = smog, bei Flaute bleibt er am Ort.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-28",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "einfachwahl",
+      "frage": "Welche Rolle spielen die Schadstoffe bei der **Nebelbildung**?",
+      "optionen": [
+        "Sie dienen als Kondensationskerne für Wassertröpfchen.",
+        "Sie erwärmen die Luft so stark, dass der Nebel rasch wieder verdunstet.",
+        "Sie lösen sich im Nebel auf und machen ihn dadurch unsichtbar.",
+        "Sie verwandeln sich in der kalten Luft am Boden in Ozon."
+      ],
+      "richtig": 0,
+      "erklaerung": "Wassertröpfchen brauchen kleine Teilchen, an denen der Wasserdampf kondensieren kann. Die Schadstoffe liefern solche **Kondensationskerne** und fördern so die Bildung von Nebel. Sie lassen den Nebel also nicht verschwinden, sondern machen ihn dichter und schmutzig; mit Ozon hat Smog nichts zu tun.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-29",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "wahrfalsch",
+      "frage": "«Bei starkem Wind kann sich Smog besonders lange halten.»",
+      "richtig": false,
+      "erklaerung": "Smog hält sich bei **Windstille (Flaute)**. Wind bläst den Smog weg – in London 1952 beendete erst ein starker Wind die Katastrophe.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-30",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Bedingungen begünstigen die Entstehung von Smog?",
+      "optionen": [
+        "eine Inversion",
+        "Windstille (Flaute)",
+        "viele Abgase aus Industrie, Verkehr und Heizungen",
+        "feuchte Luft, in der sich Nebel bilden kann",
+        "starker Wind",
+        "starke vertikale Turbulenzen mit Luftaustausch"
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Smog entsteht, wenn viele Schadstoffe bei einer Inversion nicht entweichen, Nebel bilden (Kondensationskerne) und kein Wind sie wegträgt. Wind und Turbulenzen sorgen dagegen für Austausch.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-31",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "einfachwahl",
+      "frage": "Welche Ursachen nennt der Zeitungsartikel für den **Londoner Smog von 1952**?",
+      "optionen": [
+        "Vor allem die Abgase der vielen Autos und Busse in der Innenstadt",
+        "Ein Vulkanausbruch und Waldbrände in der Umgebung",
+        "Windstilles Hochdruckwetter, Fabrikschlote und billige Kohle",
+        "Ein Loch in der Ozonschicht über London"
+      ],
+      "richtig": 2,
+      "erklaerung": "Laut Artikel waren das Wetter, die Fabrikschlote und die billige Kohle schuld: Eine Hochdrucklage liess keinen Wind aufkommen, die feuchte Luft bildete Nebel, und Fabriken, Kraftwerke und Haushalte verpesteten die Luft mit Kohlerauch.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-32",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Folgen hatte der Londoner Smog von 1952 laut Zeitungsartikel?",
+      "optionen": [
+        "Der Verkehr brach zusammen.",
+        "Viele Menschen erkrankten an Lunge und Atemwegen.",
+        "Tausende Menschen starben.",
+        "Kinos und Theater blieben geschlossen.",
+        "Über London entstand ein Ozonloch.",
+        "Die Themse trocknete aus."
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Man sah kaum die Hand vor den Augen, der Verkehr stand still, Kinos und Theater schlossen, die Dämpfe griffen Augen, Nase und Lunge an, und Tausende starben. Ein Ozonloch hat mit Smog nichts zu tun.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-33",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "wahrfalsch",
+      "frage": "«Der Londoner Smog von 1952 löste sich erst auf, als ein starker Wind aufkam.»",
+      "richtig": true,
+      "erklaerung": "Der Smog lag mehrere Tage über der Stadt, bis ein starker Westwind ihn Richtung Nordsee wegblies. Bei Windstille bleibt Smog am Ort «kleben».",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-sm-34",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "einfachwahl",
+      "frage": "Warum ereignete sich die Smog-Katastrophe von London gerade **im Dezember**?",
+      "optionen": [
+        "Im Dezember ist die Sonneneinstrahlung am stärksten und erzeugt viel Rauch.",
+        "Im Winter wird viel mit Kohle geheizt, und Inversionslagen ohne Wind sind häufig.",
+        "Im Dezember gibt es die meisten Stürme, die Rauch in die Stadt tragen.",
+        "Im Winter steigt die Ozonschicht ab und mischt sich mit dem Nebel."
+      ],
+      "richtig": 1,
+      "erklaerung": "Zwei Dinge kamen zusammen: Im kalten Winter heizten Millionen Haushalte mit Kohle (viel Rauch), und Inversionen treten vor allem im Winter auf. Dazu kam eine Hochdrucklage ohne Wind.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-35",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "einfachwahl",
+      "frage": "In einem Bergtal herrschen im Januar tagelang Inversion und Windstille, die Luft ist stark belastet. Welche Massnahme hilft **kurzfristig** am meisten?",
+      "optionen": [
+        "Stärker heizen, damit die bodennahe Luft wärmer wird und mitsamt den Schadstoffen aufsteigt.",
+        "Abwarten – im Winter löst sich Smog immer nach wenigen Stunden von selbst auf.",
+        "Mehr Spraydosen verwenden, damit die Dunstschicht aufgelöst wird.",
+        "Holzfeuerungen und Autoverkehr einschränken."
+      ],
+      "richtig": 3,
+      "erklaerung": "Gegen das Wetter (Inversion, Windstille) kann man nichts tun – nur gegen die Schadstoffe. Mehr Heizen erzeugt mehr Rauch, Smog kann tagelang bleiben (London 1952), und Spraydosen haben mit der Dunstschicht nichts zu tun. Das Beispiel steht nicht im Material (ergänzt).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-sm-36",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "offen",
+      "frage": "Erkläre Schritt für Schritt, wie **Smog** entsteht. Verwende die Begriffe Inversion, Kondensationskerne und Windstille.",
+      "musterloesung": "Industrie, Verkehr und Heizungen stossen Abgase und Rauch aus. Bei einer Inversion (vor allem im Winter) liegt wärmere Luft über kälterer Luft; an der Grenze bildet sich eine Dunstschicht. Die bodennahe Luft kann nicht aufsteigen, es gibt keinen Austausch – die Schadstoffe können nicht entweichen. Sie wirken als Kondensationskerne, an denen sich Wassertröpfchen bilden: Es entsteht Nebel. Rauch (smoke) und Nebel (fog) ergeben Smog. Herrscht Windstille (Flaute), bleibt der Smog lange am gleichen Ort.",
+      "stichworte": [
+        "Abgase aus Industrie, Verkehr, Heizungen",
+        "Inversion",
+        "kein Austausch",
+        "Kondensationskerne",
+        "Nebel",
+        "smoke + fog",
+        "Windstille"
+      ],
+      "erklaerung": "Die Kette muss vollständig sein: Schadstoffe → Inversion → kein Austausch → Kondensationskerne → Nebel → Smog → Windstille hält ihn fest.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-sm-37",
+      "lernzielId": "lz-smog-entstehung",
+      "typ": "offen",
+      "frage": "Nach der Katastrophe von 1952 verbot ein Luftreinhaltegesetz in London die stinkenden Fabrikschornsteine und die privaten Kaminfeuer. Erkläre, warum diese Massnahme gegen Smog wirkt, obwohl sie am Wetter nichts ändert.",
+      "musterloesung": "Für Smog braucht es zwei Dinge: eine Wetterlage ohne Austausch (Inversion, Windstille, Nebel) und Schadstoffe. Das Wetter kann man nicht beeinflussen, Inversionen kommen im Winter immer wieder vor. Wenn aber weniger Rauch aus Fabriken und Kaminen in die Luft gelangt, gibt es weniger Schadstoffe, die sich unter der Dunstschicht sammeln und als Kondensationskerne Nebel bilden. Es kann dann zwar Nebel geben, aber kaum noch giftigen Smog.",
+      "stichworte": [
+        "Wetter nicht beeinflussbar",
+        "Inversion",
+        "weniger Schadstoffe",
+        "Kondensationskerne",
+        "Nebel ohne Rauch"
+      ],
+      "erklaerung": "Smog = smoke + fog. Den «fog» kann man nicht verhindern, den «smoke» schon.",
+      "schwierigkeit": 3
+    }
+  ]
+}

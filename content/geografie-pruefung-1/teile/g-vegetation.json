@@ -1,0 +1,671 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-vegetationstypen",
+      "zusammenfassung": "### Die sieben Vegetationstypen und ihre Merkmale\n\nDie Nummern entsprechen den Profilen auf dem Blatt, die Buchstaben den Beschreibungen.\n\n**Tropischer Regenwald** (Profil 3, Beschreibung e)\n- über dem geschlossenen Kronendach (30–40 m) ragen einzelne **Baumriesen** heraus (bis ca. 60 m)\n- Verzweigungen erst im Kronenraum\n- **Epiphyten** (Aufsitzerpflanzen) und **Lianen** (Kletterpflanzen) nutzen den lichtdurchfluteten Kronenraum\n- Strauch- und Krautschicht liegen im **Halbdunkel**\n\n**Savanne** (Profil 5, Beschreibung d)\n- **Grasland mit eingestreuten Bäumen** und Sträuchern\n- feuchtere Gebiete: Gräser bis 3 m hoch in Büschelform, Baum- und Gebüschgruppen\n- trockenere Gebiete: Gräser nur etwa 1,5 m, Bäume (vor allem **sukkulente**, wasserspeichernde, z. B. der Baobab) stehen einzeln\n- trockenste Gebiete: einzelne Grasbüschel, laubarme **Dornsträucher**\n\n**Halbwüste** (Profil 6, Beschreibung b)\n- vor allem **Halbsträucher und Sukkulenten** (= wasserspeichernde Pflanzen)\n- nur noch **verstreut**, bedeckt aber mindestens einen Viertel des Bodens\n\n**Mediterraner Hartlaubwald** (Profil 4, Beschreibung g)\n- **geringe Wuchshöhe**, Bäume stehen relativ **weit auseinander**\n- viele Pflanzen wachsen nur kurz im Frühjahr und Frühsommer\n- Schutz gegen Verdunstung: **wachsartiger Überzug**, Blätter **lederartig dick und hart**\n\n**Sommergrüner Laub- und Mischwald** (Profil 1, Beschreibung c)\n- **mittelhohe Bäume** bilden eine dicht schliessende Schicht\n- darunter **Strauchschicht** und **Krautschicht**\n- **Laubfall jahreszeitlich** (im Herbst)\n\n**Borealer Nadelwald = Taiga** (Profil 7, Beschreibung a)\n- **artenarm**: vor allem immergrüne **Nadelhölzer**, einige kleinblättrige Laubhölzer\n- die Nadeln können die Sommerzeit zur Photosynthese nutzen\n- **Nadeln statt Blätter** (kleinere Blattfläche) und eine **Wachsschicht** verringern die Verdunstung → kein Vertrocknen bei gefrorenem Boden\n\n**Tundra** (Profil 2, Beschreibung f)\n- **Polsterstauden, Flechten und Moose**, sommergrüne Stauden, **Zwergsträucher**\n- kommt mit wenig Sonnenwärme aus\n- **niedriger, dem Boden anschmiegender Wuchs**: spart Energie, verringert die Verdunstung, wenig Widerstand bei Stürmen\n\n### Erkennen auf einen Blick\n\n| Merkmal | Vegetationstyp |\n|---|---|\n| Stockwerkbau, Baumriesen, Lianen, Epiphyten | Tropischer Regenwald |\n| Gras mit einzelnen Bäumen (Schirmbäume, Baobab) | Savanne |\n| verstreute Sukkulenten und Halbsträucher | Halbwüste |\n| niedrige Bäume, weit auseinander, harte Lederblätter | Hartlaubwald |\n| mittelhohe Laubbäume, Laubfall im Herbst | Laub- und Mischwald |\n| dichte, schlanke Nadelbäume | Taiga |\n| Polster, Moose, Flechten, Zwergsträucher | Tundra |\n\n> Viele Merkmale sind **Schutz gegen Verdunstung**: Nadeln mit Wachsschicht (Taiga), Lederblätter mit Wachsüberzug (Hartlaub), niedriger Polsterwuchs (Tundra), Wasserspeicher (Sukkulenten in Halbwüste und Savanne).",
+      "merksaetze": [
+        "Regenwald: Stockwerkbau, Baumriesen über dem Kronendach, Epiphyten und Lianen, unten Halbdunkel.",
+        "Savanne: Grasland mit eingestreuten Bäumen und Sträuchern; je trockener, desto niedriger das Gras.",
+        "Halbwüste: verstreute Halbsträucher und Sukkulenten (wasserspeichernd).",
+        "Hartlaubwald: niedrige Bäume weit auseinander, lederartige Blätter mit Wachsüberzug.",
+        "Laub- und Mischwald: mittelhohe Bäume, Strauch- und Krautschicht, Laubfall jahreszeitlich.",
+        "Taiga: artenarm, immergrüne Nadelhölzer; Nadeln mit Wachsschicht gegen Verdunstung.",
+        "Tundra: Polsterstauden, Flechten, Moose, Zwergsträucher; niedriger, bodennaher Wuchs."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/vegetationsprofile-beschriftet.svg",
+          "alt": "Sieben Vegetationsprofile mit Namen und typischer Wuchshöhe: 1 Laub- und Mischwald (bis 25 m), 2 Tundra (bis 0,2 m), 3 Tropischer Regenwald (bis 50 m), 4 Hartlaubwald (bis 10 m), 5 Savanne (bis 12 m), 6 Halbwüste (bis 0,3 m), 7 Taiga (Nadelwald, bis 25 m).",
+          "legende": "Vegetationsprofile wie auf dem Blatt «Vegetationstypen» (Nummern 1–7)."
+        }
+      ]
+    },
+    {
+      "id": "lz-vegetation-klima",
+      "zusammenfassung": "### Welche Vegetation wächst bei welchem Klimatyp?\n\n| Klimatyp | Vegetationstyp |\n|---|---|\n| Subpolares Klima | **Tundra** |\n| Ozeanisches Klima der «mittleren Breiten» | **Laubwald** |\n| Übergangsklima der «mittleren Breiten» | **Laubwald, zum Teil Mischwald** |\n| Kontinentales Klima der «mittleren Breiten» | **Taiga (Nadelwald), zum Teil Mischwald** |\n| Subtropisches «Mittelmeerklima» | **Hartlaubvegetation** |\n| Subtropisches Wüstenklima | **Halbwüste / Wüste** |\n| Tropisches wechselfeuchtes Klima | **Savanne** |\n| Tropisches immerfeuchtes Klima | **Tropischer Regenwald** |\n\nVon Westen nach Osten (mittlere Breiten): Laubwald → Laub- und Mischwald → Taiga mit Mischwald. Von Norden nach Süden in Afrika: Hartlaub → Wüste → Savanne → Regenwald.\n\n### Warum? Temperatur und Niederschlag bestimmen die Vegetation\n\n- **Wärme:** Pflanzen brauchen genug Wärme zum Wachsen. Im subpolaren Klima (kalte Winter, nur kühle Sommer) reicht es nicht für Wald → **Tundra** mit niedrigen, bodennahen Pflanzen. Im kontinentalen Klima mit kalten Wintern wachsen vor allem **immergrüne Nadelbäume**, die den kurzen warmen Sommer sofort zur Photosynthese nutzen; Nadeln mit Wachsschicht schützen vor dem Vertrocknen, wenn der Boden gefroren ist.\n- **Wasser:** Wo genug Niederschlag fällt und es warm genug ist, wächst Wald. Wird es trockener, wird die Vegetation **niedriger und lückenhafter**: Regenwald (immer feucht) → Savanne (Trockenzeit im Winter: Gräser und einzelne, oft wasserspeichernde Bäume) → Halbwüste/Wüste (fast kein Niederschlag: nur verstreute Sukkulenten und Halbsträucher).\n- **Sommertrockenheit:** Im Mittelmeerklima ist der Sommer heiss und fast trocken. Die **Hartlaubvegetation** schützt sich mit dicken, harten Lederblättern und Wachsüberzug gegen Verdunstung; viele Pflanzen wachsen vor allem im Frühjahr, wenn es noch feucht ist.\n- **Mild und feucht:** Im ozeanischen Klima und im Übergangsklima (genug Niederschlag, warme oder kühle Sommer, nicht zu kalte Winter) wächst sommergrüner **Laubwald**, der im Herbst die Blätter abwirft.\n\n> In den Tropen ist es überall heiss – ob Regenwald, Savanne oder Wüste wächst, entscheidet der **Niederschlag**. In Nordeuropa entscheidet vor allem die **Temperatur** (Tundra ↔ Taiga ↔ Laubwald).",
+      "merksaetze": [
+        "Subpolar – Tundra; ozeanisch – Laubwald; Übergangsklima – Laubwald, z. T. Mischwald; kontinental – Taiga, z. T. Mischwald.",
+        "Mittelmeerklima – Hartlaubvegetation; Wüstenklima – Halbwüste/Wüste; wechselfeucht – Savanne; immerfeucht – Tropischer Regenwald.",
+        "Je trockener, desto niedriger und lückenhafter die Vegetation: Regenwald → Savanne → Halbwüste/Wüste.",
+        "Je kälter, desto niedriger die Vegetation: Laubwald → Taiga → Tundra."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/klimatypen-vegetation.svg",
+          "alt": "Schema von Norden nach Süden mit Klimatyp und Vegetation: Subpolares Klima – Tundra; mittlere Breiten von Westen nach Osten: ozeanisches Klima – Laubwald, Übergangsklima – Laubwald, zum Teil Mischwald, kontinentales Klima – Taiga, zum Teil Mischwald; Mittelmeerklima – Hartlaubvegetation; Wüstenklima – Halbwüste/Wüste; tropisch wechselfeucht – Savanne; tropisch immerfeucht – Tropischer Regenwald.",
+          "legende": "Zu jedem Klimatyp gehört ein Vegetationstyp."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-vt-01",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "zuordnen",
+      "bild": {
+        "src": "bilder/geografie/vegetationsprofile.svg",
+        "alt": "Sieben nummerierte Vegetationsprofile mit typischer Wuchshöhe, ohne Namen: 1 geschlossene Reihe mittelhoher Laubbäume mit einem Nadelbaum, Sträucher darunter (bis 25 m); 2 flache Polster, Flechten und Zwergsträucher am Boden (bis 0,2 m); 3 sehr hohe Bäume in mehreren Stockwerken mit Lianen, einzelne Baumriesen überragen das Kronendach (bis 50 m); 4 niedrige, knorrige Bäume weit auseinander, dazwischen Sträucher (bis 10 m); 5 Grasland mit einzelnen Bäumen: Schirmbaum, Baobab, Palme (bis 12 m); 6 vereinzelte Sukkulenten und Halbsträucher mit viel offenem Boden (bis 0,3 m); 7 dicht stehende, schlanke Nadelbäume (bis 25 m)."
+      },
+      "frage": "Ordne jedem Profil (1–7) den richtigen Vegetationstyp zu.",
+      "paare": [
+        {
+          "links": "Profil 1",
+          "rechts": "Laub- und Mischwald"
+        },
+        {
+          "links": "Profil 2",
+          "rechts": "Tundra"
+        },
+        {
+          "links": "Profil 3",
+          "rechts": "Tropischer Regenwald"
+        },
+        {
+          "links": "Profil 4",
+          "rechts": "Hartlaubwald"
+        },
+        {
+          "links": "Profil 5",
+          "rechts": "Savanne"
+        },
+        {
+          "links": "Profil 6",
+          "rechts": "Halbwüste"
+        },
+        {
+          "links": "Profil 7",
+          "rechts": "Taiga"
+        }
+      ],
+      "erklaerung": "1 mittelhohe Laubbäume mit Strauchschicht = Laub- und Mischwald; 2 flache Polster = Tundra; 3 Stockwerke, Baumriesen, Lianen = Regenwald; 4 niedrige Bäume weit auseinander = Hartlaubwald; 5 Gras mit einzelnen Bäumen = Savanne; 6 verstreute Sukkulenten = Halbwüste; 7 dichte Nadelbäume = Taiga.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vt-02",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "zuordnen",
+      "frage": "Ordne jedes Merkmal dem Vegetationstyp zu, für den es typisch ist.",
+      "paare": [
+        {
+          "links": "Epiphyten und Lianen im Kronenraum",
+          "rechts": "Tropischer Regenwald"
+        },
+        {
+          "links": "Grasland mit eingestreuten Bäumen und Sträuchern",
+          "rechts": "Savanne"
+        },
+        {
+          "links": "verstreute Halbsträucher und Sukkulenten",
+          "rechts": "Halbwüste"
+        },
+        {
+          "links": "lederartig dicke, harte Blätter mit Wachsüberzug",
+          "rechts": "Hartlaubwald"
+        },
+        {
+          "links": "jahreszeitlicher Laubfall, Strauch- und Krautschicht",
+          "rechts": "Laub- und Mischwald"
+        },
+        {
+          "links": "immergrüne Nadeln mit Wachsschicht",
+          "rechts": "Taiga"
+        },
+        {
+          "links": "Polsterstauden, Flechten und Moose",
+          "rechts": "Tundra"
+        }
+      ],
+      "erklaerung": "Das sind die Kernmerkmale aus den Beschreibungen a–g auf dem Blatt «Vegetationstypen».",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-03",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "einfachwahl",
+      "frage": "«Über das geschlossene Kronendach ragen einzelne Bäume heraus. Aufsitzerpflanzen und Kletterpflanzen nutzen den lichtdurchfluteten Kronenraum. Strauch- und Krautschicht liegen im Halbdunkel.» Welcher Vegetationstyp ist beschrieben?",
+      "optionen": [
+        "Tropischer Regenwald",
+        "Laub- und Mischwald",
+        "Savanne",
+        "Taiga"
+      ],
+      "richtig": 0,
+      "erklaerung": "Baumriesen über dem Kronendach, Epiphyten (Aufsitzerpflanzen), Lianen (Kletterpflanzen) und Halbdunkel am Boden: tropischer Regenwald (Beschreibung e).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-04",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "einfachwahl",
+      "frage": "«Diese Vegetation ist ziemlich artenarm. Die Verminderung der Blattfläche und eine Wachsschicht verringern die Verdunstung. So können die Bäume bei gefrorenem Boden nicht vertrocknen.» Welcher Vegetationstyp ist beschrieben?",
+      "optionen": [
+        "Laub- und Mischwald",
+        "Taiga",
+        "Hartlaubwald",
+        "Tundra"
+      ],
+      "richtig": 1,
+      "erklaerung": "Verminderte Blattfläche = Nadeln, dazu eine Wachsschicht und gefrorener Boden: borealer Nadelwald, die Taiga (Beschreibung a).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-05",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "einfachwahl",
+      "frage": "«Geringe Wuchshöhe, verhältnismässig weiter Abstand der Bäume. Viele Pflanzen haben nur eine kurze Vegetationsdauer im Frühjahr und Frühsommer. Ein wachsartiger Überzug der Blätter schützt gegen starke Verdunstung.» Welcher Vegetationstyp ist beschrieben?",
+      "optionen": [
+        "Halbwüste",
+        "Taiga",
+        "Hartlaubwald",
+        "Savanne"
+      ],
+      "richtig": 2,
+      "erklaerung": "Niedrige, weit auseinanderstehende Bäume, Wachstum vor allem im Frühjahr und Blätter mit Wachsüberzug (dadurch lederartig dick und hart): mediterraner Hartlaubwald (Beschreibung g). Die Taiga hat zwar auch eine Wachsschicht, aber dicht stehende Nadelbäume; in Savanne und Halbwüste prägen Gras bzw. verstreute Sukkulenten das Bild.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vt-06",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "einfachwahl",
+      "frage": "«Der niedrige, sich dem Boden anschmiegende Wuchs spart Energie, verringert die Verdunstung und gibt bei Stürmen wenig Widerstand.» Zu welchem Vegetationstyp passt dieser Satz?",
+      "optionen": [
+        "Halbwüste",
+        "Savanne",
+        "Hartlaubwald",
+        "Tundra"
+      ],
+      "richtig": 3,
+      "erklaerung": "Bodennaher Polsterwuchs mit Flechten, Moosen und Zwergsträuchern ist typisch für die Tundra (Beschreibung f).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-07",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "einfachwahl",
+      "frage": "«In trockeneren Gebieten werden die Gräser nur etwa 1,5 m hoch; die Bäume stehen häufig einzeln in ziemlich regelmässigen Abständen.» Welcher Vegetationstyp ist beschrieben?",
+      "optionen": [
+        "Savanne",
+        "Halbwüste",
+        "Hartlaubwald",
+        "Tropischer Regenwald"
+      ],
+      "richtig": 0,
+      "erklaerung": "Grasland mit einzeln stehenden Bäumen: Savanne (Beschreibung d). In der Halbwüste gibt es kein geschlossenes Grasland, sondern verstreute Halbsträucher und Sukkulenten.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-08",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "wahrfalsch",
+      "frage": "In der Taiga wachsen **ausschliesslich** Nadelbäume.",
+      "richtig": false,
+      "erklaerung": "Falsch: Laut Beschreibung gibt es neben den immergrünen Nadelhölzern auch einige kleinblättrige Laubhölzer. Die Taiga ist aber artenarm.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vt-09",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "wahrfalsch",
+      "frage": "Im tropischen Regenwald liegen Strauch- und Krautschicht im **Halbdunkel**.",
+      "richtig": true,
+      "erklaerung": "Richtig: Das dichte Kronendach fängt das Licht ab. Deshalb wachsen Epiphyten und Lianen oben im lichtdurchfluteten Kronenraum.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-10",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "wahrfalsch",
+      "frage": "In der Halbwüste ist der Boden vollständig ohne Pflanzen.",
+      "richtig": false,
+      "erklaerung": "Falsch: Die Vegetation ist nur noch verstreut vorhanden, bedeckt aber mindestens einen Viertel des Bodens (Halbsträucher und Sukkulenten). Erst in der Vollwüste fehlt sie fast ganz.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-11",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Merkmale dienen laut den Beschreibungen dazu, die **Verdunstung zu verringern**?",
+      "optionen": [
+        "niedriger, dem Boden anschmiegender Wuchs (Tundra)",
+        "Lianen, die zum Licht klettern (Regenwald)",
+        "Baumriesen, die das Kronendach überragen (Regenwald)",
+        "dicht schliessende Schicht mittelhoher Bäume (Laubwald)",
+        "Nadeln mit Wachsschicht (Taiga)",
+        "lederartige Blätter mit wachsartigem Überzug (Hartlaubwald)"
+      ],
+      "richtig": [
+        0,
+        4,
+        5
+      ],
+      "erklaerung": "Nadeln mit Wachsschicht, Lederblätter mit Wachsüberzug und bodennaher Wuchs verringern die Verdunstung. Lianen und Baumriesen sind Anpassungen an den Kampf ums Licht im Regenwald, nicht an Trockenheit.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vt-12",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Pflanzen sind typisch für die **Tundra**?",
+      "optionen": [
+        "hohe Gräser in Büschelform",
+        "Polsterstauden",
+        "Flechten und Moose",
+        "Zwergsträucher",
+        "Sukkulenten",
+        "Lianen"
+      ],
+      "richtig": [
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Tundra: Polsterstauden, Flechten, Moose, sommergrüne Stauden und Zwergsträucher. Sukkulenten gehören zu Halbwüste und Savanne, Lianen zum Regenwald, hohe Büschelgräser zur Savanne.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-13",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Vegetationstypen nach ihrer **typischen Wuchshöhe**: von der höchsten zur niedrigsten.",
+      "elemente": [
+        "Tropischer Regenwald",
+        "Laub- und Mischwald",
+        "Hartlaubwald",
+        "Tundra"
+      ],
+      "erklaerung": "Regenwald mit Baumriesen weit über dem Kronendach – Laub- und Mischwald mit mittelhohen Bäumen – Hartlaubwald mit geringer Wuchshöhe – Tundra mit Pflanzen dicht am Boden.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vt-14",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "kurzantwort",
+      "frage": "Wie heissen die **Aufsitzerpflanzen**, die im Regenwald auf den Ästen im Kronenraum wachsen? (Fachbegriff)",
+      "akzeptiert": [
+        "Epiphyten",
+        "Epiphyt",
+        "die Epiphyten"
+      ],
+      "erklaerung": "**Epiphyten** sind Aufsitzerpflanzen; sie wachsen auf anderen Pflanzen, um ans Licht im Kronenraum zu kommen. Die Kletterpflanzen heissen Lianen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-15",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "kurzantwort",
+      "frage": "Wie nennt man **wasserspeichernde Pflanzen**, wie sie in Halbwüste und Savanne vorkommen? (Fachbegriff)",
+      "akzeptiert": [
+        "Sukkulenten",
+        "Sukkulente",
+        "sukkulente Pflanzen",
+        "die Sukkulenten"
+      ],
+      "erklaerung": "**Sukkulenten** speichern Wasser in Stamm, Blättern oder Wurzeln, zum Beispiel Kakteen oder der Baobab in der Savanne.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-16",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "kurzantwort",
+      "frage": "Welcher andere Name steht auf dem Blatt für den **borealen Nadelwald**? (ein Wort)",
+      "akzeptiert": [
+        "Taiga",
+        "die Taiga"
+      ],
+      "erklaerung": "Der boreale Nadelwald heisst auch **Taiga**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vt-17",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "offen",
+      "frage": "Beschreibe den **Aufbau (Stockwerkbau)** des tropischen Regenwalds von oben nach unten.",
+      "musterloesung": "Zuoberst ragen einzelne Baumriesen (bis ca. 60 m) über das geschlossene Kronendach. Darunter liegt die geschlossene Baumschicht (30–40 m); Verzweigungen gibt es erst im Kronenraum. Im lichtdurchfluteten Kronenraum wachsen Epiphyten (Aufsitzerpflanzen) und Lianen (Kletterpflanzen). Darunter folgen Strauch- und Krautschicht, die im Halbdunkel liegen.",
+      "stichworte": [
+        "Baumriesen über dem Kronendach",
+        "geschlossenes Kronendach",
+        "Epiphyten und Lianen im Kronenraum",
+        "Strauch- und Krautschicht im Halbdunkel"
+      ],
+      "erklaerung": "Die genauen Höhen musst du nicht wissen – wichtig sind die Stockwerke und warum es unten dunkel ist.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vt-18",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "offen",
+      "frage": "Beschreibe die **Savanne** und erkläre, wie sie sich von **feuchteren zu trockeneren** Gebieten verändert.",
+      "musterloesung": "Die Savanne ist Grasland mit eingestreuten Baum- und Strauchbeständen. In feuchteren Gebieten wachsen hohe Gräser in Büschelform, durchsetzt von Baum- und Gebüschgruppen. In trockeneren Gebieten sind die Gräser niedriger, die Bäume (oft sukkulent, also wasserspeichernd) stehen einzeln. In den trockensten Gebieten löst sich die Grasdecke in einzelne Grasbüschel auf, und laubarme Dornsträucher bilden ein dichtes Gestrüpp.",
+      "stichworte": [
+        "Grasland mit eingestreuten Bäumen",
+        "feucht: hohe Büschelgräser, Baumgruppen",
+        "trockener: niedrigere Gräser, einzelne Bäume",
+        "am trockensten: Grasbüschel, Dornsträucher"
+      ],
+      "erklaerung": "Je weniger Niederschlag, desto niedriger das Gras und desto lockerer die Bäume – die Savanne leitet zur Halbwüste über.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-vt-19",
+      "lernzielId": "lz-vegetationstypen",
+      "typ": "offen",
+      "frage": "Auf einem Ferienfoto siehst du **niedrige, knorrige Bäume**, die **weit auseinander** stehen. Ihre Blätter sind **dick, hart und glänzend**. Welcher Vegetationstyp ist es? Begründe mit zwei Merkmalen.",
+      "musterloesung": "Mediterraner Hartlaubwald (Hartlaubvegetation). Begründung: geringe Wuchshöhe und weiter Abstand der Bäume; die Blätter sind durch einen wachsartigen Überzug lederartig dick und hart – ein Schutz gegen starke Verdunstung im heissen, trockenen Sommer.",
+      "stichworte": [
+        "Hartlaubwald",
+        "geringe Wuchshöhe, weiter Abstand",
+        "lederartige Blätter mit Wachsüberzug",
+        "Schutz gegen Verdunstung"
+      ],
+      "erklaerung": "Der Glanz der Blätter kommt vom wachsartigen Überzug. Nadeln hätte die Taiga, Gras mit einzelnen Bäumen die Savanne.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-vk-01",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Klimatyp den Vegetationstyp zu, der dort vorkommt.",
+      "paare": [
+        {
+          "links": "Subpolares Klima",
+          "rechts": "Tundra"
+        },
+        {
+          "links": "Ozeanisches Klima",
+          "rechts": "Laubwald"
+        },
+        {
+          "links": "Übergangsklima",
+          "rechts": "Laubwald, zum Teil Mischwald"
+        },
+        {
+          "links": "Kontinentales Klima",
+          "rechts": "Taiga (Nadelwald), zum Teil Mischwald"
+        },
+        {
+          "links": "Mittelmeerklima",
+          "rechts": "Hartlaubvegetation"
+        },
+        {
+          "links": "Wüstenklima",
+          "rechts": "Halbwüste/Wüste"
+        },
+        {
+          "links": "Tropisch wechselfeucht",
+          "rechts": "Savanne"
+        },
+        {
+          "links": "Tropisch immerfeucht",
+          "rechts": "Tropischer Regenwald"
+        }
+      ],
+      "erklaerung": "Das ist die Zuordnung vom Blatt «Vegetationstypen, Seite 3». In den mittleren Breiten geht der Laubwald von Westen nach Osten über Mischwald in die Taiga über.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vk-02",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "einfachwahl",
+      "frage": "Bei welchem Klimatyp kommt **Hartlaubvegetation** vor?",
+      "optionen": [
+        "Ozeanisches Klima",
+        "Tropisches wechselfeuchtes Klima",
+        "Subtropisches Mittelmeerklima",
+        "Subtropisches Wüstenklima"
+      ],
+      "richtig": 2,
+      "erklaerung": "Hartlaubvegetation gehört zum Mittelmeerklima: Die Lederblätter schützen im heissen, fast trockenen Sommer vor Verdunstung.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vk-03",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "einfachwahl",
+      "frage": "Welche Vegetation gehört zum **tropischen wechselfeuchten Klima**?",
+      "optionen": [
+        "Tropischer Regenwald",
+        "Halbwüste/Wüste",
+        "Hartlaubvegetation",
+        "Savanne"
+      ],
+      "richtig": 3,
+      "erklaerung": "Wechselfeucht (Regen im Sommer, trockener Winter) – Savanne. Der Regenwald braucht das ganze Jahr viel Niederschlag (immerfeucht).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vk-04",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "einfachwahl",
+      "frage": "Welche Vegetation ist typisch für das **kontinentale Klima** der mittleren Breiten?",
+      "optionen": [
+        "Taiga (Nadelwald), zum Teil Mischwald",
+        "Laubwald, zum Teil Mischwald",
+        "Tundra",
+        "Hartlaubvegetation"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kontinentales Klima (kalte Winter, warme Sommer) – Taiga, zum Teil Mischwald. «Laubwald, zum Teil Mischwald» gehört zum Übergangsklima, die Tundra zum subpolaren Klima, die Hartlaubvegetation zum Mittelmeerklima.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vk-05",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "mehrfachwahl",
+      "frage": "Bei welchen Klimatypen kommt **(zum Teil) Mischwald** vor?",
+      "optionen": [
+        "Kontinentales Klima",
+        "Ozeanisches Klima",
+        "Subpolares Klima",
+        "Mittelmeerklima",
+        "Übergangsklima"
+      ],
+      "richtig": [
+        0,
+        4
+      ],
+      "erklaerung": "Übergangsklima: Laubwald, zum Teil Mischwald. Kontinentales Klima: Taiga, zum Teil Mischwald. Beim ozeanischen Klima steht nur Laubwald, beim subpolaren Tundra.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vk-06",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "mehrfachwahl",
+      "frage": "Bei welchen Klimatypen wächst **Laubwald**?",
+      "optionen": [
+        "Tropisches immerfeuchtes Klima",
+        "Ozeanisches Klima",
+        "Übergangsklima",
+        "Kontinentales Klima",
+        "Mittelmeerklima"
+      ],
+      "richtig": [
+        1,
+        2
+      ],
+      "erklaerung": "Laubwald wächst im ozeanischen Klima und (zum Teil mit Mischwald) im Übergangsklima. Im kontinentalen Klima dominiert die Taiga, im Mittelmeerklima die Hartlaubvegetation, im immerfeuchten Klima der tropische Regenwald.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vk-07",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "wahrfalsch",
+      "frage": "Der tropische Regenwald wächst im tropischen **wechselfeuchten** Klima.",
+      "richtig": false,
+      "erklaerung": "Falsch: Der Regenwald braucht das ganze Jahr viel Niederschlag – er gehört zum tropischen **immerfeuchten** Klima. Im wechselfeuchten Klima wächst die Savanne.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vk-08",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "wahrfalsch",
+      "frage": "Die Tundra gehört zum subpolaren Klima.",
+      "richtig": true,
+      "erklaerung": "Richtig: Subpolares Klima (kalte Winter, kühle Sommer, ziemlich wenig Niederschlag) – Tundra.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vk-09",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "wahrfalsch",
+      "frage": "Savanne und Regenwald haben ähnliche Temperaturen. Dass dort unterschiedliche Vegetation wächst, liegt am **Niederschlag**.",
+      "richtig": true,
+      "erklaerung": "Richtig: Beide tropischen Klimatypen sind das ganze Jahr sehr warm bis heiss. Immerfeucht (viel Niederschlag das ganze Jahr) → Regenwald; wechselfeucht (trockener Winter) → Savanne.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vk-10",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "einfachwahl",
+      "frage": "Ein Ort ist das ganze Jahr heiss. Niederschlag fällt nur während einiger Sommermonate, im Winter ist es trocken. Welche Vegetation erwartest du?",
+      "optionen": [
+        "Hartlaubvegetation",
+        "Taiga",
+        "Savanne",
+        "Tropischer Regenwald"
+      ],
+      "richtig": 2,
+      "erklaerung": "Ganzjährig heiss mit Sommerregen = tropisch wechselfeucht → Savanne. Wegen der Trockenzeit reicht das Wasser nicht für einen geschlossenen Regenwald.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vk-11",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "einfachwahl",
+      "frage": "Ein Ort hat milde, feuchte Winter und heisse, fast trockene Sommer. Welche Vegetation erwartest du?",
+      "optionen": [
+        "Laubwald",
+        "Savanne",
+        "Halbwüste/Wüste",
+        "Hartlaubvegetation"
+      ],
+      "richtig": 3,
+      "erklaerung": "Milde Winter mit Niederschlag und trockene, heisse Sommer = Mittelmeerklima → Hartlaubvegetation, die sich mit Lederblättern gegen die Sommertrockenheit schützt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vk-12",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "einfachwahl",
+      "ergaenzt": true,
+      "frage": "Warum wächst im **subpolaren Klima** kein Wald, obwohl es dort Niederschlag gibt?",
+      "optionen": [
+        "Es ist zu kalt: Auch der Sommer ist nur kühl.",
+        "Im Sommer fällt gar kein Niederschlag.",
+        "Es ist das ganze Jahr zu heiss für Bäume.",
+        "Der Niederschlag fällt nur im Winter, der Sommer ist trocken."
+      ],
+      "richtig": 0,
+      "erklaerung": "Im subpolaren Klima sind die Winter kalt und die Sommer nur kühl. Die Pflanzen der Tundra kommen mit wenig Sonnenwärme aus und wachsen niedrig am Boden. Dass die Sommerwärme für Bäume nicht reicht, ist eine Ergänzung zum Blatt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vk-13",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "einfachwahl",
+      "frage": "Was begrenzt das Pflanzenwachstum im **subtropischen Wüstenklima** am stärksten?",
+      "optionen": [
+        "der gefrorene Boden",
+        "der fehlende Niederschlag",
+        "die kalten Winter",
+        "der Lichtmangel am Boden"
+      ],
+      "richtig": 1,
+      "erklaerung": "Im Wüstenklima fällt fast kein oder gar kein Niederschlag. Wärme ist genug vorhanden (ziemlich warme Winter, heisse Sommer) – es fehlt das Wasser. Darum wachsen nur verstreut Sukkulenten und Halbsträucher.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vk-14",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Vegetationstypen von **Nordeuropa bis zum Äquator** in Afrika (für die mittleren Breiten: Übergangsklima wie in Bern).",
+      "elemente": [
+        "Tundra",
+        "Laubwald, zum Teil Mischwald",
+        "Hartlaubvegetation",
+        "Halbwüste/Wüste",
+        "Savanne",
+        "Tropischer Regenwald"
+      ],
+      "erklaerung": "Subpolar (Tundra) – Übergangsklima (Laub- und Mischwald) – Mittelmeerklima (Hartlaub) – Wüstenklima (Halbwüste/Wüste) – wechselfeucht (Savanne) – immerfeucht (Regenwald).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vk-15",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "kurzantwort",
+      "frage": "Welche Vegetation wächst im **tropischen immerfeuchten Klima**?",
+      "akzeptiert": [
+        "tropischer Regenwald",
+        "Regenwald",
+        "der tropische Regenwald",
+        "der Regenwald",
+        "Tropenwald",
+        "tropische Regenwälder"
+      ],
+      "erklaerung": "Im immerfeuchten Klima (das ganze Jahr heiss und viel Niederschlag) wächst der **tropische Regenwald**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vk-16",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "kurzantwort",
+      "frage": "Welcher Vegetationstyp gehört zum **subpolaren Klima**? (ein Wort)",
+      "akzeptiert": [
+        "Tundra",
+        "die Tundra"
+      ],
+      "erklaerung": "Subpolares Klima – **Tundra**: Polsterstauden, Flechten, Moose und Zwergsträucher.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-vk-17",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "offen",
+      "frage": "Erkläre, warum im **Mittelmeerklima** Hartlaubvegetation wächst. Beziehe dich auf Temperatur und Niederschlag.",
+      "musterloesung": "Im Mittelmeerklima sind die Winter mild und relativ feucht, die Sommer warm bis heiss und fast trocken. Die Pflanzen müssen die trockene, heisse Zeit überstehen: Die Hartlaubgewächse schützen sich mit einem wachsartigen Überzug, ihre Blätter sind lederartig dick und hart. So verdunsten sie wenig Wasser. Viele Pflanzen wachsen vor allem im Frühjahr und Frühsommer, wenn noch genug Wasser da ist.",
+      "stichworte": [
+        "milde, feuchte Winter",
+        "heisse, trockene Sommer",
+        "Lederblätter mit Wachsüberzug",
+        "Schutz gegen Verdunstung",
+        "Wachstum im Frühjahr"
+      ],
+      "erklaerung": "Die Vegetation passt sich an den knappsten Faktor an – im Mittelmeerklima ist das Wasser im Sommer.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-vk-18",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "offen",
+      "frage": "Von Kisangani über Niamey nach Assuan wechselt die Vegetation von **Regenwald** über **Savanne** zu **Halbwüste/Wüste**. Erkläre diese Abfolge mit Temperatur und Niederschlag.",
+      "musterloesung": "Die Temperatur ist überall hoch (sehr warm bis heiss) – sie erklärt den Wechsel nicht. Entscheidend ist der Niederschlag: In Kisangani (immerfeucht) fällt das ganze Jahr viel Niederschlag → dichter, hoher Regenwald. In Niamey (wechselfeucht) fällt Niederschlag nur im Sommer, im Winter ist es trocken → Savanne: Gras mit einzelnen, oft wasserspeichernden Bäumen. In Assuan (Wüstenklima) fällt fast kein Niederschlag → Halbwüste/Wüste mit verstreuten Sukkulenten und Halbsträuchern. Je weniger Niederschlag, desto niedriger und lückenhafter die Vegetation.",
+      "stichworte": [
+        "Temperatur überall hoch",
+        "Niederschlag entscheidet",
+        "immerfeucht → Regenwald",
+        "wechselfeucht → Savanne",
+        "fast kein Niederschlag → Wüste",
+        "je trockener, desto lückenhafter"
+      ],
+      "erklaerung": "Gleiche Temperatur, unterschiedlicher Niederschlag: ein klassisches Beispiel dafür, wie das Wasser die Vegetation bestimmt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-vk-19",
+      "lernzielId": "lz-vegetation-klima",
+      "typ": "offen",
+      "frage": "Erkläre, wie die Nadelbäume der **Taiga** an das **kontinentale Klima** (kalte Winter, warme Sommer) angepasst sind.",
+      "musterloesung": "Die Nadelbäume sind immergrün: Ihre Nadeln sind schon da, sobald es warm wird, und können die Sommerzeit sofort zur Photosynthese nutzen. Die Blattfläche ist zu Nadeln verkleinert, und eine Wachsschicht über der Blattoberhaut verringert die Verdunstung. So vertrocknen die Bäume im Winter nicht, wenn der Boden gefroren ist und sie kein Wasser aufnehmen können.",
+      "stichworte": [
+        "immergrün",
+        "Sommer für Photosynthese nutzen",
+        "Nadeln = kleine Blattfläche",
+        "Wachsschicht",
+        "gefrorener Boden, kein Vertrocknen"
+      ],
+      "erklaerung": "Die Anpassungen stehen in Beschreibung a. Der gefrorene Boden im Winter wirkt für den Baum wie Trockenheit: Er kann kein Wasser aufnehmen.",
+      "schwierigkeit": 3
+    }
+  ]
+}

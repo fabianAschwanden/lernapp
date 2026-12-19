@@ -1,0 +1,476 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-atm-aufbau",
+      "zusammenfassung": "### Stockwerke der Atmosphäre\n\nDie Atmosphäre ist wie ein Haus mit Stockwerken aufgebaut. Von unten nach oben:\n\n1. **Troposphäre** – die unterste Schicht, direkt über dem Boden (mit der Grundschicht ganz unten). Hier liegt sogar der Gipfel des Mount Everest.\n2. **Stratosphäre** – unten kalt (kalte Stratosphäre), oben wärmer (warme Stratosphäre). Hier liegt die **Ozonschicht**.\n3. **Mesosphäre**\n4. **Thermosphäre** – hier zeigen sich Polarlichter.\n5. **Exosphäre** – die äusserste Schicht, sie geht ohne klare Grenze in den Weltraum über.\n\n> Merksatz für die Reihenfolge: **T**ropo – **S**trato – **M**eso – **T**hermo – **E**xo.\n\n### Grenzschichten («Pausen»)\n\nZwischen den Schichten liegen Grenzschichten. Sie heissen wie die Schicht **darunter**, mit der Endung «-pause»:\n\n- **Tropopause**: zwischen Troposphäre und Stratosphäre\n- **Stratopause**: zwischen Stratosphäre und Mesosphäre\n- **Mesopause**: zwischen Mesosphäre und Thermosphäre\n\nAn jeder Pause **ändert sich der Temperaturverlauf** (Knick in der Temperaturkurve).\n\n### Ozonschicht\n\nDie Ozonschicht (im Schema «Ozonosphäre») liegt in der **Stratosphäre**. Sie wirkt als **UV-Sperre**: Sie hält einen grossen Teil der gefährlichen UV-Strahlung der Sonne zurück.\n\n### Temperatur mit der Höhe\n\n- **Troposphäre:** Die Temperatur **nimmt nach oben ab** – oben an der Tropopause ist es eisig kalt.\n- **Untere Stratosphäre:** Die Temperatur **bleibt etwa gleich** kalt.\n- **Obere Stratosphäre:** Die Temperatur **nimmt zu** – an der Stratopause ist es etwa so warm wie am Gefrierpunkt.\n- **Mesosphäre:** Die Temperatur **nimmt wieder ab** – an der Mesopause ist es am kältesten.\n- **Thermosphäre:** Die Temperatur **steigt sehr stark an**.\n\n> Die Temperatur nimmt also nicht einfach gleichmässig ab: Sie wechselt im Zickzack – ab, gleich/zu, ab, stark zu.\n\n### Warum? (ergänzt)\n\nDiese Erklärungen stehen nicht auf dem Schema (Lückentext fehlt) – vergleiche mit deinem Blatt:\n\n- Die Troposphäre wird vor allem **vom erwärmten Erdboden her** geheizt. Je weiter weg vom Boden, desto kälter.\n- In der Stratosphäre **nimmt das Ozon UV-Strahlung auf** und wandelt sie in Wärme um. Darum wird es dort nach oben wärmer.\n- In der Troposphäre spielt sich das **Wetter** ab (Wolken, Niederschlag).",
+      "merksaetze": [
+        "Von unten nach oben: Troposphäre – Stratosphäre – Mesosphäre – Thermosphäre – Exosphäre.",
+        "Die Pausen heissen wie die Schicht darunter: Tropopause, Stratopause, Mesopause.",
+        "Die Ozonschicht liegt in der Stratosphäre und ist eine UV-Sperre.",
+        "Temperatur nach oben: Troposphäre ab, Stratosphäre zuerst gleich, dann zu, Mesosphäre ab, Thermosphäre stark zu."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/atmosphaere-aufbau.svg",
+          "alt": "Schema der Atmosphäre mit den Schichten Troposphäre, Stratosphäre, Mesosphäre, Thermosphäre und Exosphäre von unten nach oben, dazwischen gestrichelt Tropopause, Stratopause und Mesopause. In der Stratosphäre ist die Ozonschicht eingezeichnet. Rechts eine Temperaturkurve: in der Troposphäre abnehmend, in der Stratosphäre zuerst gleichbleibend und dann zunehmend, in der Mesosphäre abnehmend, in der Thermosphäre stark ansteigend.",
+          "legende": "Stockwerkbau der Atmosphäre mit Temperaturkurve (Höhe nicht massstäblich)."
+        }
+      ]
+    },
+    {
+      "id": "lz-atm-zusammensetzung",
+      "zusammenfassung": "### Die Gashülle der Erde\n\nDie Erde ist von einer Gashülle umgeben, der **Atmosphäre**. Sie hat nach oben **keine klare Grenze**. Auf Meereshöhe besteht die Luft aus diesen Gasen – geordnet vom grössten zum kleinsten Anteil:\n\n1. **Stickstoff** (N₂) – mit Abstand am meisten, gut drei Viertel der Luft\n2. **Sauerstoff** (O₂) – etwa ein Fünftel\n3. **Wasserdampf** (H₂O) – im Durchschnitt wenig, die Menge **schwankt aber stark**\n4. **Argon** (Ar) – ein Edelgas, knapp ein Prozent\n5. **Spurengase** – nur winzige Mengen. Das **häufigste Spurengas ist Kohlendioxid** (CO₂). Weitere Spurengase sind Edelgase (Neon, Helium, Krypton, Xenon), Ozon und andere.\n\n> Reihenfolge: **Stickstoff > Sauerstoff > Wasserdampf > Argon > Kohlendioxid**. Stickstoff und Sauerstoff zusammen machen fast die ganze Luft aus.\n\n### Aerosole\n\nZusätzlich schweben in der Luft **Aerosole**. Das sind «Verunreinigungen» der Luft aus **natürlichen oder künstlichen Quellen**:\n\n- **Staub** aus Wüsten, Vulkanen, Städten und Industriegebieten. Er kann sich lange in der Luft halten und weit verfrachtet werden.\n- **Rauch** (Kohleteilchen, Dämpfe, ölige Bestandteile) von Vulkanausbrüchen, Waldbränden, Industrie und Heizungen.\n- **Mikroorganismen** wie Pollen, Bakterien und Pilzsporen.\n\n### Aerosole und Wolken\n\nAerosole wirken als **Kondensationskerne**: An ihnen geht der Wasserdampf leichter vom **gasförmigen in den flüssigen Zustand** über (Kondensation). So entstehen winzige Tröpfchen – Aerosole **verstärken die Wolkenbildung**.\n\n> Ohne Aerosole hätte der Wasserdampf kaum etwas, woran er kondensieren kann.",
+      "merksaetze": [
+        "Stickstoff > Sauerstoff > Wasserdampf > Argon > Kohlendioxid.",
+        "Kohlendioxid ist das häufigste Spurengas.",
+        "Der Wasserdampfanteil schwankt stark.",
+        "Aerosole sind Staub, Rauch und Mikroorganismen aus natürlichen oder künstlichen Quellen.",
+        "Aerosole sind Kondensationskerne und verstärken die Wolkenbildung."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/luft-zusammensetzung.svg",
+          "alt": "Kreisdiagramm der Luft: Stickstoff etwa 77 Prozent, Sauerstoff etwa 21 Prozent. Eine Lupe zeigt den kleinen Rest: Wasserdampf etwa 1 Prozent, schwankend, Argon knapp 1 Prozent und Spurengase etwa 0,1 Prozent, vor allem Kohlendioxid, Edelgase und Ozon. Dazu kommen Aerosole wie Staub, Rauch und Pollen.",
+          "legende": "Zusammensetzung der Luft auf Meereshöhe (Volumenanteile, gerundet)."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-atm-01",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Schichten der Atmosphäre **von unten nach oben**.",
+      "elemente": ["Troposphäre", "Stratosphäre", "Mesosphäre", "Thermosphäre", "Exosphäre"],
+      "erklaerung": "Von unten nach oben: Troposphäre – Stratosphäre – Mesosphäre – Thermosphäre – Exosphäre. Eselsbrücke: T – S – M – T – E.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-02",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "reihenfolge",
+      "frage": "Ordne Schichten und Grenzschichten **vom Boden aufwärts**.",
+      "elemente": ["Troposphäre", "Tropopause", "Stratosphäre", "Stratopause", "Mesosphäre", "Mesopause", "Thermosphäre"],
+      "erklaerung": "Jede Pause liegt direkt **über** der gleichnamigen Schicht: Troposphäre → Tropopause → Stratosphäre → Stratopause → Mesosphäre → Mesopause → Thermosphäre.",
+      "schwierigkeit": 2,
+      "tipp": "Eine Pause heisst wie die Schicht darunter."
+    },
+    {
+      "id": "f-atm-03",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "zuordnen",
+      "frage": "Benenne die nummerierten Schichten 1 bis 5 im Schema.",
+      "bild": {
+        "src": "bilder/geografie/atmosphaere-aufbau-nummeriert.svg",
+        "alt": "Schema der Atmosphäre mit fünf übereinanderliegenden Schichten, von unten nach oben mit 1 bis 5 nummeriert, dazwischen gestrichelte Grenzlinien A, B und C, in Schicht 2 ein Feld 6. Rechts eine Temperaturkurve."
+      },
+      "paare": [
+        { "links": "1", "rechts": "Troposphäre" },
+        { "links": "2", "rechts": "Stratosphäre" },
+        { "links": "3", "rechts": "Mesosphäre" },
+        { "links": "4", "rechts": "Thermosphäre" },
+        { "links": "5", "rechts": "Exosphäre" }
+      ],
+      "erklaerung": "1 Troposphäre (unten, am Boden), 2 Stratosphäre (mit der Ozonschicht), 3 Mesosphäre, 4 Thermosphäre (Temperatur steigt stark), 5 Exosphäre (Übergang in den Weltraum).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-04",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "zuordnen",
+      "frage": "Benenne die Grenzschichten A, B, C und das Feld 6 im Schema.",
+      "bild": {
+        "src": "bilder/geografie/atmosphaere-aufbau-nummeriert.svg",
+        "alt": "Schema der Atmosphäre mit fünf übereinanderliegenden Schichten, von unten nach oben mit 1 bis 5 nummeriert, dazwischen gestrichelte Grenzlinien A, B und C, in Schicht 2 ein Feld 6. Rechts eine Temperaturkurve."
+      },
+      "paare": [
+        { "links": "A", "rechts": "Tropopause" },
+        { "links": "B", "rechts": "Stratopause" },
+        { "links": "C", "rechts": "Mesopause" },
+        { "links": "6", "rechts": "Ozonschicht" }
+      ],
+      "erklaerung": "A liegt über der Troposphäre (Tropopause), B über der Stratosphäre (Stratopause), C über der Mesosphäre (Mesopause). Feld 6 in der Stratosphäre ist die Ozonschicht, die UV-Sperre.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-05",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "einfachwahl",
+      "frage": "In welcher Schicht der Atmosphäre liegt die Ozonschicht?",
+      "optionen": ["Troposphäre", "Mesosphäre", "Stratosphäre", "Exosphäre"],
+      "richtig": 2,
+      "erklaerung": "Die Ozonschicht (Ozonosphäre) liegt in der **Stratosphäre**, oberhalb der Tropopause. Dort hält sie als UV-Sperre einen grossen Teil der UV-Strahlung zurück.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-06",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst die **unterste** Schicht der Atmosphäre?",
+      "akzeptiert": ["Troposphäre", "Troposphaere", "Troposphare", "die Troposphäre"],
+      "erklaerung": "Die **Troposphäre** liegt direkt über dem Erdboden. Sogar der Mount Everest liegt noch ganz in ihr.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-07",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst die Grenzschicht zwischen Troposphäre und Stratosphäre?",
+      "akzeptiert": ["Tropopause", "die Tropopause"],
+      "erklaerung": "Die **Tropopause** liegt über der Troposphäre. Pausen heissen immer wie die Schicht darunter.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-08",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "wahrfalsch",
+      "frage": "Die Temperatur nimmt in der Atmosphäre vom Boden bis ganz nach oben **gleichmässig ab**.",
+      "richtig": false,
+      "erklaerung": "Die Temperaturkurve verläuft im Zickzack: In der Troposphäre nimmt sie ab, in der Stratosphäre bleibt sie zuerst gleich und nimmt dann zu, in der Mesosphäre nimmt sie wieder ab, in der Thermosphäre steigt sie stark an.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-09",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "einfachwahl",
+      "frage": "Wie verändert sich die Temperatur in der **Troposphäre**, wenn man höher steigt?",
+      "optionen": ["Sie nimmt ab.", "Sie nimmt zu.", "Sie bleibt gleich.", "Sie steigt zuerst und sinkt dann."],
+      "richtig": 0,
+      "erklaerung": "In der Troposphäre wird es nach oben **kälter** – das kennst du vom Bergsteigen. An der Tropopause ist es eisig kalt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-10",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "zuordnen",
+      "frage": "Wie verändert sich die Temperatur **nach oben** in der jeweiligen Schicht?",
+      "paare": [
+        { "links": "Troposphäre", "rechts": "nimmt ab" },
+        { "links": "Stratosphäre", "rechts": "bleibt zuerst gleich, nimmt dann zu" },
+        { "links": "Mesosphäre", "rechts": "nimmt wieder ab" },
+        { "links": "Thermosphäre", "rechts": "steigt sehr stark an" }
+      ],
+      "erklaerung": "So zeigt es die Temperaturkurve im Schema: ab (Troposphäre) – gleich, dann zu (Stratosphäre) – wieder ab (Mesosphäre) – sehr stark zu (Thermosphäre).",
+      "schwierigkeit": 2,
+      "bild": {
+        "src": "bilder/geografie/atmosphaere-aufbau.svg",
+        "alt": "Schema der Atmosphäre mit Schichten, Grenzschichten, Ozonschicht und Temperaturkurve."
+      }
+    },
+    {
+      "id": "f-atm-11",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "einfachwahl",
+      "frage": "Wo ist es laut Temperaturkurve **am kältesten** (unterhalb der Thermosphäre)?",
+      "optionen": ["an der Tropopause", "an der Stratopause", "am Erdboden", "an der Mesopause"],
+      "richtig": 3,
+      "erklaerung": "In der Mesosphäre nimmt die Temperatur nochmals ab. An der **Mesopause** erreicht sie ihren tiefsten Wert – noch kälter als an der Tropopause. Die Stratopause ist vergleichsweise warm.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-12",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen zur **Ozonschicht** stimmen?",
+      "optionen": [
+        "Sie liegt in der Stratosphäre.",
+        "Sie liegt direkt über dem Erdboden in der Troposphäre.",
+        "Sie hält einen grossen Teil der UV-Strahlung zurück.",
+        "Sie bildet die äusserste Grenze der Atmosphäre zum Weltraum.",
+        "In ihrem Bereich wird es nach oben wieder wärmer."
+      ],
+      "richtig": [0, 2, 4],
+      "erklaerung": "Die Ozonschicht liegt in der Stratosphäre und ist die «UV-Sperre». In diesem Bereich steigt die Temperaturkurve nach oben an (warme Stratosphäre). Die äusserste Schicht ist die Exosphäre, nicht die Ozonschicht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-13",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Stichwort aus dem Schema die passende Schicht zu.",
+      "paare": [
+        { "links": "Gipfel des Mount Everest", "rechts": "Troposphäre" },
+        { "links": "Radiosonde (Messballon) in grosser Höhe", "rechts": "Stratosphäre" },
+        { "links": "Ozonschicht (UV-Sperre)", "rechts": "Stratosphäre" },
+        { "links": "Temperatur steigt sehr stark an", "rechts": "Thermosphäre" },
+        { "links": "geht in den Weltraum über", "rechts": "Exosphäre" }
+      ],
+      "erklaerung": "Der Mount Everest ragt nicht über die Troposphäre hinaus. Radiosonde und Ozonschicht liegen in der Stratosphäre. In der Thermosphäre wird es sehr heiss. Die Exosphäre ist die äusserste Schicht ohne klare Grenze zum Weltraum.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-14",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "wahrfalsch",
+      "frage": "Die Stratopause liegt **über** der Stratosphäre.",
+      "richtig": true,
+      "erklaerung": "Jede Grenzschicht heisst wie die Schicht **darunter**: Die Stratopause schliesst die Stratosphäre nach oben ab, darüber folgt die Mesosphäre.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-15",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "einfachwahl",
+      "frage": "Warum wird es in der oberen Stratosphäre nach oben wieder **wärmer**?",
+      "optionen": [
+        "Weil die Stratosphäre näher an der Sonne liegt.",
+        "Weil das Ozon UV-Strahlung aufnimmt und dabei Wärme entsteht.",
+        "Weil warme Luft vom Erdboden bis dorthin aufsteigt.",
+        "Weil dort besonders viel Wasserdampf vorhanden ist."
+      ],
+      "richtig": 1,
+      "erklaerung": "Das Ozon nimmt UV-Strahlung der Sonne auf und wandelt sie in Wärme um – darum steigt die Temperaturkurve im Bereich der Ozonschicht an. Die paar Kilometer «näher an der Sonne» spielen keine Rolle. (Erklärung ergänzt, sie steht nicht auf dem Schema.)",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-atm-16",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "einfachwahl",
+      "frage": "Warum nimmt die Temperatur in der **Troposphäre** nach oben ab?",
+      "optionen": [
+        "Weil die Luft oben dichter ist und Wärme schlechter hält.",
+        "Weil die Ozonschicht die Wärme nach oben ableitet.",
+        "Weil die Sonnenstrahlung oben schwächer ist als am Boden.",
+        "Weil die Luft vor allem vom erwärmten Erdboden her geheizt wird."
+      ],
+      "richtig": 3,
+      "erklaerung": "Die Sonne erwärmt zuerst den **Erdboden**, und dieser heizt die Luft darüber. Je weiter weg vom Boden, desto kälter. Oben ist die Luft dünner, nicht dichter, und die Sonnenstrahlung ist dort nicht schwächer. Die Ozonschicht liegt erst in der Stratosphäre und leitet keine Wärme ab. (Erklärung ergänzt.)",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-atm-17",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "einfachwahl",
+      "frage": "Welche Schicht liegt zwischen der Stratosphäre und der Thermosphäre?",
+      "optionen": ["Mesosphäre", "Troposphäre", "Exosphäre", "Ozonschicht"],
+      "richtig": 0,
+      "erklaerung": "Reihenfolge: Troposphäre – Stratosphäre – **Mesosphäre** – Thermosphäre – Exosphäre. Die Ozonschicht ist keine eigene Schicht, sie liegt in der Stratosphäre.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-18",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "offen",
+      "frage": "Beschreibe den **Temperaturverlauf** vom Erdboden bis in die Thermosphäre. Nenne dabei die Schichten (ohne Zahlen).",
+      "musterloesung": "In der Troposphäre nimmt die Temperatur nach oben ab, bis es an der Tropopause sehr kalt ist. In der unteren Stratosphäre bleibt sie etwa gleich, in der oberen Stratosphäre nimmt sie zu, bis zur Stratopause (etwa beim Gefrierpunkt). In der Mesosphäre nimmt sie wieder ab; an der Mesopause ist es am kältesten. In der Thermosphäre steigt die Temperatur sehr stark an.",
+      "stichworte": ["Troposphäre nimmt ab", "Stratosphäre gleich, dann zu", "Mesosphäre nimmt ab", "Mesopause am kältesten", "Thermosphäre stark zu"],
+      "erklaerung": "Die Kurve verläuft im Zickzack. An jeder Pause ändert sich der Verlauf (Knick) – das hilft dir, die Grenzschichten im Schema zu finden.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-19",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "offen",
+      "frage": "Ein Messballon steigt vom Boden bis zur Stratopause. Beschreibe, **welche Schichten und Grenzschichten** er durchquert und wie sich die gemessene Temperatur unterwegs verändert.",
+      "musterloesung": "Der Ballon startet in der Troposphäre: Dort misst er eine sinkende Temperatur. An der Tropopause verlässt er die Troposphäre und kommt in die Stratosphäre. Zuerst bleibt die Temperatur etwa gleich kalt, dann steigt sie im Bereich der Ozonschicht an, bis der Ballon die Stratopause erreicht, wo es etwa so warm ist wie am Gefrierpunkt.",
+      "stichworte": ["Troposphäre", "Temperatur sinkt", "Tropopause", "Stratosphäre", "zuerst gleich, dann wärmer", "Ozonschicht", "Stratopause"],
+      "erklaerung": "Wer das Schema im Kopf hat, kann jede «Reise» durch die Atmosphäre beschreiben: Schicht für Schicht den Temperaturverlauf ablesen.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-atm-20",
+      "lernzielId": "lz-atm-aufbau",
+      "typ": "offen",
+      "frage": "Was ist eine «Pause» in der Atmosphäre? Erkläre am Beispiel der **Tropopause**, wo sie liegt und woran du sie in der Temperaturkurve erkennst.",
+      "musterloesung": "Eine Pause ist eine Grenzschicht zwischen zwei Schichten der Atmosphäre. Die Tropopause liegt zwischen der Troposphäre (unten) und der Stratosphäre (oben). In der Temperaturkurve erkennt man sie am Knick: Unterhalb nimmt die Temperatur nach oben ab, oberhalb bleibt sie etwa gleich.",
+      "stichworte": ["Grenzschicht", "zwischen Troposphäre und Stratosphäre", "Knick", "Temperaturverlauf ändert sich"],
+      "erklaerung": "Jede Pause trennt zwei Schichten und heisst wie die untere. An ihr ändert sich der Temperaturverlauf.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-21",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Bestandteile der Luft nach ihrem Anteil – **grösster Anteil zuerst** (Wasserdampf im Durchschnitt).",
+      "elemente": ["Stickstoff", "Sauerstoff", "Wasserdampf", "Argon", "Kohlendioxid"],
+      "erklaerung": "Stickstoff > Sauerstoff > Wasserdampf (im Durchschnitt, stark schwankend) > Argon > Kohlendioxid, das häufigste Spurengas.",
+      "schwierigkeit": 2,
+      "bild": {
+        "src": "bilder/geografie/luft-zusammensetzung.svg",
+        "alt": "Kreisdiagramm zur Zusammensetzung der Luft mit Stickstoff, Sauerstoff, Wasserdampf, Argon und Spurengasen."
+      }
+    },
+    {
+      "id": "f-atm-22",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "einfachwahl",
+      "frage": "Welches Gas hat den **grössten Anteil** an der Luft?",
+      "optionen": ["Sauerstoff", "Kohlendioxid", "Stickstoff", "Wasserdampf"],
+      "richtig": 2,
+      "erklaerung": "**Stickstoff** macht gut drei Viertel der Luft aus – viel mehr als Sauerstoff (etwa ein Fünftel).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-23",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "kurzantwort",
+      "frage": "Welches Gas ist das **zweithäufigste** in der Luft?",
+      "akzeptiert": ["Sauerstoff", "O2", "O₂", "der Sauerstoff"],
+      "erklaerung": "Nach Stickstoff folgt **Sauerstoff** mit etwa einem Fünftel der Luft.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-24",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "einfachwahl",
+      "frage": "Welches ist das **häufigste Spurengas** der Luft?",
+      "optionen": ["Ozon", "Kohlendioxid", "Argon", "Helium"],
+      "richtig": 1,
+      "erklaerung": "Laut Blatt ist **Kohlendioxid** das häufigste Spurengas. Argon wird separat aufgeführt und ist häufiger als alle Spurengase zusammen. Ozon und Helium sind weitere, noch seltenere Spurengase.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-25",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "wahrfalsch",
+      "frage": "Der Anteil an **Wasserdampf** in der Luft ist überall und immer gleich gross.",
+      "richtig": false,
+      "erklaerung": "Die Menge an Wasserdampf **schwankt stark** – je nach Ort und Wetter. Angegeben wird darum nur ein Durchschnittswert.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-26",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "wahrfalsch",
+      "frage": "Die Atmosphäre hat nach oben eine klare Grenze.",
+      "richtig": false,
+      "erklaerung": "Die Gashülle hat nach oben **keine klare Begrenzung**: Die Luft wird immer dünner und geht in der Exosphäre in den Weltraum über.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-27",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "einfachwahl",
+      "frage": "Welcher Anteil der Luft ist ungefähr **Stickstoff**?",
+      "optionen": ["etwa ein Zehntel", "etwa die Hälfte", "etwa ein Fünftel", "gut drei Viertel"],
+      "richtig": 3,
+      "erklaerung": "Stickstoff macht **gut drei Viertel** der Luft aus. «Etwa ein Fünftel» ist der Anteil von Sauerstoff.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-28",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "mehrfachwahl",
+      "frage": "Welche gehören zu den **Spurengasen**?",
+      "optionen": ["Kohlendioxid", "Stickstoff", "Ozon", "Sauerstoff", "Edelgase wie Neon und Helium"],
+      "richtig": [0, 2, 4],
+      "erklaerung": "Spurengase kommen nur in winzigen Mengen vor: Kohlendioxid (das häufigste), Ozon und Edelgase wie Neon, Helium, Krypton und Xenon. Stickstoff und Sauerstoff sind die Hauptgase.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-29",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "kurzantwort",
+      "frage": "Wie nennt man die winzigen Teilchen in der Luft wie Staub, Rauch und Pollen mit einem Fachbegriff?",
+      "akzeptiert": ["Aerosole", "Aerosol", "die Aerosole"],
+      "erklaerung": "Staub, Rauch und Mikroorganismen in der Luft heissen **Aerosole**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-30",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "mehrfachwahl",
+      "frage": "Was gehört zu den **Aerosolen**?",
+      "optionen": ["Staub", "Stickstoff", "Rauch", "Pollen und Pilzsporen", "Kohlendioxid"],
+      "richtig": [0, 2, 3],
+      "erklaerung": "Aerosole sind Staub, Rauch und Mikroorganismen (Pollen, Bakterien, Pilzsporen). Stickstoff und Kohlendioxid sind Gase der Luft, keine Aerosole.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-31",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "zuordnen",
+      "frage": "Stammen diese Aerosole aus einer **natürlichen** Quelle oder **vom Menschen**?",
+      "paare": [
+        { "links": "Staub aus Wüsten", "rechts": "natürlich" },
+        { "links": "Rauch eines Vulkanausbruchs", "rechts": "natürlich" },
+        { "links": "Pollen und Pilzsporen", "rechts": "natürlich" },
+        { "links": "Rauch aus Heizungen", "rechts": "vom Menschen" },
+        { "links": "Staub aus Industriegebieten", "rechts": "vom Menschen" }
+      ],
+      "erklaerung": "Aerosole stammen aus natürlichen Quellen (Wüsten, Vulkane, Pflanzen und Pilze) oder aus künstlichen Quellen (Industrie, Heizungen, Städte).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-32",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "einfachwahl",
+      "frage": "Warum sind Aerosole wichtig für die **Wolkenbildung**?",
+      "optionen": [
+        "Sie erwärmen die Luft, sodass sie aufsteigt.",
+        "Sie verwandeln Stickstoff in Wasserdampf.",
+        "An ihnen kondensiert Wasserdampf zu feinen Tröpfchen.",
+        "Sie halten die UV-Strahlung zurück."
+      ],
+      "richtig": 2,
+      "erklaerung": "Aerosole wirken als **Kondensationskerne**: An ihnen geht Wasserdampf vom gasförmigen in den flüssigen Zustand über. So verstärken sie die Wolkenbildung. Sie erwärmen die Luft nicht, verwandeln keine Gase ineinander, und UV-Strahlung hält die Ozonschicht zurück, nicht die Aerosole.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-33",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "kurzantwort",
+      "frage": "Aerosole fördern die Wolkenbildung. Als was wirken sie dabei? Als …",
+      "akzeptiert": ["Kondensationskerne", "Kondensationskern"],
+      "erklaerung": "Aerosole sind **Kondensationskerne**: Winzige Teilchen, an denen Wasserdampf zu Tröpfchen kondensiert.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-34",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "einfachwahl",
+      "frage": "Was bedeutet **Kondensation** von Wasserdampf?",
+      "optionen": [
+        "Übergang vom gasförmigen in den flüssigen Zustand",
+        "Übergang vom flüssigen in den gasförmigen Zustand",
+        "Übergang vom festen in den flüssigen Zustand",
+        "Aufspaltung von Wasser in Sauerstoff und Wasserstoff"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei der Kondensation wird Wasserdampf (gasförmig) zu Wasser (flüssig). Der umgekehrte Vorgang ist die Verdunstung.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-atm-35",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "offen",
+      "frage": "Erkläre, was **Aerosole** sind, nenne Beispiele mit ihren Quellen und erkläre ihre Bedeutung für die Wolkenbildung.",
+      "musterloesung": "Aerosole sind «Verunreinigungen» der Luft aus natürlichen oder künstlichen Quellen: Staub (aus Wüsten, Vulkanen, Städten, Industriegebieten), Rauch (von Vulkanausbrüchen, Waldbränden, Industrie, Heizungen) und Mikroorganismen wie Pollen, Bakterien und Pilzsporen. Sie wirken als Kondensationskerne: An ihnen geht Wasserdampf vom gasförmigen in den flüssigen Zustand über. Dadurch verstärken sie die Wolkenbildung.",
+      "stichworte": ["Verunreinigungen der Luft", "natürlich oder künstlich", "Staub", "Rauch", "Pollen/Mikroorganismen", "Kondensationskerne", "Wolkenbildung"],
+      "erklaerung": "Eine vollständige Antwort hat drei Teile: was (Teilchen in der Luft), woher (natürlich/künstlich mit Beispielen) und wozu (Kondensationskerne für Wolken).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-36",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "offen",
+      "frage": "Nach einem grossen Vulkanausbruch bilden sich in der Region auffällig viele Wolken. Erkläre diesen Zusammenhang.",
+      "musterloesung": "Ein Vulkanausbruch schleudert viel Staub und Rauch in die Luft, also Aerosole. Diese wirken als Kondensationskerne: Der Wasserdampf der Luft kondensiert an ihnen leichter zu winzigen Tröpfchen. Darum bilden sich mehr Wolken.",
+      "stichworte": ["Staub und Rauch", "Aerosole", "Kondensationskerne", "Wasserdampf kondensiert", "mehr Wolken"],
+      "erklaerung": "Transfer: Mehr Aerosole bedeuten mehr Kondensationskerne – und damit mehr Möglichkeiten für Wasserdampf, zu Tröpfchen zu werden.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-atm-37",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "offen",
+      "frage": "Jemand sagt: «Luft ist vor allem Sauerstoff.» Stimmt das? Beschreibe die Zusammensetzung der Luft ohne genaue Zahlen.",
+      "musterloesung": "Das stimmt nicht. Den grössten Anteil hat Stickstoff (gut drei Viertel). Sauerstoff folgt an zweiter Stelle mit etwa einem Fünftel. Dazu kommen wenig Wasserdampf (stark schwankend), Argon und Spurengase wie Kohlendioxid, das häufigste Spurengas. Zusätzlich enthält die Luft Aerosole.",
+      "stichworte": ["Stickstoff am meisten", "Sauerstoff an zweiter Stelle", "Wasserdampf schwankt", "Argon", "Kohlendioxid häufigstes Spurengas"],
+      "erklaerung": "Reihenfolge merken: Stickstoff > Sauerstoff > Wasserdampf > Argon > Kohlendioxid.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-atm-38",
+      "lernzielId": "lz-atm-zusammensetzung",
+      "typ": "wahrfalsch",
+      "frage": "Aerosole sind Gase wie Stickstoff und Sauerstoff.",
+      "richtig": false,
+      "erklaerung": "Aerosole sind keine Gase, sondern winzige **Teilchen**, die in der Luft schweben: Staub, Rauch (z. B. Kohleteilchen) und Mikroorganismen wie Pollen.",
+      "schwierigkeit": 2
+    }
+  ]
+}

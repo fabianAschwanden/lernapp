@@ -1,0 +1,906 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-klimaelemente",
+      "zusammenfassung": "### Definition\n\n> Unter **Klimaelementen** versteht man die **messbaren Einzelerscheinungen** der **unteren Atmosphäre** (Troposphäre).\n\nKlimaelemente sind also Grössen, die man mit Messgeräten erfassen kann – zum Beispiel an einer Wetterstation.\n\n### Die acht wichtigsten Klimaelemente\n\n1. **Strahlung**\n2. **Temperatur**\n3. **Niederschlag**\n4. **Verdunstung**\n5. **Luftfeuchtigkeit**\n6. **Bewölkung**\n7. **Luftdruck**\n8. **Wind**\n\n> Eselsbrücke (Anfangsbuchstaben): **S**onne **T**rifft **N**asse **V**ögel, **L**ustige **B**ären **L**achen **W**eiter – Strahlung, Temperatur, Niederschlag, Verdunstung, Luftfeuchtigkeit, Bewölkung, Luftdruck, Wind.\n\n### Typische Messgeräte (ergänzt)\n\n- Temperatur → Thermometer\n- Luftdruck → Barometer\n- Niederschlag → Regenmesser\n- Luftfeuchtigkeit → Hygrometer\n- Wind → Windmesser (Anemometer)\n\n### Nicht verwechseln\n\nHöhenlage, Breitenlage, Relief oder Siedlungsdichte kann man nicht als Erscheinung **der Luft** messen – das sind Eigenschaften eines **Ortes**, also **Klimafaktoren**.",
+      "merksaetze": [
+        "Klimaelemente sind die messbaren Einzelerscheinungen der unteren Atmosphäre (Troposphäre).",
+        "Die acht Klimaelemente: Strahlung, Temperatur, Niederschlag, Verdunstung, Luftfeuchtigkeit, Bewölkung, Luftdruck, Wind.",
+        "Klimaelement = messbar in der Luft; Klimafaktor = Eigenschaft des Ortes."
+      ]
+    },
+    {
+      "id": "lz-klimafaktoren",
+      "zusammenfassung": "### Definition\n\n> Unter den **lokalen Klimafaktoren** versteht man die **Eigenschaften einer Örtlichkeit**, welche das **Klima beeinflussen**.\n\n### Die lokalen Klimafaktoren\n\n- **Breitenlage** – wie weit der Ort vom Äquator entfernt ist\n- **Höhenlage** – wie hoch der Ort liegt\n- **Relief**: Verlauf von Gebirgen und Tälern, Hangneigungsrichtung (**Exposition**), Hangneigungsstärke\n- **Lage zum Meer und zu Seen**\n- **Bodenbedeckung** (Pflanzenbewuchs)\n- **Siedlungsdichte**\n\n### Beispiele: So wirken sie (ergänzt)\n\n- **Breitenlage:** Je näher am Äquator, desto wärmer – Rom ist wärmer als Oslo.\n- **Höhenlage:** Je höher, desto kälter – auf einem Pass ist es kühler als im Tal.\n- **Relief/Exposition:** Ein Südhang bekommt mehr Sonne als ein Nordhang; Gebirge können Regen abhalten oder Kaltluft stauen.\n- **Lage zum Meer und zu Seen:** Wasser gleicht aus – am Wasser sind die Winter milder und die Sommer weniger heiss.\n- **Bodenbedeckung:** Im Wald ist es kühler und feuchter als auf einem offenen Feld.\n- **Siedlungsdichte:** In der Stadt ist es wärmer als auf dem Land (Beton und Asphalt speichern Wärme, Abwärme).\n\n### Element oder Faktor?\n\n| Klimaelemente | lokale Klimafaktoren |\n|---|---|\n| messbare Erscheinungen der Luft | Eigenschaften eines Ortes |\n| beschreiben das Wetter und das Klima | **beeinflussen** das Klima |\n| z. B. Temperatur, Wind | z. B. Höhenlage, Relief |\n\n> Der Klimafaktor ist die **Ursache**, das Klimaelement zeigt die **Wirkung**: Die Höhenlage (Faktor) bewirkt eine tiefere Temperatur (Element).",
+      "merksaetze": [
+        "Lokale Klimafaktoren sind die Eigenschaften einer Örtlichkeit, welche das Klima beeinflussen.",
+        "Klimafaktoren: Breitenlage, Höhenlage, Relief (Gebirge und Täler, Exposition, Hangneigungsstärke), Lage zum Meer und zu Seen, Bodenbedeckung, Siedlungsdichte.",
+        "Exposition = Hangneigungsrichtung (z. B. Südhang, Nordhang).",
+        "Faktor = Ursache (Ort), Element = Wirkung (messbar in der Luft)."
+      ]
+    },
+    {
+      "id": "lz-wetter-klima",
+      "zusammenfassung": "### Wetter\n\n> Das **Wetter** ist der **augenblickliche Zustand** der unteren Atmosphäre (Troposphäre) **zu einer bestimmten Zeit an einem bestimmten Ort**, beschrieben durch die Grösse der einzelnen **Klimaelemente**.\n\nBeispiel: «Jetzt regnet es in Luzern bei kühlen Temperaturen und leichtem Westwind.»\n\n### Witterung\n\n> Die **Witterung** ist der **typische Wetterablauf in einem Zeitraum**, der **ein paar Tage** umfassen oder **bis zur Dauer einer Jahreszeit** reichen kann.\n\nBeispiel: «Die letzten zwei Wochen waren nass und kühl.» oder «Der Sommer war ausserordentlich heiss.»\n\n### Klima\n\n> Das **Klima** ist der für einen **Ort, eine Landschaft oder einen grösseren Raum typische Verlauf der Witterung im Ablauf eines Jahres**. Zur Beschreibung werden auch **statistische Mittelwerte und Extremwerte** herangezogen. Das Klima sollte auf möglichst **langjährigen Messungen** beruhen (**«Normalperiode» = 30 Jahre**).\n\nBeispiel: «In Rom sind die Sommer heiss und trocken, die Winter mild und feucht.»\n\n### Nach Zeitraum unterscheiden\n\n- **Wetter:** jetzt, ein Zeitpunkt (Stunden)\n- **Witterung:** einige Tage bis eine Jahreszeit\n- **Klima:** Jahresablauf, typisch über viele Jahre (Normalperiode 30 Jahre)\n\n> Faustregel: Ein einzelner Tag ist Wetter, ein kalter Winter ist Witterung – erst der Durchschnitt über Jahrzehnte ist Klima.",
+      "merksaetze": [
+        "Wetter = augenblicklicher Zustand der Troposphäre zu einer bestimmten Zeit an einem bestimmten Ort.",
+        "Witterung = typischer Wetterablauf über ein paar Tage bis zu einer Jahreszeit.",
+        "Klima = typischer Verlauf der Witterung im Jahresablauf, mit Mittel- und Extremwerten aus langjährigen Messungen.",
+        "Normalperiode = 30 Jahre."
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-kl-01",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "einfachwahl",
+      "frage": "Was versteht man unter **Klimaelementen**?",
+      "optionen": [
+        "die Eigenschaften einer Örtlichkeit, welche das Klima beeinflussen",
+        "die messbaren Einzelerscheinungen der unteren Atmosphäre",
+        "den typischen Wetterablauf über einige Tage",
+        "die Schichten der Atmosphäre von unten nach oben"
+      ],
+      "richtig": 1,
+      "erklaerung": "Klimaelemente sind die **messbaren Einzelerscheinungen der unteren Atmosphäre (Troposphäre)**. Die erste Option beschreibt die lokalen Klimafaktoren, die dritte die Witterung.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-02",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "mehrfachwahl",
+      "frage": "Welche gehören zu den **acht Klimaelementen**?",
+      "optionen": [
+        "Temperatur",
+        "Höhenlage",
+        "Verdunstung",
+        "Luftdruck",
+        "Breitenlage",
+        "Wind"
+      ],
+      "richtig": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "erklaerung": "Temperatur, Verdunstung, Luftdruck und Wind sind Klimaelemente (messbar in der Luft). Höhenlage und Breitenlage sind Eigenschaften des Ortes, also Klimafaktoren.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-03",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "einfachwahl",
+      "frage": "Welches ist **kein** Klimaelement?",
+      "optionen": [
+        "Bewölkung",
+        "Luftfeuchtigkeit",
+        "Strahlung",
+        "Relief"
+      ],
+      "richtig": 3,
+      "erklaerung": "Das **Relief** (Gebirge, Täler, Hänge) ist eine Eigenschaft des Ortes und damit ein lokaler Klimafaktor. Bewölkung, Luftfeuchtigkeit und Strahlung sind Klimaelemente.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-04",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "kurzantwort",
+      "frage": "Klimaelemente sind messbare Einzelerscheinungen der unteren Atmosphäre. Wie heisst diese untere Schicht?",
+      "akzeptiert": [
+        "Troposphäre",
+        "Troposphaere",
+        "Troposphare",
+        "die Troposphäre"
+      ],
+      "erklaerung": "Die Definition nennt ausdrücklich die **Troposphäre** – die unterste Schicht, in der sich das Wetter abspielt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-05",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "offen",
+      "frage": "Definiere den Begriff **Klimaelemente** und zähle die **acht wichtigsten** Klimaelemente auf.",
+      "musterloesung": "Unter Klimaelementen versteht man die messbaren Einzelerscheinungen der unteren Atmosphäre (Troposphäre). Die acht wichtigsten sind: Strahlung, Temperatur, Niederschlag, Verdunstung, Luftfeuchtigkeit, Bewölkung, Luftdruck und Wind.",
+      "stichworte": [
+        "messbare Einzelerscheinungen",
+        "untere Atmosphäre/Troposphäre",
+        "Strahlung",
+        "Temperatur",
+        "Niederschlag",
+        "Verdunstung",
+        "Luftfeuchtigkeit",
+        "Bewölkung",
+        "Luftdruck",
+        "Wind"
+      ],
+      "erklaerung": "Das ganze Blatt ist Prüfungsstoff: Lerne die Definition fast wörtlich und alle acht Elemente. Eselsbrücke: «Sonne Trifft Nasse Vögel, Lustige Bären Lachen Weiter».",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-06",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "kurzantwort",
+      "frage": "Welches Klimaelement beschreibt Wasser, das als Regen, Schnee oder Hagel zu Boden fällt?",
+      "akzeptiert": [
+        "Niederschlag",
+        "Niederschläge",
+        "der Niederschlag"
+      ],
+      "erklaerung": "Regen, Schnee und Hagel sind Formen von **Niederschlag**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-07",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "kurzantwort",
+      "frage": "Welches Klimaelement beschreibt, wie viel Wasser aus Boden, Pflanzen und Gewässern in die Luft übergeht?",
+      "akzeptiert": [
+        "Verdunstung",
+        "die Verdunstung"
+      ],
+      "erklaerung": "Geht flüssiges Wasser in Wasserdampf über, spricht man von **Verdunstung**.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-08",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "wahrfalsch",
+      "frage": "Der **Wind** ist ein Klimaelement.",
+      "richtig": true,
+      "erklaerung": "Wind ist eines der acht Klimaelemente – man kann seine Richtung und Geschwindigkeit messen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-09",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "wahrfalsch",
+      "frage": "Die **Höhenlage** eines Ortes ist ein Klimaelement.",
+      "richtig": false,
+      "erklaerung": "Die Höhenlage ist eine Eigenschaft des Ortes und damit ein **lokaler Klimafaktor**. Sie beeinflusst aber ein Klimaelement, nämlich die Temperatur.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-10",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "zuordnen",
+      "frage": "Welches Klimaelement wird in diesen Sätzen aus dem Wetterbericht beschrieben?",
+      "paare": [
+        {
+          "links": "Es weht eine kräftige Bise.",
+          "rechts": "Wind"
+        },
+        {
+          "links": "Am Nachmittag ziehen dichte Wolken auf.",
+          "rechts": "Bewölkung"
+        },
+        {
+          "links": "Bis am Abend fallen 15 mm Regen.",
+          "rechts": "Niederschlag"
+        },
+        {
+          "links": "Der Höchstwert liegt bei 24 Grad.",
+          "rechts": "Temperatur"
+        },
+        {
+          "links": "Ein Hoch bringt steigenden Druck.",
+          "rechts": "Luftdruck"
+        },
+        {
+          "links": "Es bleibt schwül und feucht.",
+          "rechts": "Luftfeuchtigkeit"
+        }
+      ],
+      "erklaerung": "Bise → Wind, Wolken → Bewölkung, Regen → Niederschlag, Grad → Temperatur, Hoch → Luftdruck, schwül → Luftfeuchtigkeit. Ein Wetterbericht beschreibt das Wetter mit der Grösse der einzelnen Klimaelemente.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-11",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "zuordnen",
+      "frage": "Mit welchem Messgerät misst man welches Klimaelement?",
+      "paare": [
+        {
+          "links": "Thermometer",
+          "rechts": "Temperatur"
+        },
+        {
+          "links": "Barometer",
+          "rechts": "Luftdruck"
+        },
+        {
+          "links": "Regenmesser",
+          "rechts": "Niederschlag"
+        },
+        {
+          "links": "Hygrometer",
+          "rechts": "Luftfeuchtigkeit"
+        },
+        {
+          "links": "Anemometer (Windmesser)",
+          "rechts": "Wind"
+        }
+      ],
+      "erklaerung": "Klimaelemente sind **messbar** – jedes hat sein Messgerät. (Die Messgeräte stehen nicht auf dem Blatt, sie sind ergänzt.)",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-kl-12",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "einfachwahl",
+      "frage": "Wie viele **wichtigste Klimaelemente** nennt das Blatt «Klimatologie: Definitionen»?",
+      "optionen": [
+        "vier",
+        "sechs",
+        "acht",
+        "zwölf"
+      ],
+      "richtig": 2,
+      "erklaerung": "Es sind **acht**: Strahlung, Temperatur, Niederschlag, Verdunstung, Luftfeuchtigkeit, Bewölkung, Luftdruck, Wind. (Sechs Punkte hat die Liste der lokalen Klimafaktoren.)",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-13",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "einfachwahl",
+      "frage": "Ein Messgerät erfasst, wie viel **Sonnenenergie** an einem Ort auf den Boden trifft. Welches Klimaelement wird gemessen?",
+      "optionen": [
+        "Strahlung",
+        "Temperatur",
+        "Bewölkung",
+        "Verdunstung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Energie, die von der Sonne ankommt, ist die **Strahlung**. Sie beeinflusst zwar Temperatur und Verdunstung, ist aber ein eigenes Klimaelement.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-14",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen zu **Klimaelementen** stimmen?",
+      "optionen": [
+        "Man kann sie messen.",
+        "Es sind Eigenschaften eines Ortes, zum Beispiel seine Höhe.",
+        "Sie betreffen die untere Atmosphäre.",
+        "Mit ihnen beschreibt man das Wetter.",
+        "Man kann sie nur schätzen, nicht messen."
+      ],
+      "richtig": [
+        0,
+        2,
+        3
+      ],
+      "erklaerung": "Klimaelemente sind messbare Erscheinungen der unteren Atmosphäre. Das Wetter wird «durch die Grösse der einzelnen Klimaelemente» beschrieben. Eigenschaften eines Ortes wie die Höhe sind Klimafaktoren, und «nur schätzen» widerspricht der Definition: Klimaelemente sind gerade **messbar**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-15",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "offen",
+      "frage": "Deine Klasse baut auf dem Schulhausdach eine Wetterstation. Nenne vier Klimaelemente, die ihr messen könnt, und erkläre, warum die **Bodenbedeckung** nicht dazugehört.",
+      "musterloesung": "Messen können wir zum Beispiel Temperatur, Niederschlag, Luftdruck und Wind (auch Luftfeuchtigkeit, Strahlung, Bewölkung, Verdunstung). Diese sind Klimaelemente, also messbare Einzelerscheinungen der unteren Atmosphäre. Die Bodenbedeckung ist dagegen eine Eigenschaft des Ortes (Pflanzenbewuchs) und damit ein lokaler Klimafaktor: Sie beeinflusst das Klima, ist aber keine Erscheinung der Luft.",
+      "stichworte": [
+        "vier Klimaelemente",
+        "messbar",
+        "untere Atmosphäre",
+        "Bodenbedeckung = Klimafaktor",
+        "Eigenschaft des Ortes"
+      ],
+      "erklaerung": "Transfer: Klimaelemente misst man in der Luft, Klimafaktoren beschreiben den Ort.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kl-16",
+      "lernzielId": "lz-klimaelemente",
+      "typ": "offen",
+      "frage": "Ein Wetterbericht meldet: «Morgen sonnig, 28 Grad, schwacher Wind.» Erkläre, was Klimaelemente sind, und zeige an diesem Satz, welche Klimaelemente vorkommen.",
+      "musterloesung": "Klimaelemente sind die messbaren Einzelerscheinungen der unteren Atmosphäre (Troposphäre). Im Satz kommen vor: «sonnig» beschreibt Bewölkung bzw. Strahlung (keine Wolken, viel Sonne), «28 Grad» die Temperatur und «schwacher Wind» den Wind.",
+      "stichworte": [
+        "messbare Einzelerscheinungen",
+        "Troposphäre",
+        "Bewölkung/Strahlung",
+        "Temperatur",
+        "Wind"
+      ],
+      "erklaerung": "Wetterberichte beschreiben das Wetter immer mit der Grösse einzelner Klimaelemente.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-17",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "einfachwahl",
+      "frage": "Was versteht man unter **lokalen Klimafaktoren**?",
+      "optionen": [
+        "die messbaren Einzelerscheinungen der unteren Atmosphäre",
+        "die Gase, aus denen die Luft besteht",
+        "die Eigenschaften einer Örtlichkeit, welche das Klima beeinflussen",
+        "die Mittelwerte einer Normalperiode von 30 Jahren"
+      ],
+      "richtig": 2,
+      "erklaerung": "Lokale Klimafaktoren sind die **Eigenschaften einer Örtlichkeit, welche das Klima beeinflussen**. Die erste Option ist die Definition der Klimaelemente.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-18",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "mehrfachwahl",
+      "frage": "Welche sind **lokale Klimafaktoren**?",
+      "optionen": [
+        "Breitenlage",
+        "Luftdruck",
+        "Siedlungsdichte",
+        "Bewölkung",
+        "Bodenbedeckung",
+        "Höhenlage"
+      ],
+      "richtig": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "erklaerung": "Breitenlage, Siedlungsdichte, Bodenbedeckung und Höhenlage sind Eigenschaften des Ortes. Luftdruck und Bewölkung sind Klimaelemente.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-19",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "offen",
+      "frage": "Definiere **lokale Klimafaktoren** und zähle sie auf. Nenne beim Relief auch die drei Teilaspekte.",
+      "musterloesung": "Unter den lokalen Klimafaktoren versteht man die Eigenschaften einer Örtlichkeit, welche das Klima beeinflussen. Es sind vor allem: Breitenlage, Höhenlage, Relief (Verlauf von Gebirgen und Tälern, Hangneigungsrichtung = Exposition, Hangneigungsstärke), Lage zum Meer und zu Seen, Bodenbedeckung (Pflanzenbewuchs) und Siedlungsdichte.",
+      "stichworte": [
+        "Eigenschaften einer Örtlichkeit",
+        "beeinflussen das Klima",
+        "Breitenlage",
+        "Höhenlage",
+        "Relief",
+        "Exposition",
+        "Hangneigungsstärke",
+        "Lage zum Meer und zu Seen",
+        "Bodenbedeckung",
+        "Siedlungsdichte"
+      ],
+      "erklaerung": "Das ganze Blatt ist Prüfungsstoff – lerne Definition und Liste nahe am Wortlaut.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-20",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "zuordnen",
+      "frage": "**Klimaelement oder Klimafaktor?** Ordne zu.",
+      "paare": [
+        {
+          "links": "Temperatur",
+          "rechts": "Klimaelement"
+        },
+        {
+          "links": "Breitenlage",
+          "rechts": "Klimafaktor"
+        },
+        {
+          "links": "Wind",
+          "rechts": "Klimaelement"
+        },
+        {
+          "links": "Relief",
+          "rechts": "Klimafaktor"
+        },
+        {
+          "links": "Verdunstung",
+          "rechts": "Klimaelement"
+        },
+        {
+          "links": "Lage zum Meer",
+          "rechts": "Klimafaktor"
+        },
+        {
+          "links": "Siedlungsdichte",
+          "rechts": "Klimafaktor"
+        },
+        {
+          "links": "Luftdruck",
+          "rechts": "Klimaelement"
+        }
+      ],
+      "erklaerung": "Klimaelemente sind messbare Erscheinungen der Luft (Temperatur, Wind, Verdunstung, Luftdruck …). Klimafaktoren sind Eigenschaften des Ortes (Breitenlage, Relief, Lage zum Meer, Siedlungsdichte …).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-21",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "zuordnen",
+      "frage": "Noch eine Runde: Ist das ein **Klimaelement** oder ein **Klimafaktor**?",
+      "paare": [
+        {
+          "links": "Luftfeuchtigkeit",
+          "rechts": "Klimaelement"
+        },
+        {
+          "links": "Höhenlage",
+          "rechts": "Klimafaktor"
+        },
+        {
+          "links": "Strahlung",
+          "rechts": "Klimaelement"
+        },
+        {
+          "links": "Bodenbedeckung",
+          "rechts": "Klimafaktor"
+        },
+        {
+          "links": "Bewölkung",
+          "rechts": "Klimaelement"
+        },
+        {
+          "links": "Exposition",
+          "rechts": "Klimafaktor"
+        },
+        {
+          "links": "Niederschlag",
+          "rechts": "Klimaelement"
+        }
+      ],
+      "erklaerung": "Frage dich: Kann ich es in der Luft messen (Element) – oder beschreibt es den Ort (Faktor)? Die Exposition (Hangneigungsrichtung) gehört zum Relief und ist darum ein Klimafaktor.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-22",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der Fachbegriff für die **Hangneigungsrichtung** (z. B. Südhang oder Nordhang)?",
+      "akzeptiert": [
+        "Exposition",
+        "die Exposition"
+      ],
+      "erklaerung": "Die Hangneigungsrichtung heisst **Exposition**. Sie gehört zum Klimafaktor Relief.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-23",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "kurzantwort",
+      "frage": "Welcher Klimafaktor beschreibt, wie weit ein Ort **vom Äquator entfernt** ist?",
+      "akzeptiert": [
+        "Breitenlage",
+        "Breite",
+        "geografische Breite",
+        "geographische Breite",
+        "die Breitenlage"
+      ],
+      "erklaerung": "Das ist die **Breitenlage**: Je näher am Äquator, desto wärmer ist es im Allgemeinen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-24",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "kurzantwort",
+      "frage": "Welcher Klimafaktor ist mit dem Begriff **Pflanzenbewuchs** gemeint?",
+      "akzeptiert": [
+        "Bodenbedeckung",
+        "die Bodenbedeckung"
+      ],
+      "erklaerung": "Auf dem Blatt steht: «Bodenbedeckung (Pflanzenbewuchs)».",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-25",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "einfachwahl",
+      "frage": "Was gehört zum Klimafaktor **Relief**?",
+      "optionen": [
+        "die Siedlungsdichte",
+        "die Hangneigungsstärke",
+        "die Lage zu Seen",
+        "die Breitenlage"
+      ],
+      "richtig": 1,
+      "erklaerung": "Zum Relief zählen der Verlauf von Gebirgen und Tälern, die Hangneigungsrichtung (Exposition) und die **Hangneigungsstärke**. Die anderen Optionen sind eigene Klimafaktoren.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-26",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "wahrfalsch",
+      "frage": "Die **Exposition** gibt an, wie steil ein Hang ist.",
+      "richtig": false,
+      "erklaerung": "Die Exposition ist die Hangneigungs**richtung** (wohin der Hang schaut). Wie steil er ist, beschreibt die Hangneigungs**stärke**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-27",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "wahrfalsch",
+      "frage": "Klimafaktoren sind die messbaren Einzelerscheinungen der unteren Atmosphäre.",
+      "richtig": false,
+      "erklaerung": "Das ist die Definition der **Klimaelemente**. Klimafaktoren sind Eigenschaften einer Örtlichkeit, welche das Klima beeinflussen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-28",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "zuordnen",
+      "frage": "Welcher Klimafaktor erklärt jeweils den Unterschied?",
+      "paare": [
+        {
+          "links": "Auf einem Alpenpass ist es kälter als im Tal darunter.",
+          "rechts": "Höhenlage"
+        },
+        {
+          "links": "Am Südhang reifen die Trauben besser als am Nordhang.",
+          "rechts": "Relief (Exposition)"
+        },
+        {
+          "links": "Im Stadtzentrum ist es nachts wärmer als auf dem Land.",
+          "rechts": "Siedlungsdichte"
+        },
+        {
+          "links": "Rom ist im Mittel wärmer als Oslo.",
+          "rechts": "Breitenlage"
+        },
+        {
+          "links": "Am Seeufer sind die Winter milder als weiter weg.",
+          "rechts": "Lage zum Meer und zu Seen"
+        },
+        {
+          "links": "Im Wald ist es im Sommer kühler als auf dem Acker.",
+          "rechts": "Bodenbedeckung"
+        }
+      ],
+      "erklaerung": "Pass höher → Höhenlage; Südhang → Exposition (Relief); Stadt → Siedlungsdichte; näher am Äquator → Breitenlage; Wasser gleicht aus → Lage zu Seen; Wald → Bodenbedeckung. (Die Beispiele sind ergänzt.)",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-kl-29",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "einfachwahl",
+      "frage": "Zwei Orte liegen gleich hoch und auf derselben Breite. Ort A liegt an der Atlantikküste, Ort B weit im Innern des Kontinents. Was ist zu erwarten?",
+      "optionen": [
+        "A hat mildere Winter und weniger heisse Sommer als B.",
+        "A hat kältere Winter und heissere Sommer als B.",
+        "Beide haben genau das gleiche Klima.",
+        "A ist in allen Jahreszeiten kälter als B."
+      ],
+      "richtig": 0,
+      "erklaerung": "Die **Lage zum Meer** gleicht die Temperaturen aus: Das Meer erwärmt und kühlt sich langsam ab. Darum hat A mildere Winter und kühlere Sommer, B ist im Winter kälter und im Sommer heisser. (Erklärung ergänzt.)",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-kl-30",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "offen",
+      "frage": "Erkläre den Unterschied zwischen einem **Klimaelement** und einem **lokalen Klimafaktor**. Zeige ihn am Beispiel **Höhenlage** und **Temperatur**.",
+      "musterloesung": "Klimaelemente sind die messbaren Einzelerscheinungen der unteren Atmosphäre, zum Beispiel die Temperatur. Lokale Klimafaktoren sind Eigenschaften einer Örtlichkeit, welche das Klima beeinflussen, zum Beispiel die Höhenlage. Der Faktor wirkt auf das Element: Je höher ein Ort liegt (Klimafaktor Höhenlage), desto tiefer ist die gemessene Temperatur (Klimaelement).",
+      "stichworte": [
+        "Element = messbar in der Atmosphäre",
+        "Faktor = Eigenschaft des Ortes",
+        "Faktor beeinflusst Element",
+        "höher → kälter"
+      ],
+      "erklaerung": "Der Klimafaktor ist die Ursache, das Klimaelement zeigt die Wirkung.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-31",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "offen",
+      "frage": "Zwei Bergbauernhöfe liegen auf gleicher Höhe, der eine an einem Südhang, der andere an einem Nordhang. Welcher Klimafaktor unterscheidet sie, und wie wirkt er sich auf Temperatur und Schneedecke aus?",
+      "musterloesung": "Der Unterschied ist das Relief, genauer die Exposition (Hangneigungsrichtung). Der Südhang bekommt mehr und steilere Sonnenstrahlung als der Nordhang. Darum ist es dort wärmer, der Schnee schmilzt im Frühling früher, und die Vegetationszeit ist länger. Am Nordhang bleibt es kühler und der Schnee liegt länger.",
+      "stichworte": [
+        "Relief",
+        "Exposition",
+        "Südhang mehr Sonne",
+        "wärmer",
+        "Schnee schmilzt früher",
+        "Nordhang kühler"
+      ],
+      "erklaerung": "Transfer: Gleiche Höhe und Breite – der Unterschied liegt in der Hangneigungsrichtung. (Die Wirkung ist ergänzt.)",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-kl-32",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "offen",
+      "frage": "Erkläre an den Klimafaktoren **Siedlungsdichte** und **Bodenbedeckung**, warum es in einer Stadt an einem Sommerabend oft wärmer ist als im Wald am Stadtrand.",
+      "musterloesung": "In der dicht besiedelten Stadt speichern Beton, Asphalt und Gebäude tagsüber viel Wärme und geben sie abends ab; dazu kommt Abwärme von Verkehr und Gebäuden. Im Wald bedecken Pflanzen den Boden: Sie spenden Schatten und verdunsten Wasser, das kühlt. Darum ist es in der Stadt wärmer als im Wald.",
+      "stichworte": [
+        "Siedlungsdichte",
+        "Beton/Asphalt speichern Wärme",
+        "Abwärme",
+        "Bodenbedeckung",
+        "Schatten",
+        "Verdunstung kühlt"
+      ],
+      "erklaerung": "Zwei Klimafaktoren können am selben Ort zusammenwirken. (Die Wirkungen sind ergänzt.)",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-kl-33",
+      "lernzielId": "lz-klimafaktoren",
+      "typ": "einfachwahl",
+      "frage": "Warum ist es auf dem Jungfraujoch auch im Sommer meist kalt, obwohl es auf derselben Breite liegt wie das warme Tal darunter?",
+      "optionen": [
+        "wegen der Breitenlage",
+        "wegen der Siedlungsdichte",
+        "wegen der Höhenlage",
+        "wegen der Lage zum Meer"
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei gleicher Breite macht die **Höhenlage** den Unterschied: Je höher ein Ort liegt, desto kälter ist es.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-34",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Begriffe nach dem **Zeitraum**, den sie beschreiben – vom kürzesten zum längsten.",
+      "elemente": [
+        "Wetter",
+        "Witterung",
+        "Klima"
+      ],
+      "erklaerung": "Wetter = Augenblick; Witterung = ein paar Tage bis eine Jahreszeit; Klima = typischer Jahresablauf aus langjährigen Messungen (Normalperiode 30 Jahre).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-35",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "zuordnen",
+      "frage": "Ordne jede Definition dem richtigen Begriff zu.",
+      "paare": [
+        {
+          "links": "augenblicklicher Zustand der Troposphäre zu einer bestimmten Zeit an einem bestimmten Ort",
+          "rechts": "Wetter"
+        },
+        {
+          "links": "typischer Wetterablauf über ein paar Tage bis zu einer Jahreszeit",
+          "rechts": "Witterung"
+        },
+        {
+          "links": "typischer Verlauf der Witterung im Ablauf eines Jahres, aus langjährigen Messungen",
+          "rechts": "Klima"
+        }
+      ],
+      "erklaerung": "Das sind die Definitionen vom Blatt «Klimatologie: Definitionen» – lerne sie nahe am Wortlaut.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-36",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "zuordnen",
+      "frage": "**Wetter, Witterung oder Klima?** Ordne die Aussagen zu.",
+      "paare": [
+        {
+          "links": "Jetzt regnet es in Luzern bei 12 Grad.",
+          "rechts": "Wetter"
+        },
+        {
+          "links": "Die letzten zwei Wochen waren nass und kühl.",
+          "rechts": "Witterung"
+        },
+        {
+          "links": "In Rom sind die Sommer heiss und trocken, die Winter mild und feucht.",
+          "rechts": "Klima"
+        },
+        {
+          "links": "Morgen früh liegt Nebel über dem Mittelland.",
+          "rechts": "Wetter"
+        },
+        {
+          "links": "Dieser Sommer war ausserordentlich heiss.",
+          "rechts": "Witterung"
+        },
+        {
+          "links": "Im langjährigen Mittel ist der Juli in Bern der wärmste Monat.",
+          "rechts": "Klima"
+        }
+      ],
+      "erklaerung": "Ein Zeitpunkt → Wetter. Einige Tage bis eine Jahreszeit (auch «dieser Sommer») → Witterung. Typischer Jahresablauf oder langjährige Mittelwerte → Klima.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-37",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "zuordnen",
+      "frage": "**Wetter, Witterung oder Klima?** Achtung, es wird kniffliger.",
+      "paare": [
+        {
+          "links": "Am Dienstagabend tobt ein Föhnsturm über den Alpen.",
+          "rechts": "Wetter"
+        },
+        {
+          "links": "Eine Hitzewelle dauerte zehn Tage.",
+          "rechts": "Witterung"
+        },
+        {
+          "links": "Der Winter war in Zürich besonders mild.",
+          "rechts": "Witterung"
+        },
+        {
+          "links": "In der Sahara regnet es fast nie.",
+          "rechts": "Klima"
+        },
+        {
+          "links": "Lugano ist im Jahresmittel wärmer als Basel.",
+          "rechts": "Klima"
+        }
+      ],
+      "erklaerung": "Ein Sturm an einem Abend ist Wetter. Eine Hitzewelle über Tage oder ein milder Winter (eine Jahreszeit) ist Witterung. «Fast nie Regen» und «Jahresmittel» beschreiben das Typische über viele Jahre – das ist Klima.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kl-38",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "einfachwahl",
+      "frage": "Wie lange dauert eine **Normalperiode**, auf der die Beschreibung des Klimas beruhen sollte?",
+      "optionen": [
+        "1 Jahr",
+        "10 Jahre",
+        "100 Jahre",
+        "30 Jahre"
+      ],
+      "richtig": 3,
+      "erklaerung": "Die Normalperiode umfasst **30 Jahre**. So langjährige Messungen braucht es, damit einzelne aussergewöhnliche Jahre nicht ins Gewicht fallen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-39",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der Messzeitraum von 30 Jahren, auf dem eine Klimabeschreibung beruhen sollte?",
+      "akzeptiert": [
+        "Normalperiode",
+        "Klimanormalperiode",
+        "die Normalperiode"
+      ],
+      "erklaerung": "Das ist die **Normalperiode** (30 Jahre).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-40",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der typische Wetterablauf über ein paar Tage bis zu einer Jahreszeit?",
+      "akzeptiert": [
+        "Witterung",
+        "die Witterung"
+      ],
+      "erklaerung": "Das ist die **Witterung** – länger als das Wetter, kürzer als das Klima.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-41",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "wahrfalsch",
+      "frage": "Das Wetter ist der augenblickliche Zustand der Troposphäre zu einer bestimmten Zeit an einem bestimmten Ort.",
+      "richtig": true,
+      "erklaerung": "Genau so lautet die Definition. Beschrieben wird das Wetter durch die Grösse der einzelnen Klimaelemente.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-42",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "wahrfalsch",
+      "frage": "Die Witterung beschreibt höchstens einen einzigen Tag.",
+      "richtig": false,
+      "erklaerung": "Die Witterung umfasst **ein paar Tage bis zur Dauer einer Jahreszeit**. Einen einzelnen Zeitpunkt beschreibt das Wetter.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-43",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "wahrfalsch",
+      "frage": "Klima kann man nur für einen einzelnen Ort angeben, nicht für eine ganze Landschaft.",
+      "richtig": false,
+      "erklaerung": "Laut Definition ist das Klima typisch «für einen Ort, eine Landschaft oder einen grösseren Raum».",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-44",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "mehrfachwahl",
+      "frage": "Was braucht es zur **Beschreibung des Klimas**?",
+      "optionen": [
+        "statistische Mittelwerte",
+        "die Messwerte eines einzelnen Tages",
+        "Extremwerte",
+        "möglichst langjährige Messungen",
+        "die Wetterprognose für die nächste Woche"
+      ],
+      "richtig": [
+        0,
+        2,
+        3
+      ],
+      "erklaerung": "Zur Beschreibung des Klimas zieht man statistische **Mittelwerte und Extremwerte** heran, und sie sollte auf **möglichst langjährigen Messungen** beruhen. Ein einzelner Tag oder eine Prognose sagen nichts über das Klima.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-45",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "einfachwahl",
+      "frage": "Jemand sagt: «Dieser Winter war bitterkalt – also gibt es keine Klimaerwärmung.» Was ist an dieser Aussage falsch?",
+      "optionen": [
+        "Ein Winter ist Witterung; über das Klima entscheiden erst langjährige Messungen.",
+        "Im Winter kann man keine Temperaturen messen.",
+        "Klimaerwärmung betrifft nur den Sommer.",
+        "Ein kalter Winter ist Wetter und hat nichts mit der Temperatur zu tun."
+      ],
+      "richtig": 0,
+      "erklaerung": "Ein einzelner Winter ist eine Jahreszeit, also **Witterung**. Das Klima beruht auf langjährigen Messungen (Normalperiode 30 Jahre) – ein kalter Winter widerlegt keinen langfristigen Trend.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kl-46",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "offen",
+      "frage": "Definiere **Wetter**, **Witterung** und **Klima**.",
+      "musterloesung": "Wetter: der augenblickliche Zustand der unteren Atmosphäre (Troposphäre) zu einer bestimmten Zeit an einem bestimmten Ort, beschrieben durch die Grösse der einzelnen Klimaelemente. Witterung: der typische Wetterablauf in einem Zeitraum, der ein paar Tage umfassen oder bis zur Dauer einer Jahreszeit reichen kann. Klima: der für einen Ort, eine Landschaft oder einen grösseren Raum typische Verlauf der Witterung im Ablauf eines Jahres; dazu werden statistische Mittel- und Extremwerte herangezogen, und es beruht auf möglichst langjährigen Messungen (Normalperiode = 30 Jahre).",
+      "stichworte": [
+        "augenblicklicher Zustand",
+        "bestimmte Zeit, bestimmter Ort",
+        "Klimaelemente",
+        "Wetterablauf",
+        "Tage bis Jahreszeit",
+        "Verlauf der Witterung im Jahr",
+        "Mittel- und Extremwerte",
+        "Normalperiode 30 Jahre"
+      ],
+      "erklaerung": "Das ganze Blatt ist Prüfungsstoff – die drei Definitionen möglichst nahe am Wortlaut lernen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kl-47",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "offen",
+      "frage": "Du planst Ferien im Juli. Erkläre, wann du dich über das **Klima** und wann über das **Wetter** des Ferienorts informierst – und warum.",
+      "musterloesung": "Bei der Wahl des Ferienorts schaue ich auf das Klima, zum Beispiel mit einem Klimadiagramm: Es zeigt, wie es im Juli typischerweise ist (langjährige Mittelwerte). Kurz vor der Abreise und während der Ferien schaue ich den Wetterbericht an: Er beschreibt den Zustand der Atmosphäre zu einer bestimmten Zeit am Ferienort, also ob es morgen regnet oder sonnig ist.",
+      "stichworte": [
+        "Klima für die Planung",
+        "typisch/langjährige Mittelwerte",
+        "Klimadiagramm",
+        "Wetter kurzfristig",
+        "bestimmte Zeit und Ort"
+      ],
+      "erklaerung": "Transfer: Klima sagt, was man erwarten kann; Wetter sagt, was man bekommt.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kl-48",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "offen",
+      "frage": "Warum muss die Beschreibung des Klimas auf **langjährigen Messungen** beruhen?",
+      "musterloesung": "Das Klima beschreibt den typischen Verlauf der Witterung. Einzelne Jahre können ungewöhnlich heiss, kalt, nass oder trocken sein. Erst über viele Jahre (Normalperiode = 30 Jahre) gleichen sich solche Ausreisser aus, und die Mittelwerte zeigen, was typisch ist. Extremwerte zeigen zusätzlich, was möglich ist.",
+      "stichworte": [
+        "typischer Verlauf",
+        "einzelne Jahre ungewöhnlich",
+        "Ausreisser gleichen sich aus",
+        "Mittelwerte",
+        "Normalperiode 30 Jahre"
+      ],
+      "erklaerung": "Nur lange Messreihen zeigen das Typische und nicht zufällige Schwankungen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kl-49",
+      "lernzielId": "lz-wetter-klima",
+      "typ": "einfachwahl",
+      "frage": "Womit wird laut Definition das **Wetter** beschrieben?",
+      "optionen": [
+        "mit den Eigenschaften des Ortes wie Höhenlage und Relief",
+        "mit Mittelwerten aus einer Normalperiode",
+        "mit der Zusammensetzung der Luft",
+        "mit der Grösse der einzelnen Klimaelemente"
+      ],
+      "richtig": 3,
+      "erklaerung": "Das Wetter wird «durch die Grösse der einzelnen Klimaelemente» beschrieben – also mit Temperatur, Niederschlag, Wind usw. Mittelwerte einer Normalperiode gehören zum Klima, Eigenschaften des Ortes sind Klimafaktoren.",
+      "schwierigkeit": 2
+    }
+  ]
+}
