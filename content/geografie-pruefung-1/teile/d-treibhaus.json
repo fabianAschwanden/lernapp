@@ -1,0 +1,1005 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-treibhaus-natuerlich",
+      "zusammenfassung": "### Kurzwellig herein: Strahlung von der Sonne\n\nDie Sonne sendet vor allem **kurzwellige Strahlung** (zum grössten Teil sichtbares Licht). Die Atmosphäre lässt diese Strahlung grösstenteils durch. Ein Teil wird von Wolken, Schnee und Eis direkt ins All zurückgeworfen, der Rest erreicht die Erdoberfläche und **erwärmt sie**.\n\n### Langwellig hinaus: Wärmestrahlung von der Erde\n\nDie erwärmte Erdoberfläche gibt die Energie als **langwellige Wärmestrahlung** (Infrarotstrahlung) wieder ab. Diese Strahlung kommt nicht ungehindert durch die Atmosphäre: Die **Treibhausgase** nehmen einen Teil davon auf und strahlen ihn in alle Richtungen wieder ab – ein Teil geht **zurück zur Erdoberfläche**. So bleibt Wärme in der unteren Atmosphäre und am Boden zurück.\n\n> Kurzwellig herein, langwellig hinaus: Die Treibhausgase lassen das Sonnenlicht durch, halten aber einen Teil der Wärmestrahlung der Erde zurück.\n\n### Die natürlichen Treibhausgase\n\n- **Wasserdampf** (H₂O): das wichtigste natürliche Treibhausgas; Quelle: Verdunstung\n- **Kohlendioxid** (CO₂): Vulkane, Atmung, Zersetzung von abgestorbenen Pflanzen und Tieren\n- **Methan** (CH₄): Sümpfe und Feuchtgebiete, Verdauung von Tieren\n- **Lachgas** (N₂O): Bakterien im Boden\n\nDie Hauptgase der Luft, **Stickstoff und Sauerstoff, sind keine Treibhausgase**. Treibhausgase machen nur einen sehr kleinen Teil der Luft aus – trotzdem ist ihre Wirkung gross.\n\n### Lebenswichtig: der natürliche Treibhauseffekt\n\nOhne Treibhausgase würde die Wärmestrahlung fast ungehindert ins All entweichen. Die mittlere Temperatur an der Erdoberfläche läge dann **deutlich unter 0 °C** (zur Orientierung: etwa −18 °C statt etwa +15 °C). Die Erde wäre ein Eisplanet. Der **natürliche** Treibhauseffekt ist also kein Problem, sondern eine Voraussetzung für das Leben.\n\n### Woher der Name kommt\n\nIn einem Treibhaus (Gewächshaus) lässt das Glasdach das Sonnenlicht hinein, und drinnen wird es wärmer als draussen. Die Treibhausgase wirken ähnlich wie dieses Glasdach.\n\n**Achtung:**\n- Treibhausgase erzeugen selbst keine Wärme – sie halten Wärmestrahlung zurück.\n- Beim Treibhauseffekt geht es um Wärmestrahlung, nicht um UV-Strahlung – er ist etwas anderes als das Ozonloch.\n\n> Ohne natürlichen Treibhauseffekt wäre die Erde lebensfeindlich kalt.",
+      "merksaetze": [
+        "Die Sonne sendet kurzwellige Strahlung; die Atmosphäre lässt sie grösstenteils durch, die Erdoberfläche erwärmt sich.",
+        "Die Erdoberfläche gibt langwellige Wärmestrahlung ab; Treibhausgase nehmen einen Teil davon auf und strahlen ihn zur Erde zurück.",
+        "Natürliche Treibhausgase: Wasserdampf (wichtigstes), Kohlendioxid, Methan, Lachgas – nicht Stickstoff und Sauerstoff.",
+        "Ohne natürlichen Treibhauseffekt läge die mittlere Temperatur deutlich unter 0 °C."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/treibhauseffekt.svg",
+          "alt": "Schema: Die Sonne sendet kurzwellige Strahlung durch die Atmosphäre auf die Erdoberfläche, die sich erwärmt. Die Erdoberfläche gibt langwellige Wärmestrahlung ab. Ein Teil entweicht ins All, ein anderer Teil wird von Treibhausgasen aufgenommen und zur Erdoberfläche zurückgestrahlt.",
+          "legende": "Natürlicher Treibhauseffekt: kurzwellig herein, langwellig hinaus – ein Teil der Wärme wird zurückgestrahlt."
+        }
+      ]
+    },
+    {
+      "id": "lz-treibhaus-mensch",
+      "zusammenfassung": "### Der Mensch verstärkt den Treibhauseffekt\n\nSeit Beginn der Industrialisierung (ab etwa 1850) bringt der Mensch zusätzliche Treibhausgase in die Atmosphäre. Ihr Anteil in der Luft steigt, und es wird **mehr Wärmestrahlung zurückgehalten**: Der natürliche Treibhauseffekt wird **verstärkt** (vom Menschen verursachter = anthropogener Treibhauseffekt). Die Folge ist die **Erderwärmung** (globale Erwärmung). Das Prinzip bleibt dasselbe wie beim natürlichen Treibhauseffekt – nur sind mehr Treibhausgase in der Luft.\n\n### Treibhausgase und ihre Quellen\n\n| Treibhausgas | Wichtigste Quellen durch den Menschen |\n|---|---|\n| Kohlendioxid CO₂ | Verbrennung **fossiler Brennstoffe** (Kohle, Erdöl, Erdgas) in Verkehr, Heizungen, Industrie und Kraftwerken; **Abholzung** und Brandrodung von Wäldern; Zementherstellung |\n| Methan CH₄ | **Viehhaltung** (Rinder und andere Wiederkäuer), Nassreisfelder, Mülldeponien, Lecks bei der Förderung von Erdgas und Kohle |\n| Lachgas N₂O | **Stickstoffdünger** in der Landwirtschaft |\n| CFK (auch FCKW genannt) und Ersatzstoffe | künstliche Gase aus Kühlmitteln, Spraydosen und Schaumstoffen |\n\n**CO₂** trägt am meisten zum verstärkten Treibhauseffekt bei, weil der Mensch davon mit Abstand am meisten ausstösst. Methan wirkt pro Molekül viel stärker, gelangt aber in viel kleineren Mengen in die Luft.\n\n### Abholzung ist doppelt schädlich\n\nWälder nehmen beim Wachsen CO₂ aus der Luft auf und speichern den Kohlenstoff im Holz. Werden sie gerodet oder verbrannt, gelangt der gespeicherte Kohlenstoff als CO₂ in die Luft – **und** der Wald fehlt künftig als CO₂-Speicher.\n\n### Die Erwärmung verstärkt sich selbst\n\n- **Wasserdampf:** Der Mensch stösst kaum direkt Wasserdampf aus. Aber wärmere Luft kann mehr Wasserdampf aufnehmen, und mehr Wasserdampf hält mehr Wärme zurück.\n- **Eis und Schnee:** Schmelzen helle Eis- und Schneeflächen, kommen dunkler Boden oder dunkles Meer zum Vorschein. Diese nehmen mehr Sonnenstrahlung auf und erwärmen sich stärker.\n\nSolche sich selbst verstärkenden Abläufe heissen **Rückkopplungen**.\n\n### Folgen der Erderwärmung\n\nDie mittlere Temperatur der Erde ist seit Beginn der Industrialisierung um gut 1 °C gestiegen. Laut Weltklimarat (IPCC) ist der Mensch die Hauptursache. Folgen sind unter anderem:\n\n- Gletscher und Eisschilde schmelzen.\n- Der **Meeresspiegel steigt** (Schmelzwasser von Gletschern und Eisschilden, wärmeres Meerwasser dehnt sich aus).\n- Hitzewellen, Dürren und Starkniederschläge werden häufiger.\n- Klimazonen und Lebensräume verschieben sich.\n\n**Achtung:** Ein kalter Winter widerlegt die Erderwärmung nicht – er ist Wetter bzw. Witterung. Klima beruht auf langjährigen Messungen (Normalperiode = 30 Jahre).\n\n### Treibhauseffekt ist nicht Ozonloch\n\n| Merkmal | Verstärkter Treibhauseffekt | Ozonloch |\n|---|---|---|\n| Was geschieht? | mehr Wärme wird zurückgehalten | Ozon wird abgebaut |\n| Wo? | untere Atmosphäre (Troposphäre) und Erdoberfläche | Stratosphäre, über den Polargebieten |\n| Strahlung | langwellige Wärmestrahlung | UV-Strahlung der Sonne |\n| Hauptursache | CO₂, Methan, Lachgas | CFK (Chloratome) |\n| Folge | Erderwärmung | mehr UV-Strahlung am Boden (Sonnenbrand, Hautkrebs) |\n\nDas Ozonloch ist **nicht** die Ursache der Erderwärmung: Durch das «Loch» entweicht keine Wärme, und es kommt nicht deshalb mehr Wärme herein. Verbindungen gibt es trotzdem: Die CFK zerstören Ozon **und** sind zugleich starke Treibhausgase. Und die Treibhausgase kühlen die Stratosphäre ab – dadurch bilden sich mehr PSC, und die Erholung der Ozonschicht verzögert sich (siehe Ozonloch). Die Erwärmung am Boden verursacht das Ozonloch aber nicht.\n\n> Verstärkter Treibhauseffekt: mehr Treibhausgase (vor allem CO₂ aus fossilen Brennstoffen) → mehr Wärme bleibt zurück → Erderwärmung. Ozonloch: CFK zerstören Ozon → mehr UV-Strahlung. Zwei verschiedene Probleme!",
+      "merksaetze": [
+        "Der Mensch verstärkt den natürlichen Treibhauseffekt durch zusätzliche Treibhausgase – Folge ist die Erderwärmung.",
+        "CO₂ aus fossilen Brennstoffen (Kohle, Erdöl, Erdgas) und Abholzung trägt am meisten bei; Methan aus Viehhaltung und Reisfeldern, Lachgas aus Dünger.",
+        "Folgen: Gletscher schmelzen, Meeresspiegel steigt, mehr Hitzewellen, Dürren und Starkniederschläge.",
+        "Ozonloch ≠ Treibhauseffekt: Ozonloch = Ozonabbau durch CFK → mehr UV; Treibhauseffekt = Wärme wird zurückgehalten → Erwärmung."
+      ]
+    },
+    {
+      "id": "lz-klimawandel-schweiz",
+      "zusammenfassung": "### Was schon geschehen ist\n\n- Seit Messbeginn (1864, kurz nach dem Ende der «Kleinen Eiszeit») ist die Durchschnittstemperatur in der Schweiz um rund **zwei Grad** gestiegen – **doppelt so stark wie im globalen Durchschnitt**.\n- Unter 800 m Höhe hat sich die Zahl der Schneetage seit 1970 halbiert.\n- Die Alpengletscher haben seit 1850 (grösste Ausdehnung) rund die Hälfte ihrer Fläche und etwa 60 % ihres Volumens verloren.\n- Einzelne **Starkniederschläge** bringen mehr Regen als früher.\n\nBis 2060 werden vier klimatische **Hauptveränderungen** erwartet: **Temperaturen, Schneefall, Niederschlagsintensität, Niederschlagsmengen**.\n\n### 1. Temperaturen\n\n- Mehr **Hitzetage** (über 30 °C), vor allem im **urbanen** (städtischen) Mittelland. Der **Wärmeinsel-Effekt** verstärkt das: Auf Asphalt und Beton kühlt es im Sommer noch weniger ab als auf dem Land.\n- Zu warmes Wasser → **Fischsterben**, z. B. 2018 im **Rhein** zwischen Bodensee und Schaffhausen (im Hitzesommer 2003 noch mehr).\n- Auch die Winter werden wärmer, aber weniger stark als die Sommer.\n- **Landwirtschaft:** weniger Frosttage und eine längere **Vegetationsperiode** (höhere Produktivität), aber mehr Unkraut und mehr Schädlinge.\n\n### 2. Schneefall\n\nBis weit hinauf mehr schneearme Winter. Die Schneegrenze steigt, **tiefer gelegene Skigebiete** kommen in Bedrängnis.\n\n### 3. Niederschlagsintensität\n\nStarke Niederschläge nehmen zu, weil **warme Luft mehr Feuchtigkeit aufnehmen kann**, die sich in Unwettern entlädt. Deshalb steigt auch **im Sommer das Hochwasserrisiko**.\n\n### 4. Niederschlagsmengen\n\n- **Sommer trockener:** Die mittlere Regenmenge nimmt ab, die **Verdunstung** nimmt wegen der höheren Temperaturen zu. Die Landwirtschaft braucht mehr künstliche **Bewässerung**. In langen Trockenperioden könnte sogar Trinkwasser knapp werden → **Grundwasservorkommen** besser schützen.\n- **Winter nasser:** mehr Niederschlag → mehr und stärkere Hochwasser mit Überschwemmungen.\n\n### Gletscher, Permafrost und neue Seen\n\n- Bis 2100 bleibt nur noch ein kleiner Rest des heutigen Gletschervolumens (10–30 %). Auch der **Grosse Aletschgletscher** – der längste und mächtigste Gletscher der Alpen – wird weitgehend abgeschmolzen sein, einige Gletscher sind schon 2050 verschwunden.\n- Die Wärme wirkt **doppelt**: Das Eis schmilzt schneller, **und** die Gletscher erhalten weniger «Nahrung» durch Schnee, weil die **Schneefallgrenze** steigt (pro Grad Erwärmung um etwa 150 m).\n- Es entstehen viele **neue Seen** am Rand **steiler** Bergflanken. Stürzen Schutt oder Eis hinein, gibt es **Flutwellen**. Touristisch bieten die Seen Chancen, ersetzen die Gletscher als Attraktion aber kaum.\n- Der **Permafrost** taut auf: Hoch gelegene Bergbahnstationen rutschen auf dem instabilen Untergrund weg; die Gefahr von **Steinschlag** und **Murgängen** wächst.\n\n### Flüsse, Schifffahrt und Strom\n\nIm Jahr 2100 führen die Flüsse kaum noch Schmelzwasser. Wasser gibt es dann vor allem im Winter; **im Sommer führen sie deutlich weniger Wasser**, weil die Gletscher als **Wasserspeicher** fehlen und weniger Regen fällt. Folgen: Die **Schifffahrt** wird behindert, es gibt **weniger Strom aus Wasserkraft**, und **Kernkraftwerke** können weniger Kühlwasser aus den Flüssen beziehen.\n\n> Schweiz: Erwärmung doppelt so stark wie global. Sommer heisser und trockener, Winter nasser, mehr Starkniederschläge. Gletscher und Permafrost schwinden → Naturgefahren (Flutwellen, Steinschlag, Murgänge) und im Sommer weniger Wasser in den Flüssen.",
+      "merksaetze": [
+        "Die Schweiz hat sich seit Messbeginn etwa doppelt so stark erwärmt wie der globale Durchschnitt.",
+        "Vier Hauptveränderungen bis 2060: Temperaturen, Schneefall, Niederschlagsintensität, Niederschlagsmengen.",
+        "Sommer: mehr Hitzetage (urbanes Mittelland, Wärmeinsel), weniger Regen, mehr Verdunstung, mehr Bewässerung; trotzdem mehr Hochwasserrisiko durch Starkniederschläge.",
+        "Gletscher (auch der Grosse Aletschgletscher) schmelzen doppelt: schnelleres Abschmelzen und weniger Schnee wegen höherer Schneefallgrenze.",
+        "Neue Seen an steilen Bergflanken → Flutwellen; auftauender Permafrost → Steinschlag, Murgänge, rutschende Bergbahnstationen.",
+        "Im Sommer weniger Wasser in den Flüssen → weniger Wasserkraft, weniger Kühlwasser für Kernkraftwerke, Probleme für die Schifffahrt."
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-th-01",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "einfachwahl",
+      "frage": "Welche Art von Strahlung sendet die Sonne vor allem zur Erde?",
+      "optionen": [
+        "Kurzwellige Strahlung, vor allem Licht",
+        "Langwellige Wärmestrahlung der Sonnenoberfläche",
+        "Ausschliesslich UV-Strahlung aus der Korona",
+        "Radioaktive Strahlung aus dem Sonnenkern"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Sonne ist sehr heiss und strahlt deshalb vor allem **kurzwellig** (grösstenteils sichtbares Licht). Langwellige Wärmestrahlung gibt die viel kühlere Erdoberfläche ab. UV ist nur ein kleiner Teil der Sonnenstrahlung.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-02",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "einfachwahl",
+      "frage": "In welcher Form gibt die erwärmte Erdoberfläche Energie wieder ab?",
+      "optionen": [
+        "Als kurzwellige UV-Strahlung",
+        "Als sichtbares Licht wie die Sonne",
+        "Als langwellige Wärmestrahlung (Infrarot)",
+        "Gar nicht – sie speichert die Energie dauerhaft"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Erdoberfläche ist viel kühler als die Sonne und strahlt deshalb **langwellige Wärmestrahlung** (Infrarotstrahlung) ab. Genau diese Strahlung halten die Treibhausgase teilweise zurück.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-03",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Schritte des natürlichen Treibhauseffekts in die richtige Reihenfolge.",
+      "elemente": [
+        "Die Sonne sendet kurzwellige Strahlung aus.",
+        "Die Strahlung gelangt grösstenteils durch die Atmosphäre.",
+        "Die Erdoberfläche nimmt die Strahlung auf und erwärmt sich.",
+        "Die Erdoberfläche gibt langwellige Wärmestrahlung ab.",
+        "Treibhausgase nehmen einen Teil der Wärmestrahlung auf.",
+        "Die Treibhausgase strahlen einen Teil davon zur Erdoberfläche zurück."
+      ],
+      "erklaerung": "Kurzwellig herein, langwellig hinaus: Erst erwärmt die Sonnenstrahlung den Boden, dann strahlt der Boden Wärme ab, und die Treibhausgase schicken einen Teil davon zurück. Dadurch ist es am Boden wärmer als ohne Treibhausgase.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-04",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "zuordnen",
+      "frage": "Ordne den Nummern im Schema die richtigen Begriffe zu.",
+      "bild": {
+        "src": "bilder/geografie/treibhauseffekt-nummeriert.svg",
+        "alt": "Schema des Treibhauseffekts mit den Nummern 1 bis 7: Sonne oben links, eine kurze, eng gewellte Linie zur Erdoberfläche, Erdoberfläche unten, weit gewellte Linien von der Erdoberfläche nach oben, Moleküle in der Atmosphäre, eine weit gewellte Linie von einem Molekül zurück zur Erdoberfläche und eine weit gewellte Linie, die bis in den Weltraum reicht."
+      },
+      "paare": [
+        {
+          "links": "1",
+          "rechts": "Sonne"
+        },
+        {
+          "links": "2",
+          "rechts": "kurzwellige Sonnenstrahlung"
+        },
+        {
+          "links": "3",
+          "rechts": "Erdoberfläche, die sich erwärmt"
+        },
+        {
+          "links": "4",
+          "rechts": "langwellige Wärmestrahlung"
+        },
+        {
+          "links": "5",
+          "rechts": "Treibhausgas"
+        },
+        {
+          "links": "6",
+          "rechts": "zurückgestrahlte Wärme"
+        },
+        {
+          "links": "7",
+          "rechts": "Wärmestrahlung, die ins All entweicht"
+        }
+      ],
+      "erklaerung": "Die eng gewellte Linie (2) ist die kurzwellige Sonnenstrahlung, die weit gewellten Linien sind langwellige Wärmestrahlung (4). Ein Teil davon wird vom Treibhausgas (5) zurück zur Erdoberfläche gestrahlt (6), ein anderer Teil entweicht ins All (7).",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-05",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Gase sind **natürliche Treibhausgase**?",
+      "optionen": [
+        "Wasserdampf",
+        "Kohlendioxid",
+        "Stickstoff",
+        "Methan",
+        "Sauerstoff",
+        "Argon"
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "erklaerung": "Wasserdampf, Kohlendioxid und Methan (dazu Lachgas) halten Wärmestrahlung zurück. Stickstoff, Sauerstoff und Argon machen zwar fast die ganze Luft aus, sind aber **keine** Treibhausgase.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-06",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "wahrfalsch",
+      "frage": "Stickstoff ist das häufigste Gas der Luft und deshalb das wichtigste Treibhausgas.",
+      "richtig": false,
+      "erklaerung": "Stickstoff ist zwar das häufigste Gas, aber **kein** Treibhausgas – er lässt die Wärmestrahlung durch. Die Treibhausgase sind nur ein kleiner Teil der Luft; das wichtigste natürliche ist Wasserdampf.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-07",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst das **wichtigste natürliche** Treibhausgas?",
+      "akzeptiert": [
+        "Wasserdampf",
+        "H2O",
+        "H₂O",
+        "der Wasserdampf"
+      ],
+      "erklaerung": "**Wasserdampf** trägt am meisten zum natürlichen Treibhauseffekt bei. Er gelangt durch Verdunstung in die Luft.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-08",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "wahrfalsch",
+      "frage": "Ohne den natürlichen Treibhauseffekt läge die mittlere Temperatur an der Erdoberfläche unter dem Gefrierpunkt.",
+      "richtig": true,
+      "erklaerung": "Ohne Treibhausgase würde die Wärmestrahlung fast ungehindert ins All entweichen. Die mittlere Temperatur läge deutlich unter 0 °C – die Erde wäre lebensfeindlich kalt.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-09",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "einfachwahl",
+      "frage": "Was machen die Treibhausgase mit der Wärmestrahlung der Erde?",
+      "optionen": [
+        "Sie erzeugen durch chemische Reaktionen in der Luft selbst zusätzliche Wärme.",
+        "Sie nehmen einen Teil auf und strahlen ihn auch zur Erde zurück.",
+        "Sie spiegeln das Sonnenlicht ins All zurück, bevor es den Boden erreicht.",
+        "Sie lassen die Wärmestrahlung ungehindert durch und halten nur die UV-Strahlung zurück."
+      ],
+      "richtig": 1,
+      "erklaerung": "Treibhausgase **absorbieren** einen Teil der langwelligen Wärmestrahlung und geben sie in alle Richtungen wieder ab. Der Teil, der zurück zur Erde geht, erwärmt Boden und untere Atmosphäre zusätzlich. Selbst erzeugen sie keine Wärme; UV-Strahlung hält das Ozon in der Stratosphäre zurück.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-10",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Treibhausgas eine **natürliche** Quelle zu.",
+      "paare": [
+        {
+          "links": "Wasserdampf",
+          "rechts": "Verdunstung von Meeren, Seen und Pflanzen"
+        },
+        {
+          "links": "Kohlendioxid",
+          "rechts": "Vulkanausbrüche"
+        },
+        {
+          "links": "Methan",
+          "rechts": "Sümpfe und Feuchtgebiete"
+        },
+        {
+          "links": "Lachgas",
+          "rechts": "Bakterien im Boden"
+        }
+      ],
+      "erklaerung": "Alle diese Gase kommen auch ohne den Menschen in der Atmosphäre vor – darum gibt es einen **natürlichen** Treibhauseffekt. CO₂ entsteht zudem bei Atmung und Zersetzung, Methan auch bei der Verdauung von Tieren.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-11",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "wahrfalsch",
+      "frage": "Der natürliche Treibhauseffekt ist schädlich: Ohne ihn hätte es das Leben auf der Erde leichter.",
+      "richtig": false,
+      "erklaerung": "Der **natürliche** Treibhauseffekt ist lebenswichtig: Erst er hält die Erde so warm, dass es flüssiges Wasser und Leben gibt. Problematisch ist die **Verstärkung** durch den Menschen.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-12",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "einfachwahl",
+      "frage": "Der Treibhauseffekt ist nach dem Gewächshaus benannt. Was entspricht in der Atmosphäre dem **Glasdach** des Gewächshauses?",
+      "optionen": [
+        "Die Ozonschicht",
+        "Die Treibhausgase",
+        "Die Erdoberfläche",
+        "Die Sonne"
+      ],
+      "richtig": 1,
+      "erklaerung": "Wie das Glasdach lassen die **Treibhausgase** das Sonnenlicht herein, halten aber einen Teil der Wärme zurück. Die Ozonschicht hat damit nichts zu tun – sie filtert UV-Strahlung.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-13",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen zum natürlichen Treibhauseffekt stimmen?",
+      "optionen": [
+        "Die Atmosphäre lässt die kurzwellige Sonnenstrahlung grösstenteils durch.",
+        "Treibhausgase halten einen Teil der langwelligen Wärmestrahlung zurück.",
+        "Treibhausgase sind die Hauptbestandteile der Luft.",
+        "Ein Teil der Sonnenstrahlung wird von Wolken, Schnee und Eis ins All zurückgeworfen.",
+        "Ohne Treibhausgase wäre es an der Erdoberfläche wärmer, weil mehr Sonnenstrahlung ankäme."
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "erklaerung": "Treibhausgase sind nur Spurengase (bzw. Wasserdampf) – die Hauptbestandteile Stickstoff und Sauerstoff sind keine Treibhausgase. Treibhausgase lassen das Sonnenlicht ohnehin durch; ohne sie würde die Wärme ungehindert entweichen, und es wäre viel **kälter**.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-14",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "einfachwahl",
+      "frage": "In einer klaren Wüstennacht kühlt es stark ab, in einer feuchten, bewölkten Nacht in den Tropen kaum. Was ist die beste Erklärung?",
+      "optionen": [
+        "Der Wüstensand gibt in der Nacht Kälte an die Luft darüber ab.",
+        "Die trockene Wüstenluft enthält besonders viel CO₂ und kühlt deshalb ab.",
+        "Es fehlt Wasserdampf, der die Wärmestrahlung zurückhält.",
+        "In der Wüste ist die Sonne nachts weiter weg als in den Tropen."
+      ],
+      "richtig": 2,
+      "erklaerung": "**Wasserdampf** (und Wolken) halten die Wärmestrahlung des Bodens zurück. In der trockenen, klaren Wüstenluft fehlt er weitgehend, deshalb entweicht die Wärme nachts fast ungehindert. In feuchter Luft wirkt der Treibhauseffekt stärker.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-15",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "einfachwahl",
+      "frage": "Der Mond ist etwa gleich weit von der Sonne entfernt wie die Erde, hat aber keine Atmosphäre. Was erwartest du für die Nacht auf dem Mond?",
+      "optionen": [
+        "Es ist ähnlich mild wie in einer klaren Nacht auf der Erde.",
+        "Es wird extrem kalt, weil nichts die Wärme zurückhält.",
+        "Es bleibt heiss, weil der Mondboden die Wärme des Tages dauerhaft speichert.",
+        "Es wird wärmer als am Tag, weil keine Luft die Wärme vom Boden wegträgt."
+      ],
+      "richtig": 1,
+      "erklaerung": "Ohne Atmosphäre gibt es keine Treibhausgase: Die Wärme des Bodens strahlt ungehindert ins All ab. Darum wird es auf dem Mond nachts extrem kalt – ein Beispiel dafür, wie wichtig der natürliche Treibhauseffekt ist.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-16",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "kurzantwort",
+      "frage": "Die Erdoberfläche gibt die aufgenommene Energie als langwellige ______ ab. Ergänze das fehlende Wort.",
+      "akzeptiert": [
+        "Wärmestrahlung",
+        "Infrarotstrahlung",
+        "Infrarot",
+        "Wärme",
+        "Wärmestrahlen",
+        "Infrarotstrahlen"
+      ],
+      "erklaerung": "Die erwärmte Erdoberfläche strahlt **langwellige Wärmestrahlung** (Infrarotstrahlung) ab.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-17",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "offen",
+      "frage": "Erkläre den **natürlichen Treibhauseffekt** in eigenen Worten. Verwende die Begriffe *kurzwellig*, *langwellig* und *Treibhausgase*.",
+      "musterloesung": "Die Sonne sendet kurzwellige Strahlung (vor allem Licht) zur Erde. Die Atmosphäre lässt sie grösstenteils durch, sie erwärmt die Erdoberfläche. Die warme Erdoberfläche gibt die Energie als langwellige Wärmestrahlung wieder ab. Treibhausgase in der Atmosphäre (Wasserdampf, CO₂, Methan, Lachgas) nehmen einen Teil dieser Wärmestrahlung auf und strahlen ihn auch zur Erde zurück. So bleibt Wärme in der unteren Atmosphäre. Ohne diesen Effekt wäre es auf der Erde deutlich unter 0 °C kalt.",
+      "stichworte": [
+        "kurzwellige Sonnenstrahlung",
+        "Erdoberfläche erwärmt",
+        "langwellige Wärmestrahlung",
+        "Treibhausgase nehmen auf",
+        "zurück zur Erde",
+        "ohne: deutlich unter 0 °C"
+      ],
+      "erklaerung": "Wichtig ist der Wechsel der Strahlungsart: kurzwellig herein (Atmosphäre durchlässig), langwellig hinaus (Treibhausgase halten teilweise zurück).",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-18",
+      "lernzielId": "lz-treibhaus-natuerlich",
+      "typ": "offen",
+      "frage": "Jemand sagt: «Treibhausgase sind schlecht. Am besten würde man sie ganz aus der Atmosphäre entfernen.» Nimm Stellung.",
+      "musterloesung": "Die Aussage ist falsch. Ohne Treibhausgase gäbe es keinen natürlichen Treibhauseffekt: Die Wärmestrahlung der Erde würde fast ungehindert ins All entweichen, und die mittlere Temperatur läge deutlich unter 0 °C. Die Erde wäre lebensfeindlich kalt. Der natürliche Treibhauseffekt ist also lebenswichtig. Problematisch ist nur, dass der Mensch zusätzliche Treibhausgase ausstösst und den Effekt dadurch verstärkt – das führt zur Erderwärmung.",
+      "stichworte": [
+        "natürlicher Treibhauseffekt lebenswichtig",
+        "ohne: deutlich unter 0 °C",
+        "Problem ist die Verstärkung durch den Menschen"
+      ],
+      "erklaerung": "Unterscheide den natürlichen Treibhauseffekt (notwendig) vom verstärkten Treibhauseffekt (Ursache der Erderwärmung).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-19",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Tätigkeiten setzen **viel CO₂** frei?",
+      "optionen": [
+        "Autofahren mit Benzin oder Diesel",
+        "Heizen mit Heizöl oder Erdgas",
+        "Strom aus Kohlekraftwerken",
+        "Brandrodung von Regenwald",
+        "Strom aus Wasserkraft",
+        "Aufforsten von Wäldern"
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "erklaerung": "Beim Verbrennen **fossiler Brennstoffe** (Benzin, Diesel, Heizöl, Erdgas, Kohle) und von Wald entsteht CO₂. Wasserkraft verbrennt nichts. Aufforsten **entzieht** der Luft CO₂, weil wachsende Bäume Kohlenstoff speichern.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-20",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "zuordnen",
+      "frage": "Welches Treibhausgas wird bei diesen Tätigkeiten vor allem freigesetzt?",
+      "paare": [
+        {
+          "links": "Rinderhaltung",
+          "rechts": "Methan"
+        },
+        {
+          "links": "Nassreisanbau",
+          "rechts": "Methan"
+        },
+        {
+          "links": "Mülldeponie",
+          "rechts": "Methan"
+        },
+        {
+          "links": "Stickstoffdünger auf Feldern",
+          "rechts": "Lachgas"
+        },
+        {
+          "links": "Verbrennung von Erdöl",
+          "rechts": "Kohlendioxid"
+        },
+        {
+          "links": "Brandrodung",
+          "rechts": "Kohlendioxid"
+        }
+      ],
+      "erklaerung": "Methan entsteht, wo organisches Material ohne Sauerstoff abgebaut wird: im Magen von Wiederkäuern, in überfluteten Reisfeldern und in Deponien. Lachgas stammt vor allem aus Stickstoffdünger. Beim Verbrennen von Erdöl oder Wald entsteht Kohlendioxid.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-21",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "einfachwahl",
+      "frage": "Welches Gas trägt **am meisten** zum vom Menschen verstärkten Treibhauseffekt bei?",
+      "optionen": [
+        "Methan",
+        "Lachgas",
+        "Kohlendioxid",
+        "Wasserdampf"
+      ],
+      "richtig": 2,
+      "erklaerung": "**Kohlendioxid** – vor allem aus der Verbrennung von Kohle, Erdöl und Erdgas. Methan wirkt pro Molekül stärker, wird aber in viel kleineren Mengen ausgestossen. Wasserdampf ist das wichtigste **natürliche** Treibhausgas, den stösst der Mensch aber kaum direkt aus.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-22",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "wahrfalsch",
+      "frage": "Methan wirkt pro Molekül stärker als CO₂. Trotzdem trägt CO₂ mehr zum verstärkten Treibhauseffekt bei, weil viel mehr davon ausgestossen wird.",
+      "richtig": true,
+      "erklaerung": "Entscheidend ist Wirkung **mal** Menge: Vom CO₂ gelangt ein Vielfaches mehr in die Luft als vom Methan. Deshalb ist CO₂ insgesamt das wichtigste vom Menschen verursachte Treibhausgas.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-23",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "einfachwahl",
+      "frage": "Warum ist das Abholzen und Verbrennen von Wäldern für das Klima **doppelt** schädlich?",
+      "optionen": [
+        "Gespeichertes CO₂ wird frei, und der Wald fehlt als CO₂-Speicher.",
+        "Bäume geben beim Fällen grosse Mengen Methan ab, und der Waldboden kühlt aus.",
+        "Ohne Wald wird mehr Ozon zerstört, und es kommt mehr UV-Strahlung durch.",
+        "Der Rauch zerstört die Ozonschicht, und die Asche erwärmt den Boden."
+      ],
+      "richtig": 0,
+      "erklaerung": "Wachsende Wälder nehmen CO₂ auf und speichern den Kohlenstoff im Holz. Beim Verbrennen wird dieser als CO₂ frei – **und** der Wald kann künftig kein CO₂ mehr aufnehmen. Mit der Ozonschicht hat das nichts zu tun.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-24",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "wahrfalsch",
+      "frage": "Das Ozonloch ist die Hauptursache der Erderwärmung, weil durch das «Loch» mehr Wärme auf die Erde gelangt.",
+      "richtig": false,
+      "erklaerung": "Das ist eine häufige Verwechslung. Durch das Ozonloch gelangt mehr **UV-Strahlung** auf die Erde (Sonnenbrand, Hautkrebs). Die Erderwärmung entsteht durch den **verstärkten Treibhauseffekt**: Mehr Treibhausgase, vor allem CO₂, halten mehr Wärmestrahlung zurück.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-25",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "zuordnen",
+      "frage": "Gehört die Aussage zum **Ozonloch** oder zum **verstärkten Treibhauseffekt**?",
+      "paare": [
+        {
+          "links": "Mehr UV-Strahlung erreicht den Boden.",
+          "rechts": "Ozonloch"
+        },
+        {
+          "links": "Mehr Wärmestrahlung wird zurückgehalten.",
+          "rechts": "verstärkter Treibhauseffekt"
+        },
+        {
+          "links": "Hauptursache sind CFK mit ihren Chloratomen.",
+          "rechts": "Ozonloch"
+        },
+        {
+          "links": "Hauptursache ist CO₂ aus Kohle, Erdöl und Erdgas.",
+          "rechts": "verstärkter Treibhauseffekt"
+        },
+        {
+          "links": "Spielt sich in der Stratosphäre über den Polargebieten ab.",
+          "rechts": "Ozonloch"
+        },
+        {
+          "links": "Der Meeresspiegel steigt.",
+          "rechts": "verstärkter Treibhauseffekt"
+        },
+        {
+          "links": "Das Risiko für Sonnenbrand und Hautkrebs steigt.",
+          "rechts": "Ozonloch"
+        }
+      ],
+      "erklaerung": "Ozonloch: Abbau des Ozons in der Stratosphäre durch CFK → mehr UV-Strahlung. Verstärkter Treibhauseffekt: mehr Treibhausgase → mehr Wärme bleibt zurück → Erderwärmung mit Folgen wie dem Anstieg des Meeresspiegels.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-26",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "einfachwahl",
+      "frage": "Welche Stoffe **zerstören selbst Ozon** und sind zugleich **Treibhausgase**?",
+      "optionen": [
+        "Kohlendioxid",
+        "Methan",
+        "CFK",
+        "Stickstoff"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die **CFK** (oft auch FCKW genannt) setzen in der Stratosphäre Chloratome frei, die Ozon zerstören – und sie sind zugleich starke Treibhausgase. CO₂ und Methan sind Treibhausgase, zerstören aber selbst kein Ozon (sie verzögern die Erholung nur indirekt, weil sie die Stratosphäre abkühlen und so mehr PSC entstehen). Stickstoff ist weder das eine noch das andere.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-27",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "kurzantwort",
+      "frage": "Welches Treibhausgas entsteht vor allem bei der Verdauung von Rindern und in Nassreisfeldern?",
+      "akzeptiert": [
+        "Methan",
+        "CH4",
+        "CH₄",
+        "das Methan"
+      ],
+      "erklaerung": "**Methan** (CH₄) entsteht, wenn Bakterien organisches Material ohne Sauerstoff abbauen – im Magen von Wiederkäuern und im Schlamm überfluteter Reisfelder.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-28",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Folgen hat die **Erderwärmung**?",
+      "optionen": [
+        "Der Meeresspiegel steigt.",
+        "Gletscher und Eisschilde schmelzen.",
+        "Hitzewellen werden häufiger.",
+        "Die Winter in der Schweiz werden kälter und schneereicher.",
+        "Klimazonen und Lebensräume verschieben sich.",
+        "Am Boden kommt mehr UV-Strahlung an."
+      ],
+      "richtig": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "erklaerung": "Meeresspiegelanstieg, Eisschmelze, mehr Hitzewellen und sich verschiebende Klimazonen sind Folgen der Erwärmung. Mehr UV-Strahlung am Boden ist eine Folge des Ozonabbaus durch CFK – ein anderes Problem. Kältere, schneereichere Winter sind das Gegenteil dessen, was erwartet wird.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-29",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Wirkungskette in die richtige Reihenfolge.",
+      "elemente": [
+        "Kohle, Erdöl und Erdgas werden verbrannt.",
+        "Der CO₂-Gehalt der Atmosphäre steigt.",
+        "Mehr Wärmestrahlung wird zur Erde zurückgestrahlt.",
+        "Die mittlere Temperatur steigt.",
+        "Gletscher und Eisschilde schmelzen.",
+        "Der Meeresspiegel steigt."
+      ],
+      "erklaerung": "Mehr CO₂ verstärkt den Treibhauseffekt: Mehr Wärme bleibt zurück, die Temperatur steigt, Eis schmilzt, und das Schmelzwasser lässt den Meeresspiegel steigen.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-30",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "einfachwahl",
+      "frage": "Der Mensch stösst kaum direkt Wasserdampf aus. Warum verstärkt Wasserdampf trotzdem die Erderwärmung?",
+      "optionen": [
+        "Wärmere Luft nimmt mehr Wasserdampf auf, der mehr Wärme zurückhält.",
+        "Wasserdampf zerstört das Ozon in der Stratosphäre und lässt so mehr Wärme herein.",
+        "Wasserdampf verwandelt sich in der Luft nach und nach in Kohlendioxid.",
+        "Wasserdampf lässt die Wärmestrahlung der Erde ungehindert durch."
+      ],
+      "richtig": 0,
+      "erklaerung": "Das ist eine **Rückkopplung**: Erwärmung → mehr Verdunstung und mehr Wasserdampf in der Luft → stärkerer Treibhauseffekt → noch mehr Erwärmung. Der Anstoss kommt von den anderen Treibhausgasen, vor allem CO₂.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-31",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "wahrfalsch",
+      "frage": "Der natürliche und der verstärkte Treibhauseffekt funktionieren nach demselben Prinzip – beim verstärkten sind einfach mehr Treibhausgase in der Luft.",
+      "richtig": true,
+      "erklaerung": "Der Mechanismus ist derselbe (kurzwellig herein, langwellig hinaus, Treibhausgase strahlen zurück). Weil der Mensch zusätzliche Treibhausgase ausstösst, wird mehr Wärme zurückgehalten.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-32",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "einfachwahl",
+      "frage": "In der Arktis schmilzt das helle Meereis, darunter kommt dunkles Meerwasser zum Vorschein. Warum beschleunigt das die Erwärmung?",
+      "optionen": [
+        "Dunkles Wasser nimmt mehr Sonnenstrahlung auf als helles Eis.",
+        "Beim Schmelzen von Meereis wird das darin gespeicherte CO₂ frei.",
+        "Offenes Meerwasser verdunstet nicht, deshalb fehlt die Kühlung durch Verdunstung.",
+        "Über dem offenen Meer entsteht ein Ozonloch, das Wärme hereinlässt."
+      ],
+      "richtig": 0,
+      "erklaerung": "Helles Eis wirft viel Sonnenstrahlung zurück, dunkles Wasser nimmt sie auf. Je mehr Eis schmilzt, desto mehr Wärme wird aufgenommen – und desto mehr Eis schmilzt (Rückkopplung).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-33",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "wahrfalsch",
+      "frage": "«Diesen Winter war es bei uns aussergewöhnlich kalt – also gibt es keine Erderwärmung.» Ist diese Schlussfolgerung richtig?",
+      "richtig": false,
+      "erklaerung": "Ein kalter Winter ist **Witterung**, nicht Klima. Das Klima beruht auf langjährigen Messungen (Normalperiode = 30 Jahre) – und dieser Durchschnitt steigt weltweit. Einzelne kalte Winter gibt es auch in einem wärmeren Klima.",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-34",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "kurzantwort",
+      "frage": "Kohle, Erdöl und Erdgas sind aus Resten von Lebewesen vor Jahrmillionen entstanden. Man nennt sie ______ Brennstoffe. Ergänze das fehlende Wort.",
+      "akzeptiert": [
+        "fossile",
+        "fossil",
+        "fossilen"
+      ],
+      "erklaerung": "**Fossile** Brennstoffe enthalten Kohlenstoff, der seit Jahrmillionen im Boden gespeichert war. Beim Verbrennen gelangt er als CO₂ in die Atmosphäre.",
+      "schwierigkeit": 1,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-35",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "offen",
+      "frage": "Erkläre den Unterschied zwischen dem **natürlichen** und dem **verstärkten** Treibhauseffekt. Nenne drei Tätigkeiten des Menschen und das jeweilige Treibhausgas.",
+      "musterloesung": "Der natürliche Treibhauseffekt entsteht durch Treibhausgase, die es auch ohne den Menschen gibt (v. a. Wasserdampf, CO₂). Er hält die Erde warm genug für Leben. Beim verstärkten Treibhauseffekt bringt der Mensch zusätzliche Treibhausgase in die Atmosphäre. Dadurch wird mehr Wärmestrahlung zurückgehalten, und die Erde erwärmt sich (Erderwärmung). Beispiele: Verbrennung von Kohle, Erdöl und Erdgas (Verkehr, Heizungen, Kraftwerke) → CO₂; Abholzung und Brandrodung → CO₂; Viehhaltung, Nassreisanbau, Mülldeponien → Methan; Stickstoffdünger → Lachgas.",
+      "stichworte": [
+        "natürlich: lebenswichtig",
+        "verstärkt: zusätzliche Treibhausgase",
+        "Erderwärmung",
+        "fossile Brennstoffe → CO₂",
+        "Viehhaltung → Methan",
+        "Dünger → Lachgas"
+      ],
+      "erklaerung": "Das Prinzip ist bei beiden gleich, der Unterschied liegt in der Menge der Treibhausgase und deren Herkunft.",
+      "schwierigkeit": 2,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-th-36",
+      "lernzielId": "lz-treibhaus-mensch",
+      "typ": "offen",
+      "frage": "Jemand behauptet: «Ozonloch und Treibhauseffekt sind dasselbe – beides kommt von Abgasen und macht die Erde wärmer.» Korrigiere die Aussage.",
+      "musterloesung": "Es sind zwei verschiedene Probleme. Das Ozonloch entsteht in der Stratosphäre über den Polargebieten: CFK setzen Chloratome frei, die Ozon zerstören. Folge: Mehr UV-Strahlung erreicht den Boden (Sonnenbrand, Hautkrebs) – wärmer wird die Erde dadurch nicht. Der verstärkte Treibhauseffekt entsteht durch zusätzliche Treibhausgase (vor allem CO₂ aus fossilen Brennstoffen, Methan, Lachgas), die mehr langwellige Wärmestrahlung zurückhalten. Folge: Erderwärmung. Verbindungen gibt es trotzdem: CFK zerstören Ozon und sind zugleich Treibhausgase. Und die Treibhausgase kühlen die Stratosphäre ab – dadurch bilden sich mehr PSC, und die Ozonschicht erholt sich langsamer.",
+      "stichworte": [
+        "Ozonloch: Stratosphäre",
+        "CFK / Chlor zerstört Ozon",
+        "mehr UV-Strahlung",
+        "Treibhauseffekt: CO₂, Methan, Lachgas",
+        "Wärmestrahlung zurückgehalten",
+        "Erderwärmung",
+        "Verbindungen: CFK auch Treibhausgas; kältere Stratosphäre → mehr PSC"
+      ],
+      "erklaerung": "Unterscheide nach Ursache (CFK vs. CO₂ u. a.), Strahlung (UV vs. Wärmestrahlung), Ort (Stratosphäre vs. untere Atmosphäre) und Folge (UV-Belastung vs. Erwärmung).",
+      "schwierigkeit": 3,
+      "ergaenzt": true
+    },
+    {
+      "id": "f-ks-01",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Wie stark ist die Durchschnittstemperatur in der Schweiz seit Messbeginn im Vergleich zum **globalen Durchschnitt** gestiegen?",
+      "optionen": [
+        "Etwa halb so stark",
+        "Etwa gleich stark",
+        "Etwa doppelt so stark",
+        "Gar nicht"
+      ],
+      "richtig": 2,
+      "erklaerung": "Laut Blatt ist die Temperatur in der Schweiz um rund zwei Grad gestiegen – **doppelt so stark wie im globalen Durchschnitt**. (Landflächen und Gebirge erwärmen sich stärker als die Ozeane, die einen grossen Teil der Erde bedecken.)",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ks-02",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "mehrfachwahl",
+      "frage": "Welche **vier klimatischen Hauptveränderungen** werden für die Schweiz bis 2060 prognostiziert?",
+      "optionen": [
+        "Temperaturen",
+        "Windgeschwindigkeit",
+        "Schneefall",
+        "Niederschlagsintensität",
+        "Luftdruck",
+        "Niederschlagsmengen"
+      ],
+      "richtig": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "erklaerung": "Das Blatt gliedert die Folgen nach **Temperaturen, Schneefall, Niederschlagsintensität und Niederschlagsmengen**. Wind und Luftdruck sind zwar Klimaelemente, gehören aber nicht zu den vier Hauptveränderungen.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ks-03",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort: «Es wird mehr Hitzetage geben. Dies betrifft vor allem das ______ Mittelland, wozu auch der Wärmeinsel-Effekt in den Städten beiträgt.»",
+      "optionen": [
+        "agrarische",
+        "rurale",
+        "urbane"
+      ],
+      "richtig": 2,
+      "erklaerung": "**Urban** heisst städtisch. Der Hinweis auf den Wärmeinsel-Effekt in den Städten zeigt, dass das städtische Mittelland gemeint ist. Agrarisch und rural (ländlich) passen nicht dazu.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ks-04",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Was ist mit dem **Wärmeinsel-Effekt** der Städte gemeint?",
+      "optionen": [
+        "Asphalt und Beton speichern Wärme, die Stadt kühlt weniger ab.",
+        "In Städten ist es kühler, weil die hohen Gebäude viel Schatten werfen.",
+        "Städte liegen meist auf Inseln in Seen und sind deshalb wärmer als das Umland.",
+        "Abgase in der Stadt zerstören das Ozon, deshalb wird es dort wärmer."
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Blatt kühlt es im Sommer auf **Asphalt und Beton** noch weniger ab als auf dem Land. Die Stadt bildet eine «Insel» aus wärmerer Luft – die Hitzetage treffen sie besonders stark.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-05",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort: «Für die Landwirtschaft bedeutet eine Temperaturzunahme eine Erhöhung der Produktivität durch weniger Frosttage und eine längere ______, aber auch mehr Unkrautwachstum und mehr Schädlinge.»",
+      "optionen": [
+        "Verwitterungsperiode",
+        "Vegetationsperiode",
+        "Veterinärperiode"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die **Vegetationsperiode** ist die Zeit im Jahr, in der Pflanzen wachsen können. Wird es früher warm und später kalt, wird sie länger. Verwitterung betrifft Gestein, «veterinär» die Tiermedizin.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ks-06",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "wahrfalsch",
+      "frage": "Starke Niederschläge werden zunehmen, weil warme Luft mehr Feuchtigkeit aufnehmen kann.",
+      "richtig": true,
+      "erklaerung": "Warme Luft kann mehr Wasserdampf aufnehmen. Diese Feuchtigkeit sammelt sich und entlädt sich in Unwettern – deshalb nehmen Starkniederschläge zu, und auch im Sommer steigt das Hochwasserrisiko.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ks-07",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort: «Die Tendenz zu trockenen Sommern wird sich fortsetzen: Die mittlere Regenmenge nimmt ab, ______ nimmt wegen der steigenden Temperaturen zu.»",
+      "optionen": [
+        "der Abfluss",
+        "die Verdunstung",
+        "die Versickerung"
+      ],
+      "richtig": 1,
+      "erklaerung": "Je wärmer es ist, desto mehr Wasser **verdunstet**. Weniger Regen und mehr Verdunstung machen die Sommer trockener. Abfluss und Versickerung nehmen bei weniger Regen eher ab.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ks-08",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort: «In grossen Trockenperioden könnte selbst das Trinkwasser knapp werden, weshalb ______ besser geschützt werden müssen.»",
+      "optionen": [
+        "Flüsse",
+        "Grundwasservorkommen",
+        "Seen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Ein grosser Teil des Trinkwassers in der Schweiz stammt aus dem **Grundwasser**. Damit es auch in Trockenzeiten reicht, müssen die Grundwasservorkommen besser geschützt werden.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-09",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "zuordnen",
+      "frage": "Betrifft die Prognose vor allem den **Sommer** oder den **Winter**?",
+      "paare": [
+        {
+          "links": "Die mittlere Regenmenge nimmt ab.",
+          "rechts": "Sommer"
+        },
+        {
+          "links": "Die Niederschläge nehmen zu.",
+          "rechts": "Winter"
+        },
+        {
+          "links": "Der Bedarf an künstlicher Bewässerung ist am grössten.",
+          "rechts": "Sommer"
+        },
+        {
+          "links": "Die Flüsse führen im Jahr 2100 vor allem dann Wasser.",
+          "rechts": "Winter"
+        },
+        {
+          "links": "Die Flüsse führen deutlich weniger Wasser.",
+          "rechts": "Sommer"
+        },
+        {
+          "links": "Fische sterben, weil das Wasser zu warm wird.",
+          "rechts": "Sommer"
+        }
+      ],
+      "erklaerung": "Sommer: weniger Regen, mehr Verdunstung, mehr Bewässerung, warmes Wasser und niedrige Flusspegel. Winter: mehr Niederschlag, darum führen die Flüsse dann noch Wasser – und es gibt mehr Hochwasser.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-10",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort: «2018 starben viele Fische, weil das Wasser zu warm wurde, vor allem ______ zwischen Bodensee und Schaffhausen.»",
+      "optionen": [
+        "in der Reuss",
+        "im Rhein",
+        "in der Rhone"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der **Rhein** fliesst aus dem Bodensee über Schaffhausen weiter. Die Reuss fliesst durch die Innerschweiz, die Rhone durch das Wallis zum Genfersee.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ks-11",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Warum wirkt sich das wärmere Klima **doppelt** auf die Gletscher aus?",
+      "optionen": [
+        "Das Eis schmilzt schneller, und es fällt weniger Schnee auf die Gletscher.",
+        "Es regnet mehr auf die Gletscher, und der Regen gefriert sofort zu neuem Eis.",
+        "Die Gletscher schmelzen schneller, und der Permafrost darunter gefriert stärker.",
+        "Die Sonne scheint stärker, und das Ozonloch über den Alpen wird immer grösser."
+      ],
+      "richtig": 0,
+      "erklaerung": "Einerseits schmilzt das Eis schneller, andererseits fehlt die «Nahrung»: Weil die **Schneefallgrenze** höher liegt, fällt im Nährgebiet weniger Schnee. Beides lässt die Gletscher schrumpfen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-12",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Welcher Gletscher ist der längste und mächtigste des ganzen Alpenraums und wird bis 2100 trotzdem weitgehend abgeschmolzen sein?",
+      "optionen": [
+        "Grindelwaldgletscher",
+        "Grosser Aletschgletscher",
+        "Steingletscher",
+        "Rhonegletscher"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der **Grosse Aletschgletscher** im Wallis ist der grösste Gletscher der Alpen. Laut Prognose wird auch er bis 2100 weitgehend verschwunden sein.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-ks-13",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Durch den Rückzug der Gletscher entstehen viele neue Seen. Warum können sie **gefährlich** sein?",
+      "optionen": [
+        "Schutt oder Eis stürzt von steilen Flanken hinein → Flutwellen.",
+        "Sie liegen in ebenen Talböden und überschwemmen nach und nach die Dörfer.",
+        "Ihr Wasser ist giftig, weil es aus geschmolzenem Gletschereis stammt.",
+        "Sie verdunsten so stark, dass es in den Tälern ständig dichten Nebel gibt."
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Blatt liegen die neuen Seen am Rand **steiler** Bergflanken. Donnern Schutt oder Eismassen in den See, entstehen **Flutwellen**, die tiefer gelegene Gebiete gefährden.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-14",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Folgen haben das **Auftauen des Permafrosts** und das Schmelzen der Gletscher?",
+      "optionen": [
+        "Hoch gelegene Bergbahnstationen rutschen auf dem instabilen Untergrund weg.",
+        "Die Gefahr von Steinschlag wächst.",
+        "Die Gefahr von Murgängen wächst.",
+        "Die Bergflanken werden stabiler, weil das Eis fehlt.",
+        "Die Schneefallgrenze sinkt."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Permafrost wirkt wie ein «Kitt», der Fels und Schutt zusammenhält. Taut er auf, wird der Untergrund instabil: Bergbahnstationen rutschen, Steinschlag und **Murgänge** (Schlamm- und Geröllströme) nehmen zu. Die Schneefallgrenze steigt, sie sinkt nicht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-15",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "kurzantwort",
+      "frage": "Ergänze: «Durch das Auftauen des Permafrosts und das Schmelzen der Gletscher wächst die Gefahr von Steinschlägen und ______.» (Auf dem Blatt stand zur Auswahl: Mäandern / Moränen / …)",
+      "akzeptiert": [
+        "Murgängen",
+        "Murgänge",
+        "Murgang",
+        "Muren",
+        "Mure"
+      ],
+      "erklaerung": "**Murgänge** sind schnell fliessende Ströme aus Wasser, Schlamm und Geröll. Mäander sind Flussschlingen, Moränen vom Gletscher abgelagerter Schutt – beides keine Naturgefahr im Sinne des Textes.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-16",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "einfachwahl",
+      "frage": "Wähle das richtige Wort: «Niedrige Flusspegel im Sommer bedeuten Einbussen bei der Stromproduktion: Einerseits wird die Wasserkraft verringert, andererseits können ______ weniger Kühlleistung von den Flüssen beziehen.»",
+      "optionen": [
+        "Kohlekraftwerke",
+        "Windkraftwerke",
+        "Kernkraftwerke"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Schweizer **Kernkraftwerke** an Aare und Rhein kühlen mit Flusswasser. Windkraftwerke brauchen keine Kühlung, und Kohlekraftwerke gibt es in der Schweiz nicht.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-17",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "reihenfolge",
+      "frage": "Gletscher, Flüsse und Strom: Bringe die Folgen in die richtige Reihenfolge.",
+      "elemente": [
+        "Die Temperaturen steigen.",
+        "Die Gletscher schmelzen ab.",
+        "Die Gletscher fehlen als Wasserspeicher.",
+        "Die Flüsse führen im Sommer deutlich weniger Wasser.",
+        "Es gibt weniger Strom aus Wasserkraft und weniger Kühlwasser für Kernkraftwerke."
+      ],
+      "erklaerung": "Gletscher speichern Wasser als Eis und geben es im Sommer als Schmelzwasser ab. Fehlen sie, sinken die Flusspegel im Sommer – mit Folgen für Stromproduktion und Schifffahrt.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-18",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "wahrfalsch",
+      "frage": "«Weil die Sommer trockener werden, nimmt das Hochwasserrisiko im Sommer ab.»",
+      "richtig": false,
+      "erklaerung": "Beides gilt gleichzeitig: Die **mittlere** Regenmenge im Sommer nimmt ab, aber die **Starkniederschläge** nehmen zu, weil warme Luft mehr Feuchtigkeit aufnehmen kann. Deshalb steigt laut Blatt auch im Sommer das Hochwasserrisiko.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-ks-19",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "offen",
+      "frage": "Nenne die **vier klimatischen Hauptveränderungen**, die für die Schweiz prognostiziert werden, und je eine Folge davon.",
+      "musterloesung": "- Temperaturen: mehr Hitzetage, vor allem im urbanen Mittelland (Wärmeinsel); Fischsterben in zu warmen Flüssen; längere Vegetationsperiode, aber mehr Unkraut und Schädlinge.\n- Schneefall: mehr schneearme Winter, Schneegrenze steigt, tiefer gelegene Skigebiete kommen in Bedrängnis.\n- Niederschlagsintensität: mehr Starkniederschläge, höheres Hochwasserrisiko auch im Sommer.\n- Niederschlagsmengen: trockenere Sommer (weniger Regen, mehr Verdunstung), mehr Bewässerung nötig, Trinkwasser kann knapp werden; im Winter mehr Niederschlag und mehr Hochwasser.",
+      "stichworte": [
+        "Temperaturen",
+        "Schneefall",
+        "Niederschlagsintensität",
+        "Niederschlagsmengen",
+        "je eine passende Folge"
+      ],
+      "erklaerung": "Ordne die Folgen der richtigen Veränderung zu – zum Beispiel gehört das Hochwasserrisiko im Sommer zur Niederschlags**intensität**, die Bewässerung zu den Niederschlags**mengen**.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-ks-20",
+      "lernzielId": "lz-klimawandel-schweiz",
+      "typ": "offen",
+      "frage": "Im Winter fällt künftig mehr Niederschlag als heute. Erkläre trotzdem, warum die Schweiz im **Sommer** Wasserprobleme bekommen kann und welche Bereiche davon betroffen sind.",
+      "musterloesung": "Im Sommer nimmt die mittlere Regenmenge ab, und wegen der höheren Temperaturen verdunstet mehr Wasser. Zudem schmelzen die Gletscher, die bisher als Wasserspeicher dienten: Sie gaben im Sommer Schmelzwasser an die Flüsse ab. Fehlen sie, führen die Flüsse im Sommer deutlich weniger Wasser. Der Winterniederschlag fliesst dagegen schon im Winter ab, weil er häufiger als Regen statt als Schnee fällt. Betroffen sind: Landwirtschaft (mehr künstliche Bewässerung nötig), Trinkwasser (Grundwasservorkommen schützen), Schifffahrt (niedrige Pegel), Stromproduktion (weniger Wasserkraft, weniger Kühlwasser für Kernkraftwerke) und Fische (warmes Wasser).",
+      "stichworte": [
+        "weniger Sommerregen",
+        "mehr Verdunstung",
+        "Gletscher als Wasserspeicher fehlen",
+        "niedrige Flusspegel im Sommer",
+        "Bewässerung / Trinkwasser",
+        "Wasserkraft / Kühlwasser / Schifffahrt"
+      ],
+      "erklaerung": "Entscheidend ist die zeitliche Verschiebung: Das Wasser kommt künftig vor allem im Winter, gebraucht wird es aber auch im Sommer – und der Speicher Gletscher fällt weg.",
+      "schwierigkeit": 3
+    }
+  ]
+}

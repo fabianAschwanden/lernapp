@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"><title>Entstehung des Ozonlochs: von den CFK zum Chlor-Kreislauf</title>
+<defs><marker id="sp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#1f2a27"/></marker>
+<marker id="sg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#2f7a4c"/></marker></defs>
+<rect width="600" height="640" fill="#fff"/>
+<rect width="600" height="450" fill="#eaf2fb"/>
+<path d="M0 450H600" stroke="#8fb8de" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="14" y="438" font-size="16" font-weight="700" fill="#3b6c99">Stratosphäre</text>
+<text x="14" y="474" font-size="16" font-weight="700" fill="#4a6b85">Troposphäre</text>
+<g stroke="#a8861a" stroke-width="3" stroke-linecap="round"><path d="M62 28V16M62 116V104M18 72H6M118 72H106M31 41L23 33M93 103L101 111M93 41L101 33M31 103L23 111"/></g>
+<circle cx="62" cy="72" r="28" fill="#f3cf3f" stroke="#a8861a" stroke-width="2"/>
+<text x="126" y="66" font-size="17" font-weight="700" fill="#1f2a27">UV-Strahlung</text>
+<text x="126" y="88" font-size="15" fill="#3d4845">(im Sommer)</text>
+<path d="M92 112L126 228" stroke="#1f2a27" stroke-width="2.5" marker-end="url(#sp)"/>
+<g fill="#fff" stroke="#8a979c" stroke-width="2"><ellipse cx="300" cy="96" rx="62" ry="24"/><ellipse cx="270" cy="80" rx="30" ry="22"/><ellipse cx="318" cy="74" rx="34" ry="26"/></g>
+<ellipse cx="300" cy="96" rx="60" ry="22" fill="#fff"/><ellipse cx="270" cy="82" rx="28" ry="20" fill="#fff"/><ellipse cx="318" cy="76" rx="32" ry="24" fill="#fff"/>
+<text x="300" y="98" text-anchor="middle" font-size="17" font-weight="700" fill="#3b6c99">PSC</text>
+<text x="300" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2a27">im Winter: polare</text>
+<text x="300" y="165" text-anchor="middle" font-size="15" fill="#1f2a27">Stratosphärenwolken aus</text>
+<text x="300" y="184" text-anchor="middle" font-size="15" fill="#1f2a27">Eiskristallen (unter −80 °C)</text>
+<path d="M262 194L214 230" stroke="#1f2a27" stroke-width="2.5" marker-end="url(#sp)"/>
+<rect x="24" y="238" width="250" height="78" rx="10" fill="#fff" stroke="#3b6c99" stroke-width="2.5"/>
+<text x="40" y="267" font-size="17" font-weight="700" fill="#1f2a27">Aufspaltung der CFK</text>
+<text x="40" y="296" font-size="16" fill="#1f2a27">→ u. a. Chloratome (Cl)</text>
+<path d="M274 262L438 236" stroke="#1f2a27" stroke-width="2.5" marker-end="url(#sp)"/>
+<path d="M488 260A78 78 0 0 1 488 400" fill="none" stroke="#2f7a4c" stroke-width="3.5" marker-end="url(#sg)"/>
+<path d="M442 400A78 78 0 0 1 442 260" fill="none" stroke="#2f7a4c" stroke-width="3.5" marker-end="url(#sg)"/>
+<circle cx="465" cy="250" r="23" fill="#2f7a4c"/><text x="465" y="256" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cl</text>
+<ellipse cx="465" cy="410" rx="32" ry="22" fill="#2f7a4c"/><text x="465" y="416" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">ClO</text>
+<circle cx="408" cy="212" r="12" fill="#fff" stroke="#1f2a27" stroke-width="2"/><text x="408" y="217" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2a27">3</text><text x="426" y="217" font-size="15" font-weight="700" fill="#1f2a27">Cl wieder frei</text>
+<circle cx="562" cy="316" r="12" fill="#fff" stroke="#1f2a27" stroke-width="2"/><text x="562" y="321" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2a27">1</text><text x="550" y="344" font-size="16" fill="#1f2a27">+ O₃</text><text x="550" y="366" font-size="16" fill="#1f2a27">→ O₂</text>
+<circle cx="370" cy="316" r="12" fill="#fff" stroke="#1f2a27" stroke-width="2"/><text x="370" y="321" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2a27">2</text><text x="382" y="344" text-anchor="end" font-size="16" fill="#1f2a27">+ O</text><text x="382" y="366" text-anchor="end" font-size="16" fill="#1f2a27">→ O₂</text>
+<text x="465" y="316" text-anchor="middle" font-size="15" font-weight="700" fill="#2f7a4c">Kreislauf:</text>
+<text x="465" y="337" text-anchor="middle" font-size="14" fill="#1f2a27">ein Cl zerstört</text>
+<text x="465" y="356" text-anchor="middle" font-size="14" fill="#1f2a27">sehr viele O₃</text>
+<path d="M190 488V326" stroke="#1f2a27" stroke-width="3" marker-end="url(#sp)"/>
+<text x="202" y="384" font-size="15" font-weight="700" fill="#1f2a27">Aufstieg in die</text>
+<text x="202" y="403" font-size="15" font-weight="700" fill="#1f2a27">Stratosphäre</text>
+<rect x="24" y="494" width="350" height="130" rx="10" fill="#fff4e3" stroke="#d9822b" stroke-width="2.5"/>
+<text x="40" y="522" font-size="17" font-weight="700" fill="#1f2a27">Produktion von CFK</text>
+<text x="40" y="546" font-size="15" fill="#3d4845">(Chlorfluorkohlenstoffe)</text>
+<text x="40" y="572" font-size="15" fill="#1f2a27">– Kühlmittel (Kühlschrank, Klimaanlage)</text>
+<text x="40" y="594" font-size="15" fill="#1f2a27">– Treibgas in Spraydosen</text>
+<text x="40" y="616" font-size="15" fill="#1f2a27">– Aufschäummittel für Kunststoffe</text>
+<g transform="translate(440 520)"><rect x="0" y="22" width="44" height="86" rx="8" fill="#9aa6b8" stroke="#55625e" stroke-width="2"/><rect x="10" y="6" width="24" height="18" rx="3" fill="#55625e"/><rect x="28" y="10" width="14" height="6" fill="#55625e"/><g fill="#8a979c"><circle cx="54" cy="10" r="3"/><circle cx="64" cy="4" r="3"/><circle cx="66" cy="16" r="3"/><circle cx="76" cy="9" r="3"/></g><text x="22" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">CFK</text></g>
+</svg>

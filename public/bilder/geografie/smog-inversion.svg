@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 382" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"><title>Smog: normale Temperaturverhältnisse und Inversion</title>
+<defs><linearGradient id="norm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3e4f6"/><stop offset="1" stop-color="#fbe1c2"/></linearGradient>
+<linearGradient id="inv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe1c2"/><stop offset="1" stop-color="#fbe9d6"/></linearGradient></defs>
+<rect width="640" height="382" fill="#fff"/>
+<text x="160" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2a27">Normale</text>
+<text x="160" y="44" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2a27">Temperaturverhältnisse</text>
+<text x="480" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2a27">Umkehrung der normalen</text>
+<text x="480" y="44" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2a27">Temperaturverhältnisse</text>
+<rect x="10" y="58" width="300" height="302" fill="url(#norm)"/>
+<rect x="330" y="58" width="300" height="114" fill="url(#inv)"/>
+<rect x="330" y="192" width="300" height="168" fill="#d3e4f6"/>
+<rect x="30" y="322" width="250" height="38" fill="#55625e"/><path d="M30 322l25-14v14l25-14v14l25-14v14" fill="#55625e"/><rect x="64" y="250" width="12" height="72" fill="#3d4845"/><rect x="154" y="250" width="12" height="72" fill="#3d4845"/><rect x="244" y="250" width="12" height="72" fill="#3d4845"/><rect x="350" y="322" width="250" height="38" fill="#55625e"/><path d="M350 322l25-14v14l25-14v14l25-14v14" fill="#55625e"/><rect x="384" y="250" width="12" height="72" fill="#3d4845"/><rect x="474" y="250" width="12" height="72" fill="#3d4845"/><rect x="564" y="250" width="12" height="72" fill="#3d4845"/>
+<path d="M70 248c-10-20 10-40 0-60s10-40 0-60s10-40 0-60" fill="none" stroke="#8a979c" stroke-width="11" stroke-linecap="round" opacity=".75"/><path d="M160 248c-10-20 10-40 0-60s10-40 0-60s10-40 0-60" fill="none" stroke="#8a979c" stroke-width="11" stroke-linecap="round" opacity=".75"/><path d="M250 248c-10-20 10-40 0-60s10-40 0-60s10-40 0-60" fill="none" stroke="#8a979c" stroke-width="11" stroke-linecap="round" opacity=".75"/>
+<path d="M115 280V112" stroke="#d9822b" stroke-width="4"/><path d="M106 114L115 100L124 114Z" fill="#d9822b"/><path d="M205 100V268" stroke="#3b6c99" stroke-width="4"/><path d="M196 266L205 280L214 266Z" fill="#3b6c99"/>
+<path d="M390 248c-8-12 8-24 0-36" fill="none" stroke="#8a979c" stroke-width="11" stroke-linecap="round"/><path d="M480 248c-8-12 8-24 0-36" fill="none" stroke="#8a979c" stroke-width="11" stroke-linecap="round"/><path d="M570 248c-8-12 8-24 0-36" fill="none" stroke="#8a979c" stroke-width="11" stroke-linecap="round"/>
+<g fill="#6f7a78"><ellipse cx="480" cy="216" rx="140" ry="22"/><ellipse cx="400" cy="228" rx="55" ry="26"/><ellipse cx="480" cy="232" rx="60" ry="28"/><ellipse cx="560" cy="228" rx="55" ry="26"/></g>
+<rect x="330" y="172" width="300" height="20" fill="#b8b3a6"/>
+<path d="M330 172H630M330 192H630" stroke="#8a8478" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="480" y="187.5" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2a27">Dunstschicht</text><text x="480" y="240" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" letter-spacing="2">SMOG</text>
+<text x="160" y="82" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2a27" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Kältere Luft</text><text x="160" y="298" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2a27" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Wärmere Luft</text>
+<text x="480" y="120" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2a27" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Wärmere Luft</text><text x="480" y="300" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2a27" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Kältere Luft</text>
+<rect x="10" y="360" width="300" height="20" fill="#b49a6a"/><rect x="330" y="360" width="300" height="20" fill="#b49a6a"/>
+</svg>

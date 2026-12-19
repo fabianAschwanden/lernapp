@@ -1,0 +1,177 @@
+{
+  "id": "geografie-pruefung-1",
+  "format": 1,
+  "version": 1,
+  "fach": "Geografie",
+  "titel": "Prüfung 1: Klimageografie",
+  "beschreibung": "Aufbau und Zusammensetzung der Atmosphäre, Klimaelemente und Klimafaktoren, Wetter – Witterung – Klima, Ozonloch, Smog, Treibhauseffekt und Erderwärmung, Klimatypen von Nordeuropa bis zum Äquator, traditionelle und Walter-Klimadiagramme sowie Vegetationstypen und ihr Klima.",
+  "klasse": "FMS1A",
+  "pruefungsdatum": "2026-12-22",
+  "hinweise": [
+    "Geprüft werden die ausgefüllten Lückentexte und Arbeitsblätter «ohne genaue Zahlen»: Begriffe, Abläufe und Zusammenhänge zählen, nicht exakte Prozentwerte oder Kilometerangaben.",
+    "Klimadiagramme lesen, einem Klimatyp zuordnen und von Nordeuropa bis zum Äquator ordnen ist ein grosser Teil der Prüfung — übe es mit den Diagrammfragen, bis du jeden Klimatyp auf einen Blick erkennst.",
+    "Die Lückentexte «Die Atmosphäre: Aufbau» und «Erderwärmung und Treibhauseffekt» lagen nicht als Foto vor. Die Fragen dazu stützen sich auf das Schema der Atmosphäre und auf allgemeines Schulwissen (als ergänzt markiert) — vergleiche sie mit deinem ausgefüllten Blatt."
+  ],
+  "quellen": [
+    { "id": "lernziele", "titel": "Lernzielblatt «Inhalt der Geographieprüfung Klimageographie»" },
+    { "id": "atmosphaere", "titel": "Blätter «Die Atmosphäre: Aufbau (Schema)» und «Die Atmosphäre: Zusammensetzung»" },
+    { "id": "definitionen", "titel": "Blatt «Klimatologie: Definitionen»" },
+    { "id": "ozon", "titel": "Wandtafelanschrieb «Entstehung des Ozonlochs» und Blatt zur Abnahme der Ozonkiller" },
+    { "id": "smog", "titel": "Blatt «Entstehung von Smog» (Text mit Auswahlwörtern) und Zeitungsartikel zum Londoner Smog 1952" },
+    { "id": "klimawandel", "titel": "Blätter «Prognostizierte Folgen des Klimawandels für die Schweiz»" },
+    { "id": "klimatypen", "titel": "Blätter «Klimatypen von Nordeuropa bis zum Äquator in Afrika» (Abfolge, Beschreibungen, Klimadiagramme), knifflige Klimadiagramme, Übung mit zwölf Klimadiagrammen" },
+    { "id": "walter", "titel": "Plakat «Walter-Klimadiagramme» und Blatt «Abfolge von Nordeuropa zum Äquator»" },
+    { "id": "vegetation", "titel": "Blätter «Vegetationstypen» Seite 1–3" }
+  ],
+  "lernziele": [
+    {
+      "id": "lz-atm-aufbau",
+      "thema": "Atmosphäre",
+      "text": "Den Aufbau der Atmosphäre beschreiben: die Schichten Troposphäre, Stratosphäre, Mesosphäre, Thermosphäre und Exosphäre in der richtigen Reihenfolge, die Grenzschichten (Tropopause, Stratopause, Mesopause), die Lage der Ozonschicht und den Temperaturverlauf mit der Höhe (ohne genaue Zahlen).",
+      "zusammenfassung": "",
+      "quellenhinweis": "Die Atmosphäre: Aufbau (Schema); Lückentext «Aufbau» nicht als Foto vorhanden"
+    },
+    {
+      "id": "lz-atm-zusammensetzung",
+      "thema": "Atmosphäre",
+      "text": "Die wichtigsten Gase der Luft (Stickstoff, Sauerstoff, Wasserdampf, Argon, Kohlendioxid und weitere Spurengase) nach ihrem Anteil ordnen und erklären, was Aerosole sind, woher sie stammen und warum sie für die Wolkenbildung wichtig sind.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Die Atmosphäre: Zusammensetzung"
+    },
+    {
+      "id": "lz-klimaelemente",
+      "thema": "Klimatologie: Definitionen",
+      "text": "Den Begriff «Klimaelemente» definieren und die acht wichtigsten Klimaelemente aufzählen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Klimatologie: Definitionen, a)"
+    },
+    {
+      "id": "lz-klimafaktoren",
+      "thema": "Klimatologie: Definitionen",
+      "text": "Den Begriff «lokale Klimafaktoren» definieren, die Faktoren aufzählen und an Beispielen erklären, wie sie das Klima eines Ortes beeinflussen; Klimaelemente und Klimafaktoren unterscheiden.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Klimatologie: Definitionen, b)"
+    },
+    {
+      "id": "lz-wetter-klima",
+      "thema": "Klimatologie: Definitionen",
+      "text": "Wetter, Witterung und Klima definieren, nach Zeitraum unterscheiden und Aussagen dem richtigen Begriff zuordnen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Klimatologie: Definitionen, c)"
+    },
+    {
+      "id": "lz-ozon-cfk",
+      "thema": "Ozonloch",
+      "text": "Erklären, wofür CFK (Chlorfluorkohlenstoffe) verwendet wurden, wie sie in die Stratosphäre gelangen und wie dort Chloratome freigesetzt werden (UV-Strahlung, polare Stratosphärenwolken im Winter).",
+      "zusammenfassung": "",
+      "quellenhinweis": "Wandtafelanschrieb «Entstehung des Ozonlochs»"
+    },
+    {
+      "id": "lz-ozon-abbau",
+      "thema": "Ozonloch",
+      "text": "Den Abbau von Ozon durch Chloratome als Kreislauf beschreiben, erklären, warum ein Chloratom sehr viele Ozonmoleküle zerstören kann, warum das Ozonloch über den Polargebieten entsteht und warum es sich trotz CFK-Verbot nur langsam schliesst.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Wandtafelanschrieb «Entstehung des Ozonlochs»; Blatt zur Abnahme der Ozonkiller"
+    },
+    {
+      "id": "lz-smog-inversion",
+      "thema": "Smog",
+      "text": "Normale Temperaturverhältnisse und eine Inversion (Umkehrung der Temperaturverhältnisse) vergleichen: Luftaustausch durch vertikale Turbulenzen, warme Luft über kalter Luft, Dunstschicht, kein Austausch zwischen den Luftschichten, typisch im Winter.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Entstehung von Smog (Text und Abbildung)"
+    },
+    {
+      "id": "lz-smog-entstehung",
+      "thema": "Smog",
+      "text": "Die Entstehung von Smog erklären: Abgase und Rauch aus Industrie, Verkehr und Heizungen, Schadstoffe als Kondensationskerne für Nebel, «smoke» + «fog» = «smog», Windstille (Flaute); Beispiel London 1952.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Entstehung von Smog; Zeitungsartikel zum Londoner Smog 1952"
+    },
+    {
+      "id": "lz-treibhaus-natuerlich",
+      "thema": "Erderwärmung und Treibhauseffekt",
+      "text": "Den natürlichen Treibhauseffekt erklären: kurzwellige Sonnenstrahlung, Erwärmung der Erdoberfläche, langwellige Wärmeabstrahlung, Treibhausgase halten Wärme zurück; ohne ihn wäre die Erde lebensfeindlich kalt (ohne genaue Zahlen).",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lückentext «Erderwärmung und Treibhauseffekt» nicht als Foto vorhanden",
+      "ergaenzt": true
+    },
+    {
+      "id": "lz-treibhaus-mensch",
+      "thema": "Erderwärmung und Treibhauseffekt",
+      "text": "Den vom Menschen verstärkten Treibhauseffekt erklären: wichtige Treibhausgase und ihre Quellen (Verbrennung fossiler Brennstoffe, Abholzung, Landwirtschaft), Folgen für die Erderwärmung und Unterschied zum Ozonloch.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Lückentext «Erderwärmung und Treibhauseffekt» nicht als Foto vorhanden",
+      "ergaenzt": true
+    },
+    {
+      "id": "lz-klimawandel-schweiz",
+      "thema": "Erderwärmung und Treibhauseffekt",
+      "text": "Prognostizierte Folgen des Klimawandels für die Schweiz nennen und erklären (z. B. Temperatur, Niederschlag, Gletscher, Schnee, Naturgefahren, Wasser, Landwirtschaft, Gesundheit).",
+      "zusammenfassung": "",
+      "quellenhinweis": "Prognostizierte Folgen des Klimawandels für die Schweiz, Seite 1–2"
+    },
+    {
+      "id": "lz-klimatypen-abfolge",
+      "thema": "Klimatypen von Nordeuropa bis zum Äquator",
+      "text": "Die acht Klimatypen von Nordeuropa bis zum Äquator in Afrika in der richtigen Reihenfolge nennen (stark vereinfacht) und den Klimazonen subpolar, mittlere Breiten, Subtropen und Tropen zuordnen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Klimatypen von Nordeuropa bis zum Äquator in Afrika, Seite 1"
+    },
+    {
+      "id": "lz-klimatypen-norden",
+      "thema": "Klimatypen von Nordeuropa bis zum Äquator",
+      "text": "Das subpolare Klima und die drei Klimatypen der mittleren Breiten (ozeanisch, Übergangsklima, kontinental) bezüglich Temperatur und Niederschlag beschreiben und unterscheiden.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Klimatypen von Nordeuropa bis zum Äquator in Afrika, Seite 2"
+    },
+    {
+      "id": "lz-klimatypen-sueden",
+      "thema": "Klimatypen von Nordeuropa bis zum Äquator",
+      "text": "Das Mittelmeerklima, das subtropische Wüstenklima, das tropische wechselfeuchte und das tropische immerfeuchte Klima bezüglich Temperatur und Niederschlag beschreiben und unterscheiden.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Klimatypen von Nordeuropa bis zum Äquator in Afrika, Seite 2"
+    },
+    {
+      "id": "lz-diagramm-traditionell",
+      "thema": "Klimadiagramme",
+      "text": "Traditionelle Klimadiagramme lesen: Temperaturkurve und Niederschlagssäulen, Achsen und Skalen, Jahresmitteltemperatur und Jahresniederschlag, wärmster und kältester Monat, Regenzeit und Trockenzeit; Diagramme der Südhalbkugel und aus Höhenlagen erkennen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Klimatypen, Seite 3: Klimadiagramme; Knifflige Klimadiagramme"
+    },
+    {
+      "id": "lz-diagramm-walter",
+      "thema": "Klimadiagramme",
+      "text": "Walter-Klimadiagramme lesen: Massstab 10 °C = 20 mm, humide Zeit (Niederschlagskurve über der Temperaturkurve) und aride Zeit (darunter) erkennen und deuten.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Plakat «Walter-Klimadiagramme»"
+    },
+    {
+      "id": "lz-diagramm-zuordnen",
+      "thema": "Klimadiagramme",
+      "text": "Klimadiagramme dem richtigen Klimatyp zuordnen und die Zuordnung mit Temperatur- und Niederschlagsverlauf begründen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Klimatypen, Seite 2–3; Übung mit zwölf Klimadiagrammen"
+    },
+    {
+      "id": "lz-diagramm-reihenfolge",
+      "thema": "Klimadiagramme",
+      "text": "Klimadiagramme in die richtige Reihenfolge von Nordeuropa zum Äquator bringen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Walter-Klimadiagramme: Abfolge von Nordeuropa zum Äquator"
+    },
+    {
+      "id": "lz-vegetationstypen",
+      "thema": "Vegetation und Klima",
+      "text": "Die Vegetationstypen Tundra, Taiga, Laub- und Mischwald, Hartlaubvegetation, Halbwüste/Wüste, Savanne und tropischer Regenwald an typischen Merkmalen erkennen und beschreiben.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Vegetationstypen, Seite 1–2"
+    },
+    {
+      "id": "lz-vegetation-klima",
+      "thema": "Vegetation und Klima",
+      "text": "Wissen, welcher Vegetationstyp bzw. welche Vegetationstypen bei welchem Klimatyp vorkommen, und die Abhängigkeit der Vegetation von Temperatur und Niederschlag erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Vegetationstypen, Seite 3"
+    }
+  ]
+}

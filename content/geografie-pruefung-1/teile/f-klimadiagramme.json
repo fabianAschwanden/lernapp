@@ -1,0 +1,1471 @@
+{
+  "lernziele": [
+    {
+      "id": "lz-diagramm-traditionell",
+      "zusammenfassung": "### So ist ein traditionelles Klimadiagramm aufgebaut\n\n- **Unten:** die zwölf Monate J F M A M J J A S O N D (Januar bis Dezember).\n- **Temperatur (T):** rote **Linie**, abgelesen an der Achse **links** in °C. Jeder Punkt ist die mittlere Temperatur eines Monats.\n- **Niederschlag (N):** **Säulen**, abgelesen an der Achse **rechts** in mm. Jede Säule ist der Niederschlag eines Monats.\n- **Unter dem Diagramm:** die **mittlere Jahrestemperatur** (Durchschnitt über das ganze Jahr) und der **Jahresniederschlag** (Summe aller zwölf Monate).\n\n**Achtung Skala:** Die Diagramme auf den Blättern haben nicht alle dieselbe Niederschlagsskala. Bei manchen steht eine Rasterzeile (10 °C) für 50 mm, bei anderen – etwa aus der Wüste und den Tropen – für 100 mm. Lies deshalb immer die Zahlen an der Achse ab und vergleiche nicht nur die Höhe der Säulen.\n\n### In vier Schritten lesen\n\n1. **Temperatur:** Wann ist der wärmste, wann der kälteste Monat? Wie gross ist der Unterschied? Gibt es Monate unter 0 °C?\n2. **Niederschlag:** Viel oder wenig (Jahresniederschlag)? Wann fällt am meisten: im Sommer, im Winter oder das ganze Jahr ähnlich viel?\n3. **Regenzeit und Trockenzeit:** Monate mit hohen Säulen = Regenzeit, Monate mit (fast) keinen Säulen = Trockenzeit.\n4. **Deuten:** Aus Temperatur und Niederschlag den Klimatyp ableiten.\n\n### Knifflige Diagramme\n\n- **Südhalbkugel:** Die kältesten Monate sind **Juni/Juli**, die wärmsten Dezember/Januar – die Jahreszeiten sind vertauscht (Beispiel Johannesburg, Südafrika).\n- **Höhenlage in den Tropen:** Die Temperatur bleibt das ganze Jahr fast gleich wie am Äquator üblich, ist aber für die immerfeuchten Tropen **zu tief** (um 13 °C statt um 25 °C) → der Ort liegt **im Gebirge** (Beispiel Quito, Ecuador).\n- **Hochgebirge der Schweiz:** **sehr kalt** (alle Monate um oder unter 0 °C) und **sehr viel Niederschlag** → Alpen. Steigt feuchte Luft an Gebirgen auf, kühlt sie ab und es regnet oder schneit: **Steigungsniederschlag** (Beispiel Jungfraujoch).\n\n> Erst die Temperaturkurve, dann die Säulen lesen – und immer die Skala an den Achsen beachten.",
+      "merksaetze": [
+        "Temperatur = rote Linie, Achse links (°C); Niederschlag = Säulen, Achse rechts (mm).",
+        "Jahresniederschlag = Summe aller Monate; mittlere Jahrestemperatur = Durchschnitt des Jahres.",
+        "Kälteste Monate im Juni/Juli → Südhalbkugel.",
+        "Tropen-Diagramm mit ganzjährig gleicher, aber tiefer Temperatur → Höhenlage im Gebirge.",
+        "Sehr kalt und sehr viel Niederschlag in der Schweiz → Hochgebirge (Steigungsniederschlag)."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/klima-bern.svg",
+          "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag.",
+          "legende": "Traditionelles Klimadiagramm von Bern: Temperatur als Linie, Niederschlag als Säulen."
+        },
+        {
+          "src": "bilder/geografie/klima-johannesburg.svg",
+          "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag.",
+          "legende": "Johannesburg: Die kältesten Monate sind Juni und Juli – ein Ort auf der Südhalbkugel."
+        },
+        {
+          "src": "bilder/geografie/klima-quito.svg",
+          "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag.",
+          "legende": "Quito, fast am Äquator: ganzjährig gleich, aber nur um 13 °C warm – Höhenlage im Gebirge."
+        }
+      ]
+    },
+    {
+      "id": "lz-diagramm-walter",
+      "zusammenfassung": "### Aufbau\n\nIm Walter-Klimadiagramm sind Temperatur **und** Niederschlag als **Kurven** gezeichnet: Temperatur rot (Achse links, °C), Niederschlag blau (Achse rechts, mm).\n\nDer Massstab ist fest: **Temperaturskala zu Niederschlagsskala = 1 : 2**, also **10 °C entsprechen 20 mm** (20 °C ↔ 40 mm, 30 °C ↔ 60 mm, 40 °C ↔ 80 mm).\n\n### Humid und arid\n\n- Liegt die **Niederschlagskurve über der Temperaturkurve**, ist der Zwischenraum **senkrecht schraffiert** → **humide (feuchte) Monate**.\n- Liegt die **Niederschlagskurve unter der Temperaturkurve**, ist der Zwischenraum **gepunktet** → **aride (trockene) Monate**.\n- **Über 100 mm** ist der Massstab **gestaucht**, damit das Diagramm nicht zu hoch wird. Die Fläche darüber ist **dunkel** ausgefüllt: sehr nasse Monate.\n\n### Schnell rechnen\n\nEin Monat ist humid, wenn der Niederschlag in mm **mehr als doppelt so gross** ist wie die Temperatur in °C.\n\n**Beispiel:** 15 °C und 40 mm → 15 °C entspricht 30 mm, 40 mm liegt darüber → humid. 25 °C und 30 mm → 25 °C entspricht 50 mm → arid.\n\n### Was die aride Zeit verrät\n\n- keine aride Zeit, kühl → Nord- und Mitteleuropa\n- aride Zeit im **Sommer**, humide im Winter → Mittelmeerklima\n- **ganzjährig arid** → Wüste\n- humide Zeit im **Sommer**, aride im Winter → tropisch wechselfeucht\n- ganzjährig humid und um 25 °C → tropisch immerfeucht\n\n> Schraffiert = humid = Niederschlagskurve oben. Gepunktet = arid = Niederschlagskurve unten.",
+      "merksaetze": [
+        "Walter-Diagramm: 10 °C entsprechen 20 mm (Verhältnis 1 : 2).",
+        "Niederschlagskurve über der Temperaturkurve → schraffiert → humid (feucht).",
+        "Niederschlagskurve unter der Temperaturkurve → gepunktet → arid (trocken).",
+        "Über 100 mm ist der Massstab gestaucht, die Fläche darüber ist dunkel."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/walter-prinzip.svg",
+          "alt": "Walter-Klimadiagramm als Prinzip: Im Winter liegt die blaue Niederschlagskurve über der roten Temperaturkurve (schraffiert, humid), im Sommer darunter (gepunktet, arid). Massstab 10 °C = 20 mm.",
+          "legende": "Prinzip: humid schraffiert, arid gepunktet; 10 °C ≙ 20 mm."
+        },
+        {
+          "src": "bilder/geografie/walter-ouagadougou.svg",
+          "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember.",
+          "legende": "Ouagadougou: Regenzeit im Sommer mit über 100 mm (dunkle Fläche, gestauchter Massstab), sonst arid."
+        }
+      ]
+    },
+    {
+      "id": "lz-diagramm-zuordnen",
+      "zusammenfassung": "### Steckbriefe für das Diagramm\n\n| Klimatyp | Temperaturkurve | Niederschlagssäulen |\n|---|---|---|\n| Subpolar | kalte Winter (weit unter 0 °C), kühle Sommer (um 10–15 °C) | ziemlich wenig, im Sommer etwas mehr |\n| Ozeanisch | milde Winter (über 0 °C), ziemlich kühle Sommer; flache Kurve | viel, im Winter etwas mehr |\n| Übergangsklima | kühle Winter (um 0 °C), warme Sommer | ziemlich viel, im Sommer etwas mehr |\n| Kontinental | kalte Winter (deutlich unter 0 °C), warme Sommer; grosser Unterschied | relativ wenig, im Sommer etwas mehr |\n| Mittelmeerklima | milde Winter, warme bis heisse Sommer | relativ viel im Winter, im Sommer sehr wenig |\n| Wüstenklima | ziemlich warme Winter, heisse Sommer | fast keine oder gar keine Säulen |\n| Tropisch wechselfeucht | ganzjährig sehr warm bis heiss | Säulen grösstenteils im Sommer, im Winter wenig bis nichts |\n| Tropisch immerfeucht | ganzjährig sehr warm, fast flach | hohe Säulen das ganze Jahr |\n\n### Vorgehen\n\n1. **Temperatur:** Ganzjährig warm und fast flach → Tropen. Grosser Unterschied Sommer–Winter → mittlere oder hohe Breiten. Winter weit unter 0 °C → subpolar oder kontinental.\n2. **Niederschlag:** Wie viel, und wann? Winterregen → Mittelmeer (oder ozeanisch, wenn es auch im Sommer viel regnet). Sommerregen mit Trockenzeit → wechselfeucht. Fast nichts → Wüste.\n3. **Südhalbkugel prüfen:** Ist es im Juni/Juli am kältesten, sind die Jahreszeiten vertauscht. «Sommer» heisst dann Dezember bis Februar.\n4. **Begründen:** immer mit Temperatur **und** Niederschlag.\n\n### Verwechslungsgefahr\n\n- **Ozeanisch oder Übergang?** Ozeanisch: Winter deutlich über 0 °C, kühler Sommer, im Winter mehr Niederschlag. Übergang: Winter um 0 °C, wärmerer Sommer, im Sommer mehr Niederschlag.\n- **Übergang oder kontinental?** Kontinental: viel kältere Winter und weniger Niederschlag.\n- **Subpolar oder kontinental?** Beide haben kalte Winter. Subpolar: kühle Sommer und sehr wenig Niederschlag; kontinental: warme Sommer.\n- **Wechselfeucht oder immerfeucht?** Gibt es Monate fast ohne Säulen, ist es wechselfeucht.\n\n> Der gleiche Klimatyp kann mehrmals vorkommen – auch auf der Südhalbkugel, dann mit vertauschten Jahreszeiten.",
+      "merksaetze": [
+        "Ganzjährig warm, flache Kurve und ganzjährig hohe Säulen → tropisch immerfeucht.",
+        "Ganzjährig warm, Säulen nur im Sommer → tropisch wechselfeucht.",
+        "Fast keine Säulen und heisse Sommer → subtropisches Wüstenklima.",
+        "Winterregen und trockener, heisser Sommer → Mittelmeerklima.",
+        "Mildes, flaches Temperaturjahr mit viel Niederschlag (Winter mehr) → ozeanisch."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/klima-valentia.svg",
+          "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag.",
+          "legende": "Ozeanisches Klima (Valentia): milde Winter, kühle Sommer, viel Niederschlag, im Winter etwas mehr."
+        },
+        {
+          "src": "bilder/geografie/klima-catania.svg",
+          "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag.",
+          "legende": "Mittelmeerklima (Catania): Regen im Winter, Sommer fast trocken und heiss."
+        },
+        {
+          "src": "bilder/geografie/klima-niamey.svg",
+          "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag.",
+          "legende": "Tropisch wechselfeucht (Niamey): ganzjährig heiss, Regenzeit im Sommer."
+        }
+      ]
+    },
+    {
+      "id": "lz-diagramm-reihenfolge",
+      "zusammenfassung": "### Die Abfolge von Nordeuropa zum Äquator\n\nDie Walter-Diagramme auf dem Blatt in der richtigen Reihenfolge von Norden nach Süden:\n\n1. **Kiruna** (Schweden) – subpolar\n2. **Zürich** (Schweiz) – Übergangsklima\n3. **Rom** (Italien) – Mittelmeerklima, arid nur etwa Juni bis August\n4. **Tripolis** (Libyen) – Mittelmeerklima, schon trockener: arid etwa April bis September\n5. **In Salah** (Algerien) – Wüstenklima\n6. **Sinder** (Niger) – tropisch wechselfeucht, humid nur etwa Juli und August\n7. **Ouagadougou** (Burkina Faso) – tropisch wechselfeucht, humid etwa Juni bis September\n8. **Enugu** (Nigeria) – tropisch wechselfeucht, humid etwa März bis Oktober\n9. **Kisangani** (DR Kongo) – tropisch immerfeucht\n\n### Erkennungshilfen\n\n- **Temperatur:** Im Norden kalte Winter und grosse Unterschiede übers Jahr; gegen den Äquator wird es wärmer und die Kurve flacher.\n- **Aride Zeit:** In Nord- und Mitteleuropa gibt es keine. Im Mittelmeerraum beginnt eine aride Zeit im **Sommer**; sie wird nach Süden länger (Rom kürzer als Tripolis), bis die Wüste **ganzjährig arid** ist.\n- **Humide Zeit südlich der Wüste:** Es regnet im **Sommer**. Diese humide Zeit wird gegen den Äquator **immer länger** (Sinder kurz, Ouagadougou länger, Enugu noch länger), bis es am Äquator **ganzjährig humid** ist.\n- **Winterregen oder Sommerregen?** Humide Zeit im Winter → nördlich der Wüste. Humide Zeit im Sommer → südlich der Wüste.\n\n> Von Norden her wird die aride Zeit länger bis zur Wüste – danach wird die humide Zeit wieder länger bis zum Äquator.",
+      "merksaetze": [
+        "Nord → Süd: Kiruna – Zürich – Rom – Tripolis – In Salah – Sinder – Ouagadougou – Enugu – Kisangani.",
+        "Nördlich der Wüste: humid im Winter, arid im Sommer; die aride Zeit wird gegen die Wüste länger.",
+        "Südlich der Wüste: humid im Sommer; die humide Zeit wird gegen den Äquator länger.",
+        "Am Äquator ganzjährig humid und um 25 °C."
+      ],
+      "bilder": [
+        {
+          "src": "bilder/geografie/walter-rom.svg",
+          "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember.",
+          "legende": "Rom: humid im Winter, kurze aride Zeit im Sommer."
+        },
+        {
+          "src": "bilder/geografie/walter-sinder.svg",
+          "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember.",
+          "legende": "Sinder: südlich der Wüste, nur eine kurze humide Zeit im Sommer."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "f-kd-01",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "einfachwahl",
+      "frage": "Was zeigt die **rote Linie** in einem traditionellen Klimadiagramm?",
+      "optionen": [
+        "den Niederschlag jedes Monats",
+        "die mittlere Temperatur jedes Monats",
+        "die höchste je gemessene Temperatur",
+        "die Luftfeuchtigkeit jedes Monats"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Temperaturkurve verbindet die mittleren Temperaturen der zwölf Monate; abgelesen wird sie an der Achse links in °C. Der Niederschlag ist als Säulen dargestellt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-02",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "wahrfalsch",
+      "frage": "Die Niederschlagssäulen liest man an der **rechten** Achse in mm ab.",
+      "richtig": true,
+      "erklaerung": "Links steht «T °C» für die Temperatur, rechts «N mm» für den Niederschlag.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-03",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "einfachwahl",
+      "frage": "Unter einem Diagramm steht «Jahresniederschlag 613 mm». Was bedeutet das?",
+      "optionen": [
+        "Das ist der Niederschlag aller zwölf Monate zusammengezählt.",
+        "So viel Niederschlag fällt im Mittel im regenreichsten Monat.",
+        "So viel Niederschlag fällt durchschnittlich pro Monat.",
+        "Das ist der höchste Niederschlag an einem einzigen Tag."
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Jahresniederschlag ist die Summe der zwölf Monatswerte – also die Säulen zusammengezählt.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-04",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "einfachwahl",
+      "frage": "Was bedeutet die Angabe «Mittlere Jahrestemperatur» unter dem Diagramm?",
+      "optionen": [
+        "die Temperatur im Juli",
+        "der Unterschied zwischen wärmstem und kältestem Monat",
+        "die Temperatur am Mittag",
+        "der Durchschnitt der Temperatur über das ganze Jahr"
+      ],
+      "richtig": 3,
+      "erklaerung": "Die mittlere Jahrestemperatur ist der Durchschnitt über alle Monate. Ein Wert um 25 °C deutet auf die Tropen, ein Wert unter 0 °C auf ein sehr kaltes Klima.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-05",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "einfachwahl",
+      "frage": "In welchem Monat ist es hier am **kältesten**?",
+      "bild": {
+        "src": "bilder/geografie/klima-moskau.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Januar",
+        "April",
+        "Juli",
+        "Oktober"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Temperaturkurve hat ihren tiefsten Punkt im Januar (um −10 °C), den höchsten im Juli. So ist es auf der Nordhalbkugel üblich.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-06",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "zahl",
+      "frage": "Lies ab: Wie warm ist es ungefähr im **wärmsten** Monat?",
+      "bild": {
+        "src": "bilder/geografie/klima-moskau.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "richtig": 19,
+      "toleranz": 3,
+      "einheit": "°C",
+      "erklaerung": "Der höchste Punkt der roten Kurve liegt im Juli knapp unter der 20-°C-Linie, also bei etwa 19 °C.",
+      "schwierigkeit": 2,
+      "tipp": "Suche den höchsten Punkt der roten Kurve und lies links ab."
+    },
+    {
+      "id": "f-kd-07",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen zu diesem Klimadiagramm stimmen?",
+      "bild": {
+        "src": "bilder/geografie/klima-niamey.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Die Regenzeit liegt im Sommer (etwa Juni bis September).",
+        "Von November bis März fällt fast kein Niederschlag.",
+        "Es ist das ganze Jahr sehr warm bis heiss.",
+        "Im Winter sinkt die Temperatur unter 0 °C.",
+        "Der Niederschlag ist gleichmässig über das Jahr verteilt."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Die Kurve bleibt ganzjährig zwischen etwa 25 und 33 °C. Säulen gibt es nur von etwa Mai bis Oktober mit dem Maximum im August; im Winterhalbjahr ist Trockenzeit.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-08",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "einfachwahl",
+      "frage": "Wann fällt hier am **meisten** Niederschlag?",
+      "bild": {
+        "src": "bilder/geografie/klima-catania.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "im Sommer (Juni bis August)",
+        "im Frühling (März bis Mai)",
+        "im Winterhalbjahr (Oktober bis Januar)",
+        "das ganze Jahr etwa gleich viel"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die höchsten Säulen stehen von Oktober bis Januar (Maximum November). Im Juni und Juli gibt es fast keinen Niederschlag – typisch für Winterregen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-09",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "wahrfalsch",
+      "frage": "In diesem Klimadiagramm fällt in **jedem** Monat mehr als 50 mm Niederschlag.",
+      "bild": {
+        "src": "bilder/geografie/klima-valentia.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "richtig": true,
+      "erklaerung": "Auch die niedrigste Säule (Mai) reicht über die 50-mm-Linie. Es ist also ganzjährig feucht, mit etwas mehr Niederschlag im Winter.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-10",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "wahrfalsch",
+      "frage": "Zwei Klimadiagramme auf dem Blatt, deren Säulen gleich hoch sind, zeigen immer gleich viel Niederschlag.",
+      "richtig": false,
+      "erklaerung": "Die Skalen sind verschieden: Bei manchen Diagrammen steht eine Rasterzeile für 50 mm, bei anderen (etwa Wüste und Tropen) für 100 mm. Darum immer die Zahlen an der rechten Achse lesen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-11",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "mehrfachwahl",
+      "frage": "Lies das Diagramm genau: Welche Aussagen treffen zu?",
+      "bild": {
+        "src": "bilder/geografie/klima-karasjok.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Mehrere Monate liegen unter 0 °C.",
+        "Der wärmste Monat ist der Juli.",
+        "Der Jahresniederschlag ist gering (unter 500 mm).",
+        "Im Winter fällt am meisten Niederschlag.",
+        "Die mittlere Jahrestemperatur liegt über 0 °C."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Von etwa Oktober bis April ist die Kurve unter 0 °C, ihr Maximum liegt im Juli. Unten steht 364 mm Jahresniederschlag und eine mittlere Jahrestemperatur von −2,6 °C. Die höchsten Säulen stehen im Sommer.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-12",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "zahl",
+      "frage": "Lies ab: In wie vielen Monaten liegt die Temperatur **unter 0 °C**?",
+      "bild": {
+        "src": "bilder/geografie/klima-karasjok.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "richtig": 7,
+      "toleranz": 1,
+      "einheit": "Monate",
+      "erklaerung": "Unter der 0-°C-Linie liegen Januar, Februar, März, April, Oktober, November und Dezember – etwa sieben Monate (April und Oktober nur knapp).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-13",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "einfachwahl",
+      "frage": "Dieses Klimadiagramm stammt aus einer Stadt in **Afrika**. Was fällt bei der Temperatur auf, und was folgt daraus?",
+      "bild": {
+        "src": "bilder/geografie/klima-johannesburg.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Die Temperatur ist ganzjährig gleich – der Ort liegt am Äquator.",
+        "Juni und Juli sind am kältesten – der Ort liegt auf der Südhalbkugel.",
+        "Juni und Juli sind am wärmsten – der Ort liegt in der Wüste.",
+        "Im Winter sinkt die Temperatur unter 0 °C – der Ort liegt im Hochgebirge."
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Kurve hat ihr Minimum im Juni/Juli und ihr Maximum um den Jahreswechsel. Auf der Südhalbkugel sind die Jahreszeiten vertauscht: Juni/Juli ist dort Winter (Johannesburg, Südafrika).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-14",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "offen",
+      "frage": "Dieses Klimadiagramm stammt aus einer Stadt in Afrika. Was fällt bei der **Temperatur** auf? Wie kannst du diesen Verlauf erklären?",
+      "bild": {
+        "src": "bilder/geografie/klima-johannesburg.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "musterloesung": "Die Temperatur ist im Juni und Juli am tiefsten und um den Jahreswechsel am höchsten – also umgekehrt als bei uns. Der Ort liegt auf der Südhalbkugel, wo Juni/Juli Winter und Dezember/Januar Sommer sind. Passend dazu fällt der meiste Niederschlag im Südsommer (Oktober bis März).",
+      "stichworte": [
+        "Juni/Juli am kältesten",
+        "Südhalbkugel",
+        "Jahreszeiten vertauscht"
+      ],
+      "erklaerung": "Johannesburg (Südafrika): Wer bei «Afrika» automatisch an heisse Sommer im Juli denkt, übersieht die Südhalbkugel.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-15",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "einfachwahl",
+      "frage": "Dieses Diagramm stammt aus einer Stadt in den **immerfeuchten Tropen** in Südamerika, fast auf dem Äquator. Wie erklärst du die Temperatur?",
+      "bild": {
+        "src": "bilder/geografie/klima-quito.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Der Ort liegt hoch im Gebirge.",
+        "Der Ort liegt auf der Südhalbkugel.",
+        "Der Ort liegt in einer Wüste.",
+        "Der viele Regen kühlt den Ort auf diese Temperatur ab."
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Temperatur ist wie in den Tropen das ganze Jahr fast gleich, aber mit rund 13 °C viel zu tief für die immerfeuchten Tropen (dort um 25 °C). Mit der Höhe wird es kälter: Der Ort liegt im Gebirge (Quito, Ecuador).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-16",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "offen",
+      "frage": "Dieses Klimadiagramm stammt aus der **Schweiz**. Aus welcher Grossregion stammt es? Aus welchen Gründen muss es von dort stammen?",
+      "bild": {
+        "src": "bilder/geografie/klima-jungfraujoch.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "musterloesung": "Es stammt aus den Alpen (Hochgebirge, Jungfraujoch). Gründe: Die Temperaturen sind sehr kalt – fast alle Monate liegen unter 0 °C, die mittlere Jahrestemperatur ist deutlich negativ. Zudem fällt sehr viel Niederschlag (fast 1900 mm), weil die Luft an den Bergen aufsteigt, abkühlt und abregnet bzw. abschneit (Steigungsniederschlag).",
+      "stichworte": [
+        "Alpen / Hochgebirge",
+        "sehr kalt",
+        "sehr viel Niederschlag",
+        "Steigungsniederschlag"
+      ],
+      "erklaerung": "Mittelland und Jura sind deutlich wärmer; nur im Hochgebirge ist es ganzjährig so kalt und gleichzeitig so nass.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-17",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "kurzantwort",
+      "frage": "Wie heisst der Niederschlag, der entsteht, wenn feuchte Luft an einem Gebirge aufsteigt und dabei abkühlt?",
+      "bild": {
+        "src": "bilder/geografie/klima-jungfraujoch.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "akzeptiert": [
+        "Steigungsniederschlag",
+        "Steigungsniederschläge",
+        "Steigungsregen",
+        "der Steigungsniederschlag",
+        "Stauniederschlag"
+      ],
+      "erklaerung": "Steigungsniederschlag: Die Luft kühlt beim Aufsteigen ab, der Wasserdampf kondensiert und es regnet oder schneit. Darum ist es im Hochgebirge (z. B. Jungfraujoch) so nass.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-18",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "zuordnen",
+      "frage": "Was verrät das Klimadiagramm? Ordne jedem Merkmal die passende Deutung zu.",
+      "paare": [
+        {
+          "links": "Die kältesten Monate sind Juni und Juli.",
+          "rechts": "Ort auf der Südhalbkugel"
+        },
+        {
+          "links": "Ganzjährig fast gleich warm, aber nur um 13 °C, in den Tropen",
+          "rechts": "Ort im Gebirge (Höhenlage)"
+        },
+        {
+          "links": "Schweiz: fast alle Monate unter 0 °C, sehr viel Niederschlag",
+          "rechts": "Hochgebirge (Alpen)"
+        },
+        {
+          "links": "Mehrere Monate ohne Säulen",
+          "rechts": "Trockenzeit"
+        }
+      ],
+      "erklaerung": "Vertauschte Jahreszeiten → Südhalbkugel (Johannesburg). Tropisch gleichmässig, aber kühl → Höhenlage (Quito). Sehr kalt und sehr nass → Alpen (Jungfraujoch). Monate ohne Niederschlag bilden die Trockenzeit.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-19",
+      "lernzielId": "lz-diagramm-traditionell",
+      "typ": "offen",
+      "frage": "Beschreibe dieses Klimadiagramm in Bezug auf **Temperatur** und **Niederschlag** (wärmster und kältester Monat, Menge und Verteilung des Niederschlags).",
+      "bild": {
+        "src": "bilder/geografie/klima-bern.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "musterloesung": "Temperatur: kühle Winter mit dem kältesten Monat im Januar um 0 °C (knapp darunter), warme Sommer mit dem wärmsten Monat im Juli knapp unter 20 °C. Niederschlag: ziemlich viel (Jahresniederschlag 1000 mm), in jedem Monat mindestens gut 50 mm, im Sommer etwas mehr als im Winter. Es gibt keine Trockenzeit.",
+      "stichworte": [
+        "Januar kältester Monat, um 0 °C",
+        "Juli wärmster Monat, knapp unter 20 °C",
+        "ziemlich viel Niederschlag",
+        "im Sommer etwas mehr",
+        "keine Trockenzeit"
+      ],
+      "erklaerung": "So sieht das Übergangsklima der mittleren Breiten aus (Bern). Wichtig ist, Temperatur und Niederschlag getrennt zu beschreiben.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-20",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "einfachwahl",
+      "frage": "Im Walter-Klimadiagramm entsprechen **10 °C** auf der Temperaturskala wie vielen mm auf der Niederschlagsskala?",
+      "optionen": [
+        "10 mm",
+        "20 mm",
+        "50 mm",
+        "100 mm"
+      ],
+      "richtig": 1,
+      "erklaerung": "Das Verhältnis Temperaturskala zu Niederschlagsskala ist 1 : 2 – also 10 °C ↔ 20 mm, 20 °C ↔ 40 mm, 30 °C ↔ 60 mm.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-21",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "einfachwahl",
+      "frage": "Was bedeutet eine **senkrecht schraffierte** Fläche im Walter-Klimadiagramm?",
+      "optionen": [
+        "Die Temperaturkurve liegt über der Niederschlagskurve: aride (trockene) Monate.",
+        "Die Temperatur liegt unter 0 °C: Frostmonate.",
+        "Der Niederschlag liegt über 100 mm: gestauchter Massstab.",
+        "Die Niederschlagskurve liegt über der Temperaturkurve: humide (feuchte) Monate."
+      ],
+      "richtig": 3,
+      "erklaerung": "Schraffiert wird der Zwischenraum, wenn die Niederschlagskurve oben liegt → humid. Gepunktet bedeutet arid; über 100 mm ist die Fläche dunkel.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-22",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "wahrfalsch",
+      "frage": "Eine **gepunktete** Fläche im Walter-Klimadiagramm zeigt die **ariden (trockenen)** Monate.",
+      "richtig": true,
+      "erklaerung": "Gepunktet = die Niederschlagskurve liegt unter der Temperaturkurve = arid.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-23",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "kurzantwort",
+      "frage": "Wie heissen im Walter-Klimadiagramm die **feuchten** Monate mit einem Fachwort?",
+      "akzeptiert": [
+        "humid",
+        "humide",
+        "humide Monate",
+        "humider Monat",
+        "humide Zeit"
+      ],
+      "erklaerung": "humid = feucht (Niederschlagskurve über der Temperaturkurve), arid = trocken.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-24",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "zuordnen",
+      "frage": "Ordne zu: humid oder arid?",
+      "paare": [
+        {
+          "links": "Niederschlagskurve liegt über der Temperaturkurve",
+          "rechts": "humid"
+        },
+        {
+          "links": "Niederschlagskurve liegt unter der Temperaturkurve",
+          "rechts": "arid"
+        },
+        {
+          "links": "senkrecht schraffierter Zwischenraum",
+          "rechts": "humid"
+        },
+        {
+          "links": "gepunkteter Zwischenraum",
+          "rechts": "arid"
+        },
+        {
+          "links": "feucht",
+          "rechts": "humid"
+        },
+        {
+          "links": "trocken",
+          "rechts": "arid"
+        }
+      ],
+      "erklaerung": "Merke: Niederschlag oben → schraffiert → humid; Niederschlag unten → gepunktet → arid.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-25",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "einfachwahl",
+      "frage": "Welche Monate sind in diesem Walter-Diagramm **arid**?",
+      "bild": {
+        "src": "bilder/geografie/walter-rom.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "optionen": [
+        "Dezember bis Februar",
+        "Oktober bis Dezember",
+        "Juni bis August",
+        "keine"
+      ],
+      "richtig": 2,
+      "erklaerung": "Nur im Sommer (Juni bis August) liegt die blaue Niederschlagskurve unter der roten Temperaturkurve – dort ist die Fläche gepunktet. Im Winter ist es humid.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-26",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "zahl",
+      "frage": "Wie viele **aride** Monate zeigt dieses Walter-Diagramm?",
+      "bild": {
+        "src": "bilder/geografie/walter-in-salah.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "richtig": 12,
+      "einheit": "Monate",
+      "erklaerung": "Die Niederschlagskurve liegt das ganze Jahr fast auf 0 mm, also immer unter der Temperaturkurve: alle zwölf Monate sind arid (Wüste).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-27",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "zahl",
+      "frage": "Wie viele **humide** Monate zeigt dieses Walter-Diagramm?",
+      "bild": {
+        "src": "bilder/geografie/walter-sinder.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "richtig": 2,
+      "toleranz": 1,
+      "einheit": "Monate",
+      "erklaerung": "Nur im Juli und August liegt die Niederschlagskurve über der Temperaturkurve (schraffiert). Die übrigen zehn Monate sind gepunktet, also arid.",
+      "schwierigkeit": 2,
+      "tipp": "Zähle die Monate, in denen die schraffierte Fläche liegt."
+    },
+    {
+      "id": "f-kd-28",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "wahrfalsch",
+      "frage": "Dieses Walter-Diagramm hat **keinen einzigen ariden** Monat.",
+      "bild": {
+        "src": "bilder/geografie/walter-kiruna.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "richtig": true,
+      "erklaerung": "Die Niederschlagskurve liegt in allen Monaten über der Temperaturkurve; es gibt keine gepunktete Fläche. Im Winter liegt die Temperatur sogar unter 0 °C.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-29",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "einfachwahl",
+      "frage": "Was bedeutet die **dunkle Fläche** oben in diesem Walter-Diagramm?",
+      "bild": {
+        "src": "bilder/geografie/walter-ouagadougou.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "optionen": [
+        "Diese Monate sind besonders heiss (über 30 °C).",
+        "Dort fällt über 100 mm Niederschlag; der Massstab ist gestaucht.",
+        "In diesen Monaten liegt die Temperatur unter 0 °C.",
+        "Diese Monate sind arid, also besonders trocken."
+      ],
+      "richtig": 1,
+      "erklaerung": "Ab 100 mm wird die Niederschlagsskala gestaucht, damit das Diagramm nicht zu hoch wird. Die Fläche darüber ist dunkel: sehr nasse Monate der Regenzeit.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-30",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "einfachwahl",
+      "frage": "Ein Monat hat im Mittel **15 °C** und **40 mm** Niederschlag. Wie erscheint er im Walter-Diagramm?",
+      "optionen": [
+        "humid",
+        "arid",
+        "genau auf der Grenze zwischen humid und arid",
+        "Das lässt sich ohne Diagramm nicht sagen."
+      ],
+      "richtig": 0,
+      "erklaerung": "15 °C entsprechen 30 mm. Mit 40 mm liegt die Niederschlagskurve darüber → humid.",
+      "schwierigkeit": 2,
+      "tipp": "Rechne die Temperatur mal 2 und vergleiche mit dem Niederschlag."
+    },
+    {
+      "id": "f-kd-31",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "wahrfalsch",
+      "frage": "Ein Monat mit **30 °C** und **50 mm** Niederschlag ist im Walter-Diagramm humid.",
+      "richtig": false,
+      "erklaerung": "30 °C entsprechen 60 mm. Mit 50 mm liegt die Niederschlagskurve darunter → der Monat ist arid. Bei grosser Hitze braucht es viel Niederschlag, damit ein Monat humid ist.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-32",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "zahl",
+      "frage": "Ein Monat hat im Mittel **25 °C**. Wie viele mm Niederschlag braucht er **mindestens**, damit er im Walter-Diagramm nicht arid ist?",
+      "richtig": 50,
+      "einheit": "mm",
+      "erklaerung": "Massstab 10 °C = 20 mm, also 25 °C = 50 mm. Liegt der Niederschlag darüber, ist der Monat humid.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-33",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen zu diesem Walter-Diagramm stimmen?",
+      "bild": {
+        "src": "bilder/geografie/walter-enugu.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "optionen": [
+        "Die humide Zeit dauert etwa von März bis Oktober.",
+        "Die aride Zeit liegt im Winter (etwa November bis Februar).",
+        "In mehreren Monaten fällt mehr als 100 mm Niederschlag.",
+        "Die aride Zeit liegt im Sommer.",
+        "In einigen Monaten liegt die Temperatur unter 0 °C."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Die Temperatur bleibt ganzjährig um 25–29 °C. Von März bis Oktober liegt die Niederschlagskurve darüber (schraffiert, oben dunkel über 100 mm); von etwa November bis Februar ist es arid (gepunktet).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-34",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "einfachwahl",
+      "frage": "Wann ist in diesem Walter-Diagramm die **humide** Zeit?",
+      "bild": {
+        "src": "bilder/geografie/walter-tripolis.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "optionen": [
+        "im Winterhalbjahr (etwa Oktober bis März)",
+        "im Sommerhalbjahr (etwa April bis September)",
+        "das ganze Jahr (alle zwölf Monate)",
+        "nie (ganzjährig arid)"
+      ],
+      "richtig": 0,
+      "erklaerung": "Nur im Winterhalbjahr liegt die Niederschlagskurve über der Temperaturkurve. Im Sommer ist es lange arid – Winterregen wie im Mittelmeerraum, aber trockener als in Rom.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-35",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "wahrfalsch",
+      "frage": "In diesem Walter-Diagramm fällt im **Sommer** in einigen Monaten mehr als 100 mm Niederschlag.",
+      "bild": {
+        "src": "bilder/geografie/walter-zuerich.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "richtig": true,
+      "erklaerung": "Im Sommer ragt die Niederschlagskurve in den gestauchten Bereich über 100 mm (dunkle Fläche). Das ganze Jahr ist humid.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-36",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "einfachwahl",
+      "frage": "Was ist der grösste Vorteil des Walter-Diagramms gegenüber dem traditionellen Klimadiagramm?",
+      "optionen": [
+        "Es zeigt zusätzlich die Windrichtung jedes Monats.",
+        "Es zeigt die Temperatur genauer, auf Zehntelgrad.",
+        "Es kommt ganz ohne Monatsangaben aus.",
+        "Man sieht humide und aride Monate direkt."
+      ],
+      "richtig": 3,
+      "erklaerung": "Durch den festen Massstab 10 °C = 20 mm lässt sich direkt ablesen, ob die Niederschlagskurve über oder unter der Temperaturkurve liegt – also ob ein Monat humid oder arid ist.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-37",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "offen",
+      "frage": "Lies dieses Walter-Diagramm: Wann ist es humid, wann arid? Woran erkennst du das?",
+      "bild": {
+        "src": "bilder/geografie/walter-rom.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "musterloesung": "Von etwa September bis Mai ist es humid: Die blaue Niederschlagskurve liegt über der roten Temperaturkurve, der Zwischenraum ist senkrecht schraffiert. Von Juni bis August ist es arid: Die Niederschlagskurve liegt unter der Temperaturkurve, der Zwischenraum ist gepunktet. Es gibt also eine kurze Trockenzeit im Sommer und Regen im Winter.",
+      "stichworte": [
+        "humid September bis Mai",
+        "arid Juni bis August",
+        "Niederschlagskurve über/unter Temperaturkurve",
+        "schraffiert/gepunktet"
+      ],
+      "erklaerung": "Das Muster «humider Winter, arider Sommer» ist typisch für das Mittelmeerklima (Rom).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-38",
+      "lernzielId": "lz-diagramm-walter",
+      "typ": "offen",
+      "frage": "Erkläre, warum beim Walter-Diagramm der Massstab **10 °C = 20 mm** fest ist und warum er **über 100 mm gestaucht** wird.",
+      "musterloesung": "Weil das Verhältnis immer 1 : 2 ist, kann man die beiden Kurven direkt vergleichen: Liegt der Niederschlag über der Temperatur, ist der Monat humid, sonst arid. Höhere Temperaturen bedeuten mehr Verdunstung, darum braucht ein warmer Monat mehr Niederschlag, um humid zu sein. Über 100 mm wird gestaucht, damit sehr nasse Monate (z. B. in den Tropen) das Diagramm nicht riesig hoch machen; dieser Bereich ist dunkel ausgefüllt.",
+      "stichworte": [
+        "Kurven vergleichbar",
+        "humid/arid direkt ablesen",
+        "Verdunstung steigt mit der Temperatur",
+        "Diagramm bleibt klein"
+      ],
+      "erklaerung": "Der Zusammenhang mit der Verdunstung und der Grund für das Stauchen stehen nicht wörtlich auf dem Plakat; sie erklären aber, warum das Diagramm so gebaut ist.",
+      "ergaenzt": true,
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-39",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Zu welchem Klimatyp gehört dieses Klimadiagramm?",
+      "bild": {
+        "src": "bilder/geografie/klima-assuan.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Subtropisches Mittelmeerklima",
+        "Tropisches wechselfeuchtes Klima",
+        "Subtropisches Wüstenklima",
+        "Kontinentales Klima der mittleren Breiten"
+      ],
+      "richtig": 2,
+      "erklaerung": "Fast keine Säulen (Jahresniederschlag 2 mm), ziemlich warme Winter und heisse Sommer: subtropisches Wüstenklima (Assuan, Ägypten).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-40",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Welcher Klimatyp ist hier dargestellt?",
+      "bild": {
+        "src": "bilder/geografie/klima-kisangani.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Tropisches wechselfeuchtes Klima",
+        "Tropisches immerfeuchtes Klima",
+        "Ozeanisches Klima der mittleren Breiten",
+        "Subtropisches Wüstenklima"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Temperaturkurve ist fast flach um 25 °C und in allen Monaten stehen hohe Säulen: tropisches immerfeuchtes Klima (Kisangani, DR Kongo).",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-41",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Bestimme den Klimatyp dieses Diagramms.",
+      "bild": {
+        "src": "bilder/geografie/klima-niamey.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Tropisches wechselfeuchtes Klima",
+        "Tropisches immerfeuchtes Klima",
+        "Subtropisches Wüstenklima",
+        "Subtropisches Mittelmeerklima"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ganzjährig sehr warm bis heiss, Niederschlag grösstenteils im Sommer, im Winter kein Niederschlag: tropisches wechselfeuchtes Klima (Niamey, Niger).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-42",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Welches Klima zeigt dieses Diagramm?",
+      "bild": {
+        "src": "bilder/geografie/klima-valentia.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Übergangsklima der mittleren Breiten",
+        "Kontinentales Klima der mittleren Breiten",
+        "Subtropisches Mittelmeerklima",
+        "Ozeanisches Klima der mittleren Breiten"
+      ],
+      "richtig": 3,
+      "erklaerung": "Milde Winter (über 5 °C), ziemlich kühle Sommer (um 15 °C), viel Niederschlag (1443 mm), im Winter etwas mehr: ozeanisches Klima (Valentia, Irland).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-43",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Ordne das Klimadiagramm dem richtigen Klimatyp zu.",
+      "bild": {
+        "src": "bilder/geografie/klima-bern.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Ozeanisches Klima der mittleren Breiten",
+        "Kontinentales Klima der mittleren Breiten",
+        "Übergangsklima der mittleren Breiten",
+        "Subpolares Klima"
+      ],
+      "richtig": 2,
+      "erklaerung": "Kühle Winter um 0 °C, warme Sommer knapp unter 20 °C, ziemlich viel Niederschlag (1000 mm), im Sommer etwas mehr: Übergangsklima (Bern).",
+      "schwierigkeit": 2,
+      "tipp": "Vergleiche den Winter mit 0 °C und schau, wann es mehr Niederschlag gibt."
+    },
+    {
+      "id": "f-kd-44",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Lies Temperatur und Niederschlag ab: Welcher Klimatyp ist das?",
+      "bild": {
+        "src": "bilder/geografie/klima-karasjok.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Kontinentales Klima der mittleren Breiten",
+        "Subpolares Klima",
+        "Übergangsklima der mittleren Breiten",
+        "Ozeanisches Klima der mittleren Breiten"
+      ],
+      "richtig": 1,
+      "erklaerung": "Kalte Winter (bis etwa −16 °C), kühle Sommer (um 15 °C), wenig Niederschlag (364 mm), im Sommer etwas mehr: subpolares Klima (Karasjok, Nordnorwegen). Kontinental hätte wärmere Sommer.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-45",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "offen",
+      "frage": "Bestimme den Klimatyp dieses Diagramms und **begründe** mit Temperatur und Niederschlag.",
+      "bild": {
+        "src": "bilder/geografie/klima-catania.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "musterloesung": "Subtropisches Mittelmeerklima. Temperatur: milde Winter (um 11 °C), warme bis heisse Sommer (über 25 °C). Niederschlag: relativ viel im Winterhalbjahr (Maximum November), im Sommer sehr wenig bis fast keiner – trockener Sommer.",
+      "stichworte": [
+        "Mittelmeerklima",
+        "milde Winter",
+        "heisse Sommer",
+        "Winterregen",
+        "Sommer trocken"
+      ],
+      "erklaerung": "Das Diagramm stammt aus Catania (Sizilien). Entscheidend ist die Kombination: warm wie die Subtropen, aber mit Regen im Winter.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-46",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Zu welchem der acht Klimatypen passt dieses Diagramm?",
+      "bild": {
+        "src": "bilder/geografie/uebung-e.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Ozeanisches Klima der mittleren Breiten",
+        "Übergangsklima der mittleren Breiten",
+        "Subpolares Klima",
+        "Subtropisches Mittelmeerklima"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Temperatur liegt ganzjährig zwischen etwa 5 und 15 °C (milde Winter, kühle Sommer), es fällt jeden Monat ziemlich viel Niederschlag, im Winter mehr: ozeanisches Klima.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-47",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Welcher Klimatyp passt zu diesem Temperatur- und Niederschlagsverlauf?",
+      "bild": {
+        "src": "bilder/geografie/uebung-a.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Tropisches wechselfeuchtes Klima",
+        "Ozeanisches Klima der mittleren Breiten",
+        "Subtropisches Wüstenklima",
+        "Subtropisches Mittelmeerklima"
+      ],
+      "richtig": 3,
+      "erklaerung": "Milde Winter um 10 °C, warme Sommer um 25 °C; die hohen Säulen stehen im Winter, im Sommer fällt fast nichts: Mittelmeerklima.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-48",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Zu welchem Klimatyp gehört dieses Diagramm? (Achtung: Es muss nicht auf der Nordhalbkugel liegen.)",
+      "bild": {
+        "src": "bilder/geografie/uebung-d.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Tropisches immerfeuchtes Klima",
+        "Subtropisches Mittelmeerklima",
+        "Tropisches wechselfeuchtes Klima",
+        "Subtropisches Wüstenklima"
+      ],
+      "richtig": 2,
+      "erklaerung": "Ganzjährig um 25–27 °C, aber von Juni bis September fast kein Niederschlag, Dezember bis April sehr viel: tropisch wechselfeucht. Die Regenzeit liegt im Südsommer – der Ort liegt auf der Südhalbkugel.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-49",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "wahrfalsch",
+      "frage": "Dieses Diagramm zeigt ein **Mittelmeerklima** – allerdings auf der **Südhalbkugel**.",
+      "bild": {
+        "src": "bilder/geografie/uebung-g.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "richtig": true,
+      "erklaerung": "Die Temperatur ist im Juli am tiefsten → Südhalbkugel. Der Niederschlag fällt von etwa Mai bis August, also im Südwinter, und der Südsommer (Dezember bis Februar) ist fast trocken: Winterregen wie im Mittelmeerklima.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-50",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "kurzantwort",
+      "frage": "Welcher Klimatyp ist das? (Name des Klimatyps)",
+      "bild": {
+        "src": "bilder/geografie/uebung-k.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "akzeptiert": [
+        "Subtropisches Wüstenklima",
+        "Wüstenklima",
+        "das subtropische Wüstenklima",
+        "das Wüstenklima",
+        "Wüstenklima der Subtropen",
+        "Wüste"
+      ],
+      "erklaerung": "Heiss (25–35 °C) und praktisch keine Niederschlagssäulen: subtropisches Wüstenklima.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-51",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Aus welchem Klimatyp stammt dieses Klimadiagramm?",
+      "bild": {
+        "src": "bilder/geografie/uebung-f.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Subpolares Klima",
+        "Kontinentales Klima der mittleren Breiten",
+        "Übergangsklima der mittleren Breiten",
+        "Ozeanisches Klima der mittleren Breiten"
+      ],
+      "richtig": 1,
+      "erklaerung": "Sehr kalte Winter (um −20 °C), aber warme Sommer (über 20 °C) – ein grosser Unterschied. Wenig Niederschlag, im Sommer mehr: kontinentales Klima. Subpolar wäre im Sommer kühler.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-52",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Welchem Klimatyp ordnest du dieses Diagramm zu?",
+      "bild": {
+        "src": "bilder/geografie/uebung-j.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Subpolares Klima",
+        "Kontinentales Klima der mittleren Breiten",
+        "Übergangsklima der mittleren Breiten",
+        "Subtropisches Wüstenklima"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sehr kalte, lange Winter (bis −25 °C), nur kühle Sommer (um 10 °C) und sehr wenig Niederschlag, im Sommer etwas mehr: subpolares Klima.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-53",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "wahrfalsch",
+      "frage": "Dieses Diagramm zeigt das **Übergangsklima** der mittleren Breiten.",
+      "bild": {
+        "src": "bilder/geografie/uebung-c.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "richtig": true,
+      "erklaerung": "Kühle Winter um 0 °C, warme Sommer knapp unter 20 °C, mässig viel Niederschlag mit etwas mehr im Sommer: Übergangsklima.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-54",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "einfachwahl",
+      "frage": "Um welchen Klimatyp handelt es sich?",
+      "bild": {
+        "src": "bilder/geografie/uebung-i.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "optionen": [
+        "Tropisches immerfeuchtes Klima",
+        "Subtropisches Wüstenklima",
+        "Subtropisches Mittelmeerklima",
+        "Tropisches wechselfeuchtes Klima"
+      ],
+      "richtig": 3,
+      "erklaerung": "Ganzjährig warm (25–30 °C). Niederschlag nur von etwa November bis März, sonst fast keiner: eine Regenzeit und eine lange Trockenzeit → tropisch wechselfeucht. Die Regenzeit fällt in den Südsommer (Südhalbkugel).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-55",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "wahrfalsch",
+      "frage": "Stimmt die Zuordnung? Dieses Diagramm gehört zum **Übergangsklima** der mittleren Breiten.",
+      "bild": {
+        "src": "bilder/geografie/uebung-l.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "richtig": false,
+      "erklaerung": "Die Winter sind mild (deutlich über 0 °C), die Sommer kühl (um 15 °C) und der Niederschlag fällt gleichmässig das ganze Jahr: ozeanisches Klima. Beim Übergangsklima wären die Winter um 0 °C und die Sommer wärmer.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-56",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Diagramm-Merkmal den passenden Klimatyp zu.",
+      "paare": [
+        {
+          "links": "Kurve flach um 25 °C, hohe Säulen in allen Monaten",
+          "rechts": "Tropisches immerfeuchtes Klima"
+        },
+        {
+          "links": "Kurve um 25–30 °C, Säulen nur im Sommer",
+          "rechts": "Tropisches wechselfeuchtes Klima"
+        },
+        {
+          "links": "Sommer über 30 °C, fast keine Säulen",
+          "rechts": "Subtropisches Wüstenklima"
+        },
+        {
+          "links": "Hohe Säulen im Winter, im heissen Sommer fast keine",
+          "rechts": "Subtropisches Mittelmeerklima"
+        },
+        {
+          "links": "Kurve flach zwischen 5 und 15 °C, viel Niederschlag, im Winter mehr",
+          "rechts": "Ozeanisches Klima der mittleren Breiten"
+        },
+        {
+          "links": "Winter um −10 °C, Sommer um 20 °C, eher wenig Niederschlag",
+          "rechts": "Kontinentales Klima der mittleren Breiten"
+        },
+        {
+          "links": "Winter weit unter 0 °C, Sommer nur um 10–15 °C, sehr wenig Niederschlag",
+          "rechts": "Subpolares Klima"
+        },
+        {
+          "links": "Winter um 0 °C, Sommer knapp unter 20 °C, ziemlich viel Niederschlag, im Sommer mehr",
+          "rechts": "Übergangsklima der mittleren Breiten"
+        }
+      ],
+      "erklaerung": "Das sind die Merkmale aus den Beschreibungen der acht Klimatypen, übersetzt in das Aussehen von Temperaturkurve und Säulen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-57",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "mehrfachwahl",
+      "frage": "Bei welchen Klimatypen zeigt das Diagramm eine Jahreszeit mit **sehr wenig oder keinem** Niederschlag, während es in einer anderen Jahreszeit deutlich regnet?",
+      "optionen": [
+        "Subtropisches Mittelmeerklima",
+        "Tropisches wechselfeuchtes Klima",
+        "Subtropisches Wüstenklima",
+        "Tropisches immerfeuchtes Klima",
+        "Ozeanisches Klima der mittleren Breiten",
+        "Subpolares Klima"
+      ],
+      "richtig": [
+        0,
+        1
+      ],
+      "erklaerung": "Mittelmeerklima: Regen im Winter, Sommer trocken. Tropisch wechselfeucht: Regen im Sommer, Winter trocken. In der Wüste regnet es in keiner Jahreszeit deutlich; immerfeucht und ozeanisch sind ganzjährig feucht; subpolar hat wenig Niederschlag, aber keine Trockenzeit.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-58",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "offen",
+      "frage": "Bestimme den Klimatyp dieses Diagramms, **begründe** und erkläre, was an ihm besonders ist.",
+      "bild": {
+        "src": "bilder/geografie/uebung-d.svg",
+        "alt": "Traditionelles Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (Achse links, °C), blaue Niederschlagssäulen (Achse rechts, mm), Monate Januar bis Dezember, unten Jahresmitteltemperatur und Jahresniederschlag."
+      },
+      "musterloesung": "Tropisches wechselfeuchtes Klima: Die Temperatur ist ganzjährig sehr warm (um 25–27 °C, fast flach). Es gibt eine Regenzeit mit sehr viel Niederschlag (Dezember bis April) und eine Trockenzeit mit fast keinem Niederschlag (Juni bis September). Besonders: Die Regenzeit liegt in den Monaten Dezember bis April – das ist der Sommer der Südhalbkugel. Der Ort liegt also südlich des Äquators.",
+      "stichworte": [
+        "tropisch wechselfeucht",
+        "ganzjährig warm",
+        "Regenzeit und Trockenzeit",
+        "Südhalbkugel"
+      ],
+      "erklaerung": "Auf der Südhalbkugel sind die Jahreszeiten vertauscht – die Regenzeit liegt trotzdem im Sommer, nur heisst der Sommer dort Dezember bis Februar.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-59",
+      "lernzielId": "lz-diagramm-zuordnen",
+      "typ": "offen",
+      "frage": "Wie unterscheidest du im Klimadiagramm das **ozeanische Klima** vom **Übergangsklima** der mittleren Breiten?",
+      "musterloesung": "Ozeanisch: milde Winter deutlich über 0 °C und ziemlich kühle Sommer – die Temperaturkurve ist flach. Es fällt viel Niederschlag, im Winter etwas mehr als im Sommer. Übergangsklima: kühle Winter um 0 °C und warme Sommer – die Kurve schwankt stärker. Es fällt ziemlich viel Niederschlag, im Sommer etwas mehr als im Winter.",
+      "stichworte": [
+        "Winter mild / um 0 °C",
+        "Sommer kühl / warm",
+        "Niederschlag im Winter / im Sommer mehr"
+      ],
+      "erklaerung": "Beide sind feucht und gemässigt; entscheidend sind die Temperatur im Winter und die Jahreszeit mit dem meisten Niederschlag.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-60",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Orte der Walter-Diagramme in die Reihenfolge von **Nordeuropa zum Äquator**.",
+      "elemente": [
+        "Kiruna (Schweden)",
+        "Zürich (Schweiz)",
+        "Rom (Italien)",
+        "Tripolis (Libyen)",
+        "In Salah (Algerien)",
+        "Sinder (Niger)",
+        "Ouagadougou (Burkina Faso)",
+        "Enugu (Nigeria)",
+        "Kisangani (DR Kongo)"
+      ],
+      "erklaerung": "Von Nordeuropa über Mitteleuropa und das Mittelmeer in die Sahara, dann durch die wechselfeuchten Tropen bis zum Äquator in Zentralafrika.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-61",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "reihenfolge",
+      "frage": "Ordne diese Walter-Diagramme von **Norden nach Süden**.",
+      "elemente": [
+        "Temperatur im Winter weit unter 0 °C, ganzjährig humid, wenig Niederschlag",
+        "Temperatur im Winter um 0 °C, ganzjährig humid, im Sommer über 100 mm",
+        "Humid im Winter, kurze aride Zeit im Sommer",
+        "Ganzjährig arid, fast kein Niederschlag",
+        "Nur etwa zwei humide Monate im Sommer",
+        "Ganzjährig humid, ganzjährig um 25 °C"
+      ],
+      "erklaerung": "Subpolar (Kiruna) – Übergangsklima (Zürich) – Mittelmeerklima (Rom) – Wüste (In Salah) – Rand der wechselfeuchten Tropen (Sinder) – immerfeucht am Äquator (Kisangani).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-62",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "reihenfolge",
+      "frage": "Diese vier Walter-Diagramme liegen alle **südlich der Wüste**. Ordne sie von Norden nach Süden.",
+      "elemente": [
+        "humide Zeit etwa 2 Monate im Sommer",
+        "humide Zeit etwa 4 Monate im Sommer",
+        "humide Zeit etwa 8 Monate, aride Zeit nur im Winter",
+        "ganzjährig humid"
+      ],
+      "erklaerung": "Südlich der Wüste wird die humide Zeit gegen den Äquator immer länger: Sinder – Ouagadougou – Enugu – Kisangani.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-63",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "reihenfolge",
+      "frage": "Diese vier Walter-Diagramme liegen alle **nördlich der Tropen**. Ordne sie von Norden nach Süden.",
+      "elemente": [
+        "keine aride Zeit, Winter um 0 °C",
+        "aride Zeit etwa 3 Monate im Sommer",
+        "aride Zeit etwa ein halbes Jahr, humid nur im Winter",
+        "ganzjährig arid"
+      ],
+      "erklaerung": "Vom Norden gegen die Wüste wird die aride Zeit immer länger: Zürich – Rom – Tripolis – In Salah.",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-64",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "wahrfalsch",
+      "frage": "Dieses Walter-Diagramm steht in der Abfolge von Nordeuropa zum Äquator **ganz am Anfang** (am nördlichsten).",
+      "bild": {
+        "src": "bilder/geografie/walter-kiruna.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "richtig": true,
+      "erklaerung": "Lange Winter unter 0 °C, kühler Sommer, wenig Niederschlag, aber ganzjährig humid: subpolares Klima in Nordeuropa (Kiruna).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-65",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "wahrfalsch",
+      "frage": "Dieses Walter-Diagramm liegt in der Abfolge **nördlich** der Wüste.",
+      "bild": {
+        "src": "bilder/geografie/walter-ouagadougou.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "richtig": false,
+      "erklaerung": "Die humide Zeit liegt im Sommer (Juni bis September), die aride Zeit im Winter. Sommerregen gibt es südlich der Wüste in den wechselfeuchten Tropen (Ouagadougou). Nördlich der Wüste regnet es im Winter.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-66",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "einfachwahl",
+      "frage": "Wo liegt der Ort dieses Walter-Diagramms in der Abfolge von Nordeuropa zum Äquator?",
+      "bild": {
+        "src": "bilder/geografie/walter-sinder.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "optionen": [
+        "in Nordeuropa",
+        "im Mittelmeerraum, nördlich der Wüste",
+        "direkt südlich der Wüste",
+        "am Äquator, im Regenwaldgebiet"
+      ],
+      "richtig": 2,
+      "erklaerung": "Ganzjährig heiss und nur eine sehr kurze humide Zeit im Sommer: Der Ort liegt gleich südlich der Wüste (Sinder, Niger). Weiter südlich wird die Regenzeit länger.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-67",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "einfachwahl",
+      "frage": "Zwischen welchen Diagrammtypen liegt dieses Walter-Diagramm in der Abfolge?",
+      "bild": {
+        "src": "bilder/geografie/walter-tripolis.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "optionen": [
+        "zwischen Kiruna (subpolar) und Zürich (Übergang)",
+        "zwischen Rom (kurze aride Zeit im Sommer) und In Salah (ganzjährig arid)",
+        "zwischen In Salah (Wüste) und Sinder (kurze Regenzeit im Sommer)",
+        "zwischen Enugu und Kisangani (Äquator)"
+      ],
+      "richtig": 1,
+      "erklaerung": "Humid nur im Winter, aber die aride Zeit dauert länger als in Rom: Der Ort liegt am südlichen Mittelmeer, zwischen Rom und der Wüste (Tripolis).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-68",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "einfachwahl",
+      "frage": "Wo liegt der Ort dieses Walter-Diagramms?",
+      "bild": {
+        "src": "bilder/geografie/walter-enugu.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "optionen": [
+        "in den wechselfeuchten Tropen, nahe am Äquator",
+        "gleich südlich der Wüste, am Rand der Tropen",
+        "im Mittelmeerraum, nördlich der Wüste",
+        "in Mitteleuropa, nördlich der Alpen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Lange humide Zeit (etwa März bis Oktober) und nur kurze aride Zeit im Winter: Der Ort liegt in den wechselfeuchten Tropen, aber schon nahe beim immerfeuchten Äquatorgebiet (Enugu, Nigeria).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-69",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "einfachwahl",
+      "frage": "Welches Diagramm folgt in der Abfolge **direkt südlich** auf dieses Diagramm?",
+      "bild": {
+        "src": "bilder/geografie/walter-in-salah.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "optionen": [
+        "ein Diagramm mit humider Zeit im Winter und kurzer arider Zeit im Sommer",
+        "ein Diagramm, das ganzjährig humid ist und um 25 °C liegt",
+        "ein Diagramm mit Wintern unter 0 °C",
+        "ein Diagramm mit kurzer humider Zeit im Sommer"
+      ],
+      "richtig": 3,
+      "erklaerung": "Dies ist die Wüste (ganzjährig arid). Direkt südlich davon beginnt die Regenzeit im Sommer, zuerst nur sehr kurz (Sinder).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-70",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "wahrfalsch",
+      "frage": "Dieses Walter-Diagramm liegt in der Abfolge **südlich** des Diagramms von Rom (kurze aride Zeit im Sommer).",
+      "bild": {
+        "src": "bilder/geografie/walter-zuerich.svg",
+        "alt": "Walter-Klimadiagramm ohne Ortsangabe: rote Temperaturkurve (links, °C), blaue Niederschlagskurve (rechts, mm), Fläche dazwischen senkrecht schraffiert (humid) oder gepunktet (arid), Monate Januar bis Dezember."
+      },
+      "richtig": false,
+      "erklaerung": "Das Diagramm hat keine aride Zeit und Winter um 0 °C: Mitteleuropa (Zürich). Es liegt nördlich von Rom.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-71",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "einfachwahl",
+      "frage": "Zwei Walter-Diagramme südlich der Wüste: A hat **2** humide Monate, B hat **4** humide Monate (beide im Sommer). Welches liegt näher am Äquator?",
+      "optionen": [
+        "A",
+        "B",
+        "beide gleich weit",
+        "Das kann man nicht sagen."
+      ],
+      "richtig": 1,
+      "erklaerung": "Südlich der Wüste wird die humide Zeit gegen den Äquator länger. B liegt also näher am Äquator (wie Ouagadougou gegenüber Sinder).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-72",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "einfachwahl",
+      "frage": "Zwei Walter-Diagramme mit humider Zeit im Winter: A hat **3** aride Monate, B hat **6** aride Monate. Welches liegt weiter im Süden?",
+      "optionen": [
+        "A",
+        "B",
+        "beide gleich weit",
+        "Das kann man nicht sagen."
+      ],
+      "richtig": 1,
+      "erklaerung": "Nördlich der Wüste wird die aride Zeit nach Süden länger. B liegt näher an der Wüste (wie Tripolis gegenüber Rom).",
+      "schwierigkeit": 3
+    },
+    {
+      "id": "f-kd-73",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "mehrfachwahl",
+      "frage": "Welche Aussagen über die Abfolge der Walter-Diagramme von Nordeuropa zum Äquator stimmen?",
+      "optionen": [
+        "Am Äquator ist die Temperaturkurve am flachsten.",
+        "Bis zur Wüste wird die aride Zeit immer länger.",
+        "Südlich der Wüste wird die humide Zeit gegen den Äquator länger.",
+        "Der Niederschlag nimmt von Norden nach Süden ständig ab.",
+        "Am Äquator ist die aride Zeit am längsten."
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Am Äquator bleibt die Temperatur das ganze Jahr um 25 °C (flachste Kurve). Bis zur Wüste wird die aride Zeit länger, südlich davon die humide Zeit. Der Niederschlag nimmt aber nicht ständig ab: Er ist in der Wüste am geringsten und am Äquator am grössten. Am Äquator gibt es keine aride Zeit.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-74",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "zuordnen",
+      "frage": "Ordne jedem Ort aus der Abfolge den Klimatyp zu.",
+      "paare": [
+        {
+          "links": "Kiruna",
+          "rechts": "Subpolares Klima"
+        },
+        {
+          "links": "Zürich",
+          "rechts": "Übergangsklima der mittleren Breiten"
+        },
+        {
+          "links": "Rom",
+          "rechts": "Subtropisches Mittelmeerklima"
+        },
+        {
+          "links": "Tripolis",
+          "rechts": "Subtropisches Mittelmeerklima"
+        },
+        {
+          "links": "In Salah",
+          "rechts": "Subtropisches Wüstenklima"
+        },
+        {
+          "links": "Sinder",
+          "rechts": "Tropisches wechselfeuchtes Klima"
+        },
+        {
+          "links": "Ouagadougou",
+          "rechts": "Tropisches wechselfeuchtes Klima"
+        },
+        {
+          "links": "Enugu",
+          "rechts": "Tropisches wechselfeuchtes Klima"
+        },
+        {
+          "links": "Kisangani",
+          "rechts": "Tropisches immerfeuchtes Klima"
+        }
+      ],
+      "erklaerung": "Rom und Tripolis haben Winterregen (Mittelmeerklima), Tripolis mit längerer arider Zeit. Sinder, Ouagadougou und Enugu haben Sommerregen mit unterschiedlich langer Regenzeit (tropisch wechselfeucht).",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-75",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "kurzantwort",
+      "frage": "Welcher Klimatyp liegt in der Abfolge **zwischen** dem Mittelmeerklima und dem tropischen wechselfeuchten Klima?",
+      "akzeptiert": [
+        "Subtropisches Wüstenklima",
+        "Wüstenklima",
+        "das subtropische Wüstenklima",
+        "das Wüstenklima",
+        "Wüstenklima der Subtropen",
+        "Wüste"
+      ],
+      "erklaerung": "Mittelmeerklima – subtropisches Wüstenklima – tropisch wechselfeucht: In der Walter-Abfolge entspricht das Rom/Tripolis – In Salah – Sinder.",
+      "schwierigkeit": 1
+    },
+    {
+      "id": "f-kd-76",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "offen",
+      "frage": "Woran erkennst du an einem Walter-Diagramm mit Trockenzeit, ob der Ort **nördlich** oder **südlich** der Wüste liegt?",
+      "musterloesung": "An der Jahreszeit der humiden Monate: Nördlich der Wüste (Mittelmeerraum) ist es im Winter humid und im Sommer arid. Südlich der Wüste (wechselfeuchte Tropen) ist es im Sommer humid und im Winter arid. Zudem ist es südlich der Wüste ganzjährig heiss, im Mittelmeerraum sind die Winter mild.",
+      "stichworte": [
+        "nördlich: humid im Winter",
+        "südlich: humid im Sommer",
+        "Temperatur ganzjährig heiss in den Tropen"
+      ],
+      "erklaerung": "Winterregen gehört zum Mittelmeerklima, Sommerregen zu den wechselfeuchten Tropen.",
+      "schwierigkeit": 2
+    },
+    {
+      "id": "f-kd-77",
+      "lernzielId": "lz-diagramm-reihenfolge",
+      "typ": "offen",
+      "frage": "Beschreibe, wie sich **Temperatur** sowie **humide und aride Zeit** in den Walter-Diagrammen von Nordeuropa bis zum Äquator verändern.",
+      "musterloesung": "Temperatur: Im Norden kalte Winter unter 0 °C und grosse Unterschiede übers Jahr; nach Süden wird es wärmer, am Äquator ist es ganzjährig um 25 °C mit flacher Kurve. Humid/arid: In Nord- und Mitteleuropa ganzjährig humid. Im Mittelmeerraum kommt eine aride Zeit im Sommer dazu, die nach Süden länger wird, bis die Wüste ganzjährig arid ist. Südlich der Wüste beginnt eine humide Zeit im Sommer, die gegen den Äquator immer länger wird, bis es am Äquator ganzjährig humid ist.",
+      "stichworte": [
+        "wärmer und gleichmässiger nach Süden",
+        "aride Zeit nimmt bis zur Wüste zu",
+        "Wüste ganzjährig arid",
+        "humide Zeit nimmt bis zum Äquator zu"
+      ],
+      "erklaerung": "Mit diesem Muster lassen sich auch unbekannte Diagramme einordnen.",
+      "schwierigkeit": 3
+    }
+  ]
+}
