@@ -260,7 +260,7 @@ export async function beantworte(karte: Locator, modus: 'ueben' | 'pruefung'): P
       }
       return typ;
   }
-  if (modus === 'ueben') await karte.getByRole('button', { name: 'Prüfen' }).click();
+  if (modus === 'ueben') await karte.getByRole('button', { name: 'Prüfen', exact: true }).click();
   return typ;
 }
 

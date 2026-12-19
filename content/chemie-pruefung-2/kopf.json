@@ -1,0 +1,111 @@
+{
+  "id": "chemie-pruefung-2",
+  "format": 1,
+  "version": 1,
+  "fach": "Chemie",
+  "titel": "Test 2: Stoffgemische, Stofftrennung und chemische Reaktionen",
+  "beschreibung": "Homogene und heterogene Gemische auf Stoff- und Teilchenebene, Gemischarten, Trennverfahren, Destillation (Kirschschnaps, Meerwasser) sowie chemische Reaktionen: chemisch oder physikalisch, Sulfide, exotherm und endotherm, Aktivierungsenergie, Reinstoff, Element und Verbindung.",
+  "klasse": "FMS1A",
+  "hinweise": [
+    "Test 2 von 4: «Elemente» Kapitel 2.1, 2.3, 2.4 und 3.1–3.3, Tafelaufschriebe, ausgeteilte Arbeitsblätter und Übungsaufgaben mit Lösungen. Das Datum steht nicht auf dem Lernziele-Blatt.",
+    "Die Destillationsapparatur solltest du beschriften und für die Entsalzung von Meerwasser selbst skizzieren können.",
+    "Das Lernziele-Blatt verweist auf das Video «Trennverfahren von Stoffgemischen» (musstewissen Chemie auf YouTube).",
+    "Wie im Übungstest: Bei Multiple Choice kreuzt du alle richtigen Aussagen an (mindestens eine ist richtig). Beobachtungen erklärst du in ganzen Sätzen mit dem Teilchenmodell.",
+    "Zu Kapitel 3.2 und 3.3 lagen nur Lösungen zu Aufgaben vor. Definitionen von Element und Verbindung, endotherme Reaktionen und Aktivierungsenergie sind ergänzt; gleiche sie mit deinem Buch ab."
+  ],
+  "quellen": [
+    {
+      "id": "lernziele-2",
+      "titel": "Lernziele FMS 1, Test 2 von 4"
+    },
+    {
+      "id": "ab-destillation",
+      "titel": "Arbeitsblatt «Destillation – Von der Kirsche zum Kirschschnaps» (mit Lösung)"
+    },
+    {
+      "id": "elemente-aufgaben-2",
+      "titel": "Elemente: Aufgaben und Lösungen zu Stoffgemischen, Stofftrennung und chemischen Reaktionen",
+      "umfang": "Kap. 2: A1–A6, A17–A20, Ü3; Kap. 3: A1–A9"
+    }
+  ],
+  "lernziele": [
+    {
+      "id": "lz-homogen-heterogen",
+      "thema": "Stoffgemische und Stofftrennung",
+      "text": "Du kannst homogene und heterogene Stoffgemische auf der Stoff- und auf der Teilchenebene beschreiben und voneinander unterscheiden.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Heft «Stoffgemische»; Elemente A1, A5, A6; Test 2, Lernziel A1"
+    },
+    {
+      "id": "lz-gemischarten",
+      "thema": "Stoffgemische und Stofftrennung",
+      "text": "Du kannst Gemische nach den Aggregatzuständen ihrer Bestandteile einteilen und zu jeder Art Beispiele nennen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Heft «Heterogene/Homogene Gemische»; Elemente A2–A4; Test 2, Lernziel A2"
+    },
+    {
+      "id": "lz-trennverfahren",
+      "thema": "Stoffgemische und Stofftrennung",
+      "text": "Du kannst wichtige Trennverfahren für homogene und heterogene Gemische nennen, beschreiben und an Beispielen erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Test 2, Lernziel A3; Elemente 2.3, A17–A20, Ü3"
+    },
+    {
+      "id": "lz-destillation",
+      "thema": "Stoffgemische und Stofftrennung",
+      "text": "Du kannst die Destillation an einem praktischen Beispiel erklären, kennst die Destillationsapparatur und kannst sie für die Entsalzung von Meerwasser skizzieren.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Test 2, Lernziel A4; Arbeitsblatt Destillation, Teil B; Elemente 2.4; Arbeitsblatt «Von der Kirsche zum Kirschschnaps»"
+    },
+    {
+      "id": "lz-chemisch-physikalisch",
+      "thema": "Chemische Reaktionen",
+      "text": "Du kannst chemische von physikalischen Vorgängen unterscheiden.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Test 2, Lernziel B1; Elemente 3.1, A3, A7"
+    },
+    {
+      "id": "lz-chemische-reaktion",
+      "thema": "Chemische Reaktionen",
+      "text": "Du kannst den Begriff «chemische Reaktion» erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Test 2, Lernziel B2; Elemente 3.1, A1, A4, A6"
+    },
+    {
+      "id": "lz-sulfide",
+      "thema": "Chemische Reaktionen",
+      "text": "Du kannst chemische Reaktionen am Beispiel der Entstehung von Sulfiden aus Metallen und Schwefel beschreiben und mit einem Reaktionsschema darstellen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Test 2, Lernziel B3; Elemente 3.1, A2, A5"
+    },
+    {
+      "id": "lz-exotherm-endotherm",
+      "thema": "Chemische Reaktionen",
+      "text": "Du kennst den Unterschied zwischen exothermer und endothermer Reaktion und kannst ihn an je einem Beispiel erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Test 2, Lernziel B4; Elemente 3.3, A9 (endotherm ergänzt)"
+    },
+    {
+      "id": "lz-aktivierungsenergie",
+      "thema": "Chemische Reaktionen",
+      "text": "Du kannst die Aktivierungsenergie beschreiben und mit dem Teilchenmodell erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Test 2, Lernziel B5; Elemente 3.3 (Inhalt ergänzt)",
+      "ergaenzt": true
+    },
+    {
+      "id": "lz-element-verbindung",
+      "thema": "Chemische Reaktionen",
+      "text": "Du kannst die Begriffe «Reinstoff», «Element» und «Verbindung» voneinander abgrenzen.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Test 2, Lernziel B6; Elemente 3.2 (Definitionen ergänzt)"
+    },
+    {
+      "id": "lz-trennen-zerlegen",
+      "thema": "Chemische Reaktionen",
+      "text": "Du kannst den Unterschied zwischen der physikalischen Trennung von Gemischen und der chemischen Zerlegbarkeit von Reinstoffen erklären.",
+      "zusammenfassung": "",
+      "quellenhinweis": "Test 2, Lernziel B7; Elemente 3.1, A6 und 3.2, A8"
+    }
+  ]
+}
