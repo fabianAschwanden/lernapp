@@ -1,19 +1,16 @@
 {
   "id": "chemie-pruefung-1",
   "format": 1,
-  "version": 3,
+  "version": 4,
   "fach": "Chemie",
-  "titel": "Test 1 und 2: Stoffe, Stofftrennung und chemische Reaktionen",
-  "beschreibung": "Test 1: Labor, Luft, Stoffeigenschaften, Metalle, Teilchenmodell, Aggregatzustände, Stoffgemische und Löslichkeit. Test 2: Stoffgemische, Trennverfahren, Destillation und chemische Reaktionen (Sulfide, Energie, Elemente und Verbindungen).",
+  "titel": "Test 1: Stoffe, Teilchenmodell und Stoffgemische",
+  "beschreibung": "Labor und Brennerflammen, Luft, Stoffeigenschaften, Metalle, Teilchenmodell, Aggregatzustände, Stoffgemische und Löslichkeit sowie Verbrennung.",
   "klasse": "FMS1A",
   "hinweise": [
-    "Test 2 von 4: «Elemente» Kapitel 2.1, 2.3, 2.4 und 3.1–3.3, Tafelaufschriebe, ausgeteilte Arbeitsblätter und Übungsaufgaben mit Lösungen. Das Datum steht nicht auf dem Lernziele-Blatt.",
-    "Für Test 2 lernst du im Thema «Stoffgemische und Stofftrennung» die Lernziele zu homogen/heterogen, Gemischarten, Trennverfahren, Destillation und Kirschschnaps sowie das ganze Thema «Chemische Reaktionen». Bei diesen Lernzielen steht «Test 2» im Quellenhinweis. Der Rest gehört zu Test 1 (16. November 2026).",
-    "Die Destillationsapparatur solltest du beschriften und für die Entsalzung von Meerwasser selbst skizzieren können.",
-    "Das Lernziele-Blatt verweist auf das Video «Trennverfahren von Stoffgemischen» (musstewissen Chemie auf YouTube).",
+    "Test 1 von 4, Montag, 16. November 2026. Prüfungsstoff: «Elemente» Kapitel 1.1–1.3, 2.1–2.2 und 3.1–3.3, Tafelaufschriebe, ausgeteilte Arbeitsblätter und Übungsaufgaben mit Lösungen.",
     "Wie im Übungstest: Bei Multiple Choice kreuzt du alle richtigen Aussagen an (mindestens eine ist richtig). Beobachtungen erklärst du in ganzen Sätzen mit dem Teilchenmodell.",
     "Typische Prüfungsaufgabe: aus Schmelz- und Siedetemperatur den Aggregatzustand bei einer Temperatur bestimmen (Elemente A22, Übungstest B2).",
-    "Zu Kapitel 3.2 und 3.3 lagen nur Lösungen zu Aufgaben vor. Definitionen von Element und Verbindung, endotherme Reaktionen und Aktivierungsenergie sind ergänzt; gleiche sie mit deinem Buch ab.",
+    "Zu Kapitel 3 (chemische Reaktionen, Elemente und Verbindungen, Energie) nennt das Lernziele-Blatt keine Lernziele, und es lag kein Material vor. Die Lektion deckt davon nur die Verbrennung aus dem Heft ab.",
     "Das Arbeitsblatt zu den Laborregeln lag nicht vor; die Regeln sind ergänzt. Gleiche sie mit deinem Blatt ab."
   ],
   "quellen": [
@@ -47,19 +44,6 @@
     {
       "id": "uebungstest",
       "titel": "Mini-Übungstest Teilchenmodell, Aggregatzustände, Löslichkeit (mit Lösung)"
-    },
-    {
-      "id": "lernziele-2",
-      "titel": "Lernziele FMS 1, Test 2 von 4"
-    },
-    {
-      "id": "ab-destillation",
-      "titel": "Arbeitsblatt «Destillation – Von der Kirsche zum Kirschschnaps» (mit Lösung)"
-    },
-    {
-      "id": "elemente-aufgaben-2",
-      "titel": "Elemente: Aufgaben und Lösungen zu Stoffgemischen, Stofftrennung und chemischen Reaktionen",
-      "umfang": "Kap. 2: A1–A6, A17–A20, Ü3; Kap. 3: A1–A9"
     },
     {
       "id": "ergaenzt",
@@ -176,16 +160,16 @@
     {
       "id": "lz-homogen-heterogen",
       "thema": "Stoffgemische und Stofftrennung",
-      "text": "Du kannst homogene und heterogene Stoffgemische auf der Stoff- und auf der Teilchenebene beschreiben und voneinander unterscheiden.",
+      "text": "Du kannst homogene und heterogene Gemische auf Stoffebene beschreiben und unterscheiden.",
       "zusammenfassung": "",
-      "quellenhinweis": "Lernziele-Blatt; Heft «Stoffgemische»; Elemente A1, A5, A6; Test 2, Lernziel A1"
+      "quellenhinweis": "Lernziele-Blatt; Heft «Stoffgemische»; Elemente A1, A5, A6"
     },
     {
       "id": "lz-gemischarten",
       "thema": "Stoffgemische und Stofftrennung",
-      "text": "Du kannst Gemische nach den Aggregatzuständen ihrer Bestandteile einteilen und zu jeder Art Beispiele nennen.",
+      "text": "Du kannst Gemische nach den Aggregatzuständen ihrer Bestandteile einteilen und Beispiele nennen.",
       "zusammenfassung": "",
-      "quellenhinweis": "Lernziele-Blatt; Heft «Heterogene/Homogene Gemische»; Elemente A2–A4; Test 2, Lernziel A2"
+      "quellenhinweis": "Lernziele-Blatt; Heft «Heterogene/Homogene Gemische»; Elemente A2–A4"
     },
     {
       "id": "lz-loeslichkeit",
@@ -209,84 +193,14 @@
       "quellenhinweis": "Arbeitsblatt «Lösungen und Löslichkeit» (A5, B5, B6); Heft «Wissen!»"
     },
     {
-      "id": "lz-trennverfahren",
-      "thema": "Stoffgemische und Stofftrennung",
-      "text": "Du kannst wichtige Trennverfahren für homogene und heterogene Gemische nennen, beschreiben und an Beispielen erklären.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2, Lernziel A3; Elemente 2.3, A17–A20, Ü3"
-    },
-    {
-      "id": "lz-destillation",
-      "thema": "Stoffgemische und Stofftrennung",
-      "text": "Du kannst die Destillation an einem praktischen Beispiel erklären, kennst die Destillationsapparatur und kannst sie für die Entsalzung von Meerwasser skizzieren.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2, Lernziel A4; Arbeitsblatt Destillation, Teil B; Elemente 2.4"
-    },
-    {
-      "id": "lz-kirschschnaps",
-      "thema": "Stoffgemische und Stofftrennung",
-      "text": "Ich kann erklären, wie bei der Gärung aus Zucker Alkohol entsteht, und begründen, warum man für Kirschwein keine Destillation braucht, für Kirschschnaps aber schon.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2; Arbeitsblatt Destillation, Teile A und C"
-    },
-    {
-      "id": "lz-chemisch-physikalisch",
-      "thema": "Chemische Reaktionen",
-      "text": "Du kannst chemische von physikalischen Vorgängen unterscheiden.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2, Lernziel B1; Elemente 3.1, A3, A7"
-    },
-    {
-      "id": "lz-chemische-reaktion",
-      "thema": "Chemische Reaktionen",
-      "text": "Du kannst den Begriff «chemische Reaktion» erklären.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2, Lernziel B2; Elemente 3.1, A1, A4, A6"
-    },
-    {
-      "id": "lz-sulfide",
-      "thema": "Chemische Reaktionen",
-      "text": "Du kannst chemische Reaktionen am Beispiel der Entstehung von Sulfiden aus Metallen und Schwefel beschreiben und mit einem Reaktionsschema darstellen.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2, Lernziel B3; Elemente 3.1, A2, A5"
-    },
-    {
-      "id": "lz-exotherm-endotherm",
-      "thema": "Chemische Reaktionen",
-      "text": "Du kennst den Unterschied zwischen exothermer und endothermer Reaktion und kannst ihn an je einem Beispiel erklären.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2, Lernziel B4; Elemente 3.3, A9 (endotherm ergänzt)"
-    },
-    {
-      "id": "lz-aktivierungsenergie",
-      "thema": "Chemische Reaktionen",
-      "text": "Du kannst die Aktivierungsenergie beschreiben und mit dem Teilchenmodell erklären.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2, Lernziel B5; Elemente 3.3 (Inhalt ergänzt)",
-      "ergaenzt": true
-    },
-    {
-      "id": "lz-element-verbindung",
-      "thema": "Chemische Reaktionen",
-      "text": "Du kannst die Begriffe «Reinstoff», «Element» und «Verbindung» voneinander abgrenzen.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2, Lernziel B6; Elemente 3.2 (Definitionen ergänzt)"
-    },
-    {
-      "id": "lz-trennen-zerlegen",
-      "thema": "Chemische Reaktionen",
-      "text": "Du kannst den Unterschied zwischen der physikalischen Trennung von Gemischen und der chemischen Zerlegbarkeit von Reinstoffen erklären.",
-      "zusammenfassung": "",
-      "quellenhinweis": "Test 2, Lernziel B7; Elemente 3.1, A6 und 3.2, A8"
-    },
-    {
       "id": "lz-verbrennung",
-      "thema": "Chemische Reaktionen",
+      "thema": "Chemische Reaktion: Verbrennung",
       "text": "Du beschreibst die Verbrennung als chemische Reaktion mit Sauerstoff, bei der neue Stoffe entstehen.",
       "zusammenfassung": "",
       "quellenhinweis": "Heft «Verbrennung in der Chemie» (Elemente Kap. 3, ohne eigene Lernziele)"
     }
   ],
   "herkunft": "mitgeliefert",
-  "erstelltAm": "2026-11-12T20:00:00.000Z"
+  "erstelltAm": "2026-11-12T20:00:00.000Z",
+  "pruefungsdatum": "2026-11-16"
 }
